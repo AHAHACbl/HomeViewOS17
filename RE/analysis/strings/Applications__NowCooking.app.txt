@@ -1,0 +1,9 @@
+# Bundle: Applications/NowCooking.app
+# Files: Localizable.strings
+# Keys: 6
+ of %lld =  of %lld
+Close = Close
+Continue Step %lld of %lld = Continue Step %1$lld of %2$lld
+Now Cooking = Now Cooking
+Step %lld = Step %lld
+This is the Now Cooking app, not the Live Activity. = This is the Now Cooking app, not the Live Activity.

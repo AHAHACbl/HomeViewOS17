@@ -1,0 +1,5 @@
+# Bundle: System/Library/PrivateFrameworks/WidgetKit.framework
+# Files: Localizable.strings
+# Keys: 2
+CONTROL_TOGGLE_OFF = Off
+CONTROL_TOGGLE_ON = On

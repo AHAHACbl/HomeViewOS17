@@ -1,0 +1,29 @@
+
+// ===== FUNCTION textureTransform =====
+// args: ptr addrspace(1) %0, ptr addrspace(1) %1, ptr addrspace(2) noundef readonly align 16 captures(none) dereferenceable(48) "air-buffer-no-alias" %2, ptr addrspace(2) noundef readonly align 8 captures(none) dereferenceable(8) "air-buffer-no-alias" %3, <2 x i32> noundef %4
+  %6 = cast<air.convert.f.v2f32.u.v2i32>(%4)
+  %7 = %6 + splat (float 5.000000e-01)
+  %8 = get_width_texture_2d(readonly captures(none) %0, 0)
+  %9 = cast<air.convert.f.f32.u.i32>(%8)
+  %10 = ins(undef, [0]=%9)
+  %11 = get_height_texture_2d(readonly captures(none) %0, 0)
+  %12 = cast<air.convert.f.f32.u.i32>(%11)
+  %13 = ins(%10, [1]=%12)
+  %14 = %7 / %13
+  %15 = getelementptr inbounds %"struct.metal::matrix.17.24", ptr addrspace(2) %2, i64 0, i32 0, i64 0
+  %16 = load <3 x float>, ptr addrspace(2) %15, align 16, !tbaa.struct !30
+  %17 = getelementptr inbounds %"struct.metal::matrix.17.24", ptr addrspace(2) %2, i64 0, i32 0, i64 1
+  %18 = load <3 x float>, ptr addrspace(2) %17, align 16, !tbaa.struct !36
+  %19 = load <2 x float>, ptr addrspace(2) %3, align 8
+  %20 = %14 - %19
+  %21 = shufflevector <2 x float> %20, <2 x float> undef, <3 x i32> <i32 0, i32 1, i32 undef>
+  %22 = ins(%21, [2]=1.000000e+00)
+  %23 = dot(%22, %16)
+  %24 = ins(undef, [0]=%23)
+  %25 = dot(%22, %18)
+  %26 = ins(%24, [1]=%25)
+  %27 = %26 + %19
+  %28 = sample_texture_2d.v4f16(readonly captures(none) %1, readonly captures(none) @__air_sampler_state, %27, true, zeroinitializer, false, 0.000000e+00, 0.000000e+00, 0)
+  %29 = %28.f0
+  tail call void @air.write_texture_2d.v4f16(ptr addrspace(1) captures(none) %0, <2 x i32> %4, <4 x half> %29, i32 0, i32 2) #8, !alias.scope !24, !noalias !27
+  ret void

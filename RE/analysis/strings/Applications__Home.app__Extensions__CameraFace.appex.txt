@@ -1,0 +1,17 @@
+# Bundle: Applications/Home.app/Extensions/CameraFace.appex
+# Files: InfoPlist.strings, Localizable.strings, Localizable.stringsdict
+# Keys: 14
+Backyard = Backyard
+Home Camera = Home Camera
+InfoPlist.strings:CFBundleDisplayName = Home Cameras
+InfoPlist.strings:CFBundleName = CameraFace
+InfoPlist.strings:NSHumanReadableCopyright = Copyright © 2024 Apple. All rights reserved.
+LIVE = LIVE
+Loading Cameras = Loading Cameras
+Loading Homes and Accessories = Loading Homes and Accessories
+No Cameras = No Cameras
+No Home Set Up = No Home Set Up
+Select Cameras = Select Cameras
+Style = Style
+iCloud Keychain Required = iCloud Keychain Required
+iCloud Required = iCloud Required

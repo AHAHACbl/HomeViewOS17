@@ -1,0 +1,7 @@
+
+// ===== FUNCTION constantColor =====
+// args: ptr addrspace(1) captures(none) %0, ptr addrspace(2) noundef readonly align 16 captures(none) dereferenceable(16) "air-buffer-no-alias" %1, <2 x i32> noundef %2
+  %4 = load <4 x float>, ptr addrspace(2) %1, align 16
+  %5 = cast<air.convert.f.v4f16.f.v4f32>(%4)
+  tail call void @air.write_texture_2d.v4f16(ptr addrspace(1) captures(none) %0, <2 x i32> %2, <4 x half> %5, i32 0, i32 2) #4, !alias.scope !28, !noalias !25
+  ret void

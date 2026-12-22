@@ -1,0 +1,2324 @@
+[
+ {
+  "CFBundleIdentifier": "com.apple.AMSEngagementViewService",
+  "CFBundleName": "AMSEngagementViewService",
+  "CFBundleShortVersionString": "1.0",
+  "CFBundleVersion": "1",
+  "UIApplicationShowsViewsWhileLocked": true,
+  "NSUserActivityTypes": [
+   "com.apple.AppleMediaServices.AMSSystemEngagementTask"
+  ],
+  "UIDeviceFamily": [
+   3
+  ],
+  "SBAppTags": [
+   "hidden"
+  ],
+  "UIApplicationSupportsIndirectInputEvents": true,
+  "UIApplicationSceneManifest": {
+   "UIApplicationSupportsMultipleScenes": false,
+   "UISceneConfigurations": {
+    "UIWindowSceneSessionRoleApplication": [
+     {
+      "UISceneConfigurationName": "Default Configuration",
+      "UISceneDelegateClassName": "AMSEngagementViewService.SceneDelegate"
+     }
+    ]
+   }
+  },
+  "UIRequiredDeviceCapabilities": [
+   "arm64"
+  ],
+  "DTPlatformVersion": "27.3",
+  "MinimumOSVersion": "27.3",
+  "URLSchemes": [
+   "ams-ue",
+   "ams-ui",
+   "ams-sdu"
+  ]
+ },
+ {
+  "CFBundleIdentifier": "com.apple.AMSUIPaymentViewService",
+  "CFBundleDisplayName": "AMSUIPaymentViewService",
+  "CFBundleName": "AMSUIPaymentViewService",
+  "CFBundleShortVersionString": "1.0",
+  "CFBundleVersion": "1",
+  "UIDeviceFamily": [
+   3
+  ],
+  "SBAppTags": [
+   "hidden"
+  ],
+  "UIRequiredDeviceCapabilities": [
+   "arm64"
+  ],
+  "DTPlatformVersion": "27.3",
+  "MinimumOSVersion": "27.3"
+ },
+ {
+  "CFBundleIdentifier": "com.apple.AXRemoteViewService",
+  "CFBundleDisplayName": "Control Nearby Devices",
+  "CFBundleName": "AXRemoteViewService",
+  "CFBundleShortVersionString": "1.0",
+  "CFBundleVersion": "1",
+  "UIApplicationShowsViewsWhileLocked": true,
+  "UISupportedInterfaceOrientations": [
+   "UIInterfaceOrientationPortrait",
+   "UIInterfaceOrientationLandscapeLeft",
+   "UIInterfaceOrientationLandscapeRight",
+   "UIInterfaceOrientationPortraitUpsideDown"
+  ],
+  "UISupportedInterfaceOrientations~ipad": [
+   "UIInterfaceOrientationPortrait",
+   "UIInterfaceOrientationPortraitUpsideDown",
+   "UIInterfaceOrientationLandscapeLeft",
+   "UIInterfaceOrientationLandscapeRight"
+  ],
+  "UIDeviceFamily": [
+   3,
+   5
+  ],
+  "SBAppTags": [
+   "hidden"
+  ],
+  "UIRequiredDeviceCapabilities": [
+   "arm64"
+  ],
+  "DTPlatformVersion": "27.3",
+  "MinimumOSVersion": "27.3"
+ },
+ {
+  "CFBundleIdentifier": "com.apple.APSUIApp",
+  "CFBundleDisplayName": "AirPlay",
+  "CFBundleName": "AirPlaySenderUIApp",
+  "CFBundleShortVersionString": "1.0",
+  "CFBundleVersion": "1",
+  "UIApplicationShowsViewsWhileLocked": true,
+  "UISupportedInterfaceOrientations~ipad": [
+   "UIInterfaceOrientationPortrait",
+   "UIInterfaceOrientationPortraitUpsideDown",
+   "UIInterfaceOrientationLandscapeLeft",
+   "UIInterfaceOrientationLandscapeRight"
+  ],
+  "UIDeviceFamily": [
+   3,
+   5
+  ],
+  "SBAppTags": [
+   "hidden"
+  ],
+  "UIApplicationSupportsIndirectInputEvents": true,
+  "UIApplicationSceneManifest": {
+   "UIApplicationSupportsMultipleScenes": false,
+   "UISceneConfigurations": {
+    "UIWindowSceneSessionRoleApplication": [
+     {
+      "UISceneStoryboardFile": "Main",
+      "UISceneConfigurationName": "Default Configuration",
+      "UISceneDelegateClassName": "SceneDelegate"
+     }
+    ]
+   }
+  },
+  "UIRequiredDeviceCapabilities": [
+   "arm64"
+  ],
+  "DTPlatformVersion": "27.3",
+  "MinimumOSVersion": "27.3",
+  "URLSchemes": [
+   "airplay"
+  ]
+ },
+ {
+  "CFBundleIdentifier": "com.apple.mobiletimer.Alarms",
+  "CFBundleName": "Alarms",
+  "CFBundleShortVersionString": "1.0",
+  "CFBundleVersion": "1",
+  "BBUsePebbleUI": true,
+  "UIDeviceFamily": [
+   3,
+   8
+  ],
+  "NSAccentColorName": "AccentColor",
+  "UILaunchScreen": {},
+  "UIRequiredDeviceCapabilities": [
+   "arm64"
+  ],
+  "DTPlatformVersion": "27.3",
+  "MinimumOSVersion": "27.3"
+ },
+ {
+  "CFBundleIdentifier": "com.apple.AuthKitUIService",
+  "CFBundleName": "AuthKitUIService_tvOS",
+  "CFBundleShortVersionString": "1.0",
+  "CFBundleVersion": "1",
+  "UIBackgroundModes": [
+   "continuous"
+  ],
+  "UISupportedInterfaceOrientations": [
+   "UIInterfaceOrientationPortrait",
+   "UIInterfaceOrientationLandscapeLeft",
+   "UIInterfaceOrientationLandscapeRight"
+  ],
+  "UISupportedInterfaceOrientations~ipad": [
+   "UIInterfaceOrientationPortrait",
+   "UIInterfaceOrientationPortraitUpsideDown",
+   "UIInterfaceOrientationLandscapeLeft",
+   "UIInterfaceOrientationLandscapeRight"
+  ],
+  "UIDeviceFamily": [
+   3,
+   5,
+   8
+  ],
+  "SBAppTags": [
+   "hidden"
+  ],
+  "UIRequiredDeviceCapabilities": [
+   "arm64"
+  ],
+  "DTPlatformVersion": "27.3",
+  "MinimumOSVersion": "27.3"
+ },
+ {
+  "CFBundleIdentifier": "com.apple.CalendarPebble",
+  "CFBundleDisplayName": "Calendar",
+  "CFBundleName": "CalendarPebble",
+  "CFBundleShortVersionString": "1.0",
+  "CFBundleVersion": "1",
+  "BBUsePebbleUI": true,
+  "UIDeviceFamily": [
+   3,
+   8
+  ],
+  "NSLocationWhenInUseUsageDescription": "Your location is used to improve location searches, and to suggest event locations.",
+  "NSAccentColorName": "AccentColor",
+  "UILaunchScreen": {},
+  "UIRequiredDeviceCapabilities": [
+   "arm64"
+  ],
+  "DTPlatformVersion": "27.3",
+  "MinimumOSVersion": "27.3",
+  "URLSchemes": [
+   "calshow",
+   "x-apple-calevent"
+  ]
+ },
+ {
+  "CFBundleIdentifier": "com.apple.CalendarPebble.nonPersonal",
+  "CFBundleDisplayName": "Calendar",
+  "CFBundleName": "CalendarPebbleNonPersonal",
+  "CFBundleShortVersionString": "1.0",
+  "CFBundleVersion": "1",
+  "UIDeviceFamily": [
+   3,
+   8
+  ],
+  "SBAppTags": [
+   "hidden"
+  ],
+  "UILaunchScreen": {},
+  "UIRequiredDeviceCapabilities": [
+   "arm64"
+  ],
+  "DTPlatformVersion": "27.3",
+  "MinimumOSVersion": "27.3"
+ },
+ {
+  "CFBundleIdentifier": "com.apple.Cerberus",
+  "CFBundleName": "Cerberus",
+  "CFBundleShortVersionString": "1.0",
+  "CFBundleVersion": "111.2.12",
+  "UIDeviceFamily": [
+   3,
+   8
+  ],
+  "SBAppTags": [
+   "hidden"
+  ],
+  "UIRequiredDeviceCapabilities": [
+   "arm64"
+  ],
+  "DTPlatformVersion": "27.3",
+  "MinimumOSVersion": "27.3"
+ },
+ {
+  "CFBundleIdentifier": "com.apple.checkin",
+  "CFBundleName": "Check In",
+  "CFBundleShortVersionString": "1.0",
+  "CFBundleVersion": "1",
+  "NSSupportsLiveActivities": true,
+  "UIDeviceFamily": [
+   8
+  ],
+  "SBAppTags": [
+   "hidden"
+  ],
+  "UILaunchScreen": {},
+  "UIRequiredDeviceCapabilities": [
+   "arm64"
+  ],
+  "DTPlatformVersion": "27.3",
+  "MinimumOSVersion": "27.3"
+ },
+ {
+  "CFBundleIdentifier": "com.apple.weather.nonPersonal",
+  "CFBundleDisplayName": "Weather",
+  "CFBundleName": "ClimateProxy",
+  "CFBundleShortVersionString": "6.0",
+  "CFBundleVersion": "1600.516.3",
+  "UISupportedInterfaceOrientations~ipad": [
+   "UIInterfaceOrientationPortrait",
+   "UIInterfaceOrientationPortraitUpsideDown",
+   "UIInterfaceOrientationLandscapeLeft",
+   "UIInterfaceOrientationLandscapeRight"
+  ],
+  "UIDeviceFamily": [
+   3,
+   5,
+   8
+  ],
+  "SBAppTags": [
+   "hidden"
+  ],
+  "UIApplicationSupportsIndirectInputEvents": true,
+  "UIApplicationSceneManifest": {
+   "UIApplicationSupportsMultipleScenes": true,
+   "UISceneConfigurations": {}
+  },
+  "UILaunchScreen": {},
+  "UIRequiredDeviceCapabilities": [
+   "arm64"
+  ],
+  "DTPlatformVersion": "27.3",
+  "MinimumOSVersion": "27.3"
+ },
+ {
+  "CFBundleIdentifier": "com.apple.CompanionUIService",
+  "CFBundleName": "CompanionUIService",
+  "CFBundleShortVersionString": "1.0",
+  "CFBundleVersion": "1",
+  "UIDeviceFamily": [
+   8
+  ],
+  "SBAppTags": [
+   "hidden"
+  ],
+  "UIRequiredDeviceCapabilities": [
+   "arm64"
+  ],
+  "DTPlatformVersion": "27.3",
+  "MinimumOSVersion": "27.3"
+ },
+ {
+  "CFBundleIdentifier": "com.apple.CompanionViewService",
+  "CFBundleName": "CompanionViewService",
+  "CFBundleShortVersionString": "1.0",
+  "CFBundleVersion": "1",
+  "UIDeviceFamily": [
+   3,
+   8
+  ],
+  "SBAppTags": [
+   "hidden"
+  ],
+  "UIRequiredDeviceCapabilities": [
+   "arm64"
+  ],
+  "DTPlatformVersion": "27.3",
+  "MinimumOSVersion": "27.3"
+ },
+ {
+  "CFBundleIdentifier": "com.apple.MobileAddressBook",
+  "CFBundleDisplayName": "Contacts",
+  "CFBundleName": "Contacts-tvOS",
+  "CFBundleShortVersionString": "1.0",
+  "CFBundleVersion": "1",
+  "UIDeviceFamily": [
+   8
+  ],
+  "SBAppTags": [
+   "hidden"
+  ],
+  "UIRequiredDeviceCapabilities": [
+   "arm64"
+  ],
+  "DTPlatformVersion": "27.3",
+  "MinimumOSVersion": "27.3"
+ },
+ {
+  "CFBundleIdentifier": "com.apple.CupBoard",
+  "CFBundleName": "CupBoard",
+  "CFBundleVersion": "187.2.5",
+  "BBUsePebbleUI": true,
+  "UIDeviceFamily": [
+   8
+  ],
+  "SBAppTags": [
+   "hidden"
+  ],
+  "UIApplicationSceneManifest": {
+   "UIApplicationSupportsMultipleScenes": true,
+   "UISceneConfigurations": {}
+  },
+  "UILaunchScreen": {},
+  "UIRequiredDeviceCapabilities": [
+   "arm64"
+  ],
+  "DTPlatformVersion": "27.3",
+  "MinimumOSVersion": "27.3"
+ },
+ {
+  "CFBundleIdentifier": "com.apple.DiagnosticsService",
+  "CFBundleName": "DiagnosticsService",
+  "CFBundleShortVersionString": "1.1",
+  "CFBundleVersion": "1",
+  "UISupportedInterfaceOrientations": [
+   "UIInterfaceOrientationPortrait",
+   "UIInterfaceOrientationLandscapeLeft",
+   "UIInterfaceOrientationLandscapeRight"
+  ],
+  "UISupportedInterfaceOrientations~ipad": [
+   "UIInterfaceOrientationPortrait",
+   "UIInterfaceOrientationPortraitUpsideDown",
+   "UIInterfaceOrientationLandscapeLeft",
+   "UIInterfaceOrientationLandscapeRight"
+  ],
+  "UIDeviceFamily": [
+   3,
+   5,
+   8
+  ],
+  "SBAppTags": [
+   "hidden"
+  ],
+  "UIRequiresFullScreen": true,
+  "UIRequiredDeviceCapabilities": [
+   "arm64"
+  ],
+  "DTPlatformVersion": "27.3",
+  "MinimumOSVersion": "27.3"
+ },
+ {
+  "CFBundleIdentifier": "com.apple.facetime",
+  "CFBundleName": "FaceTime",
+  "CFBundleShortVersionString": "1.0",
+  "CFBundleVersion": "1",
+  "BBUsePebbleUI": true,
+  "UIBackgroundModes": [
+   "audio"
+  ],
+  "UIDeviceFamily": [
+   3,
+   8
+  ],
+  "UIApplicationSceneManifest": {
+   "UIApplicationSupportsMultipleScenes": true,
+   "UISceneConfigurations": {
+    "PBSUIWindowSceneSessionRoleCompact": [
+     {
+      "UISceneConfigurationName": "Split View Configuration",
+      "UISceneDelegateClassName": "FaceTime.SceneDelegate"
+     }
+    ]
+   }
+  },
+  "NSAccentColorName": "AccentColor",
+  "CFBundleIcons": {
+   "CFBundlePrimaryIcon": "App Icon"
+  },
+  "UIRequiredDeviceCapabilities": [
+   "arm64"
+  ],
+  "DTPlatformVersion": "27.3",
+  "MinimumOSVersion": "27.3",
+  "URLSchemes": [
+   "tel",
+   "telprompt",
+   "telsos",
+   "telemergencycall",
+   "callto"
+  ]
+ },
+ {
+  "CFBundleIdentifier": "com.apple.findmy",
+  "CFBundleDisplayName": "INFO_PLIST_LOCALIZABLE_STRINGS",
+  "CFBundleName": "FindMy",
+  "CFBundleVersion": "480.54.7.6.14",
+  "UISupportedInterfaceOrientations": [
+   "UIInterfaceOrientationPortrait",
+   "UIInterfaceOrientationLandscapeLeft",
+   "UIInterfaceOrientationLandscapeRight",
+   "UIInterfaceOrientationPortraitUpsideDown"
+  ],
+  "UIDeviceFamily": [
+   3,
+   5,
+   8
+  ],
+  "NSLocationWhenInUseUsageDescription": "INFO_PLIST_LOCALIZABLE_STRINGS",
+  "UIRequiredDeviceCapabilities": [
+   "arm64"
+  ],
+  "DTPlatformVersion": "27.3",
+  "MinimumOSVersion": "27.3"
+ },
+ {
+  "CFBundleIdentifier": "com.apple.GameTrampoline",
+  "CFBundleDisplayName": "Games",
+  "CFBundleName": "GameTrampoline",
+  "CFBundleVersion": "821.2.11",
+  "UISupportedInterfaceOrientations~ipad": [
+   "UIInterfaceOrientationPortrait",
+   "UIInterfaceOrientationPortraitUpsideDown",
+   "UIInterfaceOrientationLandscapeLeft",
+   "UIInterfaceOrientationLandscapeRight"
+  ],
+  "UIDeviceFamily": [
+   3
+  ],
+  "SBAppTags": [
+   "hidden"
+  ],
+  "UIApplicationSupportsIndirectInputEvents": true,
+  "UIApplicationSceneManifest": {
+   "UIApplicationSupportsMultipleScenes": true,
+   "UISceneConfigurations": {}
+  },
+  "UILaunchScreen": {
+   "UILaunchScreen": {}
+  },
+  "UIRequiredDeviceCapabilities": [
+   "arm64"
+  ],
+  "DTPlatformVersion": "27.3",
+  "MinimumOSVersion": "27.3"
+ },
+ {
+  "CFBundleIdentifier": "com.apple.Home",
+  "CFBundleName": "Home",
+  "CFBundleShortVersionString": "1.0",
+  "CFBundleVersion": "1",
+  "NSUserActivityTypes": [
+   "SingleAccessoryConfigurationIntent"
+  ],
+  "UISupportedInterfaceOrientations": [
+   "UIInterfaceOrientationLandscapeLeft",
+   "UIInterfaceOrientationLandscapeRight",
+   "UIInterfaceOrientationPortrait"
+  ],
+  "UIDeviceFamily": [
+   3,
+   5,
+   8
+  ],
+  "NSAccentColorName": "AccentColor",
+  "UILaunchScreen": {},
+  "UIRequiredDeviceCapabilities": [
+   "arm64"
+  ],
+  "DTPlatformVersion": "27.3",
+  "MinimumOSVersion": "27.3"
+ },
+ {
+  "CFBundleIdentifier": "com.apple.HomeCaptiveViewService",
+  "CFBundleName": "HomeCaptiveViewService",
+  "CFBundleShortVersionString": "1.0",
+  "CFBundleVersion": "1",
+  "UIDeviceFamily": [
+   3
+  ],
+  "SBAppTags": [
+   "hidden"
+  ],
+  "UIRequiredDeviceCapabilities": [
+   "arm64"
+  ],
+  "DTPlatformVersion": "27.3",
+  "MinimumOSVersion": "27.3"
+ },
+ {
+  "CFBundleIdentifier": "com.apple.InCallService",
+  "CFBundleDisplayName": "Phone",
+  "CFBundleName": "InCallService",
+  "CFBundleShortVersionString": "1.0",
+  "CFBundleVersion": "1",
+  "BBUsePebbleUI": true,
+  "UIBackgroundModes": [
+   "audio"
+  ],
+  "UIDeviceFamily": [
+   3,
+   8
+  ],
+  "SBAppTags": [
+   "hidden"
+  ],
+  "UILaunchScreen": {},
+  "UIRequiredDeviceCapabilities": [
+   "arm64"
+  ],
+  "DTPlatformVersion": "27.3",
+  "MinimumOSVersion": "27.3"
+ },
+ {
+  "CFBundleIdentifier": "com.apple.intercom",
+  "CFBundleName": "Intercom",
+  "CFBundleShortVersionString": "1.0",
+  "CFBundleVersion": "1",
+  "UIBackgroundModes": [
+   "audio"
+  ],
+  "UISupportedInterfaceOrientations": [
+   "UIInterfaceOrientationPortrait"
+  ],
+  "UIDeviceFamily": [
+   8
+  ],
+  "NSAccentColorName": "AccentColor",
+  "CFBundleIcons": {
+   "CFBundlePrimaryIcon": {
+    "CFBundleIconName": "AppIcon"
+   }
+  },
+  "UILaunchScreen": {
+   "UIColorName": "BackgroundColor"
+  },
+  "UIRequiredDeviceCapabilities": [
+   "arm64"
+  ],
+  "DTPlatformVersion": "27.3",
+  "MinimumOSVersion": "27.3",
+  "URLSchemes": [
+   "intercom"
+  ]
+ },
+ {
+  "CFBundleIdentifier": "com.apple.MTLReplayer",
+  "CFBundleName": "MTLReplayer",
+  "CFBundleShortVersionString": "2027.2.5",
+  "CFBundleVersion": "2027.2.5",
+  "UIDeviceFamily": [
+   3
+  ],
+  "SBAppTags": [
+   "hidden"
+  ],
+  "UIRequiresFullScreen": true,
+  "UIApplicationSceneManifest": {
+   "UIApplicationSupportsMultipleScenes": false,
+   "UISceneConfigurations": {
+    "UIWindowSceneSessionRoleApplication": [
+     {
+      "UISceneClassName": "UIWindowScene",
+      "UISceneConfigurationName": "Default Configuration",
+      "UISceneDelegateClassName": "GTReplayerSceneDelegate"
+     }
+    ]
+   }
+  },
+  "UIRequiredDeviceCapabilities": [
+   "metal",
+   "arm64"
+  ],
+  "DTPlatformVersion": "27.3",
+  "MinimumOSVersion": "27.3"
+ },
+ {
+  "CFBundleIdentifier": "com.apple.MediaRemoteUI",
+  "CFBundleDisplayName": "\u200e",
+  "CFBundleName": "MediaRemoteUI",
+  "CFBundleShortVersionString": "1.0",
+  "CFBundleVersion": "1",
+  "UIApplicationShowsViewsWhileLocked": true,
+  "UIApplicationSystemWindowsSecureKey": true,
+  "UIDeviceFamily": [
+   3,
+   5,
+   8
+  ],
+  "SBAppTags": [
+   "hidden"
+  ],
+  "UIApplicationSceneManifest": {
+   "UIApplicationSupportsMultipleScenes": true,
+   "UISceneConfigurations": {
+    "ActivitySceneSessionRoleAmbientCompact": [
+     {
+      "UISceneConfigurationName": "Ambient Compact Configuration",
+      "UISceneDelegateClassName": "MediaRemoteUI.AmbientCompactSceneDelegate"
+     }
+    ],
+    "SBUIBackgroundContentSceneSessionRole": [
+     {
+      "UISceneClassName": "MRUIBackgroundContentScene",
+      "UISceneConfigurationName": "Backdrop Configuration",
+      "UISceneDelegateClassName": "MediaRemoteUI.BackdropSceneDelegate"
+     }
+    ],
+    "SBSUIWindowSceneSessionRoleRemoteAlert": [
+     {
+      "UISceneConfigurationName": "Remote Alert Configuration",
+      "UISceneDelegateClassName": "MediaRemoteUI.RemoteAlertSceneDelegate"
+     }
+    ],
+    "ActivitySceneSessionRoleListItem": [
+     {
+      "UISceneConfigurationName": "Cover Sheet Configuration",
+      "UISceneDelegateClassName": "MediaRemoteUI.ActivitySceneDelegate"
+     }
+    ],
+    "ActivitySceneSessionRoleAmbient": [
+     {
+      "UISceneConfigurationName": "Ambient Configuration",
+      "UISceneDelegateClassName": "MediaRemoteUI.AmbientSceneDelegate"
+     }
+    ],
+    "ActivitySceneSessionRoleSystemAperture": [
+     {
+      "UISceneConfigurationName": "Quick Controls Configuration",
+      "UISceneDelegateClassName": "MediaRemoteUI.ActivitySceneDelegate"
+     }
+    ],
+    "ActivitySceneSessionRoleBanner": [
+     {
+      "UISceneConfigurationName": "Banner Configuration",
+      "UISceneDelegateClassName": "MediaRemoteUI.ActivitySceneDelegate"
+     }
+    ],
+    "UIWindowSceneSessionRoleApplication": [
+     {
+      "UISceneConfigurationName": "Default Configuration",
+      "UISceneDelegateClassName": "MediaRemoteUI.BackdropSceneDelegate"
+     }
+    ]
+   }
+  },
+  "UIRequiredDeviceCapabilities": [
+   "arm64"
+  ],
+  "DTPlatformVersion": "27.3",
+  "MinimumOSVersion": "27.3"
+ },
+ {
+  "CFBundleIdentifier": "com.apple.MobileSMS",
+  "CFBundleDisplayName": "Messages",
+  "CFBundleName": "Messages",
+  "CFBundleShortVersionString": "1.0",
+  "CFBundleVersion": "1",
+  "NSUserActivityTypes": [
+   "com.apple.Messages"
+  ],
+  "UIDeviceFamily": [
+   3,
+   8
+  ],
+  "UILaunchScreen": {},
+  "UIRequiredDeviceCapabilities": [
+   "arm64"
+  ],
+  "DTPlatformVersion": "27.3",
+  "MinimumOSVersion": "27.3"
+ },
+ {
+  "CFBundleIdentifier": "com.apple.MobileReplayer",
+  "CFBundleDisplayName": "MobileReplayer",
+  "CFBundleName": "MobileReplayer",
+  "CFBundleShortVersionString": "310.8",
+  "CFBundleVersion": "310.8",
+  "UIDeviceFamily": [
+   3,
+   5,
+   8
+  ],
+  "SBAppTags": [
+   "hidden"
+  ],
+  "UIRequiresFullScreen": true,
+  "UIRequiredDeviceCapabilities": [
+   "arm64"
+  ],
+  "DTPlatformVersion": "27.3",
+  "MinimumOSVersion": "27.3"
+ },
+ {
+  "CFBundleIdentifier": "com.apple.mobilesafari",
+  "CFBundleDisplayName": "Safari",
+  "CFBundleShortVersionString": "1.0",
+  "CFBundleVersion": "1.0",
+  "BBUsePebbleUI": true,
+  "UIDeviceFamily": [
+   8
+  ],
+  "CFBundleIcons": {
+   "CFBundlePrimaryIcon": {
+    "CFBundleIconName": "AppIconUpdated"
+   }
+  },
+  "UILaunchScreen": {},
+  "UIRequiredDeviceCapabilities": [
+   "arm64"
+  ],
+  "DTPlatformVersion": "27.3",
+  "MinimumOSVersion": "27.3",
+  "URLSchemes": [
+   "http",
+   "https",
+   "x-web-search"
+  ]
+ },
+ {
+  "CFBundleIdentifier": "com.apple.Music",
+  "CFBundleName": "Music",
+  "CFBundleShortVersionString": "3.1",
+  "CFBundleVersion": "1",
+  "BBUsePebbleUI": true,
+  "UIBackgroundModes": [
+   "audio",
+   "fetch"
+  ],
+  "UIDeviceFamily": [
+   3,
+   8
+  ],
+  "UIApplicationSceneManifest": {
+   "UIApplicationSupportsMultipleScenes": true,
+   "UISceneConfigurations": {}
+  },
+  "NSAccentColorName": "AccentColor",
+  "UILaunchScreen": {},
+  "UIRequiredDeviceCapabilities": [
+   "arm64"
+  ],
+  "DTPlatformVersion": "27.3",
+  "MinimumOSVersion": "27.3",
+  "URLSchemes": [
+   "com.apple.TVMusic",
+   "com.apple.Music"
+  ]
+ },
+ {
+  "CFBundleIdentifier": "com.apple.Music.nonPersonal",
+  "CFBundleDisplayName": "Music",
+  "CFBundleName": "MusicNonPersonal",
+  "CFBundleShortVersionString": "3.1",
+  "CFBundleVersion": "1",
+  "UIBackgroundModes": [
+   "audio",
+   "fetch"
+  ],
+  "UIDeviceFamily": [
+   3,
+   8
+  ],
+  "SBAppTags": [
+   "hidden"
+  ],
+  "NSAccentColorName": "AccentColor",
+  "UILaunchScreen": {},
+  "UIRequiredDeviceCapabilities": [
+   "arm64"
+  ],
+  "DTPlatformVersion": "27.3",
+  "MinimumOSVersion": "27.3"
+ },
+ {
+  "CFBundleIdentifier": "com.apple.NetworkEndpointPickerUI",
+  "CFBundleName": "NetworkEndpointPickerUI",
+  "CFBundleShortVersionString": "1.0",
+  "CFBundleVersion": "1",
+  "UIApplicationShowsViewsWhileLocked": true,
+  "UIDeviceFamily": [
+   3
+  ],
+  "SBAppTags": [
+   "hidden"
+  ],
+  "UIApplicationSceneManifest": {
+   "UIApplicationSupportsMultipleScenes": false,
+   "UISceneConfigurations": {
+    "UISceneSessionRolePeoplePicker": [
+     {
+      "UISceneConfigurationName": "People Picker Configuration",
+      "UISceneDelegateClassName": "NetworkEndpointPickerUI.PeoplePickerSceneDelegate"
+     }
+    ],
+    "UISceneSessionRoleAdvertiser": [
+     {
+      "UISceneConfigurationName": "Advertiser Configuration",
+      "UISceneDelegateClassName": "NetworkEndpointPickerUI.DevicePickerSceneDelegate"
+     }
+    ],
+    "ActivitySceneSessionRoleBanner": [
+     {
+      "UISceneConfigurationName": "Banner Configuration",
+      "UISceneDelegateClassName": "NetworkEndpointPickerUI.ConfirmationDialogSceneDelegate"
+     }
+    ],
+    "ActivitySceneSessionRoleListItem": [
+     {
+      "UISceneConfigurationName": "Lockscreen Configuration",
+      "UISceneDelegateClassName": "NetworkEndpointPickerUI.ConfirmationDialogSceneDelegate"
+     }
+    ],
+    "ActivitySceneSessionRoleSystemAperture": [
+     {
+      "UISceneConfigurationName": "Jindo Configuration",
+      "UISceneDelegateClassName": "NetworkEndpointPickerUI.ConfirmationDialogSceneDelegate"
+     }
+    ],
+    "UISceneSessionRoleEndpointConfirmation": [
+     {
+      "UISceneConfigurationName": "Confirmation Configuration",
+      "UISceneDelegateClassName": "NetworkEndpointPickerUI.ConfirmationDialogSceneDelegate"
+     }
+    ],
+    "UISceneSessionRoleEndpointPicker": [
+     {
+      "UISceneConfigurationName": "Endpoint Picker Configuration",
+      "UISceneDelegateClassName": "NetworkEndpointPickerUI.DevicePickerSceneDelegate"
+     }
+    ],
+    "UIWindowSceneSessionRoleApplication": [
+     {
+      "UISceneConfigurationName": "Default Configuration",
+      "UISceneDelegateClassName": "NetworkEndpointPickerUI.DevicePickerSceneDelegate"
+     }
+    ]
+   }
+  },
+  "UIRequiredDeviceCapabilities": [
+   "arm64"
+  ],
+  "DTPlatformVersion": "27.3",
+  "MinimumOSVersion": "27.3"
+ },
+ {
+  "CFBundleIdentifier": "com.apple.nowcooking",
+  "CFBundleDisplayName": "Now Cooking",
+  "CFBundleName": "NowCooking",
+  "CFBundleShortVersionString": "1.0",
+  "CFBundleVersion": "1",
+  "BBUsePebbleUI": true,
+  "UIDeviceFamily": [
+   3,
+   8
+  ],
+  "SBAppTags": [
+   "hidden"
+  ],
+  "NSAccentColorName": "AccentColor",
+  "UILaunchScreen": {},
+  "UIRequiredDeviceCapabilities": [
+   "arm64"
+  ],
+  "DTPlatformVersion": "27.3",
+  "MinimumOSVersion": "27.3"
+ },
+ {
+  "CFBundleIdentifier": "com.apple.pebblenowplaying",
+  "CFBundleDisplayName": "Now Playing",
+  "CFBundleName": "PBNowPlaying",
+  "CFBundleShortVersionString": "1.0",
+  "CFBundleVersion": "1",
+  "BBUsePebbleUI": true,
+  "UISupportedInterfaceOrientations~ipad": [
+   "UIInterfaceOrientationPortrait",
+   "UIInterfaceOrientationPortraitUpsideDown",
+   "UIInterfaceOrientationLandscapeLeft",
+   "UIInterfaceOrientationLandscapeRight"
+  ],
+  "UIDeviceFamily": [
+   8
+  ],
+  "SBAppTags": [
+   "hidden"
+  ],
+  "UIApplicationSupportsIndirectInputEvents": true,
+  "UIApplicationSceneManifest": {
+   "UIApplicationSupportsMultipleScenes": true,
+   "UISceneConfigurations": {}
+  },
+  "CFBundleIcons": {
+   "CFBundlePrimaryIcon": {
+    "CFBundleIconName": "AppIcon"
+   }
+  },
+  "UILaunchScreen": {},
+  "UIRequiredDeviceCapabilities": [
+   "arm64"
+  ],
+  "DTPlatformVersion": "27.3",
+  "MinimumOSVersion": "27.3"
+ },
+ {
+  "CFBundleIdentifier": "com.apple.PebblePlayApp",
+  "CFBundleName": "PebblePlayApp",
+  "CFBundleShortVersionString": "1.0",
+  "CFBundleVersion": "178.3.9",
+  "UIDeviceFamily": [
+   3,
+   8
+  ],
+  "SBAppTags": [
+   "hidden"
+  ],
+  "UIApplicationSceneManifest": {
+   "UIApplicationSupportsMultipleScenes": true,
+   "UISceneConfigurations": {}
+  },
+  "UIRequiredDeviceCapabilities": [
+   "arm64"
+  ],
+  "DTPlatformVersion": "27.3",
+  "MinimumOSVersion": "27.3",
+  "URLSchemes": [
+   "pebbleplayapp-private"
+  ]
+ },
+ {
+  "CFBundleIdentifier": "com.apple.PebbleSettingsApp",
+  "CFBundleDisplayName": "Settings",
+  "CFBundleName": "PebbleSettingsApp",
+  "CFBundleShortVersionString": "1.0",
+  "CFBundleVersion": "242.26.27",
+  "UIBackgroundModes": [
+   "processing",
+   "fetch"
+  ],
+  "UIDeviceFamily": [
+   3,
+   8
+  ],
+  "UILaunchScreen": {},
+  "UIRequiredDeviceCapabilities": [
+   "arm64"
+  ],
+  "DTPlatformVersion": "27.3",
+  "MinimumOSVersion": "27.3",
+  "URLSchemes": [
+   "prefs"
+  ]
+ },
+ {
+  "CFBundleIdentifier": "com.apple.podcasts",
+  "CFBundleDisplayName": "Podcasts",
+  "CFBundleName": "PodcastsPebble",
+  "CFBundleShortVersionString": "3.9",
+  "CFBundleVersion": "1",
+  "BBUsePebbleUI": true,
+  "UIBackgroundModes": [
+   "audio",
+   "fetch",
+   "notif",
+   "remote-notification"
+  ],
+  "NSUserActivityTypes": [
+   "com.apple.podcasts.playback.podcast",
+   "com.apple.podcasts.playback.playlist",
+   "com.apple.podcasts.playback.unplayed",
+   "com.apple.podcasts.playback.episode",
+   "com.apple.podcasts.playback.store",
+   "com.apple.podcasts.playback.listenNow",
+   "com.apple.corespotlightitem",
+   "com.apple.corespotlightquerycontinuation",
+   "com.apple.podcasts.playback.NetworkMedia"
+  ],
+  "UIDeviceFamily": [
+   8
+  ],
+  "UIApplicationSupportsIndirectInputEvents": true,
+  "UIApplicationSceneManifest": {
+   "UIApplicationSupportsMultipleScenes": true,
+   "UISceneConfigurations": {}
+  },
+  "NSAccentColorName": "AccentColor",
+  "CFBundleIcons": {
+   "CFBundlePrimaryIcon": {
+    "CFBundleIconName": "AppIcon"
+   }
+  },
+  "UILaunchScreen": {},
+  "UIRequiredDeviceCapabilities": [
+   "arm64"
+  ],
+  "DTPlatformVersion": "27.3",
+  "MinimumOSVersion": "27.3",
+  "URLSchemes": [
+   "podcast",
+   "pcast",
+   "itms-pcast",
+   "itms-pcasts",
+   "itms-podcast",
+   "itms-podcasts",
+   "podcasts"
+  ]
+ },
+ {
+  "CFBundleIdentifier": "com.apple.podcasts.nonPersonal",
+  "CFBundleDisplayName": "Podcasts",
+  "CFBundleName": "PodcastsPebbleNonPersonal",
+  "CFBundleShortVersionString": "3.9",
+  "CFBundleVersion": "1",
+  "UIDeviceFamily": [
+   8
+  ],
+  "SBAppTags": [
+   "hidden"
+  ],
+  "CFBundleIcons": {
+   "CFBundlePrimaryIcon": {
+    "CFBundleIconName": "AppIcon"
+   }
+  },
+  "UIRequiredDeviceCapabilities": [
+   "arm64"
+  ],
+  "DTPlatformVersion": "27.3",
+  "MinimumOSVersion": "27.3"
+ },
+ {
+  "CFBundleIdentifier": "com.apple.PosterBoard",
+  "CFBundleName": "PosterBoard",
+  "CFBundleShortVersionString": "1.0",
+  "CFBundleVersion": "1",
+  "UISupportedInterfaceOrientations": [
+   "UIInterfaceOrientationPortrait",
+   "UIInterfaceOrientationPortraitUpsideDown",
+   "UIInterfaceOrientationLandscapeLeft",
+   "UIInterfaceOrientationLandscapeRight"
+  ],
+  "UIDeviceFamily": [
+   3,
+   8
+  ],
+  "SBAppTags": [
+   "hidden"
+  ],
+  "UIApplicationSupportsIndirectInputEvents": true,
+  "UIApplicationSceneManifest": {
+   "UIApplicationSupportsMultipleScenes": true,
+   "UISceneConfigurations": {
+    "com.apple.PosterBoard.column-complication-snapshot": [
+     {
+      "UISceneConfigurationName": "Column Complication Snapshot",
+      "UISceneDelegateClassName": "PosterBoard.ColumnComplicationsSnapshotSceneSpecification"
+     }
+    ],
+    "com.apple.PosterBoard.modal": [
+     {
+      "UISceneClassName": "UIWindowScene",
+      "UISceneConfigurationName": "Default Configuration",
+      "UISceneDelegateClassName": "PBFModalSceneDelegate"
+     }
+    ],
+    "com.apple.PosterBoard.quick-actions": [
+     {
+      "UISceneConfigurationName": "Quick Actions Configuration",
+      "UISceneDelegateClassName": "PosterBoard.QuickActionsSceneDelegate"
+     }
+    ],
+    "com.apple.PosterBoard.complications": [
+     {
+      "UISceneConfigurationName": "Complications Configuration",
+      "UISceneDelegateClassName": "PosterBoard.ComplicationsSceneDelegate"
+     }
+    ],
+    "com.apple.PosterBoard.inline-complication-snapshot": [
+     {
+      "UISceneConfigurationName": "Inline Complication Snapshot",
+      "UISceneDelegateClassName": "PosterBoard.InlineComplicationSnapshotSceneDelegate"
+     }
+    ],
+    "com.apple.PosterBoard.complications-snapshot": [
+     {
+      "UISceneConfigurationName": "Complications Snapshot",
+      "UISceneDelegateClassName": "PosterBoard.ComplicationsSnapshotSceneDelegate"
+     }
+    ],
+    "com.apple.PosterBoard.sidebar-complication-snapshot": [
+     {
+      "UISceneConfigurationName": "Sidebar Complication Snapshot",
+      "UISceneDelegateClassName": "PosterBoard.SidebarComplicationsSnapshotSceneDelegate"
+     }
+    ],
+    "com.apple.PosterBoard.switcher": [
+     {
+      "UISceneConfigurationName": "Switcher Configuration",
+      "UISceneDelegateClassName": "PosterBoard.SwitcherSceneDelegate"
+     }
+    ],
+    "UIWindowSceneSessionRoleApplication": [
+     {
+      "UISceneConfigurationName": "Switcher Configuration",
+      "UISceneDelegateClassName": "PosterBoard.SwitcherSceneDelegate"
+     }
+    ]
+   }
+  },
+  "CFBundleIcons": {},
+  "UIRequiredDeviceCapabilities": [
+   "arm64",
+   "armv7"
+  ],
+  "DTPlatformVersion": "27.3",
+  "MinimumOSVersion": "27.3"
+ },
+ {
+  "CFBundleIdentifier": "com.apple.PreBoard",
+  "CFBundleName": "PreBoard",
+  "CFBundleShortVersionString": "1.0",
+  "CFBundleVersion": "1",
+  "UIDeviceFamily": [
+   3,
+   8
+  ],
+  "SBAppTags": [
+   "hidden"
+  ],
+  "UIRequiresFullScreen": true,
+  "UIRequiredDeviceCapabilities": [
+   "arm64"
+  ],
+  "DTPlatformVersion": "27.3",
+  "MinimumOSVersion": "27.3"
+ },
+ {
+  "CFBundleIdentifier": "com.apple.ProximityControlUI",
+  "CFBundleName": "ProximityControlUI",
+  "CFBundleShortVersionString": "1.0",
+  "CFBundleVersion": "1",
+  "UIApplicationShowsViewsWhileLocked": true,
+  "UIApplicationSystemWindowsSecureKey": true,
+  "UISupportedInterfaceOrientations~ipad": [
+   "UIInterfaceOrientationPortrait",
+   "UIInterfaceOrientationPortraitUpsideDown",
+   "UIInterfaceOrientationLandscapeLeft",
+   "UIInterfaceOrientationLandscapeRight"
+  ],
+  "UIDeviceFamily": [
+   8
+  ],
+  "SBAppTags": [
+   "hidden"
+  ],
+  "UIApplicationSupportsIndirectInputEvents": true,
+  "UIApplicationSceneManifest": {
+   "UIApplicationSupportsMultipleScenes": true,
+   "UISceneConfigurations": {}
+  },
+  "UILaunchScreen": {},
+  "UIRequiredDeviceCapabilities": [
+   "arm64"
+  ],
+  "DTPlatformVersion": "27.3",
+  "MinimumOSVersion": "27.3"
+ },
+ {
+  "CFBundleIdentifier": "com.apple.siri.PumpkinSiriSystemUI",
+  "CFBundleName": "PumpkinSiriSystemUI",
+  "CFBundleShortVersionString": "1.0",
+  "CFBundleVersion": "1",
+  "UIDeviceFamily": [
+   8
+  ],
+  "SBAppTags": [
+   "hidden"
+  ],
+  "UILaunchScreen": {},
+  "UIRequiredDeviceCapabilities": [
+   "arm64"
+  ],
+  "DTPlatformVersion": "27.3",
+  "MinimumOSVersion": "27.3"
+ },
+ {
+  "CFBundleIdentifier": "com.apple.reminders",
+  "CFBundleDisplayName": "Reminders",
+  "CFBundleName": "Reminders",
+  "CFBundleShortVersionString": "1.0",
+  "CFBundleVersion": "1",
+  "BBUsePebbleUI": true,
+  "UIDeviceFamily": [
+   8
+  ],
+  "NSLocationWhenInUseUsageDescription": "When precise is on, your location is used for reminder notifications when you arrive at or leave places, and to set an additional language for categorizing reminders in your grocery lists.",
+  "UIApplicationSceneManifest": {
+   "UIApplicationSupportsMultipleScenes": true,
+   "UISceneConfigurations": {}
+  },
+  "CFBundleIcons": {
+   "CFBundlePrimaryIcon": {
+    "CFBundleIconName": "reminders"
+   }
+  },
+  "UILaunchScreen": {},
+  "UIRequiredDeviceCapabilities": [
+   "arm64"
+  ],
+  "DTPlatformVersion": "27.3",
+  "MinimumOSVersion": "27.3",
+  "URLSchemes": [
+   "x-apple-reminderkit"
+  ]
+ },
+ {
+  "CFBundleIdentifier": "com.apple.Rushmore",
+  "CFBundleName": "Rushmore",
+  "CFBundleShortVersionString": "1.0",
+  "CFBundleVersion": "1",
+  "UIApplicationSupportsAlwaysOnDisplay": true,
+  "UIApplicationShowsViewsWhileLocked": true,
+  "UIApplicationSystemWindowsSecureKey": true,
+  "UISupportedInterfaceOrientations~ipad": [
+   "UIInterfaceOrientationPortrait",
+   "UIInterfaceOrientationPortraitUpsideDown",
+   "UIInterfaceOrientationLandscapeLeft",
+   "UIInterfaceOrientationLandscapeRight"
+  ],
+  "UIDeviceFamily": [
+   3,
+   8
+  ],
+  "SBAppTags": [
+   "hidden"
+  ],
+  "UIApplicationSupportsIndirectInputEvents": true,
+  "UIApplicationSceneManifest": {
+   "UIApplicationSupportsMultipleScenes": true,
+   "UISceneConfigurations": {}
+  },
+  "UILaunchScreen": {},
+  "UIRequiredDeviceCapabilities": [
+   "arm64"
+  ],
+  "DTPlatformVersion": "27.3",
+  "MinimumOSVersion": "27.3",
+  "URLSchemes": [
+   "rushmore"
+  ]
+ },
+ {
+  "CFBundleIdentifier": "com.apple.SafariViewHostingService",
+  "CFBundleDisplayName": "SafariViewHostingService",
+  "CFBundleShortVersionString": "1.0",
+  "CFBundleVersion": "1.0",
+  "BBUsePebbleUI": true,
+  "UIBackgroundModes": [
+   "audio"
+  ],
+  "UIDeviceFamily": [
+   8
+  ],
+  "SBAppTags": [
+   "hidden"
+  ],
+  "NSLocationWhenInUseUsageDescription": "Websites you visit may request your location.",
+  "UIApplicationSceneManifest": {
+   "UIApplicationSupportsMultipleScenes": true,
+   "UISceneConfigurations": {
+    "UIWindowSceneSessionRoleApplication": [
+     {
+      "UISceneConfigurationName": "Default Configuration",
+      "UISceneDelegateClassName": "SafariViewHostingService.SceneDelegate"
+     }
+    ]
+   }
+  },
+  "UIRequiredDeviceCapabilities": [
+   "arm64"
+  ],
+  "DTPlatformVersion": "27.3",
+  "MinimumOSVersion": "27.3"
+ },
+ {
+  "CFBundleIdentifier": "com.apple.Setup",
+  "CFBundleName": "Setup",
+  "CFBundleShortVersionString": "1.0",
+  "CFBundleVersion": "1",
+  "UIBackgroundModes": [
+   "continuous"
+  ],
+  "UIDeviceFamily": [
+   3,
+   5,
+   8
+  ],
+  "SBAppTags": [
+   "hidden"
+  ],
+  "SBIsLaunchableDuringSetup": true,
+  "UIApplicationSceneManifest": {
+   "UISceneConfigurations": {
+    "CAPSceneSessionRoleApplication": [
+     {
+      "UISceneClassName": "CAPScene",
+      "UISceneConfigurationName": "HomePod Setup",
+      "UISceneDelegateClassName": "Setup.HPSetupSceneDelegate",
+      "CAPSceneDescriptor": {
+       "CAPScenePriority": "SystemMandatory"
+      }
+     }
+    ],
+    "UIWindowSceneSessionRoleApplication": [
+     {
+      "UISceneClassName": "UIWindowScene",
+      "UISceneConfigurationName": "Default Configuration",
+      "UISceneDelegateClassName": "Setup.SceneDelegate"
+     }
+    ],
+    "UISceneSessionRoleSceneHosting": [
+     {
+      "UISceneClassName": "_UIHostedWindowScene",
+      "UISceneConfigurationName": "Default Configuration",
+      "UISceneDelegateClassName": "Setup.SceneDelegate"
+     }
+    ]
+   }
+  },
+  "UIRequiredDeviceCapabilities": [
+   "arm64"
+  ],
+  "DTPlatformVersion": "27.3",
+  "MinimumOSVersion": "27.3"
+ },
+ {
+  "CFBundleIdentifier": "com.apple.SetupBackground",
+  "CFBundleName": "SetupBackground",
+  "CFBundleShortVersionString": "1.0",
+  "CFBundleVersion": "1",
+  "UIDeviceFamily": [
+   3
+  ],
+  "SBAppTags": [
+   "hidden"
+  ],
+  "UIRequiredDeviceCapabilities": [
+   "arm64"
+  ],
+  "DTPlatformVersion": "27.3",
+  "MinimumOSVersion": "27.3"
+ },
+ {
+  "CFBundleIdentifier": "com.apple.SharingViewServiceTV",
+  "CFBundleName": "SharingViewServiceTV",
+  "CFBundleShortVersionString": "2131.30.65",
+  "CFBundleVersion": "2131.30.65",
+  "UIDeviceFamily": [
+   3
+  ],
+  "SBAppTags": [
+   "hidden"
+  ],
+  "UIRequiredDeviceCapabilities": [
+   "arm64"
+  ],
+  "DTPlatformVersion": "27.3",
+  "MinimumOSVersion": "27.3"
+ },
+ {
+  "CFBundleIdentifier": "com.apple.Sing",
+  "CFBundleDisplayName": "Sing",
+  "CFBundleName": "Sing",
+  "CFBundleShortVersionString": "1.0",
+  "CFBundleVersion": "1",
+  "UIDeviceFamily": [
+   3
+  ],
+  "CFBundleIcons": {
+   "CFBundlePrimaryIcon": "App Icon"
+  },
+  "UIRequiredDeviceCapabilities": [
+   "arm64"
+  ],
+  "DTPlatformVersion": "27.3",
+  "MinimumOSVersion": "27.3"
+ },
+ {
+  "CFBundleIdentifier": "com.apple.campo",
+  "CFBundleDisplayName": "Siri",
+  "CFBundleName": "Siri AI",
+  "CFBundleShortVersionString": "1.0",
+  "CFBundleVersion": "3610.19.2.17.4",
+  "UIApplicationShowsViewsWhileLocked": true,
+  "NSUserActivityTypes": [
+   "com.apple.corespotlightquerycontinuation"
+  ],
+  "UISupportedInterfaceOrientations~ipad": [
+   "UIInterfaceOrientationPortrait",
+   "UIInterfaceOrientationPortraitUpsideDown",
+   "UIInterfaceOrientationLandscapeLeft",
+   "UIInterfaceOrientationLandscapeRight"
+  ],
+  "UIDeviceFamily": [
+   3,
+   8
+  ],
+  "UIApplicationSupportsIndirectInputEvents": true,
+  "UIApplicationSceneManifest": {
+   "UIApplicationSupportsMultipleScenes": true,
+   "UISceneConfigurations": {
+    "CPTemplateApplicationSceneSessionRoleApplication": [
+     {
+      "UISceneClassName": "CPTemplateApplicationScene",
+      "UISceneConfigurationName": "CarPlay",
+      "UISceneDelegateClassName": "Siri_AI.CarPlaySceneDelegate"
+     }
+    ]
+   }
+  },
+  "NSAccentColorName": "AccentColor",
+  "UILaunchScreen": {},
+  "UIRequiredDeviceCapabilities": [
+   "arm64"
+  ],
+  "DTPlatformVersion": "27.3",
+  "MinimumOSVersion": "27.3",
+  "URLSchemes": [
+   "siri"
+  ]
+ },
+ {
+  "CFBundleIdentifier": "com.apple.siri",
+  "CFBundleName": "Siri",
+  "CFBundleShortVersionString": "1.0",
+  "CFBundleVersion": "1",
+  "UIApplicationShowsViewsWhileLocked": true,
+  "UIApplicationSystemWindowsSecureKey": true,
+  "UIBackgroundModes": [
+   "audio",
+   "processing"
+  ],
+  "UISupportedInterfaceOrientations": [
+   "UIInterfaceOrientationPortrait",
+   "UIInterfaceOrientationPortraitUpsideDown",
+   "UIInterfaceOrientationLandscapeLeft",
+   "UIInterfaceOrientationLandscapeRight"
+  ],
+  "UISupportedInterfaceOrientations~ipad": [
+   "UIInterfaceOrientationPortrait",
+   "UIInterfaceOrientationPortraitUpsideDown",
+   "UIInterfaceOrientationLandscapeLeft",
+   "UIInterfaceOrientationLandscapeRight"
+  ],
+  "UIDeviceFamily": [
+   3,
+   8
+  ],
+  "SBAppTags": [
+   "hidden"
+  ],
+  "UIRequiredDeviceCapabilities": [
+   "arm64"
+  ],
+  "DTPlatformVersion": "27.3",
+  "MinimumOSVersion": "27.3"
+ },
+ {
+  "CFBundleIdentifier": "com.apple.sonic.music",
+  "CFBundleDisplayName": "SonicMusic",
+  "CFBundleName": "SonicMusic",
+  "CFBundleShortVersionString": "3.1",
+  "CFBundleVersion": "26360.26.47.401",
+  "UIBackgroundModes": [
+   "audio"
+  ],
+  "UIDeviceFamily": [
+   3,
+   8
+  ],
+  "SBAppTags": [
+   "hidden"
+  ],
+  "LSApplicationCategoryType": "public.app-category.music",
+  "UIRequiredDeviceCapabilities": [
+   "arm64"
+  ],
+  "DTPlatformVersion": "27.3",
+  "MinimumOSVersion": "27.3"
+ },
+ {
+  "CFBundleIdentifier": "com.apple.sonic.podcasts",
+  "CFBundleDisplayName": "SonicPodcasts",
+  "CFBundleName": "SonicPodcasts",
+  "CFBundleShortVersionString": "3.1",
+  "CFBundleVersion": "26360.26.47.401",
+  "UIBackgroundModes": [
+   "audio"
+  ],
+  "UIDeviceFamily": [
+   3,
+   8
+  ],
+  "SBAppTags": [
+   "hidden"
+  ],
+  "LSApplicationCategoryType": "",
+  "UIRequiredDeviceCapabilities": [
+   "arm64"
+  ],
+  "DTPlatformVersion": "27.3",
+  "MinimumOSVersion": "27.3"
+ },
+ {
+  "CFBundleIdentifier": "com.apple.SoundScapesApp",
+  "CFBundleDisplayName": "Soundscapes",
+  "CFBundleName": "SoundScapesApp",
+  "CFBundleShortVersionString": "1.0",
+  "CFBundleVersion": "1",
+  "UIBackgroundModes": [
+   "audio"
+  ],
+  "UIDeviceFamily": [
+   8
+  ],
+  "CFBundleIcons": {
+   "CFBundlePrimaryIcon": {
+    "CFBundleIconName": "AppIcon"
+   }
+  },
+  "UILaunchScreen": {
+   "UIColorName": "LaunchBackground"
+  },
+  "UIRequiredDeviceCapabilities": [
+   "arm64"
+  ],
+  "DTPlatformVersion": "27.3",
+  "MinimumOSVersion": "27.3"
+ },
+ {
+  "CFBundleIdentifier": "com.apple.SpeakerGroupSetup",
+  "CFBundleName": "SpeakerGroupSetup",
+  "CFBundleShortVersionString": "1.0",
+  "CFBundleVersion": "1",
+  "UIDeviceFamily": [
+   3,
+   5
+  ],
+  "SBAppTags": [
+   "hidden"
+  ],
+  "UIApplicationSceneManifest": {
+   "UISceneConfigurations": {
+    "UIWindowSceneSessionRoleApplication": [
+     {
+      "UISceneClassName": "UIWindowScene",
+      "UISceneConfigurationName": "SpeakerGroupSetup",
+      "UISceneDelegateClassName": "SpeakerGroupSetup.SceneDelegate"
+     }
+    ],
+    "CAPSceneSessionRoleApplication": [
+     {
+      "UISceneClassName": "CAPScene",
+      "UISceneConfigurationName": "SpeakerGroupSetup",
+      "UISceneDelegateClassName": "SpeakerGroupSetup.SceneDelegate",
+      "CAPSceneDescriptor": {
+       "CAPScenePriority": "Demo"
+      }
+     }
+    ]
+   }
+  },
+  "UIRequiredDeviceCapabilities": [
+   "arm64"
+  ],
+  "DTPlatformVersion": "27.3",
+  "MinimumOSVersion": "27.3",
+  "URLSchemes": [
+   "SpeakerGroupSetup"
+  ]
+ },
+ {
+  "CFBundleIdentifier": "com.apple.StoreDemoScreenSaver",
+  "CFBundleName": "StoreDemoScreenSaver",
+  "CFBundleShortVersionString": "1.0",
+  "CFBundleVersion": "1",
+  "UIDeviceFamily": [
+   3,
+   8
+  ],
+  "SBAppTags": [
+   "hidden"
+  ],
+  "UIRequiredDeviceCapabilities": [
+   "arm64"
+  ],
+  "DTPlatformVersion": "27.3",
+  "MinimumOSVersion": "27.3"
+ },
+ {
+  "CFBundleIdentifier": "com.apple.StoreDemoViewService",
+  "CFBundleName": "StoreDemoViewServiceHa",
+  "CFBundleShortVersionString": "1.0",
+  "CFBundleVersion": "1",
+  "UISupportedInterfaceOrientations": [
+   "UIInterfaceOrientationPortrait"
+  ],
+  "UISupportedInterfaceOrientations~ipad": [
+   "UIInterfaceOrientationPortrait",
+   "UIInterfaceOrientationPortraitUpsideDown",
+   "UIInterfaceOrientationLandscapeLeft",
+   "UIInterfaceOrientationLandscapeRight"
+  ],
+  "UIDeviceFamily": [
+   3,
+   8
+  ],
+  "SBAppTags": [
+   "hidden"
+  ],
+  "UIRequiresFullScreen": true,
+  "SBIsLaunchableDuringSetup": true,
+  "UILaunchScreen": {},
+  "UIRequiredDeviceCapabilities": [
+   "arm64"
+  ],
+  "DTPlatformVersion": "27.3",
+  "MinimumOSVersion": "27.3"
+ },
+ {
+  "CFBundleIdentifier": "com.apple.StoreKitUISceneService",
+  "CFBundleName": "StoreKitUISceneService",
+  "CFBundleShortVersionString": "1.0",
+  "CFBundleVersion": "1",
+  "UISupportedInterfaceOrientations~ipad": [
+   "UIInterfaceOrientationPortrait",
+   "UIInterfaceOrientationPortraitUpsideDown",
+   "UIInterfaceOrientationLandscapeLeft",
+   "UIInterfaceOrientationLandscapeRight"
+  ],
+  "UIDeviceFamily": [
+   3
+  ],
+  "SBAppTags": [
+   "hidden"
+  ],
+  "UIApplicationSupportsIndirectInputEvents": true,
+  "UIApplicationSceneManifest": {
+   "UIApplicationSupportsMultipleScenes": true,
+   "UISceneConfigurations": {}
+  },
+  "UILaunchScreen": {},
+  "UIRequiredDeviceCapabilities": [
+   "arm64"
+  ],
+  "DTPlatformVersion": "27.3",
+  "MinimumOSVersion": "27.3"
+ },
+ {
+  "CFBundleIdentifier": "com.apple.stocks",
+  "CFBundleDisplayName": "Stocks",
+  "CFBundleName": "SymbolProxy",
+  "CFBundleShortVersionString": "1.0",
+  "CFBundleVersion": "1",
+  "UIDeviceFamily": [
+   3,
+   5,
+   8
+  ],
+  "SBAppTags": [
+   "hidden"
+  ],
+  "NSAccentColorName": "AccentColor",
+  "UILaunchScreen": {},
+  "UIRequiredDeviceCapabilities": [
+   "arm64"
+  ],
+  "DTPlatformVersion": "27.3",
+  "MinimumOSVersion": "27.3"
+ },
+ {
+  "CFBundleIdentifier": "com.apple.TVAccessViewService",
+  "CFBundleName": "TVAccessViewService",
+  "CFBundleShortVersionString": "1.0",
+  "CFBundleVersion": "1",
+  "UIDeviceFamily": [
+   3
+  ],
+  "SBAppTags": [
+   "hidden"
+  ],
+  "LSApplicationCategoryType": [
+   "hidden"
+  ],
+  "UIRequiredDeviceCapabilities": [
+   "arm64"
+  ],
+  "DTPlatformVersion": "27.3",
+  "MinimumOSVersion": "27.3"
+ },
+ {
+  "CFBundleIdentifier": "com.apple.TVAirPlay",
+  "CFBundleDisplayName": "TVAirPlay",
+  "CFBundleName": "TVAirPlay",
+  "CFBundleShortVersionString": "1.0",
+  "CFBundleVersion": "1.0",
+  "UIBackgroundModes": [
+   "audio",
+   "continuous"
+  ],
+  "UISupportedInterfaceOrientations": [
+   "UIInterfaceOrientationPortrait",
+   "UIInterfaceOrientationLandscapeLeft",
+   "UIInterfaceOrientationLandscapeRight"
+  ],
+  "UISupportedInterfaceOrientations~ipad": [
+   "UIInterfaceOrientationPortrait",
+   "UIInterfaceOrientationPortraitUpsideDown",
+   "UIInterfaceOrientationLandscapeLeft",
+   "UIInterfaceOrientationLandscapeRight"
+  ],
+  "UIDeviceFamily": [
+   3,
+   8
+  ],
+  "SBAppTags": [
+   "hidden"
+  ],
+  "UIApplicationSceneManifest": {
+   "UIApplicationSupportsMultipleScenes": true,
+   "UISceneConfigurations": {}
+  },
+  "UIRequiredDeviceCapabilities": [
+   "arm64"
+  ],
+  "DTPlatformVersion": "27.3",
+  "MinimumOSVersion": "27.3"
+ },
+ {
+  "CFBundleIdentifier": "com.apple.TVCRDService",
+  "CFBundleName": "TVCRDService",
+  "CFBundleShortVersionString": "1.0",
+  "CFBundleVersion": "1",
+  "UIDeviceFamily": [
+   3
+  ],
+  "SBAppTags": [
+   "hidden"
+  ],
+  "UIRequiredDeviceCapabilities": [
+   "arm64"
+  ],
+  "DTPlatformVersion": "27.3",
+  "MinimumOSVersion": "27.3"
+ },
+ {
+  "CFBundleIdentifier": "com.apple.TVConferenceRoomDisplay",
+  "CFBundleName": "TVConferenceRoomDisplay",
+  "CFBundleShortVersionString": "1.0",
+  "CFBundleVersion": "1",
+  "UIBackgroundModes": [
+   "continuous"
+  ],
+  "UIDeviceFamily": [
+   3
+  ],
+  "SBAppTags": [
+   "hidden"
+  ],
+  "UIRequiredDeviceCapabilities": [
+   "arm64"
+  ],
+  "DTPlatformVersion": "27.3",
+  "MinimumOSVersion": "27.3"
+ },
+ {
+  "CFBundleIdentifier": "com.apple.TVDiagnostics",
+  "CFBundleName": "Diagnostics",
+  "CFBundleShortVersionString": "2.12",
+  "CFBundleVersion": "1",
+  "UISupportedInterfaceOrientations": [
+   "UIInterfaceOrientationPortrait",
+   "UIInterfaceOrientationLandscapeLeft",
+   "UIInterfaceOrientationLandscapeRight"
+  ],
+  "UISupportedInterfaceOrientations~ipad": [
+   "UIInterfaceOrientationPortrait",
+   "UIInterfaceOrientationPortraitUpsideDown",
+   "UIInterfaceOrientationLandscapeLeft",
+   "UIInterfaceOrientationLandscapeRight"
+  ],
+  "UIDeviceFamily": [
+   3,
+   5,
+   8
+  ],
+  "SBAppTags": [
+   "hidden"
+  ],
+  "UIRequiredDeviceCapabilities": [
+   "arm64"
+  ],
+  "DTPlatformVersion": "27.3",
+  "MinimumOSVersion": "27.3",
+  "URLSchemes": [
+   "diagnostics",
+   "diags"
+  ]
+ },
+ {
+  "CFBundleIdentifier": "com.apple.TVDisplayAssistant",
+  "CFBundleName": "TVDisplayAssistant",
+  "CFBundleShortVersionString": "1.0",
+  "CFBundleVersion": "1",
+  "UIBackgroundModes": [
+   "audio"
+  ],
+  "UIDeviceFamily": [
+   3
+  ],
+  "SBAppTags": [
+   "hidden"
+  ],
+  "UIRequiredDeviceCapabilities": [
+   "arm64"
+  ],
+  "DTPlatformVersion": "27.3",
+  "MinimumOSVersion": "27.3"
+ },
+ {
+  "CFBundleIdentifier": "com.apple.gamecenter.GameCenterUIService",
+  "CFBundleDisplayName": "TVGameCenterUIService",
+  "CFBundleName": "TVGameCenterUIService",
+  "UIDeviceFamily": [
+   3
+  ],
+  "SBAppTags": [
+   "hidden"
+  ],
+  "UIRequiresFullScreen": true,
+  "CFBundleIcons": {
+   "CFBundlePrimaryIcon": {
+    "CFBundleIconFiles": [
+     "icon.png",
+     "icon@2x.png",
+     "Icon-Small.png",
+     "Icon-Small@2x.png"
+    ],
+    "UIPrenderedIcon": true
+   }
+  },
+  "UIRequiredDeviceCapabilities": [
+   "arm64"
+  ],
+  "DTPlatformVersion": "27.3",
+  "MinimumOSVersion": "27.3"
+ },
+ {
+  "CFBundleIdentifier": "com.apple.TVHomeSharing",
+  "CFBundleDisplayName": "Computers",
+  "CFBundleName": "Computers",
+  "CFBundleShortVersionString": "1.0",
+  "CFBundleVersion": "1.0",
+  "UIBackgroundModes": [
+   "audio"
+  ],
+  "UISupportedInterfaceOrientations": [
+   "UIInterfaceOrientationPortrait"
+  ],
+  "UIDeviceFamily": [
+   3
+  ],
+  "UIApplicationSceneManifest": {
+   "UIApplicationSupportsMultipleScenes": false,
+   "UISceneConfigurations": {
+    "UIWindowSceneSessionRoleApplication": [
+     {
+      "UISceneClassName": "UIWindowScene",
+      "UISceneConfigurationName": "MainScene",
+      "UISceneDelegateClassName": "TVHMainSceneDelegate"
+     }
+    ]
+   }
+  },
+  "CFBundleIcons": {
+   "CFBundlePrimaryIcon": "App Icon"
+  },
+  "UIRequiredDeviceCapabilities": [
+   "arm64"
+  ],
+  "DTPlatformVersion": "27.3",
+  "MinimumOSVersion": "27.3",
+  "URLSchemes": [
+   "com.apple.TVHomeSharing"
+  ]
+ },
+ {
+  "CFBundleIdentifier": "com.apple.TVMirror",
+  "CFBundleName": "TVMirror",
+  "CFBundleShortVersionString": "1.0",
+  "CFBundleVersion": "1",
+  "UIDeviceFamily": [
+   3,
+   8
+  ],
+  "SBAppTags": [
+   "hidden"
+  ],
+  "UILaunchScreen": {
+   "UIColorName": "LaunchBackground"
+  },
+  "UIRequiredDeviceCapabilities": [
+   "arm64"
+  ],
+  "DTPlatformVersion": "27.3",
+  "MinimumOSVersion": "27.3"
+ },
+ {
+  "CFBundleIdentifier": "com.apple.TVNowPlayingService",
+  "CFBundleName": "TVNowPlayingService",
+  "CFBundleShortVersionString": "1.0",
+  "CFBundleVersion": "1",
+  "UIDeviceFamily": [
+   3
+  ],
+  "SBAppTags": [
+   "hidden"
+  ],
+  "UIRequiredDeviceCapabilities": [
+   "arm64"
+  ],
+  "DTPlatformVersion": "27.3",
+  "MinimumOSVersion": "27.3"
+ },
+ {
+  "CFBundleIdentifier": "com.apple.TVRestrictionPINService",
+  "CFBundleName": "TVRestrictionPINService",
+  "CFBundleShortVersionString": "1.0",
+  "CFBundleVersion": "1",
+  "UIBackgroundModes": [
+   "audio"
+  ],
+  "UIDeviceFamily": [
+   3
+  ],
+  "SBAppTags": [
+   "hidden"
+  ],
+  "UIRequiredDeviceCapabilities": [
+   "arm64"
+  ],
+  "DTPlatformVersion": "27.3",
+  "MinimumOSVersion": "27.3"
+ },
+ {
+  "CFBundleIdentifier": "com.apple.TVScreenSaver",
+  "CFBundleDisplayName": "TVScreenSaver",
+  "CFBundleName": "TVScreenSaver",
+  "CFBundleShortVersionString": "1.0",
+  "CFBundleVersion": "1.0",
+  "UIBackgroundModes": [
+   "audio",
+   "continuous"
+  ],
+  "UISupportedInterfaceOrientations": [
+   "UIInterfaceOrientationPortrait",
+   "UIInterfaceOrientationLandscapeLeft",
+   "UIInterfaceOrientationLandscapeRight"
+  ],
+  "UISupportedInterfaceOrientations~ipad": [
+   "UIInterfaceOrientationPortrait",
+   "UIInterfaceOrientationPortraitUpsideDown",
+   "UIInterfaceOrientationLandscapeLeft",
+   "UIInterfaceOrientationLandscapeRight"
+  ],
+  "UIDeviceFamily": [
+   3
+  ],
+  "SBAppTags": [
+   "hidden"
+  ],
+  "UIApplicationSceneManifest": {
+   "UIApplicationSupportsMultipleScenes": true,
+   "UISceneConfigurations": {
+    "UIWindowSceneSessionRoleApplication": [
+     {
+      "UISceneConfigurationName": "Default Configuration",
+      "UISceneDelegateClassName": "TVScreenSaverSceneDelegate"
+     }
+    ]
+   }
+  },
+  "UIRequiredDeviceCapabilities": [
+   "arm64"
+  ],
+  "DTPlatformVersion": "27.3",
+  "MinimumOSVersion": "27.3"
+ },
+ {
+  "CFBundleIdentifier": "com.apple.TVSystemHomeUIService",
+  "CFBundleName": "TVSystemHomeUIService",
+  "CFBundleShortVersionString": "1.0",
+  "CFBundleVersion": "1",
+  "UIDeviceFamily": [
+   3
+  ],
+  "SBAppTags": [
+   "hidden"
+  ],
+  "UIApplicationSceneManifest": {
+   "UIApplicationSupportsMultipleScenes": true,
+   "UISceneConfigurations": {}
+  },
+  "UIRequiredDeviceCapabilities": [
+   "arm64"
+  ],
+  "DTPlatformVersion": "27.3",
+  "MinimumOSVersion": "27.3"
+ },
+ {
+  "CFBundleIdentifier": "com.apple.TVUserProfileService",
+  "CFBundleName": "TVUserProfileService",
+  "CFBundleShortVersionString": "1.0",
+  "CFBundleVersion": "1",
+  "UIDeviceFamily": [
+   3
+  ],
+  "SBAppTags": [
+   "hidden"
+  ],
+  "UIRequiredDeviceCapabilities": [
+   "arm64"
+  ],
+  "DTPlatformVersion": "27.3",
+  "MinimumOSVersion": "27.3"
+ },
+ {
+  "CFBundleIdentifier": "com.apple.TVWhatsNew",
+  "CFBundleDisplayName": "TVWhatsNew",
+  "CFBundleName": "TVWhatsNew",
+  "CFBundleShortVersionString": "1.0",
+  "CFBundleVersion": "1",
+  "UIDeviceFamily": [
+   3
+  ],
+  "SBAppTags": [
+   "hidden"
+  ],
+  "UIRequiredDeviceCapabilities": [
+   "arm64"
+  ],
+  "DTPlatformVersion": "27.3",
+  "MinimumOSVersion": "27.3"
+ },
+ {
+  "CFBundleIdentifier": "com.apple.screensharing.TermsAndConditionsViewService",
+  "CFBundleName": "TermsAndConditionsViewService",
+  "CFBundleShortVersionString": "1.0",
+  "CFBundleVersion": "1",
+  "UIApplicationShowsViewsWhileLocked": true,
+  "UIApplicationSystemWindowsSecureKey": true,
+  "UIBackgroundModes": [
+   "processing",
+   "remote-notification"
+  ],
+  "UISupportedInterfaceOrientations": [
+   "UIInterfaceOrientationPortrait",
+   "UIInterfaceOrientationPortraitUpsideDown",
+   "UIInterfaceOrientationLandscapeLeft",
+   "UIInterfaceOrientationLandscapeRight"
+  ],
+  "UIDeviceFamily": [
+   3,
+   8
+  ],
+  "SBAppTags": [
+   "hidden"
+  ],
+  "UIApplicationSceneManifest": {
+   "UIApplicationSupportsMultipleScenes": true,
+   "UISceneConfigurations": {
+    "SBSUIWindowSceneSessionRoleRemoteAlert": [
+     {
+      "UISceneConfigurationName": "Remote Alert Configuration",
+      "UISceneDelegateClassName": "TermsAndConditionsViewService.RemoteAlertSceneDelegate"
+     }
+    ]
+   }
+  },
+  "UILaunchScreen": {},
+  "UIRequiredDeviceCapabilities": [
+   "arm64"
+  ],
+  "DTPlatformVersion": "27.3",
+  "MinimumOSVersion": "27.3"
+ },
+ {
+  "CFBundleIdentifier": "com.apple.mobiletimer",
+  "CFBundleName": "Timers",
+  "CFBundleShortVersionString": "1.0",
+  "CFBundleVersion": "1",
+  "BBUsePebbleUI": true,
+  "UIDeviceFamily": [
+   3,
+   8
+  ],
+  "NSAccentColorName": "AccentColor",
+  "UILaunchScreen": {},
+  "UIRequiredDeviceCapabilities": [
+   "arm64"
+  ],
+  "DTPlatformVersion": "27.3",
+  "MinimumOSVersion": "27.3"
+ },
+ {
+  "CFBundleIdentifier": "com.apple.VSViewService",
+  "CFBundleDisplayName": "TV Provider",
+  "CFBundleName": "VideoSubscriberAccountViewService",
+  "CFBundleShortVersionString": "1.0",
+  "CFBundleVersion": "609.20.1",
+  "UISupportedInterfaceOrientations": [
+   "UIInterfaceOrientationPortrait",
+   "UIInterfaceOrientationLandscapeLeft",
+   "UIInterfaceOrientationLandscapeRight"
+  ],
+  "UISupportedInterfaceOrientations~ipad": [
+   "UIInterfaceOrientationPortrait",
+   "UIInterfaceOrientationPortraitUpsideDown",
+   "UIInterfaceOrientationLandscapeLeft",
+   "UIInterfaceOrientationLandscapeRight"
+  ],
+  "UIDeviceFamily": [
+   3
+  ],
+  "SBAppTags": [
+   "hidden"
+  ],
+  "UIRequiresFullScreen": true,
+  "UIRequiredDeviceCapabilities": [
+   "arm64"
+  ],
+  "DTPlatformVersion": "27.3",
+  "MinimumOSVersion": "27.3"
+ },
+ {
+  "CFBundleIdentifier": "com.apple.weather",
+  "CFBundleDisplayName": "Weather",
+  "CFBundleName": "Weather",
+  "CFBundleShortVersionString": "6.0",
+  "CFBundleVersion": "1601",
+  "BBUsePebbleUI": true,
+  "NSUserActivityTypes": [
+   "WeatherIntent",
+   "com.apple.weather.useractivity"
+  ],
+  "UIDeviceFamily": [
+   3,
+   8
+  ],
+  "NSLocationWhenInUseUsageDescription": "Your location is used to show local weather.",
+  "UILaunchScreen": {},
+  "UIRequiredDeviceCapabilities": [
+   "arm64"
+  ],
+  "DTPlatformVersion": "27.3",
+  "MinimumOSVersion": "27.3",
+  "URLSchemes": [
+   "weather"
+  ]
+ },
+ {
+  "CFBundleIdentifier": "com.apple.chrono.WidgetRenderer-Default",
+  "CFBundleName": "WidgetRenderer_Default",
+  "CFBundleShortVersionString": "1.0",
+  "CFBundleVersion": "1",
+  "UIApplicationShowsViewsWhileLocked": true,
+  "UIApplicationSystemWindowsSecureKey": true,
+  "UISupportedInterfaceOrientations~ipad": [
+   "UIInterfaceOrientationPortrait",
+   "UIInterfaceOrientationPortraitUpsideDown",
+   "UIInterfaceOrientationLandscapeLeft",
+   "UIInterfaceOrientationLandscapeRight"
+  ],
+  "UIDeviceFamily": [
+   3
+  ],
+  "SBAppTags": [
+   "hidden"
+  ],
+  "UIApplicationSupportsIndirectInputEvents": true,
+  "UIRequiredDeviceCapabilities": [
+   "arm64"
+  ],
+  "DTPlatformVersion": "27.3",
+  "MinimumOSVersion": "27.3"
+ },
+ {
+  "CFBundleIdentifier": "com.apple.chrono.WidgetRenderer-Snapshots",
+  "CFBundleName": "WidgetRenderer_Snapshots",
+  "CFBundleShortVersionString": "1.0",
+  "CFBundleVersion": "1",
+  "UIApplicationShowsViewsWhileLocked": true,
+  "UIApplicationSystemWindowsSecureKey": true,
+  "UISupportedInterfaceOrientations~ipad": [
+   "UIInterfaceOrientationPortrait",
+   "UIInterfaceOrientationPortraitUpsideDown",
+   "UIInterfaceOrientationLandscapeLeft",
+   "UIInterfaceOrientationLandscapeRight"
+  ],
+  "UIDeviceFamily": [
+   3
+  ],
+  "SBAppTags": [
+   "hidden"
+  ],
+  "UIApplicationSupportsIndirectInputEvents": true,
+  "UIRequiredDeviceCapabilities": [
+   "arm64"
+  ],
+  "DTPlatformVersion": "27.3",
+  "MinimumOSVersion": "27.3"
+ },
+ {
+  "CFBundleIdentifier": "com.apple.chrono.WidgetRenderer-StandBy",
+  "CFBundleName": "WidgetRenderer_StandBy",
+  "CFBundleShortVersionString": "1.0",
+  "CFBundleVersion": "1",
+  "UIApplicationShowsViewsWhileLocked": true,
+  "UIApplicationSystemWindowsSecureKey": true,
+  "UISupportedInterfaceOrientations~ipad": [
+   "UIInterfaceOrientationPortrait",
+   "UIInterfaceOrientationPortraitUpsideDown",
+   "UIInterfaceOrientationLandscapeLeft",
+   "UIInterfaceOrientationLandscapeRight"
+  ],
+  "UIDeviceFamily": [
+   3
+  ],
+  "SBAppTags": [
+   "hidden"
+  ],
+  "UIApplicationSupportsIndirectInputEvents": true,
+  "UIRequiredDeviceCapabilities": [
+   "arm64"
+  ],
+  "DTPlatformVersion": "27.3",
+  "MinimumOSVersion": "27.3"
+ },
+ {
+  "CFBundleIdentifier": "com.apple.mobiletimer.WorldClocks",
+  "CFBundleName": "World Clock",
+  "CFBundleShortVersionString": "1.0",
+  "CFBundleVersion": "1",
+  "BBUsePebbleUI": true,
+  "UIDeviceFamily": [
+   3,
+   8
+  ],
+  "NSLocationWhenInUseUsageDescription": "Your location is used to show local times around the world compared to where you are, as well as sunrise and sunset times.",
+  "UIApplicationSceneManifest": {
+   "UIApplicationSupportsMultipleScenes": true,
+   "UISceneConfigurations": {}
+  },
+  "NSAccentColorName": "AccentColor",
+  "UILaunchScreen": {},
+  "UIRequiredDeviceCapabilities": [
+   "arm64"
+  ],
+  "DTPlatformVersion": "27.3",
+  "MinimumOSVersion": "27.3",
+  "URLSchemes": [
+   "clock-worldclock"
+  ]
+ }
+]

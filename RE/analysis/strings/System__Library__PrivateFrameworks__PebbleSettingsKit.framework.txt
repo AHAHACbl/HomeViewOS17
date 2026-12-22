@@ -1,0 +1,12 @@
+# Bundle: System/Library/PrivateFrameworks/PebbleSettingsKit.framework
+# Files: Localizable.strings
+# Keys: 9
+PSAdministratorStatus = Admin
+PSCancelAlertTitle = Cancel
+PSDeleteSwipeAction = Delete
+PSDismissSheet = Close
+PSNoSearchResultsSubtitle = Check the spelling or try a new search.
+PSNoSearchResultsTitleFormat = No Results for “%@”
+PSOkayAlertTitle = OK
+PSPartialPrivilegeMessage = **%@ Doesn’t Recognize You**
+PSResidentStatus = Resident

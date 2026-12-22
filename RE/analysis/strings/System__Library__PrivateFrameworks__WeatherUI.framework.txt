@@ -1,0 +1,3 @@
+# Bundle: System/Library/PrivateFrameworks/WeatherUI.framework
+# Files: Localizable.stringsdict
+# Keys: 0

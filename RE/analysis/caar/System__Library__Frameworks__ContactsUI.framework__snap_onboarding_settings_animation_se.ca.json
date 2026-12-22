@@ -1,0 +1,2629 @@
+{
+ "dir": "System/Library/Frameworks/ContactsUI.framework/snap_onboarding_settings_animation_se.ca",
+ "index": {
+  "assetManifest": "assetManifest.caml",
+  "documentHeight": 1100.0,
+  "documentResizesToView": false,
+  "documentWidth": 1100.0,
+  "dynamicGuidesEnabled": true,
+  "geometryFlipped": false,
+  "guidesEnabled": true,
+  "interactiveMouseEventsEnabled": true,
+  "interactiveShowsCursor": true,
+  "interactiveTouchEventsEnabled": false,
+  "loopEnd": 10.0,
+  "loopStart": 0.0,
+  "loopingEnabled": true,
+  "multitouchDisablesMouse": false,
+  "multitouchEnabled": false,
+  "objectsDocument": "objects.caml",
+  "plugins": [],
+  "presentationMouseEventsEnabled": true,
+  "presentationShowsCursor": true,
+  "presentationTouchEventsEnabled": false,
+  "publishedObjectNames": [
+   "Contact.png",
+   "Calls.png",
+   "Avatar.png",
+   "TTM.png"
+  ],
+  "rootDocument": "main.caml",
+  "savesWindowFrame": false,
+  "scalesToFitInPlayer": false,
+  "showsTouches": true,
+  "snappingEnabled": true,
+  "timelineMarkers": "[(null)]",
+  "touchesColor": "1 1 0 0.8",
+  "unitsInPixelsInPlayer": false
+ },
+ "root": {
+  "_tag": "CALayer",
+  "attrs": {
+   "allowsEdgeAntialiasing": "1",
+   "allowsGroupOpacity": "1",
+   "bounds": "0 0 1100 1100",
+   "contentsFormat": "RGBA8",
+   "duration": "10",
+   "geometryFlipped": "1",
+   "name": "Root Layer",
+   "position": "550 550",
+   "repeatCount": "inf"
+  },
+  "props": {
+   "backgroundColor": {
+    "opacity": "0",
+    "value": "1 1 1"
+   }
+  },
+  "sublayers": [
+   {
+    "_tag": "CALayer",
+    "attrs": {
+     "allowsEdgeAntialiasing": "1",
+     "allowsGroupOpacity": "1",
+     "bounds": "0 0 2556 2556",
+     "contentsFormat": "RGBA8",
+     "name": "SNaP",
+     "position": "550 550",
+     "transform": "scale(0.43, 0.43, 1)"
+    },
+    "props": {},
+    "sublayers": [
+     {
+      "_tag": "CALayer",
+      "attrs": {
+       "allowsEdgeAntialiasing": "1",
+       "allowsGroupOpacity": "1",
+       "bounds": "0 0 2556 2556",
+       "contentsFormat": "RGBA8",
+       "name": "Content",
+       "position": "1278 1278"
+      },
+      "props": {
+       "mask": [
+        [
+         "animations",
+         {}
+        ]
+       ]
+      },
+      "sublayers": [
+       {
+        "_tag": "CALayer",
+        "attrs": {
+         "allowsEdgeAntialiasing": "1",
+         "allowsGroupOpacity": "1",
+         "bounds": "0 0 1179 2556",
+         "contentsFormat": "RGBA8",
+         "hidden": "0",
+         "name": "Tap to Meet",
+         "position": "1278.999999999998 1848"
+        },
+        "props": {},
+        "sublayers": [
+         {
+          "_tag": "CAGradientLayer",
+          "attrs": {
+           "id": "#1",
+           "allowsEdgeAntialiasing": "1",
+           "allowsGroupOpacity": "1",
+           "allowsHitTesting": "0",
+           "bounds": "0 0 1437 2556.540832519531",
+           "contentsFormat": "RGBA8",
+           "hidden": "0",
+           "name": "Extreme White Padding Gridient",
+           "position": "589.500000000002 1277.729583740234"
+          },
+          "props": {
+           "colors": [
+            [
+             "CGColor",
+             {
+              "value": "0 0 0"
+             }
+            ],
+            [
+             "CGColor",
+             {
+              "opacity": "0",
+              "value": "0 0 0"
+             }
+            ]
+           ],
+           "scriptComponents": [
+            [
+             "LKScriptComponentInstance",
+             {
+              "name": "_Color_Matrix~COMP"
+             }
+            ]
+           ]
+          },
+          "filters": [
+           {
+            "filter": "vibrantColorMatrix",
+            "name": "vibrantColorMatrix 1",
+            "inputColorMatrix": "matrix(0.718 -0.048 -0.005 0 0.054 -0.014 0.685 -0.005 0 0.054 -0.014 -0.048 0.727 0 0.054 0.213 0.715 0.072 -0.75 0)",
+            "_tag": "CAFilter"
+           }
+          ]
+         },
+         {
+          "_tag": "CALayer",
+          "attrs": {
+           "allowsEdgeAntialiasing": "1",
+           "allowsGroupOpacity": "1",
+           "bounds": "0 0 1179 2556",
+           "contentsFormat": "RGBA8",
+           "name": "UI",
+           "position": "589 1278"
+          },
+          "props": {},
+          "sublayers": [
+           {
+            "_tag": "CALayer",
+            "attrs": {
+             "allowsEdgeAntialiasing": "1",
+             "allowsGroupOpacity": "1",
+             "bounds": "0 0 1437 2556",
+             "contentsFormat": "RGBA8",
+             "name": "BTM_BTN.png",
+             "position": "590.162790697676 1276.604651162791",
+             "shadowOffset": "0 0",
+             "shadowOpacity": "0.5",
+             "shadowRadius": "300"
+            },
+            "props": {
+             "contents": {
+              "type": "CGImage",
+              "src": "assets/SE_BTM_BTN.png"
+             }
+            }
+           },
+           {
+            "_tag": "CALayer",
+            "attrs": {
+             "allowsEdgeAntialiasing": "1",
+             "allowsGroupOpacity": "1",
+             "bounds": "0 0 1179 2556",
+             "contentsFormat": "RGBA8",
+             "name": "Labels",
+             "position": "589.5 1278"
+            },
+            "props": {
+             "mask": [
+              [
+               "sublayers",
+               {}
+              ]
+             ]
+            },
+            "sublayers": [
+             {
+              "_tag": "CABackdropLayer",
+              "attrs": {
+               "id": "#3",
+               "allowsEdgeAntialiasing": "1",
+               "allowsGroupOpacity": "1",
+               "allowsHitTesting": "0",
+               "bounds": "0 0 1437 2556",
+               "contentsFormat": "RGBA8",
+               "hidden": "0",
+               "name": "Backdrop Layer 10",
+               "position": "589.5 1278"
+              },
+              "props": {
+               "scriptComponents": [
+                [
+                 "LKScriptComponentInstance",
+                 {
+                  "name": "_Color_Matrix~COMP"
+                 }
+                ]
+               ]
+              },
+              "filters": [
+               {
+                "filter": "colorMatrix",
+                "name": "colorMatrix",
+                "inputColorMatrix": "matrix(0.787 -0.715 -0.072 0 0.925 -0.213 0.285 -0.072 0 0.925 -0.213 -0.715 0.928 0 0.925 0 0 0 1 0)",
+                "_tag": "CAFilter"
+               },
+               {
+                "filter": "gaussianBlur",
+                "name": "gaussianBlur",
+                "inputRadius": "24",
+                "inputQuality": "low",
+                "inputNormalizeEdges": "1",
+                "inputHardEdges": "1",
+                "inputDither": "0",
+                "_tag": "CAFilter"
+               }
+              ]
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "_tag": "CABackdropLayer",
+          "attrs": {
+           "allowsEdgeAntialiasing": "1",
+           "allowsGroupOpacity": "1",
+           "bounds": "0 0 1437 2556",
+           "contentsFormat": "RGBA8",
+           "name": "Blur_TTM",
+           "position": "589.5 1278"
+          },
+          "props": {},
+          "filters": [
+           {
+            "filter": "gaussianBlur",
+            "name": "gaussianBlur",
+            "inputRadius": "0",
+            "inputQuality": "default",
+            "inputHardEdges": "0",
+            "_tag": "CAFilter"
+           }
+          ],
+          "animations": [
+           {
+            "_tag": "animation",
+            "type": "CASpringAnimation",
+            "keyPath": "filters.gaussianBlur.inputRadius",
+            "beginTime": "1e-100",
+            "duration": "9",
+            "removedOnCompletion": "0",
+            "_children": {
+             "fromValue": [
+              {
+               "_tag": "fromValue",
+               "type": "string",
+               "value": ""
+              }
+             ],
+             "toValue": [
+              {
+               "_tag": "toValue",
+               "type": "string",
+               "value": ""
+              }
+             ]
+            }
+           },
+           {
+            "_tag": "p",
+            "key": "animation-1",
+            "type": "CASpringAnimation",
+            "keyPath": "filters.gaussianBlur.inputRadius",
+            "beginTime": "9",
+            "duration": "1",
+            "removedOnCompletion": "0",
+            "_children": {
+             "fromValue": [
+              {
+               "_tag": "fromValue",
+               "type": "string",
+               "value": ""
+              }
+             ],
+             "toValue": [
+              {
+               "_tag": "toValue",
+               "type": "integer",
+               "value": "40"
+              }
+             ]
+            }
+           }
+          ]
+         }
+        ],
+        "animations": [
+         {
+          "_tag": "animation",
+          "type": "CASpringAnimation",
+          "damping": "50",
+          "mass": "2",
+          "stiffness": "300",
+          "keyPath": "position.y",
+          "beginTime": "6.5",
+          "duration": "1",
+          "removedOnCompletion": "0",
+          "_children": {
+           "fromValue": [
+            {
+             "_tag": "fromValue",
+             "type": "integer",
+             "value": "1938"
+            }
+           ],
+           "toValue": [
+            {
+             "_tag": "toValue",
+             "type": "integer",
+             "value": "1279"
+            }
+           ]
+          }
+         },
+         {
+          "_tag": "p",
+          "key": "animation-1",
+          "type": "CASpringAnimation",
+          "damping": "50",
+          "mass": "2",
+          "stiffness": "300",
+          "keyPath": "position.y",
+          "beginTime": "7.5",
+          "duration": "1.5",
+          "removedOnCompletion": "0",
+          "_children": {
+           "fromValue": [
+            {
+             "_tag": "fromValue",
+             "type": "integer",
+             "value": "1279"
+            }
+           ],
+           "toValue": [
+            {
+             "_tag": "toValue",
+             "type": "integer",
+             "value": "1279"
+            }
+           ]
+          }
+         },
+         {
+          "_tag": "p",
+          "key": "animation-2",
+          "type": "CASpringAnimation",
+          "damping": "50",
+          "mass": "2",
+          "stiffness": "300",
+          "keyPath": "transform.scale.xy",
+          "beginTime": "9",
+          "duration": "1",
+          "removedOnCompletion": "0",
+          "_children": {
+           "fromValue": [
+            {
+             "_tag": "fromValue",
+             "type": "integer",
+             "value": "1"
+            }
+           ],
+           "toValue": [
+            {
+             "_tag": "toValue",
+             "type": "real",
+             "value": "1.8"
+            }
+           ]
+          }
+         },
+         {
+          "_tag": "p",
+          "key": "animation-3",
+          "type": "CASpringAnimation",
+          "damping": "50",
+          "mass": "2",
+          "stiffness": "300",
+          "keyPath": "position.y",
+          "beginTime": "9",
+          "duration": "1.5",
+          "removedOnCompletion": "0",
+          "_children": {
+           "fromValue": [
+            {
+             "_tag": "fromValue",
+             "type": "integer",
+             "value": "1279"
+            }
+           ],
+           "toValue": [
+            {
+             "_tag": "toValue",
+             "type": "integer",
+             "value": "1108"
+            }
+           ]
+          }
+         }
+        ]
+       },
+       {
+        "_tag": "CALayer",
+        "attrs": {
+         "allowsEdgeAntialiasing": "1",
+         "allowsGroupOpacity": "1",
+         "bounds": "0 0 1179 2556",
+         "contentsFormat": "RGBA8",
+         "name": "Contact Card",
+         "position": "1278 1278"
+        },
+        "props": {},
+        "sublayers": [
+         {
+          "_tag": "CAGradientLayer",
+          "attrs": {
+           "id": "#5",
+           "allowsEdgeAntialiasing": "1",
+           "allowsGroupOpacity": "1",
+           "allowsHitTesting": "0",
+           "bounds": "0 0 1179 2556.540832519531",
+           "contentsFormat": "RGBA8",
+           "hidden": "0",
+           "name": "Extreme White Padding Gridient",
+           "position": "589.500000000003 1277.729583740234"
+          },
+          "props": {
+           "colors": [
+            [
+             "CGColor",
+             {
+              "value": "0 0 0"
+             }
+            ],
+            [
+             "CGColor",
+             {
+              "opacity": "0",
+              "value": "0 0 0"
+             }
+            ]
+           ],
+           "scriptComponents": [
+            [
+             "LKScriptComponentInstance",
+             {
+              "name": "_Color_Matrix~COMP"
+             }
+            ]
+           ]
+          },
+          "filters": [
+           {
+            "filter": "vibrantColorMatrix",
+            "name": "vibrantColorMatrix 1",
+            "inputColorMatrix": "matrix(0.718 -0.048 -0.005 0 0.054 -0.014 0.685 -0.005 0 0.054 -0.014 -0.048 0.727 0 0.054 0.213 0.715 0.072 -0.75 0)",
+            "_tag": "CAFilter"
+           }
+          ]
+         },
+         {
+          "_tag": "CALayer",
+          "attrs": {
+           "allowsEdgeAntialiasing": "1",
+           "allowsGroupOpacity": "1",
+           "bounds": "0 0 1179 2556",
+           "contentsFormat": "RGBA8",
+           "name": "UI",
+           "position": "590 628"
+          },
+          "props": {},
+          "sublayers": [
+           {
+            "_tag": "CALayer",
+            "attrs": {
+             "allowsEdgeAntialiasing": "1",
+             "allowsGroupOpacity": "1",
+             "bounds": "0 0 1179 2556",
+             "contentsFormat": "RGBA8",
+             "name": "CTA",
+             "position": "589.500000000001 1278"
+            },
+            "props": {
+             "mask": [
+              [
+               "contents",
+               {
+                "type": "CGImage",
+                "src": "assets/SE_contact%20card%20btn.png"
+               }
+              ]
+             ]
+            },
+            "sublayers": [
+             {
+              "_tag": "CABackdropLayer",
+              "attrs": {
+               "id": "#6",
+               "allowsEdgeAntialiasing": "1",
+               "allowsGroupOpacity": "1",
+               "allowsHitTesting": "0",
+               "bounds": "0 0 1437 2556",
+               "contentsFormat": "RGBA8",
+               "hidden": "0",
+               "name": "Backdrop Layer 10",
+               "position": "589.5 1278"
+              },
+              "props": {
+               "scriptComponents": [
+                [
+                 "LKScriptComponentInstance",
+                 {
+                  "name": "_Color_Matrix~COMP"
+                 }
+                ]
+               ]
+              },
+              "filters": [
+               {
+                "filter": "colorMatrix",
+                "name": "colorMatrix",
+                "inputColorMatrix": "matrix(1.204 -0.322 -0.032 0 -0.075 -0.096 0.978 -0.032 0 -0.075 -0.096 -0.322 1.268 0 -0.075 0 0 0 1 0)",
+                "_tag": "CAFilter"
+               },
+               {
+                "filter": "gaussianBlur",
+                "name": "gaussianBlur",
+                "inputRadius": "30",
+                "inputQuality": "low",
+                "inputNormalizeEdges": "1",
+                "inputHardEdges": "1",
+                "inputDither": "0",
+                "_tag": "CAFilter"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "_tag": "CALayer",
+            "attrs": {
+             "allowsEdgeAntialiasing": "1",
+             "allowsGroupOpacity": "1",
+             "bounds": "0 0 1437 2556",
+             "contentsFormat": "RGBA8",
+             "name": "contact card content.png",
+             "position": "590.162790697674 1278"
+            },
+            "props": {
+             "contents": {
+              "type": "CGImage",
+              "src": "assets/SE_contact%20card%20content.png"
+             }
+            }
+           },
+           {
+            "_tag": "CALayer",
+            "attrs": {
+             "allowsEdgeAntialiasing": "1",
+             "allowsGroupOpacity": "1",
+             "bounds": "0 0 1179 2556",
+             "contentsFormat": "RGBA8",
+             "hidden": "0",
+             "name": "Text",
+             "position": "589.500000000001 1278"
+            },
+            "props": {
+             "mask": {
+              "allowsEdgeAntialiasing": "1",
+              "allowsGroupOpacity": "1",
+              "bounds": "0 0 1437 2556",
+              "contentsFormat": "RGBA8",
+              "name": "Contact_Buttons.png",
+              "position": "588.5 1278"
+             }
+            },
+            "sublayers": [
+             {
+              "_tag": "CABackdropLayer",
+              "attrs": {
+               "id": "#8",
+               "allowsEdgeAntialiasing": "1",
+               "allowsGroupOpacity": "1",
+               "allowsHitTesting": "0",
+               "bounds": "0 0 1437 2556",
+               "contentsFormat": "RGBA8",
+               "hidden": "0",
+               "name": "Backdrop Layer 10",
+               "position": "589.5 1278"
+              },
+              "props": {
+               "scriptComponents": [
+                [
+                 "LKScriptComponentInstance",
+                 {
+                  "name": "_Color_Matrix~COMP"
+                 }
+                ]
+               ]
+              },
+              "filters": [
+               {
+                "filter": "colorMatrix",
+                "name": "colorMatrix",
+                "inputColorMatrix": "matrix(0.521 0.072 0.007 0 0.45 0.021 0.572 0.007 0 0.45 0.021 0.072 0.507 0 0.45 0 0 0 1 0)",
+                "_tag": "CAFilter"
+               },
+               {
+                "filter": "gaussianBlur",
+                "name": "gaussianBlur",
+                "inputRadius": "24",
+                "inputQuality": "low",
+                "inputNormalizeEdges": "1",
+                "inputHardEdges": "1",
+                "inputDither": "0",
+                "_tag": "CAFilter"
+               }
+              ]
+             }
+            ]
+           }
+          ]
+         }
+        ],
+        "animations": [
+         {
+          "_tag": "p",
+          "key": "animation-3",
+          "type": "CAKeyframeAnimation",
+          "keyPath": "opacity",
+          "beginTime": "1e-100",
+          "duration": "6.84836",
+          "fillMode": "both",
+          "removedOnCompletion": "0",
+          "_children": {
+           "keyTimes": [
+            {
+             "_tag": "keyTimes",
+             "attrs": {},
+             "children": [
+              {
+               "_tag": "integer",
+               "value": "0"
+              },
+              {
+               "_tag": "real",
+               "value": "0.978339"
+              },
+              {
+               "_tag": "integer",
+               "value": "1"
+              }
+             ]
+            }
+           ],
+           "values": [
+            {
+             "_tag": "values",
+             "attrs": {},
+             "children": [
+              {
+               "_tag": "integer",
+               "value": "1"
+              },
+              {
+               "_tag": "real",
+               "value": "1.00271"
+              },
+              {
+               "_tag": "real",
+               "value": "-0.004841"
+              }
+             ]
+            }
+           ]
+          }
+         },
+         {
+          "_tag": "p",
+          "key": "animation-1",
+          "type": "CASpringAnimation",
+          "damping": "50",
+          "mass": "2",
+          "stiffness": "300",
+          "keyPath": "position.y",
+          "beginTime": "4",
+          "duration": "1",
+          "removedOnCompletion": "0",
+          "_children": {
+           "fromValue": [
+            {
+             "_tag": "fromValue",
+             "type": "integer",
+             "value": "1278"
+            }
+           ],
+           "toValue": [
+            {
+             "_tag": "toValue",
+             "type": "integer",
+             "value": "1938"
+            }
+           ]
+          }
+         },
+         {
+          "_tag": "animation",
+          "type": "CASpringAnimation",
+          "damping": "50",
+          "mass": "2",
+          "stiffness": "300",
+          "keyPath": "position.y",
+          "beginTime": "5",
+          "duration": "1.5",
+          "removedOnCompletion": "0",
+          "_children": {
+           "fromValue": [
+            {
+             "_tag": "fromValue",
+             "type": "integer",
+             "value": "1938"
+            }
+           ],
+           "toValue": [
+            {
+             "_tag": "toValue",
+             "type": "integer",
+             "value": "1938"
+            }
+           ]
+          }
+         },
+         {
+          "_tag": "p",
+          "key": "animation-2",
+          "type": "CASpringAnimation",
+          "damping": "50",
+          "mass": "2",
+          "stiffness": "300",
+          "keyPath": "position.y",
+          "beginTime": "6.5",
+          "duration": "1",
+          "removedOnCompletion": "0",
+          "_children": {
+           "fromValue": [
+            {
+             "_tag": "fromValue",
+             "type": "integer",
+             "value": "1938"
+            }
+           ],
+           "toValue": [
+            {
+             "_tag": "toValue",
+             "type": "integer",
+             "value": "1278"
+            }
+           ]
+          }
+         },
+         {
+          "_tag": "p",
+          "key": "animation-4",
+          "type": "CASpringAnimation",
+          "damping": "50",
+          "mass": "2",
+          "stiffness": "300",
+          "keyPath": "position.y",
+          "beginTime": "7.5",
+          "duration": "2.5",
+          "removedOnCompletion": "0",
+          "_children": {
+           "fromValue": [
+            {
+             "_tag": "fromValue",
+             "type": "integer",
+             "value": "1279"
+            }
+           ],
+           "toValue": [
+            {
+             "_tag": "toValue",
+             "type": "integer",
+             "value": "1279"
+            }
+           ]
+          }
+         }
+        ]
+       },
+       {
+        "_tag": "CALayer",
+        "attrs": {
+         "allowsEdgeAntialiasing": "1",
+         "allowsGroupOpacity": "1",
+         "bounds": "0 0 1179 2556",
+         "contentsFormat": "RGBA8",
+         "hidden": "0",
+         "name": "Calls",
+         "position": "1278 1278",
+         "transform": "scale(2.17, 2.17, 1)"
+        },
+        "props": {},
+        "sublayers": [
+         {
+          "_tag": "CAGradientLayer",
+          "attrs": {
+           "id": "#9",
+           "allowsEdgeAntialiasing": "1",
+           "allowsGroupOpacity": "1",
+           "allowsHitTesting": "0",
+           "bounds": "0 0 1179 2556.540832519531",
+           "contentsFormat": "RGBA8",
+           "hidden": "0",
+           "name": "Extreme White Padding Gridient",
+           "position": "589.500000000001 1277.729583740234"
+          },
+          "props": {
+           "colors": [
+            [
+             "CGColor",
+             {
+              "value": "0 0 0"
+             }
+            ],
+            [
+             "CGColor",
+             {
+              "opacity": "0",
+              "value": "0 0 0"
+             }
+            ]
+           ],
+           "scriptComponents": [
+            [
+             "LKScriptComponentInstance",
+             {
+              "name": "_Color_Matrix~COMP"
+             }
+            ]
+           ]
+          },
+          "filters": [
+           {
+            "filter": "vibrantColorMatrix",
+            "name": "vibrantColorMatrix 1",
+            "inputColorMatrix": "matrix(0.718 -0.048 -0.005 0 0.054 -0.014 0.685 -0.005 0 0.054 -0.014 -0.048 0.727 0 0.054 0.213 0.715 0.072 -0.75 0)",
+            "_tag": "CAFilter"
+           }
+          ]
+         },
+         {
+          "_tag": "CALayer",
+          "attrs": {
+           "allowsEdgeAntialiasing": "1",
+           "allowsGroupOpacity": "1",
+           "bounds": "0 0 1437 2556",
+           "contentsFormat": "RGBA8",
+           "name": "UI",
+           "position": "589.999975918499 1278"
+          },
+          "props": {},
+          "sublayers": [
+           {
+            "_tag": "CALayer",
+            "attrs": {
+             "allowsEdgeAntialiasing": "1",
+             "allowsGroupOpacity": "1",
+             "bounds": "0 0 1437 2556",
+             "contentsFormat": "RGBA8",
+             "name": "Button",
+             "position": "718.499951836999 1278"
+            },
+            "props": {
+             "mask": [
+              [
+               "contents",
+               {
+                "type": "CGImage",
+                "src": "assets/SE_call%20extra.png"
+               }
+              ]
+             ]
+            },
+            "sublayers": [
+             {
+              "_tag": "CABackdropLayer",
+              "attrs": {
+               "id": "#11",
+               "allowsEdgeAntialiasing": "1",
+               "allowsGroupOpacity": "1",
+               "allowsHitTesting": "0",
+               "bounds": "0 0 1437 2556",
+               "contentsFormat": "RGBA8",
+               "hidden": "0",
+               "name": "Backdrop Layer 10",
+               "position": "718.5 1278"
+              },
+              "props": {
+               "scriptComponents": [
+                [
+                 "LKScriptComponentInstance",
+                 {
+                  "name": "_Color_Matrix~COMP"
+                 }
+                ]
+               ]
+              },
+              "filters": [
+               {
+                "filter": "colorMatrix",
+                "name": "colorMatrix",
+                "inputColorMatrix": "matrix(1.204 -0.322 -0.032 0 -0.075 -0.096 0.978 -0.032 0 -0.075 -0.096 -0.322 1.268 0 -0.075 0 0 0 1 0)",
+                "_tag": "CAFilter"
+               },
+               {
+                "filter": "gaussianBlur",
+                "name": "gaussianBlur",
+                "inputRadius": "30",
+                "inputQuality": "low",
+                "inputNormalizeEdges": "1",
+                "inputHardEdges": "1",
+                "inputDither": "0",
+                "_tag": "CAFilter"
+               }
+              ]
+             }
+            ]
+           },
+           {
+            "_tag": "CALayer",
+            "attrs": {
+             "allowsEdgeAntialiasing": "1",
+             "allowsGroupOpacity": "1",
+             "bounds": "0 0 1437 2556",
+             "contentsFormat": "RGBA8",
+             "name": "call main.png",
+             "position": "718.157476685049 1280.295380474189"
+            },
+            "props": {
+             "contents": {
+              "type": "CGImage",
+              "src": "assets/SE_call%20main.png"
+             }
+            }
+           },
+           {
+            "_tag": "CALayer",
+            "attrs": {
+             "allowsEdgeAntialiasing": "1",
+             "allowsGroupOpacity": "1",
+             "bounds": "0 0 1437 2556",
+             "contentsFormat": "RGBA8",
+             "hidden": "0",
+             "name": "Labels",
+             "position": "718.499951836998 1278"
+            },
+            "props": {
+             "mask": [
+              [
+               "contents",
+               {
+                "type": "CGImage",
+                "src": "assets/SE_call%20text.png"
+               }
+              ]
+             ]
+            },
+            "sublayers": [
+             {
+              "_tag": "CABackdropLayer",
+              "attrs": {
+               "id": "#12",
+               "allowsEdgeAntialiasing": "1",
+               "allowsGroupOpacity": "1",
+               "allowsHitTesting": "0",
+               "bounds": "0 0 1437 2556",
+               "contentsFormat": "RGBA8",
+               "hidden": "0",
+               "name": "Backdrop Layer 10",
+               "position": "718.5 1278"
+              },
+              "props": {
+               "scriptComponents": [
+                [
+                 "LKScriptComponentInstance",
+                 {
+                  "name": "_Color_Matrix~COMP"
+                 }
+                ]
+               ]
+              },
+              "filters": [
+               {
+                "filter": "colorMatrix",
+                "name": "colorMatrix",
+                "inputColorMatrix": "matrix(0.787 -0.715 -0.072 0 0.875 -0.213 0.285 -0.072 0 0.875 -0.213 -0.715 0.928 0 0.875 0 0 0 1 0)",
+                "_tag": "CAFilter"
+               },
+               {
+                "filter": "gaussianBlur",
+                "name": "gaussianBlur",
+                "inputRadius": "24",
+                "inputQuality": "low",
+                "inputNormalizeEdges": "1",
+                "inputHardEdges": "1",
+                "inputDither": "0",
+                "_tag": "CAFilter"
+               }
+              ]
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "_tag": "CABackdropLayer",
+          "attrs": {
+           "allowsEdgeAntialiasing": "1",
+           "allowsGroupOpacity": "1",
+           "bounds": "0 0 1437 2556",
+           "contentsFormat": "RGBA8",
+           "name": "Blur_Call",
+           "position": "589.5 1278"
+          },
+          "props": {},
+          "filters": [
+           {
+            "filter": "gaussianBlur",
+            "name": "gaussianBlur",
+            "inputRadius": "20",
+            "inputQuality": "default",
+            "inputHardEdges": "0",
+            "_tag": "CAFilter"
+           }
+          ],
+          "animations": [
+           {
+            "_tag": "p",
+            "key": "animation-1",
+            "type": "CASpringAnimation",
+            "keyPath": "filters.gaussianBlur.inputRadius",
+            "beginTime": "1e-100",
+            "duration": "1.5",
+            "removedOnCompletion": "0",
+            "_children": {
+             "fromValue": [
+              {
+               "_tag": "fromValue",
+               "type": "integer",
+               "value": "40"
+              }
+             ],
+             "toValue": [
+              {
+               "_tag": "toValue",
+               "type": "integer",
+               "value": "40"
+              }
+             ]
+            }
+           },
+           {
+            "_tag": "animation",
+            "type": "CASpringAnimation",
+            "keyPath": "filters.gaussianBlur.inputRadius",
+            "beginTime": "1.5",
+            "duration": "1",
+            "removedOnCompletion": "0",
+            "_children": {
+             "fromValue": [
+              {
+               "_tag": "fromValue",
+               "type": "integer",
+               "value": "40"
+              }
+             ],
+             "toValue": [
+              {
+               "_tag": "toValue",
+               "type": "integer",
+               "value": "0"
+              }
+             ]
+            }
+           },
+           {
+            "_tag": "p",
+            "key": "animation-2",
+            "type": "CASpringAnimation",
+            "keyPath": "filters.gaussianBlur.inputRadius",
+            "beginTime": "2.5",
+            "duration": "7.5",
+            "removedOnCompletion": "0",
+            "_children": {
+             "fromValue": [
+              {
+               "_tag": "fromValue",
+               "type": "integer",
+               "value": "0"
+              }
+             ],
+             "toValue": [
+              {
+               "_tag": "toValue",
+               "type": "integer",
+               "value": "0"
+              }
+             ]
+            }
+           }
+          ]
+         }
+        ],
+        "animations": [
+         {
+          "_tag": "p",
+          "key": "animation-3",
+          "type": "CAKeyframeAnimation",
+          "keyPath": "opacity",
+          "beginTime": "1e-100",
+          "duration": "4.15001",
+          "fillMode": "both",
+          "removedOnCompletion": "0",
+          "_children": {
+           "keyTimes": [
+            {
+             "_tag": "keyTimes",
+             "attrs": {},
+             "children": [
+              {
+               "_tag": "integer",
+               "value": "0"
+              },
+              {
+               "_tag": "real",
+               "value": "0.965059"
+              },
+              {
+               "_tag": "integer",
+               "value": "1"
+              }
+             ]
+            }
+           ],
+           "values": [
+            {
+             "_tag": "values",
+             "attrs": {},
+             "children": [
+              {
+               "_tag": "integer",
+               "value": "1"
+              },
+              {
+               "_tag": "integer",
+               "value": "1"
+              },
+              {
+               "_tag": "integer",
+               "value": "0"
+              }
+             ]
+            }
+           ]
+          }
+         },
+         {
+          "_tag": "p",
+          "key": "animation-8",
+          "type": "CASpringAnimation",
+          "damping": "50",
+          "mass": "2",
+          "stiffness": "300",
+          "keyPath": "position.y",
+          "beginTime": "1e-100",
+          "duration": "1.5",
+          "removedOnCompletion": "0",
+          "_children": {
+           "fromValue": [
+            {
+             "_tag": "fromValue",
+             "type": "integer",
+             "value": "858"
+            }
+           ],
+           "toValue": [
+            {
+             "_tag": "toValue",
+             "type": "integer",
+             "value": "858"
+            }
+           ]
+          }
+         },
+         {
+          "_tag": "animation",
+          "type": "CASpringAnimation",
+          "damping": "50",
+          "mass": "2",
+          "stiffness": "300",
+          "keyPath": "transform.scale.xy",
+          "beginTime": "1e-100",
+          "duration": "1.5",
+          "removedOnCompletion": "0",
+          "_children": {
+           "fromValue": [
+            {
+             "_tag": "fromValue",
+             "type": "real",
+             "value": "2.2"
+            }
+           ],
+           "toValue": [
+            {
+             "_tag": "toValue",
+             "type": "real",
+             "value": "2.2"
+            }
+           ]
+          }
+         },
+         {
+          "_tag": "p",
+          "key": "animation-1",
+          "type": "CASpringAnimation",
+          "damping": "50",
+          "mass": "2",
+          "stiffness": "300",
+          "keyPath": "transform.scale.xy",
+          "beginTime": "1.5",
+          "duration": "1",
+          "removedOnCompletion": "0",
+          "_children": {
+           "fromValue": [
+            {
+             "_tag": "fromValue",
+             "type": "real",
+             "value": "1.8"
+            }
+           ],
+           "toValue": [
+            {
+             "_tag": "toValue",
+             "type": "integer",
+             "value": "1"
+            }
+           ]
+          }
+         },
+         {
+          "_tag": "p",
+          "key": "animation-4",
+          "type": "CASpringAnimation",
+          "damping": "50",
+          "mass": "2",
+          "stiffness": "300",
+          "keyPath": "position.y",
+          "beginTime": "1.5",
+          "duration": "1",
+          "removedOnCompletion": "0",
+          "_children": {
+           "fromValue": [
+            {
+             "_tag": "fromValue",
+             "type": "integer",
+             "value": "1158"
+            }
+           ],
+           "toValue": [
+            {
+             "_tag": "toValue",
+             "type": "integer",
+             "value": "1278"
+            }
+           ]
+          }
+         },
+         {
+          "_tag": "p",
+          "key": "animation-2",
+          "type": "CASpringAnimation",
+          "damping": "50",
+          "mass": "2",
+          "stiffness": "300",
+          "keyPath": "transform.scale.xy",
+          "beginTime": "2.5",
+          "duration": "7.5",
+          "removedOnCompletion": "0",
+          "_children": {
+           "fromValue": [
+            {
+             "_tag": "fromValue",
+             "type": "integer",
+             "value": "1"
+            }
+           ],
+           "toValue": [
+            {
+             "_tag": "toValue",
+             "type": "integer",
+             "value": "1"
+            }
+           ]
+          }
+         },
+         {
+          "_tag": "p",
+          "key": "animation-5",
+          "type": "CASpringAnimation",
+          "damping": "50",
+          "mass": "2",
+          "stiffness": "300",
+          "keyPath": "position.y",
+          "beginTime": "4",
+          "duration": "1",
+          "removedOnCompletion": "0",
+          "_children": {
+           "fromValue": [
+            {
+             "_tag": "fromValue",
+             "type": "integer",
+             "value": "1278"
+            }
+           ],
+           "toValue": [
+            {
+             "_tag": "toValue",
+             "type": "integer",
+             "value": "1938"
+            }
+           ]
+          }
+         },
+         {
+          "_tag": "p",
+          "key": "animation-6",
+          "type": "CASpringAnimation",
+          "damping": "50",
+          "mass": "2",
+          "stiffness": "300",
+          "keyPath": "position.y",
+          "beginTime": "5",
+          "duration": "1.5",
+          "removedOnCompletion": "0",
+          "_children": {
+           "fromValue": [
+            {
+             "_tag": "fromValue",
+             "type": "integer",
+             "value": "1938"
+            }
+           ],
+           "toValue": [
+            {
+             "_tag": "toValue",
+             "type": "integer",
+             "value": "1938"
+            }
+           ]
+          }
+         },
+         {
+          "_tag": "p",
+          "key": "animation-7",
+          "type": "CASpringAnimation",
+          "damping": "50",
+          "mass": "2",
+          "stiffness": "300",
+          "keyPath": "position.y",
+          "beginTime": "6.5",
+          "duration": "1",
+          "removedOnCompletion": "0",
+          "_children": {
+           "fromValue": [
+            {
+             "_tag": "fromValue",
+             "type": "integer",
+             "value": "1938"
+            }
+           ],
+           "toValue": [
+            {
+             "_tag": "toValue",
+             "type": "integer",
+             "value": "1278"
+            }
+           ]
+          }
+         }
+        ]
+       },
+       {
+        "_tag": "CALayer",
+        "attrs": {
+         "allowsEdgeAntialiasing": "1",
+         "allowsGroupOpacity": "1",
+         "bounds": "0 0 2556 2556",
+         "contentsFormat": "RGBA8",
+         "hidden": "0",
+         "name": "Avatar",
+         "position": "1278.000000000001 1278"
+        },
+        "props": {},
+        "sublayers": [
+         {
+          "_tag": "CABackdropLayer",
+          "attrs": {
+           "allowsEdgeAntialiasing": "1",
+           "allowsGroupOpacity": "1",
+           "bounds": "0 0 2556 2556",
+           "contentsFormat": "RGBA8",
+           "name": "Blur_Avatar",
+           "position": "1278 1278"
+          },
+          "props": {},
+          "filters": [
+           {
+            "filter": "gaussianBlur",
+            "name": "gaussianBlur",
+            "inputRadius": "0",
+            "inputQuality": "default",
+            "inputHardEdges": "0",
+            "_tag": "CAFilter"
+           }
+          ],
+          "animations": [
+           {
+            "_tag": "animation",
+            "type": "CASpringAnimation",
+            "keyPath": "filters.gaussianBlur.inputRadius",
+            "beginTime": "1.5",
+            "duration": "1",
+            "removedOnCompletion": "0",
+            "speed": "1",
+            "_children": {
+             "fromValue": [
+              {
+               "_tag": "fromValue",
+               "type": "integer",
+               "value": "0"
+              }
+             ],
+             "toValue": [
+              {
+               "_tag": "toValue",
+               "type": "integer",
+               "value": "30"
+              }
+             ]
+            }
+           },
+           {
+            "_tag": "p",
+            "key": "animation-1",
+            "type": "CASpringAnimation",
+            "startAngle": "0.349066",
+            "keyPath": "filters.gaussianBlur.inputRadius",
+            "beginTime": "2.5",
+            "duration": "6.5",
+            "removedOnCompletion": "0",
+            "_children": {
+             "fromValue": [
+              {
+               "_tag": "fromValue",
+               "type": "integer",
+               "value": "20"
+              }
+             ],
+             "toValue": [
+              {
+               "_tag": "toValue",
+               "type": "integer",
+               "value": "50"
+              }
+             ]
+            }
+           },
+           {
+            "_tag": "p",
+            "key": "animation-2",
+            "type": "CASpringAnimation",
+            "damping": "50",
+            "mass": "2",
+            "stiffness": "300",
+            "keyPath": "filters.gaussianBlur.inputRadius",
+            "beginTime": "9",
+            "duration": "1",
+            "removedOnCompletion": "0",
+            "_children": {
+             "fromValue": [
+              {
+               "_tag": "fromValue",
+               "type": "integer",
+               "value": "50"
+              }
+             ],
+             "toValue": [
+              {
+               "_tag": "toValue",
+               "type": "string",
+               "value": ""
+              }
+             ]
+            }
+           }
+          ]
+         }
+        ],
+        "animations": [
+         {
+          "_tag": "p",
+          "key": "animation-1",
+          "type": "CASpringAnimation",
+          "damping": "50",
+          "mass": "2",
+          "stiffness": "300",
+          "keyPath": "transform.scale.xy",
+          "beginTime": "1e-100",
+          "duration": "1.5",
+          "removedOnCompletion": "0",
+          "_children": {
+           "fromValue": [
+            {
+             "_tag": "fromValue",
+             "type": "integer",
+             "value": "1"
+            }
+           ],
+           "toValue": [
+            {
+             "_tag": "toValue",
+             "type": "integer",
+             "value": "1"
+            }
+           ]
+          }
+         },
+         {
+          "_tag": "animation",
+          "type": "CAKeyframeAnimation",
+          "keyPath": "opacity",
+          "beginTime": "1e-100",
+          "duration": "9.24833",
+          "fillMode": "both",
+          "removedOnCompletion": "0",
+          "_children": {
+           "keyTimes": [
+            {
+             "_tag": "keyTimes",
+             "attrs": {},
+             "children": [
+              {
+               "_tag": "integer",
+               "value": "0"
+              },
+              {
+               "_tag": "real",
+               "value": "0.162192"
+              },
+              {
+               "_tag": "real",
+               "value": "0.175888"
+              },
+              {
+               "_tag": "real",
+               "value": "0.986665"
+              },
+              {
+               "_tag": "integer",
+               "value": "1"
+              }
+             ]
+            }
+           ],
+           "values": [
+            {
+             "_tag": "values",
+             "attrs": {},
+             "children": [
+              {
+               "_tag": "integer",
+               "value": "1"
+              },
+              {
+               "_tag": "integer",
+               "value": "1"
+              },
+              {
+               "_tag": "real",
+               "value": "-0.00284414"
+              },
+              {
+               "_tag": "integer",
+               "value": "0"
+              },
+              {
+               "_tag": "real",
+               "value": "0.997202"
+              }
+             ]
+            }
+           ]
+          }
+         },
+         {
+          "_tag": "p",
+          "key": "animation-5",
+          "type": "CASpringAnimation",
+          "damping": "50",
+          "mass": "2",
+          "stiffness": "300",
+          "keyPath": "position.y",
+          "beginTime": "1e-100",
+          "duration": "1.5",
+          "removedOnCompletion": "0",
+          "_children": {
+           "fromValue": [
+            {
+             "_tag": "fromValue",
+             "type": "integer",
+             "value": "1278"
+            }
+           ],
+           "toValue": [
+            {
+             "_tag": "toValue",
+             "type": "integer",
+             "value": "1278"
+            }
+           ]
+          }
+         },
+         {
+          "_tag": "p",
+          "key": "animation-6",
+          "type": "CASpringAnimation",
+          "damping": "50",
+          "mass": "2",
+          "stiffness": "300",
+          "keyPath": "position.y",
+          "beginTime": "1.5",
+          "duration": "1",
+          "removedOnCompletion": "0",
+          "_children": {
+           "fromValue": [
+            {
+             "_tag": "fromValue",
+             "type": "integer",
+             "value": "1278"
+            }
+           ],
+           "toValue": [
+            {
+             "_tag": "toValue",
+             "type": "integer",
+             "value": "1478"
+            }
+           ]
+          }
+         },
+         {
+          "_tag": "p",
+          "key": "animation-2",
+          "type": "CASpringAnimation",
+          "damping": "50",
+          "mass": "2",
+          "stiffness": "300",
+          "keyPath": "transform.scale.xy",
+          "beginTime": "1.5",
+          "duration": "1",
+          "removedOnCompletion": "0",
+          "_children": {
+           "fromValue": [
+            {
+             "_tag": "fromValue",
+             "type": "integer",
+             "value": "1"
+            }
+           ],
+           "toValue": [
+            {
+             "_tag": "toValue",
+             "type": "real",
+             "value": "0.5"
+            }
+           ]
+          }
+         },
+         {
+          "_tag": "p",
+          "key": "animation-3",
+          "type": "CASpringAnimation",
+          "damping": "50",
+          "mass": "2",
+          "stiffness": "300",
+          "keyPath": "transform.scale.xy",
+          "beginTime": "2.5",
+          "duration": "6.5",
+          "removedOnCompletion": "0",
+          "_children": {
+           "fromValue": [
+            {
+             "_tag": "fromValue",
+             "type": "real",
+             "value": "0.5"
+            }
+           ],
+           "toValue": [
+            {
+             "_tag": "toValue",
+             "type": "real",
+             "value": "0.5"
+            }
+           ]
+          }
+         },
+         {
+          "_tag": "p",
+          "key": "animation-7",
+          "type": "CASpringAnimation",
+          "damping": "50",
+          "mass": "2",
+          "stiffness": "300",
+          "keyPath": "position.y",
+          "beginTime": "2.5",
+          "duration": "6.5",
+          "removedOnCompletion": "0",
+          "_children": {
+           "fromValue": [
+            {
+             "_tag": "fromValue",
+             "type": "integer",
+             "value": "2378"
+            }
+           ],
+           "toValue": [
+            {
+             "_tag": "toValue",
+             "type": "integer",
+             "value": "1478"
+            }
+           ]
+          }
+         },
+         {
+          "_tag": "p",
+          "key": "animation-8",
+          "type": "CASpringAnimation",
+          "damping": "50",
+          "mass": "2",
+          "stiffness": "300",
+          "keyPath": "position.y",
+          "beginTime": "9",
+          "duration": "1",
+          "removedOnCompletion": "0",
+          "_children": {
+           "fromValue": [
+            {
+             "_tag": "fromValue",
+             "type": "integer",
+             "value": "1478"
+            }
+           ],
+           "toValue": [
+            {
+             "_tag": "toValue",
+             "type": "integer",
+             "value": "1278"
+            }
+           ]
+          }
+         },
+         {
+          "_tag": "p",
+          "key": "animation-4",
+          "type": "CASpringAnimation",
+          "damping": "50",
+          "mass": "2",
+          "stiffness": "300",
+          "keyPath": "transform.scale.xy",
+          "beginTime": "9",
+          "duration": "1",
+          "removedOnCompletion": "0",
+          "_children": {
+           "fromValue": [
+            {
+             "_tag": "fromValue",
+             "type": "real",
+             "value": "0.5"
+            }
+           ],
+           "toValue": [
+            {
+             "_tag": "toValue",
+             "type": "integer",
+             "value": "1"
+            }
+           ]
+          }
+         }
+        ]
+       },
+       {
+        "_tag": "CABackdropLayer",
+        "attrs": {
+         "allowsEdgeAntialiasing": "1",
+         "allowsGroupOpacity": "1",
+         "bounds": "0 0 2556 2556",
+         "contentsFormat": "RGBA8",
+         "name": "Blur_Everything",
+         "position": "1278 1278"
+        },
+        "props": {},
+        "filters": [
+         {
+          "filter": "gaussianBlur",
+          "name": "gaussianBlur",
+          "inputRadius": "0",
+          "inputQuality": "default",
+          "inputHardEdges": "0",
+          "_tag": "CAFilter"
+         }
+        ],
+        "animations": [
+         {
+          "_tag": "animation",
+          "type": "CASpringAnimation",
+          "keyPath": "filters.gaussianBlur.inputRadius",
+          "beginTime": "1e-100",
+          "duration": "9",
+          "removedOnCompletion": "0",
+          "speed": "1",
+          "_children": {
+           "fromValue": [
+            {
+             "_tag": "fromValue",
+             "type": "integer",
+             "value": "0"
+            }
+           ],
+           "toValue": [
+            {
+             "_tag": "toValue",
+             "type": "integer",
+             "value": "0"
+            }
+           ]
+          }
+         },
+         {
+          "_tag": "p",
+          "key": "animation-1",
+          "type": "CASpringAnimation",
+          "startAngle": "0.349066",
+          "keyPath": "filters.gaussianBlur.inputRadius",
+          "beginTime": "9",
+          "duration": "0.2",
+          "removedOnCompletion": "0",
+          "_children": {
+           "fromValue": [
+            {
+             "_tag": "fromValue",
+             "type": "integer",
+             "value": "0"
+            }
+           ],
+           "toValue": [
+            {
+             "_tag": "toValue",
+             "type": "integer",
+             "value": "50"
+            }
+           ]
+          }
+         },
+         {
+          "_tag": "p",
+          "key": "animation-2",
+          "type": "CASpringAnimation",
+          "damping": "10",
+          "mass": "1",
+          "stiffness": "100",
+          "keyPath": "filters.gaussianBlur.inputRadius",
+          "beginTime": "9.2",
+          "duration": "0.8",
+          "removedOnCompletion": "0",
+          "_children": {
+           "fromValue": [
+            {
+             "_tag": "fromValue",
+             "type": "integer",
+             "value": "50"
+            }
+           ],
+           "toValue": [
+            {
+             "_tag": "toValue",
+             "type": "string",
+             "value": ""
+            }
+           ]
+          }
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "_tag": "CALayer",
+      "attrs": {
+       "allowsEdgeAntialiasing": "1",
+       "allowsGroupOpacity": "1",
+       "borderWidth": "3",
+       "bounds": "0 0 2556 2556",
+       "contentsFormat": "RGBA8",
+       "cornerCurve": "continuous",
+       "hidden": "0",
+       "masksToBounds": "0",
+       "name": "Stroke",
+       "opacity": "0.2",
+       "position": "1278 1278"
+      },
+      "props": {
+       "backgroundColor": {
+        "opacity": "0",
+        "value": "1.011 0.1491 -0.02277"
+       },
+       "compositingFilter": {
+        "type": "CAFilter",
+        "filter": "plusD",
+        "name": "plusD"
+       }
+      },
+      "animations": [
+       {
+        "_tag": "p",
+        "key": "animation-6",
+        "type": "CASpringAnimation",
+        "keyPath": "bounds.size.height",
+        "beginTime": "1e-100",
+        "duration": "1.5",
+        "removedOnCompletion": "0",
+        "_children": {
+         "fromValue": [
+          {
+           "_tag": "fromValue",
+           "type": "integer",
+           "value": "2556"
+          }
+         ],
+         "toValue": [
+          {
+           "_tag": "toValue",
+           "type": "integer",
+           "value": "2556"
+          }
+         ]
+        }
+       },
+       {
+        "_tag": "p",
+        "key": "animation-4",
+        "type": "CASpringAnimation",
+        "damping": "50",
+        "mass": "2",
+        "stiffness": "300",
+        "keyPath": "cornerRadius",
+        "autoreverses": "0",
+        "beginTime": "1e-100",
+        "duration": "1.5",
+        "preferredFrameRateRangeMaximum": "0",
+        "preferredFrameRateRangeMinimum": "0",
+        "preferredFrameRateRangePreferred": "0",
+        "removedOnCompletion": "0",
+        "repeatCount": "0",
+        "timeOffset": "0",
+        "_children": {
+         "fromValue": [
+          {
+           "_tag": "fromValue",
+           "type": "integer",
+           "value": "1278"
+          }
+         ],
+         "toValue": [
+          {
+           "_tag": "toValue",
+           "type": "integer",
+           "value": "1278"
+          }
+         ]
+        }
+       },
+       {
+        "_tag": "p",
+        "key": "animation-5",
+        "type": "CASpringAnimation",
+        "damping": "50",
+        "mass": "2",
+        "stiffness": "300",
+        "keyPath": "bounds.size.width",
+        "autoreverses": "0",
+        "beginTime": "1e-100",
+        "duration": "1.5",
+        "preferredFrameRateRangeMaximum": "0",
+        "preferredFrameRateRangeMinimum": "0",
+        "preferredFrameRateRangePreferred": "0",
+        "removedOnCompletion": "0",
+        "repeatCount": "0",
+        "timeOffset": "0",
+        "_children": {
+         "fromValue": [
+          {
+           "_tag": "fromValue",
+           "type": "integer",
+           "value": "2556"
+          }
+         ],
+         "toValue": [
+          {
+           "_tag": "toValue",
+           "type": "integer",
+           "value": "2556"
+          }
+         ]
+        }
+       },
+       {
+        "_tag": "p",
+        "key": "animation-7",
+        "type": "CASpringAnimation",
+        "damping": "50",
+        "mass": "2",
+        "stiffness": "300",
+        "keyPath": "bounds.size.height",
+        "beginTime": "1.5",
+        "duration": "1",
+        "removedOnCompletion": "0",
+        "_children": {
+         "fromValue": [
+          {
+           "_tag": "fromValue",
+           "type": "integer",
+           "value": "2556"
+          }
+         ],
+         "toValue": [
+          {
+           "_tag": "toValue",
+           "type": "integer",
+           "value": "2556"
+          }
+         ]
+        }
+       },
+       {
+        "_tag": "animation",
+        "type": "CASpringAnimation",
+        "damping": "50",
+        "mass": "2",
+        "stiffness": "300",
+        "keyPath": "bounds.size.width",
+        "autoreverses": "0",
+        "beginTime": "1.5",
+        "duration": "1",
+        "preferredFrameRateRangeMaximum": "0",
+        "preferredFrameRateRangeMinimum": "0",
+        "preferredFrameRateRangePreferred": "0",
+        "removedOnCompletion": "0",
+        "repeatCount": "0",
+        "timeOffset": "0",
+        "_children": {
+         "fromValue": [
+          {
+           "_tag": "fromValue",
+           "type": "integer",
+           "value": "2556"
+          }
+         ],
+         "toValue": [
+          {
+           "_tag": "toValue",
+           "type": "integer",
+           "value": "1437"
+          }
+         ]
+        }
+       },
+       {
+        "_tag": "p",
+        "key": "animation-1",
+        "type": "CASpringAnimation",
+        "damping": "50",
+        "mass": "2",
+        "stiffness": "300",
+        "keyPath": "cornerRadius",
+        "autoreverses": "0",
+        "beginTime": "1.5",
+        "duration": "1",
+        "preferredFrameRateRangeMaximum": "0",
+        "preferredFrameRateRangeMinimum": "0",
+        "preferredFrameRateRangePreferred": "0",
+        "removedOnCompletion": "0",
+        "repeatCount": "0",
+        "timeOffset": "0",
+        "_children": {
+         "fromValue": [
+          {
+           "_tag": "fromValue",
+           "type": "integer",
+           "value": "1278"
+          }
+         ],
+         "toValue": [
+          {
+           "_tag": "toValue",
+           "type": "integer",
+           "value": "30"
+          }
+         ]
+        }
+       },
+       {
+        "_tag": "p",
+        "key": "animation-8",
+        "type": "CASpringAnimation",
+        "damping": "50",
+        "mass": "2",
+        "stiffness": "300",
+        "keyPath": "bounds.size.height",
+        "beginTime": "2.5",
+        "duration": "6.5",
+        "removedOnCompletion": "0",
+        "_children": {
+         "fromValue": [
+          {
+           "_tag": "fromValue",
+           "type": "integer",
+           "value": "2556"
+          }
+         ],
+         "toValue": [
+          {
+           "_tag": "toValue",
+           "type": "integer",
+           "value": "2556"
+          }
+         ]
+        }
+       },
+       {
+        "_tag": "p",
+        "key": "animation-2",
+        "type": "CASpringAnimation",
+        "damping": "50",
+        "mass": "2",
+        "stiffness": "300",
+        "keyPath": "cornerRadius",
+        "beginTime": "2.5",
+        "duration": "6.5",
+        "removedOnCompletion": "0",
+        "_children": {
+         "fromValue": [
+          {
+           "_tag": "fromValue",
+           "type": "integer",
+           "value": "30"
+          }
+         ],
+         "toValue": [
+          {
+           "_tag": "toValue",
+           "type": "integer",
+           "value": "30"
+          }
+         ]
+        }
+       },
+       {
+        "_tag": "p",
+        "key": "animation-3",
+        "type": "CASpringAnimation",
+        "keyPath": "bounds.size.width",
+        "beginTime": "2.5",
+        "duration": "6.5",
+        "removedOnCompletion": "0",
+        "_children": {
+         "fromValue": [
+          {
+           "_tag": "fromValue",
+           "type": "integer",
+           "value": "1437"
+          }
+         ],
+         "toValue": [
+          {
+           "_tag": "toValue",
+           "type": "integer",
+           "value": "1437"
+          }
+         ]
+        }
+       },
+       {
+        "_tag": "p",
+        "key": "animation-9",
+        "type": "CASpringAnimation",
+        "damping": "50",
+        "mass": "2",
+        "stiffness": "300",
+        "keyPath": "cornerRadius",
+        "autoreverses": "0",
+        "beginTime": "9",
+        "duration": "1",
+        "preferredFrameRateRangeMaximum": "0",
+        "preferredFrameRateRangeMinimum": "0",
+        "preferredFrameRateRangePreferred": "0",
+        "removedOnCompletion": "0",
+        "repeatCount": "0",
+        "timeOffset": "0",
+        "_children": {
+         "fromValue": [
+          {
+           "_tag": "fromValue",
+           "type": "integer",
+           "value": "30"
+          }
+         ],
+         "toValue": [
+          {
+           "_tag": "toValue",
+           "type": "integer",
+           "value": "1278"
+          }
+         ]
+        }
+       },
+       {
+        "_tag": "p",
+        "key": "animation-10",
+        "type": "CASpringAnimation",
+        "damping": "50",
+        "mass": "2",
+        "stiffness": "300",
+        "keyPath": "bounds.size.width",
+        "autoreverses": "0",
+        "beginTime": "9",
+        "duration": "1",
+        "preferredFrameRateRangeMaximum": "0",
+        "preferredFrameRateRangeMinimum": "0",
+        "preferredFrameRateRangePreferred": "0",
+        "removedOnCompletion": "0",
+        "repeatCount": "0",
+        "timeOffset": "0",
+        "_children": {
+         "fromValue": [
+          {
+           "_tag": "fromValue",
+           "type": "integer",
+           "value": "1437"
+          }
+         ],
+         "toValue": [
+          {
+           "_tag": "toValue",
+           "type": "integer",
+           "value": "2556"
+          }
+         ]
+        }
+       },
+       {
+        "_tag": "p",
+        "key": "animation-11",
+        "type": "CASpringAnimation",
+        "damping": "50",
+        "mass": "2",
+        "stiffness": "300",
+        "keyPath": "bounds.size.height",
+        "beginTime": "9",
+        "duration": "1",
+        "removedOnCompletion": "0",
+        "_children": {
+         "fromValue": [
+          {
+           "_tag": "fromValue",
+           "type": "integer",
+           "value": "2556"
+          }
+         ],
+         "toValue": [
+          {
+           "_tag": "toValue",
+           "type": "integer",
+           "value": "2556"
+          }
+         ]
+        }
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "summary": {
+  "documentWidth": 1100.0,
+  "documentHeight": 1100.0,
+  "layers": [
+   {
+    "depth": 0,
+    "path": "Root Layer",
+    "tag": "CALayer",
+    "name": "Root Layer",
+    "bounds": "0 0 1100 1100",
+    "position": "550 550",
+    "backgroundColor": {
+     "opacity": "0",
+     "value": "1 1 1"
+    }
+   },
+   {
+    "depth": 1,
+    "path": "Root Layer/SNaP",
+    "tag": "CALayer",
+    "name": "SNaP",
+    "bounds": "0 0 2556 2556",
+    "position": "550 550",
+    "transform": "scale(0.43, 0.43, 1)"
+   },
+   {
+    "depth": 2,
+    "path": "Root Layer/SNaP/Content",
+    "tag": "CALayer",
+    "name": "Content",
+    "bounds": "0 0 2556 2556",
+    "position": "1278 1278"
+   },
+   {
+    "depth": 3,
+    "path": "Root Layer/SNaP/Content/Tap to Meet",
+    "tag": "CALayer",
+    "name": "Tap to Meet",
+    "bounds": "0 0 1179 2556",
+    "position": "1278.999999999998 1848",
+    "hidden": "0"
+   },
+   {
+    "depth": 4,
+    "path": "Root Layer/SNaP/Content/Tap to Meet/Extreme White Padding Gridient",
+    "tag": "CAGradientLayer",
+    "id": "#1",
+    "name": "Extreme White Padding Gridient",
+    "bounds": "0 0 1437 2556.540832519531",
+    "position": "589.500000000002 1277.729583740234",
+    "hidden": "0"
+   },
+   {
+    "depth": 4,
+    "path": "Root Layer/SNaP/Content/Tap to Meet/UI",
+    "tag": "CALayer",
+    "name": "UI",
+    "bounds": "0 0 1179 2556",
+    "position": "589 1278"
+   },
+   {
+    "depth": 5,
+    "path": "Root Layer/SNaP/Content/Tap to Meet/UI/BTM_BTN.png",
+    "tag": "CALayer",
+    "name": "BTM_BTN.png",
+    "bounds": "0 0 1437 2556",
+    "position": "590.162790697676 1276.604651162791"
+   },
+   {
+    "depth": 5,
+    "path": "Root Layer/SNaP/Content/Tap to Meet/UI/Labels",
+    "tag": "CALayer",
+    "name": "Labels",
+    "bounds": "0 0 1179 2556",
+    "position": "589.5 1278"
+   },
+   {
+    "depth": 6,
+    "path": "Root Layer/SNaP/Content/Tap to Meet/UI/Labels/Backdrop Layer 10",
+    "tag": "CABackdropLayer",
+    "id": "#3",
+    "name": "Backdrop Layer 10",
+    "bounds": "0 0 1437 2556",
+    "position": "589.5 1278",
+    "hidden": "0"
+   },
+   {
+    "depth": 4,
+    "path": "Root Layer/SNaP/Content/Tap to Meet/Blur_TTM",
+    "tag": "CABackdropLayer",
+    "name": "Blur_TTM",
+    "bounds": "0 0 1437 2556",
+    "position": "589.5 1278"
+   },
+   {
+    "depth": 3,
+    "path": "Root Layer/SNaP/Content/Contact Card",
+    "tag": "CALayer",
+    "name": "Contact Card",
+    "bounds": "0 0 1179 2556",
+    "position": "1278 1278"
+   },
+   {
+    "depth": 4,
+    "path": "Root Layer/SNaP/Content/Contact Card/Extreme White Padding Gridient",
+    "tag": "CAGradientLayer",
+    "id": "#5",
+    "name": "Extreme White Padding Gridient",
+    "bounds": "0 0 1179 2556.540832519531",
+    "position": "589.500000000003 1277.729583740234",
+    "hidden": "0"
+   },
+   {
+    "depth": 4,
+    "path": "Root Layer/SNaP/Content/Contact Card/UI",
+    "tag": "CALayer",
+    "name": "UI",
+    "bounds": "0 0 1179 2556",
+    "position": "590 628"
+   },
+   {
+    "depth": 5,
+    "path": "Root Layer/SNaP/Content/Contact Card/UI/CTA",
+    "tag": "CALayer",
+    "name": "CTA",
+    "bounds": "0 0 1179 2556",
+    "position": "589.500000000001 1278"
+   },
+   {
+    "depth": 6,
+    "path": "Root Layer/SNaP/Content/Contact Card/UI/CTA/Backdrop Layer 10",
+    "tag": "CABackdropLayer",
+    "id": "#6",
+    "name": "Backdrop Layer 10",
+    "bounds": "0 0 1437 2556",
+    "position": "589.5 1278",
+    "hidden": "0"
+   },
+   {
+    "depth": 5,
+    "path": "Root Layer/SNaP/Content/Contact Card/UI/contact card content.png",
+    "tag": "CALayer",
+    "name": "contact card content.png",
+    "bounds": "0 0 1437 2556",
+    "position": "590.162790697674 1278"
+   },
+   {
+    "depth": 5,
+    "path": "Root Layer/SNaP/Content/Contact Card/UI/Text",
+    "tag": "CALayer",
+    "name": "Text",
+    "bounds": "0 0 1179 2556",
+    "position": "589.500000000001 1278",
+    "hidden": "0"
+   },
+   {
+    "depth": 6,
+    "path": "Root Layer/SNaP/Content/Contact Card/UI/Text/Backdrop Layer 10",
+    "tag": "CABackdropLayer",
+    "id": "#8",
+    "name": "Backdrop Layer 10",
+    "bounds": "0 0 1437 2556",
+    "position": "589.5 1278",
+    "hidden": "0"
+   },
+   {
+    "depth": 3,
+    "path": "Root Layer/SNaP/Content/Calls",
+    "tag": "CALayer",
+    "name": "Calls",
+    "bounds": "0 0 1179 2556",
+    "position": "1278 1278",
+    "hidden": "0",
+    "transform": "scale(2.17, 2.17, 1)"
+   },
+   {
+    "depth": 4,
+    "path": "Root Layer/SNaP/Content/Calls/Extreme White Padding Gridient",
+    "tag": "CAGradientLayer",
+    "id": "#9",
+    "name": "Extreme White Padding Gridient",
+    "bounds": "0 0 1179 2556.540832519531",
+    "position": "589.500000000001 1277.729583740234",
+    "hidden": "0"
+   },
+   {
+    "depth": 4,
+    "path": "Root Layer/SNaP/Content/Calls/UI",
+    "tag": "CALayer",
+    "name": "UI",
+    "bounds": "0 0 1437 2556",
+    "position": "589.999975918499 1278"
+   },
+   {
+    "depth": 5,
+    "path": "Root Layer/SNaP/Content/Calls/UI/Button",
+    "tag": "CALayer",
+    "name": "Button",
+    "bounds": "0 0 1437 2556",
+    "position": "718.499951836999 1278"
+   },
+   {
+    "depth": 6,
+    "path": "Root Layer/SNaP/Content/Calls/UI/Button/Backdrop Layer 10",
+    "tag": "CABackdropLayer",
+    "id": "#11",
+    "name": "Backdrop Layer 10",
+    "bounds": "0 0 1437 2556",
+    "position": "718.5 1278",
+    "hidden": "0"
+   },
+   {
+    "depth": 5,
+    "path": "Root Layer/SNaP/Content/Calls/UI/call main.png",
+    "tag": "CALayer",
+    "name": "call main.png",
+    "bounds": "0 0 1437 2556",
+    "position": "718.157476685049 1280.295380474189"
+   },
+   {
+    "depth": 5,
+    "path": "Root Layer/SNaP/Content/Calls/UI/Labels",
+    "tag": "CALayer",
+    "name": "Labels",
+    "bounds": "0 0 1437 2556",
+    "position": "718.499951836998 1278",
+    "hidden": "0"
+   },
+   {
+    "depth": 6,
+    "path": "Root Layer/SNaP/Content/Calls/UI/Labels/Backdrop Layer 10",
+    "tag": "CABackdropLayer",
+    "id": "#12",
+    "name": "Backdrop Layer 10",
+    "bounds": "0 0 1437 2556",
+    "position": "718.5 1278",
+    "hidden": "0"
+   },
+   {
+    "depth": 4,
+    "path": "Root Layer/SNaP/Content/Calls/Blur_Call",
+    "tag": "CABackdropLayer",
+    "name": "Blur_Call",
+    "bounds": "0 0 1437 2556",
+    "position": "589.5 1278"
+   },
+   {
+    "depth": 3,
+    "path": "Root Layer/SNaP/Content/Avatar",
+    "tag": "CALayer",
+    "name": "Avatar",
+    "bounds": "0 0 2556 2556",
+    "position": "1278.000000000001 1278",
+    "hidden": "0"
+   },
+   {
+    "depth": 4,
+    "path": "Root Layer/SNaP/Content/Avatar/Blur_Avatar",
+    "tag": "CABackdropLayer",
+    "name": "Blur_Avatar",
+    "bounds": "0 0 2556 2556",
+    "position": "1278 1278"
+   },
+   {
+    "depth": 3,
+    "path": "Root Layer/SNaP/Content/Blur_Everything",
+    "tag": "CABackdropLayer",
+    "name": "Blur_Everything",
+    "bounds": "0 0 2556 2556",
+    "position": "1278 1278"
+   },
+   {
+    "depth": 2,
+    "path": "Root Layer/SNaP/Stroke",
+    "tag": "CALayer",
+    "name": "Stroke",
+    "bounds": "0 0 2556 2556",
+    "position": "1278 1278",
+    "cornerCurve": "continuous",
+    "backgroundColor": {
+     "opacity": "0",
+     "value": "1.011 0.1491 -0.02277"
+    },
+    "opacity": "0.2",
+    "hidden": "0"
+   }
+  ]
+ }
+}

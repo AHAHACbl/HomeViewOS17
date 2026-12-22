@@ -1,0 +1,2480 @@
+{
+ "appCount": 82,
+ "appExtensions": null,
+ "apps": [
+  {
+   "bundle": "AMSEngagementViewService.app",
+   "bundleIdentifier": "com.apple.AMSEngagementViewService",
+   "displayName": "AMSEngagementViewService",
+   "executable": "AMSEngagementViewService",
+   "executableBytes": 221280,
+   "minimumOS": "27.3",
+   "urlSchemes": [
+    "ams-ue",
+    "ams-ui",
+    "ams-sdu"
+   ],
+   "usesPebbleUI": false
+  },
+  {
+   "bundle": "AMSUIPaymentViewService.app",
+   "bundleIdentifier": "com.apple.AMSUIPaymentViewService",
+   "displayName": "AMSUIPaymentViewService",
+   "executable": "AMSUIPaymentViewService",
+   "executableBytes": 148320,
+   "minimumOS": "27.3",
+   "urlSchemes": [],
+   "usesPebbleUI": false
+  },
+  {
+   "bundle": "AXRemoteViewService.app",
+   "bundleIdentifier": "com.apple.AXRemoteViewService",
+   "displayName": "Control Nearby Devices",
+   "executable": "AXRemoteViewService",
+   "executableBytes": 74352,
+   "minimumOS": "27.3",
+   "urlSchemes": [],
+   "usesPebbleUI": false
+  },
+  {
+   "bundle": "AirPlaySenderUIApp.app",
+   "bundleIdentifier": "com.apple.APSUIApp",
+   "displayName": "AirPlay",
+   "executable": "AirPlaySenderUIApp",
+   "executableBytes": 132112,
+   "minimumOS": "27.3",
+   "urlSchemes": [
+    "airplay"
+   ],
+   "usesPebbleUI": false
+  },
+  {
+   "bundle": "Alarms.app",
+   "bundleIdentifier": "com.apple.mobiletimer.Alarms",
+   "displayName": "Alarms",
+   "executable": "Alarms",
+   "executableBytes": 736128,
+   "minimumOS": "27.3",
+   "urlSchemes": [],
+   "usesPebbleUI": true
+  },
+  {
+   "bundle": "AuthKitUIService_tvOS.app",
+   "bundleIdentifier": "com.apple.AuthKitUIService",
+   "displayName": "AuthKitUIService_tvOS",
+   "executable": "AuthKitUIService_tvOS",
+   "executableBytes": 94832,
+   "minimumOS": "27.3",
+   "urlSchemes": [],
+   "usesPebbleUI": false
+  },
+  {
+   "bundle": "CalendarPebble.app",
+   "bundleIdentifier": "com.apple.CalendarPebble",
+   "displayName": "Calendar",
+   "executable": "CalendarPebble",
+   "executableBytes": 3315792,
+   "minimumOS": "27.3",
+   "urlSchemes": [
+    "calshow",
+    "x-apple-calevent"
+   ],
+   "usesPebbleUI": true
+  },
+  {
+   "bundle": "CalendarPebbleNonPersonal.app",
+   "bundleIdentifier": "com.apple.CalendarPebble.nonPersonal",
+   "displayName": "Calendar",
+   "executable": "CalendarPebbleNonPersonal",
+   "executableBytes": 73376,
+   "minimumOS": "27.3",
+   "urlSchemes": [],
+   "usesPebbleUI": false
+  },
+  {
+   "bundle": "Cerberus.app",
+   "bundleIdentifier": "com.apple.Cerberus",
+   "displayName": "Cerberus",
+   "executable": "Cerberus",
+   "executableBytes": 811680,
+   "minimumOS": "27.3",
+   "urlSchemes": [],
+   "usesPebbleUI": false
+  },
+  {
+   "bundle": "Check In.app",
+   "bundleIdentifier": "com.apple.checkin",
+   "displayName": "Check In",
+   "executable": "Check In",
+   "executableBytes": 282128,
+   "minimumOS": "27.3",
+   "urlSchemes": [],
+   "usesPebbleUI": false
+  },
+  {
+   "bundle": "ClimateProxy.app",
+   "bundleIdentifier": "com.apple.weather.nonPersonal",
+   "displayName": "Weather",
+   "executable": "ClimateProxy",
+   "executableBytes": 71200,
+   "minimumOS": "27.3",
+   "urlSchemes": [],
+   "usesPebbleUI": false
+  },
+  {
+   "bundle": "CompanionUIService.app",
+   "bundleIdentifier": "com.apple.CompanionUIService",
+   "displayName": "CompanionUIService",
+   "executable": "CompanionUIService",
+   "executableBytes": 188352,
+   "minimumOS": "27.3",
+   "urlSchemes": [],
+   "usesPebbleUI": false
+  },
+  {
+   "bundle": "CompanionViewService.app",
+   "bundleIdentifier": "com.apple.CompanionViewService",
+   "displayName": "CompanionViewService",
+   "executable": "CompanionViewService",
+   "executableBytes": 344128,
+   "minimumOS": "27.3",
+   "urlSchemes": [],
+   "usesPebbleUI": false
+  },
+  {
+   "bundle": "Contacts-tvOS.app",
+   "bundleIdentifier": "com.apple.MobileAddressBook",
+   "displayName": "Contacts",
+   "executable": "Contacts-tvOS",
+   "executableBytes": 136448,
+   "minimumOS": "27.3",
+   "urlSchemes": [],
+   "usesPebbleUI": false
+  },
+  {
+   "bundle": "CupBoard.app",
+   "bundleIdentifier": "com.apple.CupBoard",
+   "displayName": "CupBoard",
+   "executable": "CupBoard",
+   "executableBytes": 1215280,
+   "minimumOS": "27.3",
+   "urlSchemes": [],
+   "usesPebbleUI": true
+  },
+  {
+   "bundle": "DiagnosticsService.app",
+   "bundleIdentifier": "com.apple.DiagnosticsService",
+   "displayName": "DiagnosticsService",
+   "executable": "DiagnosticsService",
+   "executableBytes": 51760,
+   "minimumOS": "27.3",
+   "urlSchemes": [],
+   "usesPebbleUI": false
+  },
+  {
+   "bundle": "FaceTime.app",
+   "bundleIdentifier": "com.apple.facetime",
+   "displayName": "FaceTime",
+   "executable": "FaceTime",
+   "executableBytes": 660432,
+   "minimumOS": "27.3",
+   "urlSchemes": [
+    "tel",
+    "telprompt",
+    "telsos",
+    "telemergencycall",
+    "callto"
+   ],
+   "usesPebbleUI": true
+  },
+  {
+   "bundle": "FindMy.app",
+   "bundleIdentifier": "com.apple.findmy",
+   "displayName": "INFO_PLIST_LOCALIZABLE_STRINGS",
+   "executable": "FindMy",
+   "executableBytes": 1450720,
+   "minimumOS": "27.3",
+   "urlSchemes": [],
+   "usesPebbleUI": false
+  },
+  {
+   "bundle": "GameTrampoline.app",
+   "bundleIdentifier": "com.apple.GameTrampoline",
+   "displayName": "Games",
+   "executable": "GameTrampoline",
+   "executableBytes": 79216,
+   "minimumOS": "27.3",
+   "urlSchemes": [],
+   "usesPebbleUI": false
+  },
+  {
+   "bundle": "Home.app",
+   "bundleIdentifier": "com.apple.Home",
+   "displayName": "Home",
+   "executable": "Home",
+   "executableBytes": 3905984,
+   "minimumOS": "27.3",
+   "urlSchemes": [],
+   "usesPebbleUI": false
+  },
+  {
+   "bundle": "HomeCaptiveViewService.app",
+   "bundleIdentifier": "com.apple.HomeCaptiveViewService",
+   "displayName": "HomeCaptiveViewService",
+   "executable": "HomeCaptiveViewService",
+   "executableBytes": 158448,
+   "minimumOS": "27.3",
+   "urlSchemes": [],
+   "usesPebbleUI": false
+  },
+  {
+   "bundle": "InCallService.app",
+   "bundleIdentifier": "com.apple.InCallService",
+   "displayName": "Phone",
+   "executable": "InCallService",
+   "executableBytes": 121472,
+   "minimumOS": "27.3",
+   "urlSchemes": [],
+   "usesPebbleUI": true
+  },
+  {
+   "bundle": "Intercom.app",
+   "bundleIdentifier": "com.apple.intercom",
+   "displayName": "Intercom",
+   "executable": "Intercom",
+   "executableBytes": 2572032,
+   "minimumOS": "27.3",
+   "urlSchemes": [
+    "intercom"
+   ],
+   "usesPebbleUI": false
+  },
+  {
+   "bundle": "MTLReplayer.app",
+   "bundleIdentifier": "com.apple.MTLReplayer",
+   "displayName": "MTLReplayer",
+   "executable": "MTLReplayer",
+   "executableBytes": 167856,
+   "minimumOS": "27.3",
+   "urlSchemes": [],
+   "usesPebbleUI": false
+  },
+  {
+   "bundle": "MediaRemoteUI.app",
+   "bundleIdentifier": "com.apple.MediaRemoteUI",
+   "displayName": "\u200e",
+   "executable": "MediaRemoteUI",
+   "executableBytes": 267440,
+   "minimumOS": "27.3",
+   "urlSchemes": [],
+   "usesPebbleUI": false
+  },
+  {
+   "bundle": "Messages.app",
+   "bundleIdentifier": "com.apple.MobileSMS",
+   "displayName": "Messages",
+   "executable": "Messages",
+   "executableBytes": 228736,
+   "minimumOS": "27.3",
+   "urlSchemes": [],
+   "usesPebbleUI": false
+  },
+  {
+   "bundle": "MobileReplayer.app",
+   "bundleIdentifier": "com.apple.MobileReplayer",
+   "displayName": "MobileReplayer",
+   "executable": "MobileReplayer",
+   "executableBytes": 92368,
+   "minimumOS": "27.3",
+   "urlSchemes": [],
+   "usesPebbleUI": false
+  },
+  {
+   "bundle": "MobileSafari.app",
+   "bundleIdentifier": "com.apple.mobilesafari",
+   "displayName": "Safari",
+   "executable": "MobileSafari",
+   "executableBytes": 631984,
+   "minimumOS": "27.3",
+   "urlSchemes": [
+    "http",
+    "https",
+    "x-web-search"
+   ],
+   "usesPebbleUI": true
+  },
+  {
+   "bundle": "Music.app",
+   "bundleIdentifier": "com.apple.Music",
+   "displayName": "Music",
+   "executable": "Music",
+   "executableBytes": 7560912,
+   "minimumOS": "27.3",
+   "urlSchemes": [
+    "com.apple.TVMusic",
+    "com.apple.Music"
+   ],
+   "usesPebbleUI": true
+  },
+  {
+   "bundle": "MusicNonPersonal.app",
+   "bundleIdentifier": "com.apple.Music.nonPersonal",
+   "displayName": "Music",
+   "executable": "MusicNonPersonal",
+   "executableBytes": 589136,
+   "minimumOS": "27.3",
+   "urlSchemes": [],
+   "usesPebbleUI": false
+  },
+  {
+   "bundle": "NetworkEndpointPickerUI.app",
+   "bundleIdentifier": "com.apple.NetworkEndpointPickerUI",
+   "displayName": "NetworkEndpointPickerUI",
+   "executable": "NetworkEndpointPickerUI",
+   "executableBytes": 126112,
+   "minimumOS": "27.3",
+   "urlSchemes": [],
+   "usesPebbleUI": false
+  },
+  {
+   "bundle": "NowCooking.app",
+   "bundleIdentifier": "com.apple.nowcooking",
+   "displayName": "Now Cooking",
+   "executable": "NowCooking",
+   "executableBytes": 220464,
+   "minimumOS": "27.3",
+   "urlSchemes": [],
+   "usesPebbleUI": true
+  },
+  {
+   "bundle": "PBNowPlaying.app",
+   "bundleIdentifier": "com.apple.pebblenowplaying",
+   "displayName": "Now Playing",
+   "executable": "PBNowPlaying",
+   "executableBytes": 83440,
+   "minimumOS": "27.3",
+   "urlSchemes": [],
+   "usesPebbleUI": true
+  },
+  {
+   "bundle": "PebblePlayApp.app",
+   "bundleIdentifier": "com.apple.PebblePlayApp",
+   "displayName": "PebblePlayApp",
+   "executable": "PebblePlayApp",
+   "executableBytes": 411520,
+   "minimumOS": "27.3",
+   "urlSchemes": [
+    "pebbleplayapp-private"
+   ],
+   "usesPebbleUI": false
+  },
+  {
+   "bundle": "PebbleSettingsApp.app",
+   "bundleIdentifier": "com.apple.PebbleSettingsApp",
+   "displayName": "Settings",
+   "executable": "PebbleSettingsApp",
+   "executableBytes": 3360288,
+   "minimumOS": "27.3",
+   "urlSchemes": [
+    "prefs"
+   ],
+   "usesPebbleUI": false
+  },
+  {
+   "bundle": "PodcastsPebble.app",
+   "bundleIdentifier": "com.apple.podcasts",
+   "displayName": "Podcasts",
+   "executable": "PodcastsPebble",
+   "executableBytes": 536480,
+   "minimumOS": "27.3",
+   "urlSchemes": [
+    "podcast",
+    "pcast",
+    "itms-pcast",
+    "itms-pcasts",
+    "itms-podcast",
+    "itms-podcasts",
+    "podcasts"
+   ],
+   "usesPebbleUI": true
+  },
+  {
+   "bundle": "PodcastsPebbleNonPersonal.app",
+   "bundleIdentifier": "com.apple.podcasts.nonPersonal",
+   "displayName": "Podcasts",
+   "executable": "PodcastsPebbleNonPersonal",
+   "executableBytes": 251328,
+   "minimumOS": "27.3",
+   "urlSchemes": [],
+   "usesPebbleUI": false
+  },
+  {
+   "bundle": "PosterBoard.app",
+   "bundleIdentifier": "com.apple.PosterBoard",
+   "displayName": "PosterBoard",
+   "executable": "PosterBoard",
+   "executableBytes": 105024,
+   "minimumOS": "27.3",
+   "urlSchemes": [],
+   "usesPebbleUI": false
+  },
+  {
+   "bundle": "PreBoard.app",
+   "bundleIdentifier": "com.apple.PreBoard",
+   "displayName": "PreBoard",
+   "executable": "PreBoard",
+   "executableBytes": 116400,
+   "minimumOS": "27.3",
+   "urlSchemes": [],
+   "usesPebbleUI": false
+  },
+  {
+   "bundle": "ProximityControlUI.app",
+   "bundleIdentifier": "com.apple.ProximityControlUI",
+   "displayName": "ProximityControlUI",
+   "executable": "ProximityControlUI",
+   "executableBytes": 482656,
+   "minimumOS": "27.3",
+   "urlSchemes": [],
+   "usesPebbleUI": false
+  },
+  {
+   "bundle": "PumpkinSiriSystemUI.app",
+   "bundleIdentifier": "com.apple.siri.PumpkinSiriSystemUI",
+   "displayName": "PumpkinSiriSystemUI",
+   "executable": "PumpkinSiriSystemUI",
+   "executableBytes": 301936,
+   "minimumOS": "27.3",
+   "urlSchemes": [],
+   "usesPebbleUI": false
+  },
+  {
+   "bundle": "Reminders.app",
+   "bundleIdentifier": "com.apple.reminders",
+   "displayName": "Reminders",
+   "executable": "Reminders",
+   "executableBytes": 5861648,
+   "minimumOS": "27.3",
+   "urlSchemes": [
+    "x-apple-reminderkit"
+   ],
+   "usesPebbleUI": true
+  },
+  {
+   "bundle": "Rushmore.app",
+   "bundleIdentifier": "com.apple.Rushmore",
+   "displayName": "Rushmore",
+   "executable": "Rushmore",
+   "executableBytes": 77120,
+   "minimumOS": "27.3",
+   "urlSchemes": [
+    "rushmore"
+   ],
+   "usesPebbleUI": false
+  },
+  {
+   "bundle": "SafariViewHostingService.app",
+   "bundleIdentifier": "com.apple.SafariViewHostingService",
+   "displayName": "SafariViewHostingService",
+   "executable": "SafariViewHostingService",
+   "executableBytes": 249104,
+   "minimumOS": "27.3",
+   "urlSchemes": [],
+   "usesPebbleUI": true
+  },
+  {
+   "bundle": "Setup.app",
+   "bundleIdentifier": "com.apple.Setup",
+   "displayName": "Setup",
+   "executable": "Setup",
+   "executableBytes": 4548624,
+   "minimumOS": "27.3",
+   "urlSchemes": [],
+   "usesPebbleUI": false
+  },
+  {
+   "bundle": "SetupBackground.app",
+   "bundleIdentifier": "com.apple.SetupBackground",
+   "displayName": "SetupBackground",
+   "executable": "SetupBackground",
+   "executableBytes": 216528,
+   "minimumOS": "27.3",
+   "urlSchemes": [],
+   "usesPebbleUI": false
+  },
+  {
+   "bundle": "SharingViewServiceTV.app",
+   "bundleIdentifier": "com.apple.SharingViewServiceTV",
+   "displayName": "SharingViewServiceTV",
+   "executable": "SharingViewServiceTV",
+   "executableBytes": 72960,
+   "minimumOS": "27.3",
+   "urlSchemes": [],
+   "usesPebbleUI": false
+  },
+  {
+   "bundle": "Sing.app",
+   "bundleIdentifier": "com.apple.Sing",
+   "displayName": "Sing",
+   "executable": "Sing",
+   "executableBytes": 92880,
+   "minimumOS": "27.3",
+   "urlSchemes": [],
+   "usesPebbleUI": false
+  },
+  {
+   "bundle": "Siri AI.app",
+   "bundleIdentifier": "com.apple.campo",
+   "displayName": "Siri",
+   "executable": "Siri AI",
+   "executableBytes": 227888,
+   "minimumOS": "27.3",
+   "urlSchemes": [
+    "siri"
+   ],
+   "usesPebbleUI": false
+  },
+  {
+   "bundle": "Siri.app",
+   "bundleIdentifier": "com.apple.siri",
+   "displayName": "Siri",
+   "executable": "Siri",
+   "executableBytes": 1346704,
+   "minimumOS": "27.3",
+   "urlSchemes": [],
+   "usesPebbleUI": false
+  },
+  {
+   "bundle": "SonicMusic.app",
+   "bundleIdentifier": "com.apple.sonic.music",
+   "displayName": "SonicMusic",
+   "executable": "SonicMusic",
+   "executableBytes": 108944,
+   "minimumOS": "27.3",
+   "urlSchemes": [],
+   "usesPebbleUI": false
+  },
+  {
+   "bundle": "SonicPodcasts.app",
+   "bundleIdentifier": "com.apple.sonic.podcasts",
+   "displayName": "SonicPodcasts",
+   "executable": "SonicPodcasts",
+   "executableBytes": 132672,
+   "minimumOS": "27.3",
+   "urlSchemes": [],
+   "usesPebbleUI": false
+  },
+  {
+   "bundle": "SoundScapesApp.app",
+   "bundleIdentifier": "com.apple.SoundScapesApp",
+   "displayName": "Soundscapes",
+   "executable": "SoundScapesApp",
+   "executableBytes": 274624,
+   "minimumOS": "27.3",
+   "urlSchemes": [],
+   "usesPebbleUI": false
+  },
+  {
+   "bundle": "SpeakerGroupSetup.app",
+   "bundleIdentifier": "com.apple.SpeakerGroupSetup",
+   "displayName": "SpeakerGroupSetup",
+   "executable": "SpeakerGroupSetup",
+   "executableBytes": 1298096,
+   "minimumOS": "27.3",
+   "urlSchemes": [
+    "SpeakerGroupSetup"
+   ],
+   "usesPebbleUI": false
+  },
+  {
+   "bundle": "StoreDemoScreenSaver.app",
+   "bundleIdentifier": "com.apple.StoreDemoScreenSaver",
+   "displayName": "StoreDemoScreenSaver",
+   "executable": "StoreDemoScreenSaver",
+   "executableBytes": 412704,
+   "minimumOS": "27.3",
+   "urlSchemes": [],
+   "usesPebbleUI": false
+  },
+  {
+   "bundle": "StoreDemoViewServiceHa.app",
+   "bundleIdentifier": "com.apple.StoreDemoViewService",
+   "displayName": "StoreDemoViewServiceHa",
+   "executable": "StoreDemoViewServiceHa",
+   "executableBytes": 255264,
+   "minimumOS": "27.3",
+   "urlSchemes": [],
+   "usesPebbleUI": false
+  },
+  {
+   "bundle": "StoreKitUISceneService.app",
+   "bundleIdentifier": "com.apple.StoreKitUISceneService",
+   "displayName": "StoreKitUISceneService",
+   "executable": "StoreKitUISceneService",
+   "executableBytes": 1186512,
+   "minimumOS": "27.3",
+   "urlSchemes": [],
+   "usesPebbleUI": false
+  },
+  {
+   "bundle": "SymbolProxy.app",
+   "bundleIdentifier": "com.apple.stocks",
+   "displayName": "Stocks",
+   "executable": "SymbolProxy",
+   "executableBytes": 77296,
+   "minimumOS": "27.3",
+   "urlSchemes": [],
+   "usesPebbleUI": false
+  },
+  {
+   "bundle": "TVAccessViewService.app",
+   "bundleIdentifier": "com.apple.TVAccessViewService",
+   "displayName": "TVAccessViewService",
+   "executable": "TVAccessViewService",
+   "executableBytes": 75392,
+   "minimumOS": "27.3",
+   "urlSchemes": [],
+   "usesPebbleUI": false
+  },
+  {
+   "bundle": "TVAirPlay.app",
+   "bundleIdentifier": "com.apple.TVAirPlay",
+   "displayName": "TVAirPlay",
+   "executable": "TVAirPlay",
+   "executableBytes": 382096,
+   "minimumOS": "27.3",
+   "urlSchemes": [],
+   "usesPebbleUI": false
+  },
+  {
+   "bundle": "TVCRDService.app",
+   "bundleIdentifier": "com.apple.TVCRDService",
+   "displayName": "TVCRDService",
+   "executable": "TVCRDService",
+   "executableBytes": 92992,
+   "minimumOS": "27.3",
+   "urlSchemes": [],
+   "usesPebbleUI": false
+  },
+  {
+   "bundle": "TVConferenceRoomDisplay.app",
+   "bundleIdentifier": "com.apple.TVConferenceRoomDisplay",
+   "displayName": "TVConferenceRoomDisplay",
+   "executable": "TVConferenceRoomDisplay",
+   "executableBytes": 71072,
+   "minimumOS": "27.3",
+   "urlSchemes": [],
+   "usesPebbleUI": false
+  },
+  {
+   "bundle": "TVDiagnostics.app",
+   "bundleIdentifier": "com.apple.TVDiagnostics",
+   "displayName": "Diagnostics",
+   "executable": "TVDiagnostics",
+   "executableBytes": 980608,
+   "minimumOS": "27.3",
+   "urlSchemes": [
+    "diagnostics",
+    "diags"
+   ],
+   "usesPebbleUI": false
+  },
+  {
+   "bundle": "TVDisplayAssistant.app",
+   "bundleIdentifier": "com.apple.TVDisplayAssistant",
+   "displayName": "TVDisplayAssistant",
+   "executable": "TVDisplayAssistant",
+   "executableBytes": 197264,
+   "minimumOS": "27.3",
+   "urlSchemes": [],
+   "usesPebbleUI": false
+  },
+  {
+   "bundle": "TVGameCenterUIService.app",
+   "bundleIdentifier": "com.apple.gamecenter.GameCenterUIService",
+   "displayName": "TVGameCenterUIService",
+   "executable": "TVGameCenterUIService",
+   "executableBytes": 74608,
+   "minimumOS": "27.3",
+   "urlSchemes": [],
+   "usesPebbleUI": false
+  },
+  {
+   "bundle": "TVHomeSharing.app",
+   "bundleIdentifier": "com.apple.TVHomeSharing",
+   "displayName": "Computers",
+   "executable": "TVHomeSharing",
+   "executableBytes": 1539360,
+   "minimumOS": "27.3",
+   "urlSchemes": [
+    "com.apple.TVHomeSharing"
+   ],
+   "usesPebbleUI": false
+  },
+  {
+   "bundle": "TVMirror.app",
+   "bundleIdentifier": "com.apple.TVMirror",
+   "displayName": "TVMirror",
+   "executable": "TVMirror",
+   "executableBytes": 234080,
+   "minimumOS": "27.3",
+   "urlSchemes": [],
+   "usesPebbleUI": false
+  },
+  {
+   "bundle": "TVMusic.app",
+   "bundleIdentifier": "",
+   "displayName": "TVMusic",
+   "executable": "",
+   "executableBytes": 0,
+   "minimumOS": "",
+   "urlSchemes": [],
+   "usesPebbleUI": false
+  },
+  {
+   "bundle": "TVNowPlayingService.app",
+   "bundleIdentifier": "com.apple.TVNowPlayingService",
+   "displayName": "TVNowPlayingService",
+   "executable": "TVNowPlayingService",
+   "executableBytes": 275472,
+   "minimumOS": "27.3",
+   "urlSchemes": [],
+   "usesPebbleUI": false
+  },
+  {
+   "bundle": "TVRestrictionPINService.app",
+   "bundleIdentifier": "com.apple.TVRestrictionPINService",
+   "displayName": "TVRestrictionPINService",
+   "executable": "TVRestrictionPINService",
+   "executableBytes": 71984,
+   "minimumOS": "27.3",
+   "urlSchemes": [],
+   "usesPebbleUI": false
+  },
+  {
+   "bundle": "TVScreenSaver.app",
+   "bundleIdentifier": "com.apple.TVScreenSaver",
+   "displayName": "TVScreenSaver",
+   "executable": "TVScreenSaver",
+   "executableBytes": 115680,
+   "minimumOS": "27.3",
+   "urlSchemes": [],
+   "usesPebbleUI": false
+  },
+  {
+   "bundle": "TVSystemHomeUIService.app",
+   "bundleIdentifier": "com.apple.TVSystemHomeUIService",
+   "displayName": "TVSystemHomeUIService",
+   "executable": "TVSystemHomeUIService",
+   "executableBytes": 129056,
+   "minimumOS": "27.3",
+   "urlSchemes": [],
+   "usesPebbleUI": false
+  },
+  {
+   "bundle": "TVUserProfileService.app",
+   "bundleIdentifier": "com.apple.TVUserProfileService",
+   "displayName": "TVUserProfileService",
+   "executable": "TVUserProfileService",
+   "executableBytes": 93536,
+   "minimumOS": "27.3",
+   "urlSchemes": [],
+   "usesPebbleUI": false
+  },
+  {
+   "bundle": "TVWhatsNew.app",
+   "bundleIdentifier": "com.apple.TVWhatsNew",
+   "displayName": "TVWhatsNew",
+   "executable": "TVWhatsNew",
+   "executableBytes": 332496,
+   "minimumOS": "27.3",
+   "urlSchemes": [],
+   "usesPebbleUI": false
+  },
+  {
+   "bundle": "TermsAndConditionsViewService.app",
+   "bundleIdentifier": "com.apple.screensharing.TermsAndConditionsViewService",
+   "displayName": "TermsAndConditionsViewService",
+   "executable": "TermsAndConditionsViewService",
+   "executableBytes": 304000,
+   "minimumOS": "27.3",
+   "urlSchemes": [],
+   "usesPebbleUI": false
+  },
+  {
+   "bundle": "Timers.app",
+   "bundleIdentifier": "com.apple.mobiletimer",
+   "displayName": "Timers",
+   "executable": "Timers",
+   "executableBytes": 973632,
+   "minimumOS": "27.3",
+   "urlSchemes": [],
+   "usesPebbleUI": true
+  },
+  {
+   "bundle": "VideoSubscriberAccountViewService.app",
+   "bundleIdentifier": "com.apple.VSViewService",
+   "displayName": "TV Provider",
+   "executable": "VideoSubscriberAccountViewService",
+   "executableBytes": 56176,
+   "minimumOS": "27.3",
+   "urlSchemes": [],
+   "usesPebbleUI": false
+  },
+  {
+   "bundle": "Weather.app",
+   "bundleIdentifier": "com.apple.weather",
+   "displayName": "Weather",
+   "executable": "Weather",
+   "executableBytes": 3791744,
+   "minimumOS": "27.3",
+   "urlSchemes": [
+    "weather"
+   ],
+   "usesPebbleUI": true
+  },
+  {
+   "bundle": "WidgetRenderer_Default.app",
+   "bundleIdentifier": "com.apple.chrono.WidgetRenderer-Default",
+   "displayName": "WidgetRenderer_Default",
+   "executable": "WidgetRenderer_Default",
+   "executableBytes": 84960,
+   "minimumOS": "27.3",
+   "urlSchemes": [],
+   "usesPebbleUI": false
+  },
+  {
+   "bundle": "WidgetRenderer_Snapshots.app",
+   "bundleIdentifier": "com.apple.chrono.WidgetRenderer-Snapshots",
+   "displayName": "WidgetRenderer_Snapshots",
+   "executable": "WidgetRenderer_Snapshots",
+   "executableBytes": 84976,
+   "minimumOS": "27.3",
+   "urlSchemes": [],
+   "usesPebbleUI": false
+  },
+  {
+   "bundle": "WidgetRenderer_StandBy.app",
+   "bundleIdentifier": "com.apple.chrono.WidgetRenderer-StandBy",
+   "displayName": "WidgetRenderer_StandBy",
+   "executable": "WidgetRenderer_StandBy",
+   "executableBytes": 84240,
+   "minimumOS": "27.3",
+   "urlSchemes": [],
+   "usesPebbleUI": false
+  },
+  {
+   "bundle": "World Clock.app",
+   "bundleIdentifier": "com.apple.mobiletimer.WorldClocks",
+   "displayName": "World Clock",
+   "executable": "World Clock",
+   "executableBytes": 516288,
+   "minimumOS": "27.3",
+   "urlSchemes": [
+    "clock-worldclock"
+   ],
+   "usesPebbleUI": true
+  }
+ ],
+ "extensionCount": 161,
+ "extensions": [
+  {
+   "bundle": "Applications/Alarms.app/PlugIns/AlarmWidget.appex",
+   "bundleIdentifier": "com.apple.mobiletimer.Alarms.AlarmWidget",
+   "displayName": "Alarm Widget",
+   "extensionPoint": "com.apple.widgetkit-extension",
+   "principalClass": ""
+  },
+  {
+   "bundle": "Applications/PodcastsPebbleNonPersonal.app/PlugIns/PebblePodcastsWidgetExtension.appex",
+   "bundleIdentifier": "com.apple.podcasts.nonPersonal.widget",
+   "displayName": "PebblePodcastsWidgetExtension",
+   "extensionPoint": "com.apple.widgetkit-extension",
+   "principalClass": ""
+  },
+  {
+   "bundle": "Applications/PodcastsPebbleNonPersonal.app/Extensions/NowPlayingContentExtension.appex",
+   "bundleIdentifier": "com.apple.podcasts.nonPersonal.nowPlayingContentExtension",
+   "displayName": "NowPlayingContentExtension",
+   "extensionPoint": "com.apple.nowplaying.nowplayingcontentkit.extension",
+   "principalClass": ""
+  },
+  {
+   "bundle": "Applications/DiagnosticsService.app/PlugIns/Diagnostic-4003.appex",
+   "bundleIdentifier": "com.apple.DiagnosticsService.Diagnostic-4003",
+   "displayName": "Diagnostic-4003",
+   "extensionPoint": "com.apple.diagnostics-service",
+   "principalClass": "AmbientLightSensorDataController"
+  },
+  {
+   "bundle": "Applications/DiagnosticsService.app/PlugIns/Diagnostic-3904.appex",
+   "bundleIdentifier": "com.apple.DiagnosticsService.Diagnostic-3904",
+   "displayName": "Diagnostic-3904",
+   "extensionPoint": "com.apple.diagnostics-ui-service",
+   "principalClass": "TouchAccuracyViewController"
+  },
+  {
+   "bundle": "Applications/DiagnosticsService.app/PlugIns/Diagnostic-3732.appex",
+   "bundleIdentifier": "com.apple.DiagnosticsService.Diagnostic-3732",
+   "displayName": "UsageProfile",
+   "extensionPoint": "com.apple.diagnostics-service",
+   "principalClass": "UsageProfileController"
+  },
+  {
+   "bundle": "Applications/DiagnosticsService.app/PlugIns/Diagnostic-3906.appex",
+   "bundleIdentifier": "com.apple.DiagnosticsService.Diagnostic-3906",
+   "displayName": "Diagnostic-3906",
+   "extensionPoint": "com.apple.diagnostics-restricted-ui-service",
+   "principalClass": "DisplayPatternToolViewController"
+  },
+  {
+   "bundle": "Applications/DiagnosticsService.app/PlugIns/Diagnostic-3734.appex",
+   "bundleIdentifier": "com.apple.DiagnosticsService.Diagnostic-3734",
+   "displayName": "Diagnostic-3734",
+   "extensionPoint": "com.apple.diagnostics-service",
+   "principalClass": "AppCrashHistoryController"
+  },
+  {
+   "bundle": "Applications/DiagnosticsService.app/PlugIns/Diagnostic-4005.appex",
+   "bundleIdentifier": "com.apple.DiagnosticsService.Diagnostic-4005",
+   "displayName": "Diagnostic-4005",
+   "extensionPoint": "com.apple.diagnostics-service",
+   "principalClass": "AccelerometerSensorDataController"
+  },
+  {
+   "bundle": "Applications/DiagnosticsService.app/PlugIns/Diagnostic-3907.appex",
+   "bundleIdentifier": "com.apple.DiagnosticsService.Diagnostic-3907",
+   "displayName": "Diagnostic-3907",
+   "extensionPoint": "com.apple.diagnostics-service",
+   "principalClass": "AccessoryPresenceController"
+  },
+  {
+   "bundle": "Applications/DiagnosticsService.app/PlugIns/Diagnostic-3905.appex",
+   "bundleIdentifier": "com.apple.DiagnosticsService.Diagnostic-3905",
+   "displayName": "Diagnostic-3905",
+   "extensionPoint": "com.apple.diagnostics-ui-service",
+   "principalClass": "UnexpectedTouchViewController"
+  },
+  {
+   "bundle": "Applications/DiagnosticsService.app/PlugIns/Diagnostic-3903.appex",
+   "bundleIdentifier": "com.apple.DiagnosticsService.Diagnostic-3903",
+   "displayName": "Diagnostic-3903",
+   "extensionPoint": "com.apple.diagnostics-ui-service",
+   "principalClass": "TouchResponseViewController"
+  },
+  {
+   "bundle": "Applications/DiagnosticsService.app/PlugIns/SystemReport.appex",
+   "bundleIdentifier": "com.apple.DiagnosticsService.SystemReport",
+   "displayName": "SystemReport",
+   "extensionPoint": "com.apple.diagnostics-reporter-service",
+   "principalClass": "SystemReport"
+  },
+  {
+   "bundle": "Applications/DiagnosticsService.app/PlugIns/Diagnostic-4008.appex",
+   "bundleIdentifier": "com.apple.DiagnosticsService.Diagnostic-4008",
+   "displayName": "Diagnostic-4008",
+   "extensionPoint": "com.apple.diagnostics-service",
+   "principalClass": "BluetoothScanController"
+  },
+  {
+   "bundle": "Applications/DiagnosticsService.app/PlugIns/Diagnostic-3745.appex",
+   "bundleIdentifier": "com.apple.DiagnosticsService.Diagnostic-3745",
+   "displayName": "Diagnostic-3745",
+   "extensionPoint": "com.apple.diagnostics-service",
+   "principalClass": "RestoreFromBackupHistoryController"
+  },
+  {
+   "bundle": "Applications/DiagnosticsService.app/PlugIns/Diagnostic-4153.appex",
+   "bundleIdentifier": "com.apple.DiagnosticsService.Diagnostic-4153",
+   "displayName": "Diagnostic-4153",
+   "extensionPoint": "com.apple.diagnostics-restricted-ui-service",
+   "principalClass": "CameraSensorAnomalyViewController"
+  },
+  {
+   "bundle": "Applications/DiagnosticsService.app/PlugIns/Diagnostic-4009.appex",
+   "bundleIdentifier": "com.apple.DiagnosticsService.Diagnostic-4009",
+   "displayName": "Diagnostic-4009",
+   "extensionPoint": "com.apple.diagnostics-restricted-service",
+   "principalClass": "CameraSensorController"
+  },
+  {
+   "bundle": "Applications/DiagnosticsService.app/PlugIns/Diagnostic-3738.appex",
+   "bundleIdentifier": "com.apple.DiagnosticsService.Diagnostic-3738",
+   "displayName": "Diagnostic-3738",
+   "extensionPoint": "com.apple.diagnostics-service",
+   "principalClass": "BackupHistoryController"
+  },
+  {
+   "bundle": "Applications/DiagnosticsService.app/PlugIns/Diagnostic-3744.appex",
+   "bundleIdentifier": "com.apple.DiagnosticsService.Diagnostic-3744",
+   "displayName": "Diagnostic-3744",
+   "extensionPoint": "com.apple.diagnostics-service",
+   "principalClass": "TemperatureHistoryController"
+  },
+  {
+   "bundle": "Applications/DiagnosticsService.app/PlugIns/Diagnostic-6000.appex",
+   "bundleIdentifier": "com.apple.DiagnosticsService.Diagnostic-6000",
+   "displayName": "Diagnostic-6000",
+   "extensionPoint": "com.apple.diagnostics-service",
+   "principalClass": "UserAlertPresenterController"
+  },
+  {
+   "bundle": "Applications/Home.app/PlugIns/HomeWidgetTV.appex",
+   "bundleIdentifier": "com.apple.Home.HomeWidgetTV",
+   "displayName": "HomeWidgetTV",
+   "extensionPoint": "com.apple.widgetkit-extension",
+   "principalClass": ""
+  },
+  {
+   "bundle": "Applications/Home.app/PlugIns/HomeDiagnosticExtension.appex",
+   "bundleIdentifier": "com.apple.Home.HomeDiagnosticExtension",
+   "displayName": "HomeDiagnosticExtension",
+   "extensionPoint": "com.apple.diagnosticextensions-service",
+   "principalClass": "HomeDiagnosticExtension"
+  },
+  {
+   "bundle": "Applications/Home.app/Extensions/CameraFace.appex",
+   "bundleIdentifier": "com.apple.Home.CameraFace",
+   "displayName": "Home Cameras",
+   "extensionPoint": "com.apple.posterkit.provider",
+   "principalClass": ""
+  },
+  {
+   "bundle": "Applications/Home.app/Extensions/HomeFace.appex",
+   "bundleIdentifier": "com.apple.Home.HomeFace",
+   "displayName": "Home Modular",
+   "extensionPoint": "com.apple.posterkit.provider",
+   "principalClass": ""
+  },
+  {
+   "bundle": "Applications/World Clock.app/PlugIns/WorldClockWidget.appex",
+   "bundleIdentifier": "com.apple.mobiletimer.WorldClocks.WorldClockWidget",
+   "displayName": "World Clock",
+   "extensionPoint": "com.apple.widgetkit-extension",
+   "principalClass": ""
+  },
+  {
+   "bundle": "Applications/SymbolProxy.app/PlugIns/StocksWidget.appex",
+   "bundleIdentifier": "com.apple.stocks.widget",
+   "displayName": "StocksWidget",
+   "extensionPoint": "com.apple.widgetkit-extension",
+   "principalClass": ""
+  },
+  {
+   "bundle": "Applications/Timers.app/PlugIns/TimersWidgetExtension.appex",
+   "bundleIdentifier": "com.apple.mobiletimer.TimersWidget",
+   "displayName": "TimersWidget",
+   "extensionPoint": "com.apple.widgetkit-extension",
+   "principalClass": ""
+  },
+  {
+   "bundle": "Applications/TVMusic.app/PlugIns/TVMusicTopShelfExtension.appex",
+   "bundleIdentifier": "",
+   "displayName": "TVMusicTopShelfExtension",
+   "extensionPoint": "",
+   "principalClass": ""
+  },
+  {
+   "bundle": "Applications/TVHomeSharing.app/PlugIns/TVHomeSharingTopShelfExtension.appex",
+   "bundleIdentifier": "com.apple.TVHomeSharing.TVHomeSharingTopShelfExtension",
+   "displayName": "TVHomeSharingTopShelfExtension",
+   "extensionPoint": "com.apple.tv-top-shelf",
+   "principalClass": "TVHETopShelfContentProvider"
+  },
+  {
+   "bundle": "Applications/ClimateProxy.app/PlugIns/WeatherWidget.appex",
+   "bundleIdentifier": "com.apple.weather.nonPersonal.widget",
+   "displayName": "WeatherWidget",
+   "extensionPoint": "com.apple.widgetkit-extension",
+   "principalClass": ""
+  },
+  {
+   "bundle": "Applications/SoundScapesApp.app/PlugIns/SoundScapesWidget.appex",
+   "bundleIdentifier": "com.apple.SoundScapesApp.SoundScapesWidget",
+   "displayName": "SoundScapesWidget",
+   "extensionPoint": "com.apple.widgetkit-extension",
+   "principalClass": ""
+  },
+  {
+   "bundle": "Applications/CalendarPebble.app/Extensions/CalendarPosterExtension.appex",
+   "bundleIdentifier": "com.apple.CalendarPebble.CalendarPosterExtension",
+   "displayName": "Calendar",
+   "extensionPoint": "com.apple.posterkit.provider",
+   "principalClass": ""
+  },
+  {
+   "bundle": "Applications/CalendarPebbleNonPersonal.app/PlugIns/CalendarWidgetExtension.appex",
+   "bundleIdentifier": "com.apple.CalendarPebble.nonPersonal.CalendarWidgetExtension",
+   "displayName": "CalendarWidgetExtension",
+   "extensionPoint": "com.apple.widgetkit-extension",
+   "principalClass": ""
+  },
+  {
+   "bundle": "Applications/MusicNonPersonal.app/PlugIns/MusicWidgets.appex",
+   "bundleIdentifier": "com.apple.Music.nonPersonal.MusicWidgets",
+   "displayName": "MusicWidgets",
+   "extensionPoint": "com.apple.widgetkit-extension",
+   "principalClass": ""
+  },
+  {
+   "bundle": "Applications/Weather.app/PlugIns/WeatherFace.appex",
+   "bundleIdentifier": "com.apple.weather.face",
+   "displayName": "Weather",
+   "extensionPoint": "com.apple.posterkit.provider",
+   "principalClass": ""
+  },
+  {
+   "bundle": "Applications/Weather.app/PlugIns/WeatherIntents.appex",
+   "bundleIdentifier": "com.apple.weather.WeatherIntents",
+   "displayName": "WeatherIntents",
+   "extensionPoint": "com.apple.intents-service",
+   "principalClass": "WeatherIntents.IntentHandler"
+  },
+  {
+   "bundle": "Applications/Weather.app/PlugIns/PumpkinWeatherDiagnosticExtension.appex",
+   "bundleIdentifier": "com.apple.weather.diagnosticextension",
+   "displayName": "PumpkinWeatherDiagnosticExtension",
+   "extensionPoint": "com.apple.diagnosticextensions-service",
+   "principalClass": "PumpkinWeatherDiagnosticExtension"
+  },
+  {
+   "bundle": "System/Library/PrivateFrameworks/SoundDetectionNotificationExtension.appex",
+   "bundleIdentifier": "com.apple.accessibility.HearingUtilities.SoundDetectionNotifications",
+   "displayName": "SoundDetectionNotificationExtension",
+   "extensionPoint": "com.apple.usernotifications.content-extension",
+   "principalClass": "SoundDetectionNotificationViewController"
+  },
+  {
+   "bundle": "System/Library/PrivateFrameworks/UserNotificationsServer.framework/PlugIns/UserNotificationsThumbnailProvider.appex",
+   "bundleIdentifier": "com.apple.UserNotificationsServer.UserNotificationsThumbnailProvider",
+   "displayName": "UserNotificationsThumbnailProvider",
+   "extensionPoint": "com.apple.quicklook.thumbnail",
+   "principalClass": "UNThumbnailProvider"
+  },
+  {
+   "bundle": "System/Library/PrivateFrameworks/SiriSignals.framework/PlugIns/MusicAppSelectionPFLPlugin.appex",
+   "bundleIdentifier": "com.apple.siri.SiriSignals.MusicAppSelectionPFLPlugin",
+   "displayName": "MusicAppSelectionPFLPlugin",
+   "extensionPoint": "com.apple.mlruntime.extension-point-high",
+   "principalClass": "MLRExtensionPrincipalClass"
+  },
+  {
+   "bundle": "System/Library/PrivateFrameworks/SpeechEngine.framework/PlugIns/SpeechEngineDiagnostic.appex",
+   "bundleIdentifier": "com.apple.SpeechEngine.SpeechEngineDiagnostic",
+   "displayName": "SpeechEngineDiagnostic",
+   "extensionPoint": "com.apple.diagnosticextensions-service",
+   "principalClass": "SpeechEngineDiagnostic.SpeechEngineDiagnosticExtension"
+  },
+  {
+   "bundle": "System/Library/PrivateFrameworks/SiriAppLaunchIntents.framework/PlugIns/AppLaunchIntentExtension.appex",
+   "bundleIdentifier": "com.apple.siri.SiriAppLaunchIntents.AppLaunchIntentExtension",
+   "displayName": "AppLaunchIntentExtension",
+   "extensionPoint": "com.apple.intents-service",
+   "principalClass": "AppLaunchIntentExtension.IntentHandler"
+  },
+  {
+   "bundle": "System/Library/PrivateFrameworks/CoreEmbeddedSpeechRecognition.framework/PlugIns/SpeechProfileDiagnostic.appex",
+   "bundleIdentifier": "com.apple.CoreEmbeddedSpeechRecognition.SpeechProfileDiagnostic",
+   "displayName": "SpeechProfileDiagnostic",
+   "extensionPoint": "com.apple.diagnosticextensions-service",
+   "principalClass": "SpeechProfileDiagnosticExtension"
+  },
+  {
+   "bundle": "System/Library/PrivateFrameworks/CoreEmbeddedSpeechRecognition.framework/PlugIns/SpeechAudioDiagnostic.appex",
+   "bundleIdentifier": "com.apple.CoreEmbeddedSpeechRecognition.SpeechAudioDiagnostic",
+   "displayName": "SpeechAudioDiagnostic",
+   "extensionPoint": "com.apple.diagnosticextensions-service",
+   "principalClass": "SpeechAudioDiagnosticExtension"
+  },
+  {
+   "bundle": "System/Library/PrivateFrameworks/CoreEmbeddedSpeechRecognition.framework/PlugIns/TTRAssistantSpeechAudioDiagnostic.appex",
+   "bundleIdentifier": "com.apple.CoreEmbeddedSpeechRecognition.TTRAssistantSpeechAudioDiagnostic",
+   "displayName": "TTRAssistantSpeechAudioDiagnostic",
+   "extensionPoint": "com.apple.diagnosticextensions-service",
+   "principalClass": "TTRAssistantSpeechAudioDiagnosticExtension"
+  },
+  {
+   "bundle": "System/Library/PrivateFrameworks/DiskSpaceDiagnostics.framework/PlugIns/DiskSpaceDiagnosticsExtension.appex",
+   "bundleIdentifier": "com.apple.DiskSpaceDiagnostics.diagnosticextension",
+   "displayName": "DiskSpaceDiagnosticsExtension",
+   "extensionPoint": "com.apple.diagnosticextensions-service",
+   "principalClass": "DiskSpaceDiagnosticsExtension"
+  },
+  {
+   "bundle": "System/Library/PrivateFrameworks/WatchFacesWallpaperSupport.framework/PlugIns/SnoopyPoster.appex",
+   "bundleIdentifier": "com.apple.WatchFacesWallpaperSupport.SnoopyPoster",
+   "displayName": "Snoopy",
+   "extensionPoint": "com.apple.posterkit.provider",
+   "principalClass": ""
+  },
+  {
+   "bundle": "System/Library/PrivateFrameworks/HangTracer.framework/PlugIns/HangLogsDiagnosticExtension.appex",
+   "bundleIdentifier": "com.apple.HangTracer.HangLogsDiagnosticExtension",
+   "displayName": "HangLogsDiagnosticExtension",
+   "extensionPoint": "com.apple.diagnosticextensions-service",
+   "principalClass": "HangLogsDiagnosticExtensionExtension"
+  },
+  {
+   "bundle": "System/Library/PrivateFrameworks/HangTracer.framework/PlugIns/PerformanceLoggingDiagnosticExtension.appex",
+   "bundleIdentifier": "com.apple.HangTracer.PerformanceLoggingDiagnosticExtension",
+   "displayName": "PerformanceLoggingDiagnosticExtension",
+   "extensionPoint": "com.apple.diagnosticextensions-service",
+   "principalClass": "PerformanceLoggingDiagnosticExtensionExtension"
+  },
+  {
+   "bundle": "System/Library/PrivateFrameworks/NetworkQuality.framework/PlugIns/NetworkQualityDiagnostic.appex",
+   "bundleIdentifier": "com.apple.networkquality.DiagnosticExtension",
+   "displayName": "NetworkQualityDiagnostic",
+   "extensionPoint": "com.apple.diagnosticextensions-service",
+   "principalClass": "NetworkQualityDiagnosticExtension"
+  },
+  {
+   "bundle": "System/Library/PrivateFrameworks/SiriVideoIntents.framework/PlugIns/VideoIntentExtension.appex",
+   "bundleIdentifier": "com.apple.siri.SiriVideoIntents.VideoIntentExtension",
+   "displayName": "VideoIntentExtension",
+   "extensionPoint": "com.apple.intents-service",
+   "principalClass": "VideoIntentExtension.IntentHandler"
+  },
+  {
+   "bundle": "System/Library/PrivateFrameworks/AssistantServices.framework/PlugIns/SiriDE.appex",
+   "bundleIdentifier": "com.apple.AssistantServices.SiriDE",
+   "displayName": "SiriDE",
+   "extensionPoint": "com.apple.diagnosticextensions-service",
+   "principalClass": "SiriDEExtension"
+  },
+  {
+   "bundle": "System/Library/PrivateFrameworks/CoreRoutine.framework/PlugIns/RTDiagnosticExtension.appex",
+   "bundleIdentifier": "com.apple.CoreRoutine.RTDiagnosticExtension",
+   "displayName": "RTDiagnosticExtension",
+   "extensionPoint": "com.apple.diagnosticextensions-service",
+   "principalClass": "RTDiagnosticExtension"
+  },
+  {
+   "bundle": "System/Library/PrivateFrameworks/HomeKitEvents.framework/PlugIns/HomeKitEventsDiagnosticExtension.appex",
+   "bundleIdentifier": "com.apple.HomeKitEvents.HomeKitEventsDiagnosticExtension",
+   "displayName": "HomeKitEvents Diagnostic Extension",
+   "extensionPoint": "com.apple.diagnosticextensions-service",
+   "principalClass": "HomeKitEventsDiagnosticExtension.HomeKitEventsDiagnosticExtension"
+  },
+  {
+   "bundle": "System/Library/PrivateFrameworks/SoundScapes.framework/PlugIns/SoundScapesIntents.appex",
+   "bundleIdentifier": "com.apple.SoundScapes.SoundScapesIntents",
+   "displayName": "SoundScapesIntents",
+   "extensionPoint": "com.apple.intents-service",
+   "principalClass": "IntentHandler"
+  },
+  {
+   "bundle": "System/Library/PrivateFrameworks/TextToSpeechVoiceBankingSupport.framework/PlugIns/VoiceBankingDiagnostics.appex",
+   "bundleIdentifier": "com.apple.TextToSpeechVoiceBankingSupport.VoiceBankingDiagnostics",
+   "displayName": "VoiceBankingDiagnostics",
+   "extensionPoint": "com.apple.diagnosticextensions-service",
+   "principalClass": "VoiceBankingDiagnosticsExtension"
+  },
+  {
+   "bundle": "System/Library/PrivateFrameworks/AppleMediaDiscovery.framework/PlugIns/AppStoreEvalLighthousePlugin.appex",
+   "bundleIdentifier": "com.apple.AppleMediaDiscovery.AppStoreEvalLighthousePlugin",
+   "displayName": "AppStoreEvalLighthousePlugin",
+   "extensionPoint": "com.apple.mlruntime.extension-point-high",
+   "principalClass": "MLRExtensionPrincipalClass"
+  },
+  {
+   "bundle": "System/Library/PrivateFrameworks/AppleMediaDiscovery.framework/PlugIns/AMDEngagementExtension.appex",
+   "bundleIdentifier": "com.apple.AppleMediaDiscovery.AMDEngagementExtension",
+   "displayName": "AMDEngagementExtension",
+   "extensionPoint": "com.apple.amsengagementd-extension",
+   "principalClass": "AMDPrincipalClass"
+  },
+  {
+   "bundle": "System/Library/PrivateFrameworks/IntelligenceFlowRuntime.framework/PlugIns/IntelligenceFlowCustomerDiagnostics.appex",
+   "bundleIdentifier": "com.apple.intelligenceflow.IntelligenceFlowRuntime.IntelligenceFlowCustomerDiagnostics",
+   "displayName": "IntelligenceFlowCustomerDiagnostics",
+   "extensionPoint": "com.apple.diagnosticextensions-service",
+   "principalClass": "IntelligenceFlowCustomerDiagnostics.Diagnostics"
+  },
+  {
+   "bundle": "System/Library/PrivateFrameworks/IntelligenceFlowRuntime.framework/PlugIns/IntelligenceFlowDiagnostics.appex",
+   "bundleIdentifier": "com.apple.intelligenceflow.IntelligenceFlowRuntime.IntelligenceFlowDiagnostics",
+   "displayName": "IntelligenceFlowDiagnostics",
+   "extensionPoint": "com.apple.diagnosticextensions-service",
+   "principalClass": "IntelligenceFlowDiagnostics.Diagnostics"
+  },
+  {
+   "bundle": "System/Library/PrivateFrameworks/TransparencyUI.framework/PlugIns/SWTFollowUpExtension.appex",
+   "bundleIdentifier": "com.apple.TransparencyUI.SWTFollowUpExtension",
+   "displayName": "SWTFollowUpExtension",
+   "extensionPoint": "com.apple.followup-extension",
+   "principalClass": "SWTFollowUpExtension.FollowUpViewController"
+  },
+  {
+   "bundle": "System/Library/PrivateFrameworks/DoNotDisturb.framework/PlugIns/DoNotDisturbIntents.appex",
+   "bundleIdentifier": "com.apple.DoNotDisturb.Intents",
+   "displayName": "DoNotDisturbIntents",
+   "extensionPoint": "com.apple.intents-service",
+   "principalClass": "DNDIntentExtension"
+  },
+  {
+   "bundle": "System/Library/PrivateFrameworks/AGXCompilerCore-S2A8.framework/PlugIns/AGXCompilerCrashLogs-S2A8.appex",
+   "bundleIdentifier": "com.apple.AGXCompilerCore.CrashLogs",
+   "displayName": "AGXCompilerCrashLogs",
+   "extensionPoint": "com.apple.diagnosticextensions-service",
+   "principalClass": "CompilerCrashLogsExtension"
+  },
+  {
+   "bundle": "System/Library/PrivateFrameworks/SiriSettingsIntents.framework/PlugIns/SettingsIntentExtension.appex",
+   "bundleIdentifier": "com.apple.siri.SiriSettingsIntents.SettingsIntentExtension",
+   "displayName": "SettingsIntentExtension",
+   "extensionPoint": "com.apple.intents-service",
+   "principalClass": "SettingsIntentExtension.IntentHandler"
+  },
+  {
+   "bundle": "System/Library/PrivateFrameworks/GameCenterUI.framework/PlugIns/GameCenterDashboardExtension.appex",
+   "bundleIdentifier": "com.apple.GameCenterUI.GameCenterDashboardExtension",
+   "displayName": "GameCenterDashboardExtension",
+   "extensionPoint": "com.apple.gamecenter-services",
+   "principalClass": "GKDashboardExtensionViewController"
+  },
+  {
+   "bundle": "System/Library/PrivateFrameworks/GameCenterUI.framework/PlugIns/GameCenterChallengeIssueExtension.appex",
+   "bundleIdentifier": "com.apple.GameCenterUI.GameCenterChallengeIssueExtension",
+   "displayName": "GameCenterChallengeIssueExtension",
+   "extensionPoint": "com.apple.gamecenter-services",
+   "principalClass": ""
+  },
+  {
+   "bundle": "System/Library/PrivateFrameworks/GameCenterUI.framework/PlugIns/GameCenterMatchmakerExtension.appex",
+   "bundleIdentifier": "com.apple.GameCenterUI.GameCenterMatchmakerExtension",
+   "displayName": "GameCenterMatchmakerExtension",
+   "extensionPoint": "com.apple.gamecenter-services",
+   "principalClass": ""
+  },
+  {
+   "bundle": "System/Library/PrivateFrameworks/GameCenterUI.framework/PlugIns/GameCenterAuthenticateExtension (ATV).appex",
+   "bundleIdentifier": "com.apple.GameCenterUI.GameCenterAuthenticateExtension",
+   "displayName": "GameCenterAuthenticateExtension",
+   "extensionPoint": "com.apple.gamecenter-services",
+   "principalClass": ""
+  },
+  {
+   "bundle": "System/Library/PrivateFrameworks/GameCenterUI.framework/PlugIns/GameCenterTurnBasedMatchmakerExtension.appex",
+   "bundleIdentifier": "com.apple.GameCenterUI.GameCenterTurnBasedMatchmakerExtension",
+   "displayName": "GameCenterTurnBasedMatchmakerExtension",
+   "extensionPoint": "com.apple.gamecenter-services",
+   "principalClass": ""
+  },
+  {
+   "bundle": "System/Library/PrivateFrameworks/TelephonyUtilities.framework/PlugIns/PhoneIntentHandler.appex",
+   "bundleIdentifier": "com.apple.TelephonyUtilities.PhoneIntentHandler",
+   "displayName": "IntentHandler",
+   "extensionPoint": "com.apple.intents-service",
+   "principalClass": "IntentRouter"
+  },
+  {
+   "bundle": "System/Library/PrivateFrameworks/HAENotifications.framework/PlugIns/HAENotificationContentExtension.appex",
+   "bundleIdentifier": "com.apple.coreaudio.haenotifications.HAENotificationContentExtension",
+   "displayName": "HAENotificationContentExtension",
+   "extensionPoint": "com.apple.usernotifications.content-extension",
+   "principalClass": "NotificationViewController"
+  },
+  {
+   "bundle": "System/Library/PrivateFrameworks/UIUnderstanding.framework/PlugIns/UIUnderstanding.diagnosticextension.appex",
+   "bundleIdentifier": "com.apple.UIUnderstanding.diagnosticextension",
+   "displayName": "UIUnderstanding.diagnosticextension",
+   "extensionPoint": "com.apple.diagnosticextensions-service",
+   "principalClass": "UIUDiagnosticExtension"
+  },
+  {
+   "bundle": "System/Library/PrivateFrameworks/WiFiVelocity.framework/PlugIns/DiagnosticExtension.appex",
+   "bundleIdentifier": "com.apple.WiFiVelocity.DiagnosticExtension",
+   "displayName": "DiagnosticExtension",
+   "extensionPoint": "com.apple.diagnosticextensions-service",
+   "principalClass": "DiagnosticExtension"
+  },
+  {
+   "bundle": "System/Library/PrivateFrameworks/WiFiLogCapture.framework/PlugIns/WiFiLogConfigDiagnosticExtension_iOS.appex",
+   "bundleIdentifier": "com.apple.wifi.WiFiLogCapture.MegaWiFiDiagnosticExtension",
+   "displayName": "MegaWiFiDiagnosticExtension",
+   "extensionPoint": "com.apple.diagnosticextensions-service",
+   "principalClass": "WiFiLogConfigDiagnosticExtension"
+  },
+  {
+   "bundle": "System/Library/PrivateFrameworks/AppleMediaServicesUI.framework/PlugIns/AMSEngagementViewExtension.appex",
+   "bundleIdentifier": "com.apple.AppleMediaServicesUI.EngagementViewExtension",
+   "displayName": "AMSEngagementViewExtension",
+   "extensionPoint": "com.apple.AppleMediaServicesUI.EngagementViewExtension",
+   "principalClass": "AMSEngagementViewExtension.RemoteEngagementViewController"
+  },
+  {
+   "bundle": "System/Library/PrivateFrameworks/AppleMediaServicesUI.framework/Extensions/UtilityExtension.appex",
+   "bundleIdentifier": "com.apple.AppleMediaServicesUI.UtilityExtension",
+   "displayName": "UtilityExtension",
+   "extensionPoint": "com.apple.amsutility-extension",
+   "principalClass": ""
+  },
+  {
+   "bundle": "System/Library/PrivateFrameworks/SonicKit.framework/PlugIns/SonicDiagnostics.appex",
+   "bundleIdentifier": "com.apple.SonicKit.diagnostics",
+   "displayName": "SonicDiagnostics",
+   "extensionPoint": "com.apple.diagnosticextensions-service",
+   "principalClass": "SonicDiagnostics.SonicDiagnosticsExtension"
+  },
+  {
+   "bundle": "System/Library/PrivateFrameworks/PerceptionDaemon.framework/PlugIns/PerceptionDiagnosticExtension.appex",
+   "bundleIdentifier": "com.apple.perception.PerceptionDaemon.PerceptionDiagnosticExtension",
+   "displayName": "PerceptionDiagnosticExtension",
+   "extensionPoint": "com.apple.diagnosticextensions-service",
+   "principalClass": "PNDiagnosticExtension"
+  },
+  {
+   "bundle": "System/Library/PrivateFrameworks/SiriIdentityInternal.framework/PlugIns/IdentityIntentExtension.appex",
+   "bundleIdentifier": "com.apple.siri.SiriIdentityInternal.IdentityIntentExtension",
+   "displayName": "IdentityIntentExtension",
+   "extensionPoint": "com.apple.intents-service",
+   "principalClass": "IdentityIntentExtension.IntentHandler"
+  },
+  {
+   "bundle": "System/Library/PrivateFrameworks/WorkflowUI.framework/PlugIns/WidgetConfigurationExtension.appex",
+   "bundleIdentifier": "com.apple.WorkflowUI.WidgetConfigurationExtension",
+   "displayName": "WidgetConfigurationExtension",
+   "extensionPoint": "com.apple.private.voiceshortcuts-ui",
+   "principalClass": "WFWidgetConfigurationServiceViewController"
+  },
+  {
+   "bundle": "System/Library/PrivateFrameworks/WirelessCoexManager.framework/PlugIns/WRMDiagnosticExtension.appex",
+   "bundleIdentifier": "com.apple.WirelessCoexManager.diagnosticextension",
+   "displayName": "WRMDiagnosticExtension",
+   "extensionPoint": "com.apple.diagnosticextensions-service",
+   "principalClass": "WRMDiagnosticExtension"
+  },
+  {
+   "bundle": "System/Library/PrivateFrameworks/CoreBluetoothUI.framework/PlugIns/BTDevicePickerUI.appex",
+   "bundleIdentifier": "com.apple.CoreBluetoothUI.BTDevicePickerUI",
+   "displayName": "BTDevicePickerUI",
+   "extensionPoint": "com.apple.private.CoreBluetoothUI.BTDevicePicker",
+   "principalClass": "BTDevicePickerServiceViewController"
+  },
+  {
+   "bundle": "System/Library/PrivateFrameworks/VoiceServices.framework/PlugIns/VoiceServicesDiagnosticextension.appex",
+   "bundleIdentifier": "com.apple.voiceservices.diagnosticextension",
+   "displayName": "diagnosticextension",
+   "extensionPoint": "com.apple.diagnosticextensions-service",
+   "principalClass": "VSDiagnosticExtension"
+  },
+  {
+   "bundle": "System/Library/PrivateFrameworks/MobileTimer.framework/PlugIns/MobileTimerIntents.appex",
+   "bundleIdentifier": "com.apple.mobiletimer-framework.MobileTimerIntents",
+   "displayName": "MobileTimerIntents",
+   "extensionPoint": "com.apple.intents-service",
+   "principalClass": "IntentHandler"
+  },
+  {
+   "bundle": "System/Library/PrivateFrameworks/VideoSubscriberAccountUI.framework/PlugIns/VideoSubscriberAccountAuthenticationExtension.appex",
+   "bundleIdentifier": "com.apple.VideoSubscriberAccount.VideoSubscriberAccountUIFramework.AuthenticationExtension",
+   "displayName": "VideoSubscriberAccountAuthenticationExtension",
+   "extensionPoint": "com.apple.VideoSubscriberAccount.AuthenticationViewService",
+   "principalClass": "VSViewServiceViewController"
+  },
+  {
+   "bundle": "System/Library/PrivateFrameworks/AnnounceSiriExtensions.framework/PlugIns/AnnounceIntentExtension.appex",
+   "bundleIdentifier": "com.apple.siri.SiriAnnounceExtensions.AnnounceIntentExtension",
+   "displayName": "AnnounceIntentExtension",
+   "extensionPoint": "com.apple.intents-service",
+   "principalClass": "AnnounceIntentExtension.IntentHandler"
+  },
+  {
+   "bundle": "System/Library/PrivateFrameworks/TVPhotoSources.framework/PlugIns/TVDefaultPhotosPlugin.appex",
+   "bundleIdentifier": "com.apple.TVPhotoSources.TVDefaultPhotosPlugin",
+   "displayName": "TVDefaultPhotosPlugin",
+   "extensionPoint": "com.apple.tv-photo-source",
+   "principalClass": "TVDefaultPhotosController"
+  },
+  {
+   "bundle": "System/Library/PrivateFrameworks/ClockFacePosters.framework/PlugIns/DimensionalAnalogPosterExtension.appex",
+   "bundleIdentifier": "com.apple.ClockFacePosters.DimensionalAnalogPosterExtension",
+   "displayName": "Fade",
+   "extensionPoint": "com.apple.posterkit.provider",
+   "principalClass": ""
+  },
+  {
+   "bundle": "System/Library/PrivateFrameworks/ClockFacePosters.framework/PlugIns/SimpleClockPosterExtension.appex",
+   "bundleIdentifier": "com.apple.ClockFacePosters.SimpleClockPosterExtension",
+   "displayName": "SimpleClockPosterExtension",
+   "extensionPoint": "com.apple.posterkit.provider",
+   "principalClass": ""
+  },
+  {
+   "bundle": "System/Library/PrivateFrameworks/ClockFacePosters.framework/PlugIns/SimpleDigitalPosterExtension.appex",
+   "bundleIdentifier": "com.apple.ClockFacePosters.SimpleDigitalPosterExtension",
+   "displayName": "SimpleDigitalPosterExtension",
+   "extensionPoint": "com.apple.posterkit.provider",
+   "principalClass": ""
+  },
+  {
+   "bundle": "System/Library/PrivateFrameworks/ClockFacePosters.framework/PlugIns/ResponsiveArtPosterExtension.appex",
+   "bundleIdentifier": "com.apple.ClockFacePosters.ResponsiveArtPosterExtension",
+   "displayName": "ResponsiveArtPosterExtension",
+   "extensionPoint": "com.apple.posterkit.provider",
+   "principalClass": ""
+  },
+  {
+   "bundle": "System/Library/PrivateFrameworks/AppStoreDaemon.framework/PlugIns/ASDAskPermissionExtension.appex",
+   "bundleIdentifier": "com.apple.AppStoreDaemon.ASDAskPermissionExtension",
+   "displayName": "ASDAskPermissionExtension",
+   "extensionPoint": "com.apple.askpermission-extension",
+   "principalClass": "AskPermissionRequestExtension"
+  },
+  {
+   "bundle": "System/Library/PrivateFrameworks/IntelligencePlatform.framework/PlugIns/DiagnosticExtension.appex",
+   "bundleIdentifier": "com.apple.intelligenceplatform.IntelligencePlatform.DiagnosticExtension",
+   "displayName": "DiagnosticExtension",
+   "extensionPoint": "com.apple.diagnosticextensions-service",
+   "principalClass": "GDIntelligencePlatformDiagnosticExtension"
+  },
+  {
+   "bundle": "System/Library/PrivateFrameworks/DiagnosticExtensions.framework/PlugIns/com.apple.DiagnosticExtensions.HangTracer.appex",
+   "bundleIdentifier": "com.apple.DiagnosticExtensions.HangTracer",
+   "displayName": "com.apple.DiagnosticExtensions.HangTracer",
+   "extensionPoint": "com.apple.diagnosticextensions-service",
+   "principalClass": "DEHangTracerExtension"
+  },
+  {
+   "bundle": "System/Library/PrivateFrameworks/DiagnosticExtensions.framework/PlugIns/com.apple.DiagnosticExtensions.StackShot.appex",
+   "bundleIdentifier": "com.apple.DiagnosticExtensions.StackShot",
+   "displayName": "com.apple.DiagnosticExtensions.StackShot",
+   "extensionPoint": "com.apple.diagnosticextensions-service",
+   "principalClass": "DEStackShotExtension"
+  },
+  {
+   "bundle": "System/Library/PrivateFrameworks/DiagnosticExtensions.framework/PlugIns/CoreSensingDiagnosticExtension.appex",
+   "bundleIdentifier": "com.apple.DiagnosticExtensions.CoreSensingDiagnosticExtension",
+   "displayName": "CoreSensingDiagnosticExtension",
+   "extensionPoint": "com.apple.diagnosticextensions-service",
+   "principalClass": "CoreSensingDiagnosticExtension"
+  },
+  {
+   "bundle": "System/Library/PrivateFrameworks/DiagnosticExtensions.framework/PlugIns/com.apple.DiagnosticExtensions.Panic.appex",
+   "bundleIdentifier": "com.apple.DiagnosticExtensions.Panic",
+   "displayName": "com.apple.DiagnosticExtensions.Panic",
+   "extensionPoint": "com.apple.diagnosticextensions-service",
+   "principalClass": "DEPanicExtension"
+  },
+  {
+   "bundle": "System/Library/PrivateFrameworks/DiagnosticExtensions.framework/PlugIns/NearbydDiagnosticExtension.appex",
+   "bundleIdentifier": "com.apple.DiagnosticExtensions.Nearbyd",
+   "displayName": "UWB Logs",
+   "extensionPoint": "com.apple.diagnosticextensions-service",
+   "principalClass": "NearbydDiagnosticExtension"
+  },
+  {
+   "bundle": "System/Library/PrivateFrameworks/DiagnosticExtensions.framework/PlugIns/GenerativeAgentsDiagnostics.appex",
+   "bundleIdentifier": "com.apple.DiagnosticExtensions.GenerativeAgentsDiagnostics",
+   "displayName": "GenerativeAgentsDiagnostics",
+   "extensionPoint": "com.apple.diagnosticextensions-service",
+   "principalClass": "GenerativeAgentsDiagnostics.Diagnostics"
+  },
+  {
+   "bundle": "System/Library/PrivateFrameworks/DiagnosticExtensions.framework/PlugIns/com.apple.DiagnosticExtensions.Sandbox.appex",
+   "bundleIdentifier": "com.apple.DiagnosticExtensions.Sandbox",
+   "displayName": "com.apple.DiagnosticExtensions.Sandbox",
+   "extensionPoint": "com.apple.diagnosticextensions-service",
+   "principalClass": "DESandboxExtension"
+  },
+  {
+   "bundle": "System/Library/PrivateFrameworks/DiagnosticExtensions.framework/PlugIns/com.apple.DiagnosticExtensions.Messages.appex",
+   "bundleIdentifier": "com.apple.DiagnosticExtensions.Messages",
+   "displayName": "com.apple.DiagnosticExtensions.Messages",
+   "extensionPoint": "com.apple.diagnosticextensions-service",
+   "principalClass": "DEMessagesExtension"
+  },
+  {
+   "bundle": "System/Library/PrivateFrameworks/DiagnosticExtensions.framework/PlugIns/BluetoothHeadset.appex",
+   "bundleIdentifier": "com.apple.DiagnosticExtensions.BluetoothHeadset",
+   "displayName": "BluetoothHeadset",
+   "extensionPoint": "com.apple.diagnosticextensions-service",
+   "principalClass": "BluetoothHeadsetExtension"
+  },
+  {
+   "bundle": "System/Library/PrivateFrameworks/DiagnosticExtensions.framework/PlugIns/com.apple.DiagnosticExtensions.BluetoothABCDE.appex",
+   "bundleIdentifier": "com.apple.DiagnosticExtensions.BluetoothABCDE",
+   "displayName": "BluetoothABCDE",
+   "extensionPoint": "com.apple.diagnosticextensions-service",
+   "principalClass": "BluetoothABCDE"
+  },
+  {
+   "bundle": "System/Library/PrivateFrameworks/DiagnosticExtensions.framework/PlugIns/TypologyDiagnosticExtension.appex",
+   "bundleIdentifier": "com.apple.DiagnosticExtensions.TypologyDiagnosticExtension",
+   "displayName": "TypologyDiagnosticExtension",
+   "extensionPoint": "com.apple.diagnosticextensions-service",
+   "principalClass": "TypologyDiagnosticExtension"
+  },
+  {
+   "bundle": "System/Library/PrivateFrameworks/DiagnosticExtensions.framework/PlugIns/PedestrianFenceDiagnostic.appex",
+   "bundleIdentifier": "com.apple.DiagnosticExtensions.PedestrianFenceDiagnostic",
+   "displayName": "PedestrianFenceDiagnostic",
+   "extensionPoint": "com.apple.diagnosticextensions-service",
+   "principalClass": "PedestrianFenceDiagnosticExtension"
+  },
+  {
+   "bundle": "System/Library/PrivateFrameworks/DiagnosticExtensions.framework/PlugIns/ShortcutsDiagnosticExtension.appex",
+   "bundleIdentifier": "com.apple.DiagnosticExtensions.shortcuts",
+   "displayName": "ShortcutsDiagnosticExtension",
+   "extensionPoint": "com.apple.diagnosticextensions-service",
+   "principalClass": "ShortcutsDiagnosticExtension"
+  },
+  {
+   "bundle": "System/Library/PrivateFrameworks/DiagnosticExtensions.framework/PlugIns/PrecisionFindingDiagnostic.appex",
+   "bundleIdentifier": "com.apple.DiagnosticExtensions.PrecisionFindingDiagnostic",
+   "displayName": "PrecisionFindingDiagnostic",
+   "extensionPoint": "com.apple.diagnosticextensions-service",
+   "principalClass": "PrecisionFindingDiagnosticExtension"
+  },
+  {
+   "bundle": "System/Library/PrivateFrameworks/DiagnosticExtensions.framework/PlugIns/AudioDiagnosticExtension.appex",
+   "bundleIdentifier": "com.apple.DiagnosticExtensions.audio",
+   "displayName": "Audio",
+   "extensionPoint": "com.apple.diagnosticextensions-service",
+   "principalClass": "AudioDiagnosticExtension.AudioDiagnosticExtension"
+  },
+  {
+   "bundle": "System/Library/PrivateFrameworks/DiagnosticExtensions.framework/PlugIns/com.apple.DiagnosticExtensions.Contacts.appex",
+   "bundleIdentifier": "com.apple.DiagnosticExtensions.Contacts",
+   "displayName": "com.apple.DiagnosticExtensions.Contacts",
+   "extensionPoint": "com.apple.diagnosticextensions-service",
+   "principalClass": "DEContactsExtension"
+  },
+  {
+   "bundle": "System/Library/PrivateFrameworks/DiagnosticExtensions.framework/PlugIns/com.apple.DiagnosticExtensions.BackgroundAppRefresh.appex",
+   "bundleIdentifier": "com.apple.DiagnosticExtensions.BackgroundAppRefresh",
+   "displayName": "com.apple.DiagnosticExtensions.BackgroundAppRefresh",
+   "extensionPoint": "com.apple.diagnosticextensions-service",
+   "principalClass": "DEBackgroundAppRefreshExtension"
+  },
+  {
+   "bundle": "System/Library/PrivateFrameworks/DiagnosticExtensions.framework/PlugIns/com.apple.DiagnosticExtensions.LowMemory.appex",
+   "bundleIdentifier": "com.apple.DiagnosticExtensions.LowMemory",
+   "displayName": "com.apple.DiagnosticExtensions.LowMemory",
+   "extensionPoint": "com.apple.diagnosticextensions-service",
+   "principalClass": "DELowMemoryExtension"
+  },
+  {
+   "bundle": "System/Library/PrivateFrameworks/DiagnosticExtensions.framework/PlugIns/HomeEnergyDiagnosticExtension.appex",
+   "bundleIdentifier": "com.apple.DiagnosticExtensions.HomeEnergyDiagnosticExtension",
+   "displayName": "HomeEnergyDiagnosticExtension",
+   "extensionPoint": "com.apple.diagnosticextensions-service",
+   "principalClass": "HomeEnergyDiagnosticExtension"
+  },
+  {
+   "bundle": "System/Library/PrivateFrameworks/DiagnosticExtensions.framework/PlugIns/AccessoryDiagnosticsExtension.appex",
+   "bundleIdentifier": "com.apple.DiagnosticExtensions.HomeKitAccessoryDiagnostics",
+   "displayName": "AccessoryDiagnosticsExtension",
+   "extensionPoint": "com.apple.diagnosticextensions-service",
+   "principalClass": "AccessoryDiagnosticsExtension"
+  },
+  {
+   "bundle": "System/Library/PrivateFrameworks/DiagnosticExtensions.framework/PlugIns/ConnectivityWiFiDE.appex",
+   "bundleIdentifier": "com.apple.DiagnosticExtensions.ConnectivityWiFiDE",
+   "displayName": "ConnectivityWiFiDE",
+   "extensionPoint": "com.apple.diagnosticextensions-service",
+   "principalClass": "ConnectivityWiFiDE"
+  },
+  {
+   "bundle": "System/Library/PrivateFrameworks/DiagnosticExtensions.framework/PlugIns/ConnectivityDE.appex",
+   "bundleIdentifier": "com.apple.DiagnosticExtensions.ConnectivityDE",
+   "displayName": "ConnectivityDE",
+   "extensionPoint": "com.apple.diagnosticextensions-service",
+   "principalClass": "ConnectivityDE"
+  },
+  {
+   "bundle": "System/Library/PrivateFrameworks/DiagnosticExtensions.framework/PlugIns/WirelessPerceptionDiagnosticExtension.appex",
+   "bundleIdentifier": "com.apple.DiagnosticExtensions.WirelessPerceptionDiagnosticExtension",
+   "displayName": "WirelessPerceptionDiagnosticExtension",
+   "extensionPoint": "com.apple.diagnosticextensions-service",
+   "principalClass": "WirelessPerceptionDiagnosticExtension.WirelessPerceptionDiagnosticExtension"
+  },
+  {
+   "bundle": "System/Library/PrivateFrameworks/DiagnosticExtensions.framework/PlugIns/com.apple.DiagnosticExtensions.Microstackshot.appex",
+   "bundleIdentifier": "com.apple.DiagnosticExtensions.Microstackshot",
+   "displayName": "com.apple.DiagnosticExtensions.Microstackshot",
+   "extensionPoint": "com.apple.diagnosticextensions-service",
+   "principalClass": "DEMicrostackshotExtension"
+  },
+  {
+   "bundle": "System/Library/PrivateFrameworks/DiagnosticExtensions.framework/PlugIns/GestureDiagnostic.appex",
+   "bundleIdentifier": "com.apple.DiagnosticExtensions.GestureDiagnostic",
+   "displayName": "GestureDiagnostic",
+   "extensionPoint": "com.apple.diagnosticextensions-service",
+   "principalClass": "GestureDiagnosticExtension"
+  },
+  {
+   "bundle": "System/Library/PrivateFrameworks/DiagnosticExtensions.framework/PlugIns/BluetoothDiagnosticExtension.appex",
+   "bundleIdentifier": "com.apple.DiagnosticExtensions.BluetoothDiagnosticExtension",
+   "displayName": "BluetoothDiagnosticExtension",
+   "extensionPoint": "com.apple.diagnosticextensions-service",
+   "principalClass": "BluetoothPacketLoggerExtension"
+  },
+  {
+   "bundle": "System/Library/PrivateFrameworks/DiagnosticExtensions.framework/PlugIns/LocationDiagnosticExtension.appex",
+   "bundleIdentifier": "com.apple.DiagnosticExtensions.CoreLocation",
+   "displayName": "LocationDiagnosticExtension",
+   "extensionPoint": "com.apple.diagnosticextensions-service",
+   "principalClass": "CLDiagnosticExtension"
+  },
+  {
+   "bundle": "System/Library/PrivateFrameworks/DiagnosticExtensions.framework/PlugIns/com.apple.DiagnosticExtensions.VPN.appex",
+   "bundleIdentifier": "com.apple.DiagnosticExtensions.VPN",
+   "displayName": "com.apple.DiagnosticExtensions.VPN",
+   "extensionPoint": "com.apple.diagnosticextensions-service",
+   "principalClass": "DEVPNExtension"
+  },
+  {
+   "bundle": "System/Library/PrivateFrameworks/DiagnosticExtensions.framework/PlugIns/com.apple.DiagnosticExtensions.sysdiagnose.appex",
+   "bundleIdentifier": "com.apple.DiagnosticExtensions.sysdiagnose",
+   "displayName": "sysdiagnose",
+   "extensionPoint": "com.apple.diagnosticextensions-service",
+   "principalClass": "sysdiagnose_DEExtension"
+  },
+  {
+   "bundle": "System/Library/PrivateFrameworks/DiagnosticExtensions.framework/PlugIns/com.apple.DiagnosticExtensions.WiFi.appex",
+   "bundleIdentifier": "com.apple.DiagnosticExtensions.WiFi",
+   "displayName": "WiFiDiagnosticsExtension",
+   "extensionPoint": "com.apple.diagnosticextensions-service",
+   "principalClass": "WiFiDiagnosticsExtension"
+  },
+  {
+   "bundle": "System/Library/PrivateFrameworks/DiagnosticExtensions.framework/PlugIns/com.apple.DiagnosticExtensions.VisualVoiceMail.appex",
+   "bundleIdentifier": "com.apple.DiagnosticExtensions.VisualVoiceMail",
+   "displayName": "com.apple.DiagnosticExtensions.VisualVoiceMail",
+   "extensionPoint": "com.apple.diagnosticextensions-service",
+   "principalClass": "DEVisualVoiceMailExtension"
+  },
+  {
+   "bundle": "System/Library/PrivateFrameworks/DiagnosticExtensions.framework/PlugIns/IDSDiagnosticExtension.appex",
+   "bundleIdentifier": "com.apple.DiagnosticExtensions.IDSDiagnosticExtension",
+   "displayName": "IDSDiagnosticExtension",
+   "extensionPoint": "com.apple.diagnosticextensions-service",
+   "principalClass": "IDSDiagnosticExtension.IDSDiagnosticExtensionExtension"
+  },
+  {
+   "bundle": "System/Library/PrivateFrameworks/DiagnosticExtensions.framework/PlugIns/IMDiagnosticExtension.appex",
+   "bundleIdentifier": "com.apple.DiagnosticExtensions.IMDiagnosticExtension",
+   "displayName": "IMDiagnosticExtension",
+   "extensionPoint": "com.apple.diagnosticextensions-service",
+   "principalClass": "IMDiagnosticExtension"
+  },
+  {
+   "bundle": "System/Library/PrivateFrameworks/DiagnosticExtensions.framework/PlugIns/PICSDiagnosticExtension.appex",
+   "bundleIdentifier": "com.apple.DiagnosticExtensions.PICSDiagnosticExtension",
+   "displayName": "PICSDiagnosticExtension",
+   "extensionPoint": "com.apple.diagnosticextensions-service",
+   "principalClass": "PICSDiagnosticExtensionExtension"
+  },
+  {
+   "bundle": "System/Library/PrivateFrameworks/DiagnosticExtensions.framework/PlugIns/com.apple.DiagnosticExtensions.tailspin.appex",
+   "bundleIdentifier": "com.apple.DiagnosticExtensions.tailspin",
+   "displayName": "TailspinDiagnosticExtension",
+   "extensionPoint": "com.apple.diagnosticextensions-service",
+   "principalClass": "TailspinDiagnosticExtension"
+  },
+  {
+   "bundle": "System/Library/PrivateFrameworks/DiagnosticExtensions.framework/PlugIns/IntelligentRoutingDiagnostic.appex",
+   "bundleIdentifier": "com.apple.DiagnosticExtensions.IntelligentRoutingDiagnostic",
+   "displayName": "IntelligentRoutingDiagnostic",
+   "extensionPoint": "com.apple.diagnosticextensions-service",
+   "principalClass": "IntelligentRoutingDiagnosticExtension"
+  },
+  {
+   "bundle": "System/Library/PrivateFrameworks/DiagnosticExtensions.framework/PlugIns/ToolKitDiagnosticExtension.appex",
+   "bundleIdentifier": "com.apple.DiagnosticExtensions.ToolKit.shortcuts",
+   "displayName": "ToolKitDiagnosticExtension",
+   "extensionPoint": "com.apple.diagnosticextensions-service",
+   "principalClass": "WFToolKitDiagnosticExtension"
+  },
+  {
+   "bundle": "System/Library/PrivateFrameworks/DiagnosticExtensions.framework/PlugIns/com.apple.DiagnosticExtensions.FaceTime.appex",
+   "bundleIdentifier": "com.apple.DiagnosticExtensions.FaceTime",
+   "displayName": "com.apple.DiagnosticExtensions.FaceTime",
+   "extensionPoint": "com.apple.diagnosticextensions-service",
+   "principalClass": "DEFaceTimeExtension"
+  },
+  {
+   "bundle": "System/Library/PrivateFrameworks/DiagnosticExtensions.framework/PlugIns/com.apple.DiagnosticExtensions.Keyboard.appex",
+   "bundleIdentifier": "com.apple.DiagnosticExtensions.Keyboard",
+   "displayName": "com.apple.DiagnosticExtensions.Keyboard",
+   "extensionPoint": "com.apple.diagnosticextensions-service",
+   "principalClass": "DEKeyboardExtension"
+  },
+  {
+   "bundle": "System/Library/PrivateFrameworks/DiagnosticExtensions.framework/PlugIns/com.apple.DiagnosticExtensions.DataAccess.appex",
+   "bundleIdentifier": "com.apple.DiagnosticExtensions.DataAccess",
+   "displayName": "com.apple.DiagnosticExtensions.DataAccess",
+   "extensionPoint": "com.apple.diagnosticextensions-service",
+   "principalClass": "DEDataAccessExtension"
+  },
+  {
+   "bundle": "System/Library/PrivateFrameworks/MediaServicesBroker.framework/PlugIns/MediaServicesBrokerIntentExtension.appex",
+   "bundleIdentifier": "com.apple.mediaservicesbroker.MediaServicesBrokerIntentExtension",
+   "displayName": "MediaServicesBrokerIntentExtension",
+   "extensionPoint": "com.apple.intents-service",
+   "principalClass": "IntentHandler"
+  },
+  {
+   "bundle": "System/Library/PrivateFrameworks/CoreFollowUpUI.framework/PlugIns/FollowUpSampleExtension.appex",
+   "bundleIdentifier": "com.apple.CoreFollowUpUI.FollowUpSampleExtension",
+   "displayName": "FollowUpSampleExtension",
+   "extensionPoint": "com.apple.followup-extension",
+   "principalClass": "FLSampleExtensionViewController"
+  },
+  {
+   "bundle": "System/Library/PrivateFrameworks/AccessibilityUtilities.framework/PlugIns/NameRecognitionNotificationsExtension.appex",
+   "bundleIdentifier": "com.apple.accessibility.NameRecognitionNotificationsExtension",
+   "displayName": "NameRecognitionNotificationExtension",
+   "extensionPoint": "com.apple.usernotifications.content-extension",
+   "principalClass": "NameRecognitionNotificationViewController"
+  },
+  {
+   "bundle": "System/Library/PrivateFrameworks/DASDaemon.framework/PlugIns/DuetDiagnosticExtension.appex",
+   "bundleIdentifier": "com.apple.das.DASDaemon.DuetDiagnosticExtension",
+   "displayName": "DuetDiagnosticExtension",
+   "extensionPoint": "com.apple.diagnosticextensions-service",
+   "principalClass": "DuetDiagnosticExtension"
+  },
+  {
+   "bundle": "System/Library/PrivateFrameworks/SiriTimeInternal.framework/PlugIns/AlarmIntentsExtension.appex",
+   "bundleIdentifier": "com.apple.siri.SiriTimeInternal.AlarmIntentsExtension",
+   "displayName": "AlarmIntentsExtension",
+   "extensionPoint": "com.apple.intents-service",
+   "principalClass": "AlarmIntentsExtension.IntentHandler"
+  },
+  {
+   "bundle": "System/Library/PrivateFrameworks/SiriTimeInternal.framework/PlugIns/TimerIntentsExtension.appex",
+   "bundleIdentifier": "com.apple.siri.SiriTimeInternal.TimerIntentsExtension",
+   "displayName": "TimerIntentsExtension",
+   "extensionPoint": "com.apple.intents-service",
+   "principalClass": "TimerIntentsExtension.IntentHandler"
+  },
+  {
+   "bundle": "System/Library/PrivateFrameworks/NetworkInfo.framework/PlugIns/NetworkInfoDiagnosticExtension.appex",
+   "bundleIdentifier": "com.apple.NetworkInfo.DiagnosticExtension",
+   "displayName": "NetworkInfoDiagnosticExtension",
+   "extensionPoint": "com.apple.diagnosticextensions-service",
+   "principalClass": "NetworkInfoDiagnosticExtension"
+  },
+  {
+   "bundle": "System/Library/PrivateFrameworks/SiriTTSService.framework/PlugIns/STSDiagnostic.appex",
+   "bundleIdentifier": "com.apple.siri.SiriTTSService.STSDiagnostic",
+   "displayName": "STSDiagnostic",
+   "extensionPoint": "com.apple.diagnosticextensions-service",
+   "principalClass": "STSDiagnostic.STSDiagnosticExtension"
+  },
+  {
+   "bundle": "System/Library/PrivateFrameworks/SiriUserSegments.framework/PlugIns/SiriUserSegmentsPlugin.appex",
+   "bundleIdentifier": "com.apple.siri.SiriPrivateLearningAnalytics.SiriUserSegments.Plugin",
+   "displayName": "SiriUserSegmentsPlugin",
+   "extensionPoint": "com.apple.mlruntime.extension-point-ondemand",
+   "principalClass": ""
+  },
+  {
+   "bundle": "System/Library/PrivateFrameworks/SiriGeo.framework/PlugIns/SiriGeoIntentExtension.appex",
+   "bundleIdentifier": "com.apple.siri.SiriGeo.SiriGeoIntentExtension",
+   "displayName": "SiriGeoIntentExtension",
+   "extensionPoint": "com.apple.intents-service",
+   "principalClass": "SiriGeoIntentExtension.IntentHandler"
+  },
+  {
+   "bundle": "System/Library/PrivateFrameworks/CoreThreadRadio.framework/PlugIns/ThreadDiagnosticExtension.appex",
+   "bundleIdentifier": "com.apple.CoreThreadRadio.diagnosticextension",
+   "displayName": "ThreadDiagnosticExtension",
+   "extensionPoint": "com.apple.diagnosticextensions-service",
+   "principalClass": "ThreadDiagnosticExtension.DiagnosticsExtension"
+  },
+  {
+   "bundle": "System/Library/PrivateFrameworks/PhotoLibraryServices.framework/PlugIns/PhotosDiagnostics.appex",
+   "bundleIdentifier": "com.apple.PhotoLibraryServices.PhotosDiagnostics",
+   "displayName": "PhotosDiagnostics",
+   "extensionPoint": "com.apple.diagnosticextensions-service",
+   "principalClass": "PhotosDiagnosticsExtension"
+  },
+  {
+   "bundle": "System/Library/PrivateFrameworks/NPTKit.framework/PlugIns/NPTWiFiDiagnosticsExtension_tvOS.appex",
+   "bundleIdentifier": "com.apple.wifiqa.NPTKit.NPTWiFiDiagnosticsExtension",
+   "displayName": "NPTWiFiDiagnosticsExtension",
+   "extensionPoint": "com.apple.diagnosticextensions-service",
+   "principalClass": "NPTWiFiDiagnosticsExtension"
+  },
+  {
+   "bundle": "System/Library/PrivateFrameworks/CoreSpeech.framework/PlugIns/CoreSpeechDiagnosticExtension.appex",
+   "bundleIdentifier": "com.apple.CoreSpeech.CoreSpeechDiagnosticExtension",
+   "displayName": "CoreSpeechDiagnosticExtension",
+   "extensionPoint": "com.apple.diagnosticextensions-service",
+   "principalClass": "CSDiagnosticeExtension"
+  },
+  {
+   "bundle": "System/Library/PrivateFrameworks/SeymourServices.framework/PlugIns/SeymourDaemonDiagnosticExtension.appex",
+   "bundleIdentifier": "com.apple.SeymourServices.diagnosticextension",
+   "displayName": "SeymourDaemonDiagnosticExtension",
+   "extensionPoint": "com.apple.diagnosticextensions-service",
+   "principalClass": "SeymourDaemonDiagnosticExtension"
+  },
+  {
+   "bundle": "System/Library/PrivateFrameworks/AVConference.framework/PlugIns/com.apple.AVConference.Diagnostic.appex",
+   "bundleIdentifier": "com.apple.AVConference.Diagnostic",
+   "displayName": "com.apple.AVConference.Diagnostic",
+   "extensionPoint": "com.apple.diagnosticextensions-service",
+   "principalClass": "com_apple_AVConference_DiagnosticExtension"
+  },
+  {
+   "bundle": "System/Library/Frameworks/ReplayKit.framework/PlugIns/RPVideoEditorExtension_tvOS.appex",
+   "bundleIdentifier": "com.apple.ReplayKit.RPVideoEditorExtension",
+   "displayName": "RPVideoEditorExtension",
+   "extensionPoint": "com.apple.screen-recorder-services",
+   "principalClass": ""
+  },
+  {
+   "bundle": "System/Library/Frameworks/ReplayKit.framework/PlugIns/RPBroadcastActivityViewControllerExtension_tvOS.appex",
+   "bundleIdentifier": "com.apple.ReplayKit.RPBroadcastActivityViewControllerExtension",
+   "displayName": "RPBroadcastActivityExtension",
+   "extensionPoint": "com.apple.screen-recorder-services",
+   "principalClass": ""
+  },
+  {
+   "bundle": "System/Library/Frameworks/Speech.framework/PlugIns/SpeechEncryptedLogsDiagnostic.appex",
+   "bundleIdentifier": "com.apple.Speech.SpeechEncryptedLogsDiagnostic",
+   "displayName": "SpeechEncryptedLogsDiagnostic",
+   "extensionPoint": "com.apple.diagnosticextensions-service",
+   "principalClass": "SpeechEncryptedLogsDiagnostic.SpeechEncryptedLogsDiagnosticExtension"
+  },
+  {
+   "bundle": "System/Library/Frameworks/NetworkExtension.framework/PlugIns/NEIKEv2Provider.appex",
+   "bundleIdentifier": "com.apple.NetworkExtension.IKEv2Provider",
+   "displayName": "NEIKEv2Provider",
+   "extensionPoint": "com.apple.networkextension.packet-tunnel",
+   "principalClass": "NEIKEv2Provider"
+  },
+  {
+   "bundle": "System/Library/Frameworks/AppIntents.framework/PlugIns/AppIntentsDiagnosticExtension.appex",
+   "bundleIdentifier": "com.apple.AppIntents.diagnosticextension",
+   "displayName": "AppIntents Diagnostic Extension",
+   "extensionPoint": "com.apple.diagnosticextensions-service",
+   "principalClass": "AppIntentsDiagnosticExtension.AppIntentsDiagnosticExtension"
+  },
+  {
+   "bundle": "System/Library/Frameworks/StoreKit.framework/PlugIns/SKAskPermissionExtension.appex",
+   "bundleIdentifier": "com.apple.StoreKit.SKAskPermissionExtension",
+   "displayName": "SKAskPermissionExtension",
+   "extensionPoint": "com.apple.askpermission-extension",
+   "principalClass": "AskPermissionRequestExtension"
+  },
+  {
+   "bundle": "System/Library/Frameworks/ExternalAccessory.framework/PlugIns/com.apple.ExternalAccessory.WACUI.appex",
+   "bundleIdentifier": "com.apple.ExternalAccessory.WACUI",
+   "displayName": "WAC UI Plugin",
+   "extensionPoint": "com.apple.ExternalAccessory.WACUI",
+   "principalClass": "WACUIViewController"
+  },
+  {
+   "bundle": "System/Library/Frameworks/EventKit.framework/PlugIns/CalendarDiagnosticExtension.appex",
+   "bundleIdentifier": "com.apple.eventkit.CalendarDiagnosticExtension",
+   "displayName": "CalendarDiagnosticExtension",
+   "extensionPoint": "com.apple.diagnosticextensions-service",
+   "principalClass": "CalendarDiagnosticExtension"
+  },
+  {
+   "bundle": "System/Library/Frameworks/ContactsUI.framework/PlugIns/MonogramPosterExtension.appex",
+   "bundleIdentifier": "com.apple.ContactsUI.MonogramPosterExtension",
+   "displayName": "Monogram",
+   "extensionPoint": "com.apple.posterkit.provider",
+   "principalClass": ""
+  },
+  {
+   "bundle": "System/Library/Frameworks/MediaPlayer.framework/PlugIns/MediaPlayerDiagnosticExtension.appex",
+   "bundleIdentifier": "com.apple.MediaPlayer.DiagnosticExtension",
+   "displayName": "MediaPlayerDiagnosticExtension",
+   "extensionPoint": "com.apple.diagnosticextensions-service",
+   "principalClass": "MediaPlayerDiagnosticExtension"
+  },
+  {
+   "bundle": "System/Library/Frameworks/HomeKit.framework/PlugIns/HomeKitCustomerDiagnosticExtension.appex",
+   "bundleIdentifier": "com.apple.HomeKit.HomeKitCustomerDiagnosticExtension",
+   "displayName": "HomeKitCustomerDiagnosticExtension",
+   "extensionPoint": "com.apple.diagnosticextensions-service",
+   "principalClass": "HomeKitCustomerDiagnosticExtension"
+  },
+  {
+   "bundle": "System/Library/Frameworks/HomeKit.framework/PlugIns/HomeKitDiagnosticExtension.appex",
+   "bundleIdentifier": "com.apple.HomeKit.diagnosticextension",
+   "displayName": "Diagnostic Extension",
+   "extensionPoint": "com.apple.diagnosticextensions-service",
+   "principalClass": "HomeKitDiagnosticExtension"
+  }
+ ],
+ "launchDaemons": [
+  "System/Library/LaunchDaemons/bootps.plist",
+  "System/Library/LaunchDaemons/com.apple.ABDatabaseDoctor.plist",
+  "System/Library/LaunchDaemons/com.apple.AssetCacheLocatorService.plist",
+  "System/Library/LaunchDaemons/com.apple.BTServer.avrcp.plist",
+  "System/Library/LaunchDaemons/com.apple.BTServer.le.plist",
+  "System/Library/LaunchDaemons/com.apple.BlueTool.plist",
+  "System/Library/LaunchDaemons/com.apple.BreadBoard.plist",
+  "System/Library/LaunchDaemons/com.apple.CoreAuthentication.daemon.plist",
+  "System/Library/LaunchDaemons/com.apple.DataDetectorsSourceAccess.plist",
+  "System/Library/LaunchDaemons/com.apple.DumpPanic.plist",
+  "System/Library/LaunchDaemons/com.apple.FileCoordination.plist",
+  "System/Library/LaunchDaemons/com.apple.GSSCred.plist",
+  "System/Library/LaunchDaemons/com.apple.GameController.gamecontrollerd.plist",
+  "System/Library/LaunchDaemons/com.apple.GenerativeFunctions.agentstored.plist",
+  "System/Library/LaunchDaemons/com.apple.IOAccelMemoryInfoCollector.plist",
+  "System/Library/LaunchDaemons/com.apple.MTLAssetUpgraderD.plist",
+  "System/Library/LaunchDaemons/com.apple.ManagedSettingsAgent.plist",
+  "System/Library/LaunchDaemons/com.apple.MobileFileIntegrity.plist",
+  "System/Library/LaunchDaemons/com.apple.MobileInternetSharing.plist",
+  "System/Library/LaunchDaemons/com.apple.NetworkLinkConditioner.plist",
+  "System/Library/LaunchDaemons/com.apple.OTACrashCopier.plist",
+  "System/Library/LaunchDaemons/com.apple.OTATaskingAgent.plist",
+  "System/Library/LaunchDaemons/com.apple.PerfPowerServices.plist",
+  "System/Library/LaunchDaemons/com.apple.PerfPowerServicesExtended.plist",
+  "System/Library/LaunchDaemons/com.apple.ProxiedCrashCopier.ProxiedDevice.plist",
+  "System/Library/LaunchDaemons/com.apple.PurpleReverseProxy.plist",
+  "System/Library/LaunchDaemons/com.apple.ReportCrash.plist",
+  "System/Library/LaunchDaemons/com.apple.ReportMemoryException.plist",
+  "System/Library/LaunchDaemons/com.apple.ReportSystemMemory.plist",
+  "System/Library/LaunchDaemons/com.apple.RestoreRemoteServices.restoreserviced.plist",
+  "System/Library/LaunchDaemons/com.apple.SCHelper.plist",
+  "System/Library/LaunchDaemons/com.apple.Safari.SafeBrowsing.Service.plist",
+  "System/Library/LaunchDaemons/com.apple.SecureBackupDaemon.plist",
+  "System/Library/LaunchDaemons/com.apple.SiriRequestService.plist",
+  "System/Library/LaunchDaemons/com.apple.SoundScapes.plist",
+  "System/Library/LaunchDaemons/com.apple.StatusKitAgent.plist",
+  "System/Library/LaunchDaemons/com.apple.TextInput.kbd.plist",
+  "System/Library/LaunchDaemons/com.apple.UserEventAgent-System.plist",
+  "System/Library/LaunchDaemons/com.apple.ValidUpdater.plist",
+  "System/Library/LaunchDaemons/com.apple.VoiceOverTouch.plist",
+  "System/Library/LaunchDaemons/com.apple.WirelessRadioManager.plist",
+  "System/Library/LaunchDaemons/com.apple.absd.plist",
+  "System/Library/LaunchDaemons/com.apple.accessibility.axassetsd.plist",
+  "System/Library/LaunchDaemons/com.apple.accessibility.axremoted.plist",
+  "System/Library/LaunchDaemons/com.apple.accessibility.heard.plist",
+  "System/Library/LaunchDaemons/com.apple.accessoryd.plist",
+  "System/Library/LaunchDaemons/com.apple.accessoryupdaterd.plist",
+  "System/Library/LaunchDaemons/com.apple.accountsd.plist",
+  "System/Library/LaunchDaemons/com.apple.adid.plist",
+  "System/Library/LaunchDaemons/com.apple.afcd.plist",
+  "System/Library/LaunchDaemons/com.apple.aggregated.addaily.plist",
+  "System/Library/LaunchDaemons/com.apple.airplayd.plist",
+  "System/Library/LaunchDaemons/com.apple.akd.plist",
+  "System/Library/LaunchDaemons/com.apple.alwaysonexclavesd.plist",
+  "System/Library/LaunchDaemons/com.apple.amsaccountsd.plist",
+  "System/Library/LaunchDaemons/com.apple.amsengagementd.plist",
+  "System/Library/LaunchDaemons/com.apple.amsondevicestoraged.plist",
+  "System/Library/LaunchDaemons/com.apple.analyticsagent.plist",
+  "System/Library/LaunchDaemons/com.apple.analyticsd.plist",
+  "System/Library/LaunchDaemons/com.apple.and.plist",
+  "System/Library/LaunchDaemons/com.apple.aned.plist",
+  "System/Library/LaunchDaemons/com.apple.announced.plist",
+  "System/Library/LaunchDaemons/com.apple.ap.adprivacyd.plist",
+  "System/Library/LaunchDaemons/com.apple.appleaccountd.plist",
+  "System/Library/LaunchDaemons/com.apple.appleh16camerad.plist",
+  "System/Library/LaunchDaemons/com.apple.appleidsetupd.plist",
+  "System/Library/LaunchDaemons/com.apple.appstorecomponentsd.plist",
+  "System/Library/LaunchDaemons/com.apple.appstored.plist",
+  "System/Library/LaunchDaemons/com.apple.apsd.plist",
+  "System/Library/LaunchDaemons/com.apple.askpermissiond.plist",
+  "System/Library/LaunchDaemons/com.apple.aslmanager.plist",
+  "System/Library/LaunchDaemons/com.apple.assetsd.plist",
+  "System/Library/LaunchDaemons/com.apple.assetsubscriptiond.plist",
+  "System/Library/LaunchDaemons/com.apple.assistant_cdmd.plist",
+  "System/Library/LaunchDaemons/com.apple.assistant_service.plist",
+  "System/Library/LaunchDaemons/com.apple.assistant_service.remora.plist",
+  "System/Library/LaunchDaemons/com.apple.assistantd.plist",
+  "System/Library/LaunchDaemons/com.apple.assistivetouchd.plist",
+  "System/Library/LaunchDaemons/com.apple.atc.plist",
+  "System/Library/LaunchDaemons/com.apple.atvcached.plist",
+  "System/Library/LaunchDaemons/com.apple.audio.acousticcalibrationd.plist",
+  "System/Library/LaunchDaemons/com.apple.audio.earcplayerd.plist",
+  "System/Library/LaunchDaemons/com.apple.audioanalyticsd.plist",
+  "System/Library/LaunchDaemons/com.apple.audiomxd.plist",
+  "System/Library/LaunchDaemons/com.apple.avconferenced.plist",
+  "System/Library/LaunchDaemons/com.apple.backboardd.plist",
+  "System/Library/LaunchDaemons/com.apple.backgroundassets.user.plist",
+  "System/Library/LaunchDaemons/com.apple.betaenrollmentd.plist",
+  "System/Library/LaunchDaemons/com.apple.biomed.plist",
+  "System/Library/LaunchDaemons/com.apple.biomesyncd.plist",
+  "System/Library/LaunchDaemons/com.apple.bluetoothd.plist",
+  "System/Library/LaunchDaemons/com.apple.bluetoothuiservice.plist",
+  "System/Library/LaunchDaemons/com.apple.bluetoothuserd.plist",
+  "System/Library/LaunchDaemons/com.apple.cache_delete.plist",
+  "System/Library/LaunchDaemons/com.apple.callhistoryd.plist",
+  "System/Library/LaunchDaemons/com.apple.cameracaptured.plist",
+  "System/Library/LaunchDaemons/com.apple.cameraispd.plist",
+  "System/Library/LaunchDaemons/com.apple.captiveagent.plist",
+  "System/Library/LaunchDaemons/com.apple.cdpd.plist",
+  "System/Library/LaunchDaemons/com.apple.centaurid.plist",
+  "System/Library/LaunchDaemons/com.apple.certui.relay.plist",
+  "System/Library/LaunchDaemons/com.apple.cfnetwork.AuthBrokerAgent.plist",
+  "System/Library/LaunchDaemons/com.apple.cfnetwork.cfnetworkagent.plist",
+  "System/Library/LaunchDaemons/com.apple.cfprefsd.xpc.daemon.plist",
+  "System/Library/LaunchDaemons/com.apple.chronod.plist",
+  "System/Library/LaunchDaemons/com.apple.ckdiscretionaryd.plist",
+  "System/Library/LaunchDaemons/com.apple.cksharingmanagementd.plist",
+  "System/Library/LaunchDaemons/com.apple.clocksyncd.plist",
+  "System/Library/LaunchDaemons/com.apple.cloudd.plist",
+  "System/Library/LaunchDaemons/com.apple.cloudpaird.plist",
+  "System/Library/LaunchDaemons/com.apple.cloudphotod.plist",
+  "System/Library/LaunchDaemons/com.apple.cloudtelemetryd.plist",
+  "System/Library/LaunchDaemons/com.apple.cmfsyncagent.plist",
+  "System/Library/LaunchDaemons/com.apple.cmio.ContinuityCaptureAgent.plist",
+  "System/Library/LaunchDaemons/com.apple.commandandcontrol.plist",
+  "System/Library/LaunchDaemons/com.apple.communicationtrustd.plist",
+  "System/Library/LaunchDaemons/com.apple.companiond.plist",
+  "System/Library/LaunchDaemons/com.apple.configd.plist",
+  "System/Library/LaunchDaemons/com.apple.contactsd.plist",
+  "System/Library/LaunchDaemons/com.apple.containermanagerd.plist",
+  "System/Library/LaunchDaemons/com.apple.contextstored.plist",
+  "System/Library/LaunchDaemons/com.apple.corecaptured.plist",
+  "System/Library/LaunchDaemons/com.apple.coredatad.plist",
+  "System/Library/LaunchDaemons/com.apple.coreduetd.plist",
+  "System/Library/LaunchDaemons/com.apple.corercd.plist",
+  "System/Library/LaunchDaemons/com.apple.coreservices.useractivityd.plist",
+  "System/Library/LaunchDaemons/com.apple.corespeechd.plist",
+  "System/Library/LaunchDaemons/com.apple.coresymbolicationd.plist",
+  "System/Library/LaunchDaemons/com.apple.countryd.plist",
+  "System/Library/LaunchDaemons/com.apple.crash_mover.plist",
+  "System/Library/LaunchDaemons/com.apple.crashreportcopymobile.plist",
+  "System/Library/LaunchDaemons/com.apple.ctkd.plist",
+  "System/Library/LaunchDaemons/com.apple.dasd.plist",
+  "System/Library/LaunchDaemons/com.apple.datastored.plist",
+  "System/Library/LaunchDaemons/com.apple.deferredmediad.plist",
+  "System/Library/LaunchDaemons/com.apple.deleted_helper.plist",
+  "System/Library/LaunchDaemons/com.apple.devicecheckd.plist",
+  "System/Library/LaunchDaemons/com.apple.devicemanagementclient.mdmd.plist",
+  "System/Library/LaunchDaemons/com.apple.devicemanagementclient.teslad.plist",
+  "System/Library/LaunchDaemons/com.apple.dhcp6d.plist",
+  "System/Library/LaunchDaemons/com.apple.diagnosticd.plist",
+  "System/Library/LaunchDaemons/com.apple.diagnosticextensionsd.plist",
+  "System/Library/LaunchDaemons/com.apple.diagnosticscheckupd.plist",
+  "System/Library/LaunchDaemons/com.apple.diagnosticspushd.plist",
+  "System/Library/LaunchDaemons/com.apple.diskarbitrationd.plist",
+  "System/Library/LaunchDaemons/com.apple.diskimagesiod.plist",
+  "System/Library/LaunchDaemons/com.apple.diskimagesiod.ram.plist",
+  "System/Library/LaunchDaemons/com.apple.diskimagespawner.plist",
+  "System/Library/LaunchDaemons/com.apple.distnoted.xpc.daemon.plist",
+  "System/Library/LaunchDaemons/com.apple.dmd.plist",
+  "System/Library/LaunchDaemons/com.apple.donotdisturbd.plist",
+  "System/Library/LaunchDaemons/com.apple.dprivacyd.plist",
+  "System/Library/LaunchDaemons/com.apple.driverkitd.plist",
+  "System/Library/LaunchDaemons/com.apple.dt.AutomationModeUI.plist",
+  "System/Library/LaunchDaemons/com.apple.dt.automationmode-writer.plist",
+  "System/Library/LaunchDaemons/com.apple.dt.fetchsymbolsd.plist",
+  "System/Library/LaunchDaemons/com.apple.dt.remotepairingdeviced.plist",
+  "System/Library/LaunchDaemons/com.apple.duetexpertd.plist",
+  "System/Library/LaunchDaemons/com.apple.eligibilityd.plist",
+  "System/Library/LaunchDaemons/com.apple.enhancedloggingd.plist",
+  "System/Library/LaunchDaemons/com.apple.fairplayd.T2.plist",
+  "System/Library/LaunchDaemons/com.apple.fairplaydeviceidentityd.plist",
+  "System/Library/LaunchDaemons/com.apple.familycircled.plist",
+  "System/Library/LaunchDaemons/com.apple.familynotificationd.plist",
+  "System/Library/LaunchDaemons/com.apple.featureaccessd.plist",
+  "System/Library/LaunchDaemons/com.apple.fitcore.plist",
+  "System/Library/LaunchDaemons/com.apple.fitcore.session.plist",
+  "System/Library/LaunchDaemons/com.apple.followupd.plist",
+  "System/Library/LaunchDaemons/com.apple.fpassetmanagerd.plist",
+  "System/Library/LaunchDaemons/com.apple.frauddefensed.plist",
+  "System/Library/LaunchDaemons/com.apple.fs_task_scheduler.plist",
+  "System/Library/LaunchDaemons/com.apple.fseventsd.plist",
+  "System/Library/LaunchDaemons/com.apple.ftp-proxy-embedded.plist",
+  "System/Library/LaunchDaemons/com.apple.fullkeyboardaccess.plist",
+  "System/Library/LaunchDaemons/com.apple.gamed.plist",
+  "System/Library/LaunchDaemons/com.apple.generativeexperiencesd.plist",
+  "System/Library/LaunchDaemons/com.apple.geoanalyticsd.plist",
+  "System/Library/LaunchDaemons/com.apple.geod.plist",
+  "System/Library/LaunchDaemons/com.apple.handwritingd.plist",
+  "System/Library/LaunchDaemons/com.apple.hangreporter.plist",
+  "System/Library/LaunchDaemons/com.apple.hangtelemetryd.plist",
+  "System/Library/LaunchDaemons/com.apple.hangtracerd.plist",
+  "System/Library/LaunchDaemons/com.apple.homed.plist",
+  "System/Library/LaunchDaemons/com.apple.homeenergyd.plist",
+  "System/Library/LaunchDaemons/com.apple.homeeventsd.plist",
+  "System/Library/LaunchDaemons/com.apple.homehubd.plist",
+  "System/Library/LaunchDaemons/com.apple.homepodsensed.plist",
+  "System/Library/LaunchDaemons/com.apple.homepodsettingsd.plist",
+  "System/Library/LaunchDaemons/com.apple.iapauthd.plist",
+  "System/Library/LaunchDaemons/com.apple.iapd.plist",
+  "System/Library/LaunchDaemons/com.apple.iconservices.iconservicesagent.plist",
+  "System/Library/LaunchDaemons/com.apple.idamd.plist",
+  "System/Library/LaunchDaemons/com.apple.identityservicesd.plist",
+  "System/Library/LaunchDaemons/com.apple.idscredentialsagent.plist",
+  "System/Library/LaunchDaemons/com.apple.idsremoteurlconnectionagent.plist",
+  "System/Library/LaunchDaemons/com.apple.imagent.plist",
+  "System/Library/LaunchDaemons/com.apple.imnotificationserviceagent.plist",
+  "System/Library/LaunchDaemons/com.apple.imtransferagent.plist",
+  "System/Library/LaunchDaemons/com.apple.ind-homepod.plist",
+  "System/Library/LaunchDaemons/com.apple.ind.plist",
+  "System/Library/LaunchDaemons/com.apple.installcoordination_proxy.plist",
+  "System/Library/LaunchDaemons/com.apple.installcoordinationd.plist",
+  "System/Library/LaunchDaemons/com.apple.intelligencecontextd.plist",
+  "System/Library/LaunchDaemons/com.apple.intelligenceflowd.plist",
+  "System/Library/LaunchDaemons/com.apple.intelligenceplatformd.plist",
+  "System/Library/LaunchDaemons/com.apple.intelligencetasksd.plist",
+  "System/Library/LaunchDaemons/com.apple.intelligentroutingd.plist",
+  "System/Library/LaunchDaemons/com.apple.iomfb_bics_daemon.plist",
+  "System/Library/LaunchDaemons/com.apple.iomfb_fdr_loader.plist",
+  "System/Library/LaunchDaemons/com.apple.iosdiagnosticsd.plist",
+  "System/Library/LaunchDaemons/com.apple.ioupsd.plist",
+  "System/Library/LaunchDaemons/com.apple.itunescloudd.plist",
+  "System/Library/LaunchDaemons/com.apple.itunesstored.plist",
+  "System/Library/LaunchDaemons/com.apple.jetpackassetd.plist",
+  "System/Library/LaunchDaemons/com.apple.jetsamproperties.J490.plist",
+  "System/Library/LaunchDaemons/com.apple.jetsamproperties.J491.plist",
+  "System/Library/LaunchDaemons/com.apple.knowledgeconstructiond.plist",
+  "System/Library/LaunchDaemons/com.apple.libsqlite3.dbtelemetryd.plist",
+  "System/Library/LaunchDaemons/com.apple.linkd.plist",
+  "System/Library/LaunchDaemons/com.apple.liveactivitiesd.plist",
+  "System/Library/LaunchDaemons/com.apple.localizationswitcherd.plist",
+  "System/Library/LaunchDaemons/com.apple.locationaccessstored.plist",
+  "System/Library/LaunchDaemons/com.apple.locationd.plist",
+  "System/Library/LaunchDaemons/com.apple.locationpushd.plist",
+  "System/Library/LaunchDaemons/com.apple.logd.plist",
+  "System/Library/LaunchDaemons/com.apple.logd_helper.plist",
+  "System/Library/LaunchDaemons/com.apple.logd_reporter.plist",
+  "System/Library/LaunchDaemons/com.apple.lsd.plist",
+  "System/Library/LaunchDaemons/com.apple.lskdd.plist",
+  "System/Library/LaunchDaemons/com.apple.mDNSResponder.plist",
+  "System/Library/LaunchDaemons/com.apple.mDNSResponderHelper.plist",
+  "System/Library/LaunchDaemons/com.apple.managedconfiguration.passcodenagd.plist",
+  "System/Library/LaunchDaemons/com.apple.managedconfiguration.profiled.plist",
+  "System/Library/LaunchDaemons/com.apple.manageddeviced.plist",
+  "System/Library/LaunchDaemons/com.apple.mdt.plist",
+  "System/Library/LaunchDaemons/com.apple.mediaanalysisd.plist",
+  "System/Library/LaunchDaemons/com.apple.mediaartworkd.plist",
+  "System/Library/LaunchDaemons/com.apple.medialibraryd.plist",
+  "System/Library/LaunchDaemons/com.apple.mediaparserd.plist",
+  "System/Library/LaunchDaemons/com.apple.mediaplaybackd.plist",
+  "System/Library/LaunchDaemons/com.apple.mediaremoted.plist",
+  "System/Library/LaunchDaemons/com.apple.mediaservicesbroker.app.plist",
+  "System/Library/LaunchDaemons/com.apple.mediasetupd.plist",
+  "System/Library/LaunchDaemons/com.apple.mediastream.mstreamd.plist",
+  "System/Library/LaunchDaemons/com.apple.memory-maintenance.plist",
+  "System/Library/LaunchDaemons/com.apple.messagesescrowd.plist",
+  "System/Library/LaunchDaemons/com.apple.midiserver-ios.plist",
+  "System/Library/LaunchDaemons/com.apple.misagent.plist",
+  "System/Library/LaunchDaemons/com.apple.mlhostd.plist",
+  "System/Library/LaunchDaemons/com.apple.mlruntimed.plist",
+  "System/Library/LaunchDaemons/com.apple.mobile.MCInstall.plist",
+  "System/Library/LaunchDaemons/com.apple.mobile.NRDUpdated.plist",
+  "System/Library/LaunchDaemons/com.apple.mobile.assertion_agent.plist",
+  "System/Library/LaunchDaemons/com.apple.mobile.cache_delete_app_container_caches.plist",
+  "System/Library/LaunchDaemons/com.apple.mobile.cache_delete_daily.plist",
+  "System/Library/LaunchDaemons/com.apple.mobile.heartbeat.plist",
+  "System/Library/LaunchDaemons/com.apple.mobile.house_arrest.plist",
+  "System/Library/LaunchDaemons/com.apple.mobile.insecure_notification_proxy.plist",
+  "System/Library/LaunchDaemons/com.apple.mobile.installd.plist",
+  "System/Library/LaunchDaemons/com.apple.mobile.keybagd.plist",
+  "System/Library/LaunchDaemons/com.apple.mobile.lockdown.plist",
+  "System/Library/LaunchDaemons/com.apple.mobile.notification_proxy.plist",
+  "System/Library/LaunchDaemons/com.apple.mobile.obliteration.plist",
+  "System/Library/LaunchDaemons/com.apple.mobile.softwareupdated.plist",
+  "System/Library/LaunchDaemons/com.apple.mobile.storage_mounter.plist",
+  "System/Library/LaunchDaemons/com.apple.mobile.storage_mounter_proxy.plist",
+  "System/Library/LaunchDaemons/com.apple.mobile.usermanagerd.plist",
+  "System/Library/LaunchDaemons/com.apple.mobile_diagnostics_relay.plist",
+  "System/Library/LaunchDaemons/com.apple.mobile_installation_proxy.plist",
+  "System/Library/LaunchDaemons/com.apple.mobileactivationd.plist",
+  "System/Library/LaunchDaemons/com.apple.mobileassetd.plist",
+  "System/Library/LaunchDaemons/com.apple.mobilecheckpoint.checkpointd.plist",
+  "System/Library/LaunchDaemons/com.apple.mobilegestalt.xpc.plist",
+  "System/Library/LaunchDaemons/com.apple.mobilestoredemod.plist",
+  "System/Library/LaunchDaemons/com.apple.mobilestoredemodhelper.plist",
+  "System/Library/LaunchDaemons/com.apple.mobiletimerd.plist",
+  "System/Library/LaunchDaemons/com.apple.modelcatalogd.plist",
+  "System/Library/LaunchDaemons/com.apple.modelmanagerd.plist",
+  "System/Library/LaunchDaemons/com.apple.mtmergeprops.plist",
+  "System/Library/LaunchDaemons/com.apple.nand.aspcarry.plist",
+  "System/Library/LaunchDaemons/com.apple.nand_task_scheduler.plist",
+  "System/Library/LaunchDaemons/com.apple.naturallanguaged.plist",
+  "System/Library/LaunchDaemons/com.apple.ndoagent.plist",
+  "System/Library/LaunchDaemons/com.apple.neagent-ios.plist",
+  "System/Library/LaunchDaemons/com.apple.nearbyd.plist",
+  "System/Library/LaunchDaemons/com.apple.nehelper-embedded.plist",
+  "System/Library/LaunchDaemons/com.apple.nesessionmanager.plist",
+  "System/Library/LaunchDaemons/com.apple.networkserviceproxy.plist",
+  "System/Library/LaunchDaemons/com.apple.nexusd.plist",
+  "System/Library/LaunchDaemons/com.apple.notifyd.plist",
+  "System/Library/LaunchDaemons/com.apple.nsurlsessiond.plist",
+  "System/Library/LaunchDaemons/com.apple.online-authd.xpc.plist",
+  "System/Library/LaunchDaemons/com.apple.osanalytics.osanalyticshelper.plist",
+  "System/Library/LaunchDaemons/com.apple.parsec-fbf.plist",
+  "System/Library/LaunchDaemons/com.apple.parsecd.plist",
+  "System/Library/LaunchDaemons/com.apple.passd.plist",
+  "System/Library/LaunchDaemons/com.apple.pcapd.plist",
+  "System/Library/LaunchDaemons/com.apple.pebbleplaysyncd.plist",
+  "System/Library/LaunchDaemons/com.apple.perceptionanalyticsd.plist",
+  "System/Library/LaunchDaemons/com.apple.perceptiond.plist",
+  "System/Library/LaunchDaemons/com.apple.perfdiagsselfenabled.plist",
+  "System/Library/LaunchDaemons/com.apple.pfd.plist",
+  "System/Library/LaunchDaemons/com.apple.photoanalysisd.plist",
+  "System/Library/LaunchDaemons/com.apple.photos.ImageConversionService.plist",
+  "System/Library/LaunchDaemons/com.apple.photos.VideoConversionService.plist",
+  "System/Library/LaunchDaemons/com.apple.pluginkit.pkd.plist",
+  "System/Library/LaunchDaemons/com.apple.pluginkit.pkreporter.plist",
+  "System/Library/LaunchDaemons/com.apple.powerd.plist",
+  "System/Library/LaunchDaemons/com.apple.powerdatad.plist",
+  "System/Library/LaunchDaemons/com.apple.powerexperienced.plist",
+  "System/Library/LaunchDaemons/com.apple.privatecloudcomputed.plist",
+  "System/Library/LaunchDaemons/com.apple.prngseedd.plist",
+  "System/Library/LaunchDaemons/com.apple.proactiveeventtrackerd.plist",
+  "System/Library/LaunchDaemons/com.apple.protectedcloudstorage.protectedcloudkeysyncing.plist",
+  "System/Library/LaunchDaemons/com.apple.proximitycontrold.plist",
+  "System/Library/LaunchDaemons/com.apple.racoon.plist",
+  "System/Library/LaunchDaemons/com.apple.rapportd.plist",
+  "System/Library/LaunchDaemons/com.apple.realitycamerad.plist",
+  "System/Library/LaunchDaemons/com.apple.relatived.plist",
+  "System/Library/LaunchDaemons/com.apple.remoteappintentsd.plist",
+  "System/Library/LaunchDaemons/com.apple.remoted.plist",
+  "System/Library/LaunchDaemons/com.apple.remotemanagementd.plist",
+  "System/Library/LaunchDaemons/com.apple.replayd.plist",
+  "System/Library/LaunchDaemons/com.apple.replicatord.plist",
+  "System/Library/LaunchDaemons/com.apple.retimerd.plist",
+  "System/Library/LaunchDaemons/com.apple.rtcreportingd.plist",
+  "System/Library/LaunchDaemons/com.apple.runningboardd.plist",
+  "System/Library/LaunchDaemons/com.apple.screensharingserver.plist",
+  "System/Library/LaunchDaemons/com.apple.scrod.plist",
+  "System/Library/LaunchDaemons/com.apple.searchtoold.plist",
+  "System/Library/LaunchDaemons/com.apple.securemessagingagent.plist",
+  "System/Library/LaunchDaemons/com.apple.security.cryptexd.plist",
+  "System/Library/LaunchDaemons/com.apple.securityd.plist",
+  "System/Library/LaunchDaemons/com.apple.securityuploadd.plist",
+  "System/Library/LaunchDaemons/com.apple.servicesintelligenced.plist",
+  "System/Library/LaunchDaemons/com.apple.shareddspd.plist",
+  "System/Library/LaunchDaemons/com.apple.sharereportingd.plist",
+  "System/Library/LaunchDaemons/com.apple.sharingd.plist",
+  "System/Library/LaunchDaemons/com.apple.shazamd.plist",
+  "System/Library/LaunchDaemons/com.apple.shazameventsd.plist",
+  "System/Library/LaunchDaemons/com.apple.sigmond.plist",
+  "System/Library/LaunchDaemons/com.apple.signpost.signpost_reporter.plist",
+  "System/Library/LaunchDaemons/com.apple.siriactionsd.plist",
+  "System/Library/LaunchDaemons/com.apple.siriappintentsd.plist",
+  "System/Library/LaunchDaemons/com.apple.siriinferenced.plist",
+  "System/Library/LaunchDaemons/com.apple.siriknowledged.plist",
+  "System/Library/LaunchDaemons/com.apple.sirittsd.plist",
+  "System/Library/LaunchDaemons/com.apple.sntpd.plist",
+  "System/Library/LaunchDaemons/com.apple.sociallayerd.plist",
+  "System/Library/LaunchDaemons/com.apple.soundanalysisd.plist",
+  "System/Library/LaunchDaemons/com.apple.spaceattributiond.plist",
+  "System/Library/LaunchDaemons/com.apple.spindump.plist",
+  "System/Library/LaunchDaemons/com.apple.splashboardd.plist",
+  "System/Library/LaunchDaemons/com.apple.sportsd.plist",
+  "System/Library/LaunchDaemons/com.apple.srp-mdns-proxy.plist",
+  "System/Library/LaunchDaemons/com.apple.storagekitd.plist",
+  "System/Library/LaunchDaemons/com.apple.storekitd.plist",
+  "System/Library/LaunchDaemons/com.apple.streaming_zip_conduit.plist",
+  "System/Library/LaunchDaemons/com.apple.sucontrollerd.plist",
+  "System/Library/LaunchDaemons/com.apple.suggestd.plist",
+  "System/Library/LaunchDaemons/com.apple.swcd.plist",
+  "System/Library/LaunchDaemons/com.apple.swiftuitraced.plist",
+  "System/Library/LaunchDaemons/com.apple.swtransparencyd.plist",
+  "System/Library/LaunchDaemons/com.apple.symptomsd-darwin.plist",
+  "System/Library/LaunchDaemons/com.apple.symptomsd-diag.plist",
+  "System/Library/LaunchDaemons/com.apple.symptomsd.distributed.plist",
+  "System/Library/LaunchDaemons/com.apple.symptomsd.helper.plist",
+  "System/Library/LaunchDaemons/com.apple.symptomsd.plist",
+  "System/Library/LaunchDaemons/com.apple.syncdefaultsd.plist",
+  "System/Library/LaunchDaemons/com.apple.sysdiagnose.plist",
+  "System/Library/LaunchDaemons/com.apple.sysdiagnose_helper.plist",
+  "System/Library/LaunchDaemons/com.apple.syslogd.plist",
+  "System/Library/LaunchDaemons/com.apple.systemstatusd.plist",
+  "System/Library/LaunchDaemons/com.apple.tailspind.plist",
+  "System/Library/LaunchDaemons/com.apple.tccd.plist",
+  "System/Library/LaunchDaemons/com.apple.telephonyutilities.callservicesd.plist",
+  "System/Library/LaunchDaemons/com.apple.terminusd.plist",
+  "System/Library/LaunchDaemons/com.apple.textcomposerd.plist",
+  "System/Library/LaunchDaemons/com.apple.thermalmonitord.plist",
+  "System/Library/LaunchDaemons/com.apple.threadradiod.plist",
+  "System/Library/LaunchDaemons/com.apple.timed.plist",
+  "System/Library/LaunchDaemons/com.apple.timezoneupdates.tzd.plist",
+  "System/Library/LaunchDaemons/com.apple.tipsd.plist",
+  "System/Library/LaunchDaemons/com.apple.toolkitd.plist",
+  "System/Library/LaunchDaemons/com.apple.translationd.plist",
+  "System/Library/LaunchDaemons/com.apple.transparencyStaticKey.plist",
+  "System/Library/LaunchDaemons/com.apple.transparencyd.plist",
+  "System/Library/LaunchDaemons/com.apple.triald.plist",
+  "System/Library/LaunchDaemons/com.apple.trustd.plist",
+  "System/Library/LaunchDaemons/com.apple.trustdFileHelper.plist",
+  "System/Library/LaunchDaemons/com.apple.tvosupdated.plist",
+  "System/Library/LaunchDaemons/com.apple.tvphotosourcesd.plist",
+  "System/Library/LaunchDaemons/com.apple.tvremoted.plist",
+  "System/Library/LaunchDaemons/com.apple.tzlinkd.plist",
+  "System/Library/LaunchDaemons/com.apple.uarpassetmanagerd.plist",
+  "System/Library/LaunchDaemons/com.apple.uarpd.plist",
+  "System/Library/LaunchDaemons/com.apple.uarphidd.plist",
+  "System/Library/LaunchDaemons/com.apple.uarppersonalizationd.plist",
+  "System/Library/LaunchDaemons/com.apple.usb.networking.addNetworkInterface.plist",
+  "System/Library/LaunchDaemons/com.apple.usbaudiod.plist",
+  "System/Library/LaunchDaemons/com.apple.usbctelemetryd.plist",
+  "System/Library/LaunchDaemons/com.apple.usernotificationsd.plist",
+  "System/Library/LaunchDaemons/com.apple.userprofilesd.plist",
+  "System/Library/LaunchDaemons/com.apple.uservaultd.plist",
+  "System/Library/LaunchDaemons/com.apple.videocodecd.plist",
+  "System/Library/LaunchDaemons/com.apple.videosubscriptionsd.plist",
+  "System/Library/LaunchDaemons/com.apple.voicebankingd.plist",
+  "System/Library/LaunchDaemons/com.apple.voiced.plist",
+  "System/Library/LaunchDaemons/com.apple.watchdogd.plist",
+  "System/Library/LaunchDaemons/com.apple.watchlistd.plist",
+  "System/Library/LaunchDaemons/com.apple.webinspectord.plist",
+  "System/Library/LaunchDaemons/com.apple.webkit.adattributiond.plist",
+  "System/Library/LaunchDaemons/com.apple.webkit.webpushd.plist",
+  "System/Library/LaunchDaemons/com.apple.wifi.hostapd.plist",
+  "System/Library/LaunchDaemons/com.apple.wifi.wapic.plist",
+  "System/Library/LaunchDaemons/com.apple.wifianalyticsd.plist",
+  "System/Library/LaunchDaemons/com.apple.wifid.plist",
+  "System/Library/LaunchDaemons/com.apple.wifip2pd.plist",
+  "System/Library/LaunchDaemons/com.apple.wifivelocityd.plist",
+  "System/Library/LaunchDaemons/com.apple.wirelessperceptiond.plist",
+  "System/Library/LaunchDaemons/com.apple.wpantund.plist",
+  "System/Library/LaunchDaemons/com.apple.xpc.roleaccountd.plist"
+ ],
+ "restore": {
+  "DeviceMap": [
+   {
+    "BDID": 2,
+    "BoardConfig": "j490ap",
+    "CPID": 33088,
+    "Platform": "t8140",
+    "SCEP": 0,
+    "SDOM": 1
+   },
+   {
+    "BDID": 6,
+    "BoardConfig": "j491ap",
+    "CPID": 33088,
+    "Platform": "t8140",
+    "SCEP": 0,
+    "SDOM": 1
+   }
+  ],
+  "ProductBuildVersion": "24V669",
+  "ProductVersion": "27.3",
+  "SupportedProductTypeIDs": {
+   "DFU": [
+    33587520,
+    100696384
+   ],
+   "Recovery": [
+    33587520,
+    100696384
+   ]
+  },
+  "SupportedProductTypes": [
+   "HomeAccessory17,1",
+   "HomeAccessory17,2"
+  ],
+  "SystemRestoreImageFileSystems": {
+   "141-74088-081.dmg.aea": "APFS",
+   "141-74174-084.dmg.aea": "APFS"
+  }
+ },
+ "systemVersion": {
+  "BuildID": "CAF19C62-F1FA-11F1-AD99-3EB5964FBBF1",
+  "ProductBuildVersion": "24V669",
+  "ProductCopyright": "1983-2026 Apple Inc.",
+  "ProductName": "Apple TVOS",
+  "ProductVersion": "27.3"
+ }
+}

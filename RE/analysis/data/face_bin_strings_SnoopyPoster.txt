@@ -1,0 +1,2337 @@
+      Loaded: %s
+   Deferring: %s
+  %s [%s] "%s" score:%s boosts:%s
+  NOT LOADED: %s (duplicate UUID detected)
+  [MA]        Loaded: %s
+ %ld downloading, %ld with nothing published.
+ Upright on 
+ content not staged despite a populated atomic instance.
+ ih8
+ the posted catalog asset is likely missing auto-asset metadata.
+ vhea
+!KKyydgb
+"A9jB
+"of3
+#fLue
+$__lazy_storage_$_backgroundDotsLayer
+$__lazy_storage_$_birthdayFormatter
+$__lazy_storage_$_dateFormatter
+$__lazy_storage_$_posterView
+$__lazy_storage_$_relativeFormatter
+$appl
+$defaultActor
+$hmtx
+$vmtxNWJ
+%gMue~wY
+%j*xr
+%s called with %s, this is invalid!
+%s has been gained, but a scene-load is already in flight.
+%s has been gained, preparing the next scene.
+%s is %ld%% through the evening routine interval.
+%s is %ld%% through the morning routine interval.
+%s is not within the evening routine interval.
+%s is not within the morning routine interval.
+%s: [%s:%s] locked but vended 0 entries 
+%s: [%s:%s] locked with %ld entrie(s) but none had a localContentURL 
+%s: could not determine the year!
+%s: failed lock for [%s:%s]: %@
+%s: failed to build URL for %s.%s
+%s: failed to determine season interval for: %s
+%s: failed to express interest in [%s:%s]: %@
+%s: failed to generate start-of-year dates!
+%s: failed to load data for %s
+%s: failed to obtain atomic instance for [%s:%s]
+%s: failed to parse JSON data: %@
+%s: failed to query current status for [%s:%s]: %@
+%s: failed unlock for [%s:%s]: %@
+%s: frame %ld is invalid for timeline %s!
+%s: invalid DayDigit configuration, digit=%ld day=%ld
+%s: invalid calendar event given: "%s"
+%s: looping the intro loop.
+%s: no status returned for [%s:%s]
+%s: removing intro loop as its looping interval has been exceeded.
+%s: removing intro loop as we can no longer reference our presence object!
+%s: removing intro loop as we detect attention.
+%s: removing intro loop as we failed to note its start time!
+%s: removing intro loop as we no longer detect presence.
+%s: seasonal almanac has no entry for %ld!
+%s: seasonal almanac is missing!
+%s: unexpected rendering mode (%s)
+%s: we do not have a valid AKAppleIDAuthenticationController!
+%{private}s
+&cv04
+&slng
+'ymH
+(AA9
+(CA9
+(kh8
+)!Am<
+)(@m+0Am 
+)ih8@yh
+*AA9K
+*Sb5h
+*ih8_
+*kb"
+*kzh
++eCAk%O
+,eIvf~xZ
+,eJvh|v]
+-@mh
+-ih8Nih8k
+.SFSoftNumeric-Medium
+.cxx_destruct
+.ss01
+.t@~`{psm{w]ic
+/private/var/tmp/esterbrookctl
+0Ua4j
+11initialSidet
+11orientation_t
+1Am`
+2atSi6origint
+2to_
+3key_
+3key_ScTyyt
+4from_
+4hO@
+4mode_t
+4type_t
+4zO@
+5($@m*,Am
+5NE+k
+5event_t
+5lower_AA5uppert
+5pKe0AN
+5scene_
+5state_t
+5valuetSg
+5|fzo{cnxlvf
+6'|zK`x(d.c]r
+6_qB
+6expiry_t
+8category_t
+8position_t
+9AA9(
+9AA9)
+9direction_
+9ih8H`
+9ih8Xyh
+9ih8\yh
+:AA9H
+:ih8Yyh
+:yI|T
+; it is not a root-owned directory.
+<AA9
+=:aP
+===== Begin Esterbrook Scene History Log =====
+====== End Esterbrook Scene History Log ======
+=w6lZ
+=wR@
+=yN@
+=zJ@
+>(Em{
+?SnoopyPoster
+@"<PRPosterAmbientEnvironment>"16@0:8
+@"<PRPosterContents>"16@0:8
+@"NSString"16@0:8
+@"NSString"8@?0
+@"PRPosterContentOcclusionRectSet"16@0:8
+@"PRPosterEnvironmentContext"16@0:8
+@"PRPosterHostContext"16@0:8
+@"PRTimeFontConfiguration"16@0:8
+@"UIColor"
+@"UIColor"16@0:8
+@"UITraitCollection"16@0:8
+@24@0:8@"NSCoder"16
+@24@0:8^{_NSZone=}16
+@48@0:8{CGRect={CGPoint=dd}{CGSize=dd}}16
+@9(!HJ
+@9RF
+@SnoopyPoster
+@_UG_@
+AA9*
+ABG_
+AEG_
+AEG_AAyAAyAAyAAyAAy
+AEG_ACyACyACyACyACy
+AGG_ADyADyADyADyADy
+AHySSSgGGAMGSgAAyAAyAgHy
+AJySSSgGGAOGSgAAyAAyAiJy
+AKySSSgGGAPGSgADyADyAjKy
+AOIYw~
+ATOMIC_INSTANCE_DOWNLOADED
+ATOMIC_INSTANCE_ELIMINATED
+ATOMIC_INSTANCE_NO_ENTRIES
+Adaptive Display is %{public}s. Animations will trigger via %{public}s.
+Ae9)
+Alignment
+All MobileAsset-supplied scenes are now available.
+AllCases
+Anchor
+AnchorPosition
+AnchoredCodingKeys
+AnimatingState
+AnimatingState is already [%s]; don't do anything.
+Animation already finished, don't need to start animation.
+AnimationCounter
+AnimatorState
+AnyCodingKeys
+Aphelion
+April Fools' Day
+Asset [%s] cannot be vended: %@
+Asset [%s] has a downloaded instance that does not match the configured entries; treating as unavailable.
+Asset [%s] has no content published (downloaded instance vends zero entries).
+Asset [%s] has no set state yet (%ld).
+Asset [%s] is available (%ld entrie(s)).
+Asset [%s] is downloading.
+Asset [%s] is not staged yet.
+Asset [%s] was already unlocked.
+Asset locked: [%s]
+Asset unlocked: [%s]
+AssetAvailability
+AssetLock
+AssetManager
+Async fetch for a %s mode scene timed out!
+Atlas
+AtlasDirectoryAttributes
+AtlasImageCache
+AttachedCodingKeys
+Attention %s detected.
+B24@0:8@"CLLocationManager"16
+B24@0:8@"Protocol"16
+BA9(
+BA9*
+BE9(
+Ba*gpx}w
+BackgroundCodingKeys
+Backlight entered full-luminance mode.
+Backlight entered low-luminance mode.
+Based off of Siri language ("%s"), this user should see Lunar New Year scenes.
+Based off of locale language ("%s"), this user should see Lunar New Year scenes.
+Based off of locale region ("%s"), this user should see Lunar New Year scenes.
+Be.gox|x
+Best scene fetch timeout fired, but the fetch has already completed successfullly.
+Birthday
+Birthday fetch for [%s] threw: %@
+Body
+BoostIdentifier
+Boosting "%s" due to weather tag match for %s
+Boosting "%s" due to weather tag match for %s (simulated)
+BottomCodingKeys
+Bss02
+Building calendar boost map from DynamicDates.
+CA9*
+CAAction
+CFF 
+CFString
+CGColor
+CGImage
+CGPoint
+CGR`w
+CGRect
+CGSize
+CLAuthorizationStatus
+CLLocationManagerDelegate
+CNKeyDescriptor
+CacheStrategy
+Cached image at index: %ld with name: %s
+Caching image frame named: %s at index: %ld
+Calendar source awaiting first unlock.
+Calendar source dispatching first unlock handler to the main queue.
+Calendar source first unlock handler aborted.
+Calendar source first unlock handler complete.
+Calendar source first unlock handler starting.
+Calendar source notification observers added.
+Calendar source notification observers removed.
+Calendar source notified of Me Card change.
+Calendar source notified of a HealthKit user characteristics data change.
+Calendar source notified of first unlock. Sleeping 2 seconds before executing handler.
+CalendarBoostMap
+CalendarCodingKeys
+CalendarEvent
+CalendarSource
+CalendarSource has no boost identifier "%s"!
+CalendarSource using simulated date of %s.
+Call state is now: %s.
+Canceling sound recogntion task for identifier: %s
+CenterCodingKeys
+CenterPinCodingKeys
+Charles Schulz's Birthday
+Checking for stores or sources that support scene boosting.
+Checking if MobileAsset has fresher dynamic date data for us.
+ChronologicalEntry
+ClockwiseCodingKeys
+CodingKeys
+Condition as of %s: %s
+CoordinateCodingKeys
+Coordinator
+CoreFoundation
+CoreGraphics
+Could not create URL for image name: %s
+Could not create URL for image name: %s in subdirectory: %s
+Could not create image source at url: %s
+Could not determine region from curent Locale! Skipping dynamic event "%s".
+Could not determine top score! Returning a random generic scene.
+Could not determine valid asset directory name for "%s"!
+Could not encode model: 
+Could not find scene named: %s
+Could not get color space from image
+Could not load scene data from url: %s
+Counterclockwise
+CounterclockwiseCodingKeys
+Currently tracked weather condition: %s%s
+CustomCodingKeys
+D$Bkz
+DailySnoopyConstants
+DailySnoopyView
+DateManager
+DayDigit
+DayRule
+DayUnit
+DebugLoopingIndicator
+DebugModel
+DebugPresenceIndicator
+DebugSceneLabel
+Decoding default dynamic date plist failed due to corrupted data for url: %s. Error: %s
+Decoding default dynamic date plist failed for url: %s. Error: %s
+Decoding default dynamic date plist failed for url: %s. Key '%s' not found: %s; codingPath: %s
+Decoding default dynamic date plist failed for url: %s. Type '%s' mismatch: %s; codingPath: %s
+Decoding default dynamic date plist failed for url: %s. Value '%s' not found: %s; codingPath: %s
+Decoding scene failed at url: %s. Error: %s
+Decoding scene failed at url: %s. Key '%s' not found: %s. codingPath: %s
+Decoding scene failed at url: %s. Type '%s' mismatch: %s. codingPath: %s
+Decoding scene failed at url: %s. Value '%s' not found: %s. codingPath: %s
+Decoding scene failed becasue of corrupted data for url: %s.
+DefaultDynamicDates
+DefaultDynamicDates.plist
+Description for current scene
+DeviceCodingKeys
+DeviceSource
+DeviceSource has no boost identifier "%s"!
+DeviceState
+DigitCodingKeys
+Direction
+Directory
+Discarding %s scene [%s]: this load was superseded while we were selecting it.
+Discarding superseded load of [%s] for mode [%s]; releasing its MobileAsset lock.
+DisplayStyle
+DisplayStyleManager
+DisplayStyleManager: %s night mode.
+DisplayStyleManager: state unexpectedly set back to indeterminate!
+DisplayStyleState
+DownCodingKeys
+Due to language/region settings, this user will not see Lunar New Year scenes.
+DynamicDate
+DynamicDateStore
+DynamicDateStore failed to convert calendar event "%s" to a notable date type!
+DynamicDateStore is parsing dates
+DynamicDates boost map updated with data from MobileAssets.
+DynamicDates.plist
+E%Ckz
+EitherCodingKeys
+Element
+Encountered an unexpected SeasonAlmanacJSONEntry configuration: %s
+Encountered invalid calendar event type in dynamic event data: "%s"!
+EndBehavior
+Equinox
+Error description: %s
+Error: Could not delete payload at payload: 
+Error: Could not read payload from: 
+Error: Failed to write payload: 
+Error: refusing to use rendezvous directory at 
+Esterbrook-Regular
+Esterbrook.Asset
+Esterbrook.AtlasImageCache
+Esterbrook.Calendar
+Esterbrook.Coordinator
+Esterbrook.Device
+Esterbrook.DynamicDates
+Esterbrook.Engine
+Esterbrook.Focus
+Esterbrook.Frecency
+Esterbrook.Health
+Esterbrook.Internal
+Esterbrook.Location
+Esterbrook.NightMode
+Esterbrook.Noise
+Esterbrook.NowPlaying
+Esterbrook.Presence
+Esterbrook.Routine
+Esterbrook.Scene
+Esterbrook.SceneStore
+Esterbrook.SceneView
+Esterbrook.Sprite
+Esterbrook.Telephony
+Esterbrook.Timer
+Esterbrook.Weather
+Esterbrook.color.plist
+EsterbrookControl
+EsterbrookControlSceneListResponseNotification
+EsterbrookHealthStore
+EsterbrookLocation
+EsterbrookNotifier
+EsterbrookWeatherCondition
+Evening routine interval is from %s to %s.
+ExactCodingKeys
+ExcludingCodingKeys
+ExclusionType
+Expected to be able to unlock a MobileAsset [%s], but we didn't have a lock stored.
+Expressing interest in [%s].
+FacingCodingKeys
+FadeOutCodingKeys
+Failed to calculate next-top-of-hour!
+Failed to convert SeasonAlmanacJSONEntry date: %s
+Failed to create default dynamic date plist URL!
+Failed to create image for undrawn frame at index: %ld
+Failed to create pre-drawing context
+Failed to fetch enrolled profiles from the profile store: %@
+Failed to initialize Bundle at path: %s
+Failed to initialize MAAutoAssetSet for [%s:%s]: %@
+Failed to initialize SeasonAlmanacAnnual from SeasonAlmanacJSONEntry; not all dates could be determined: %s
+Failed to load dynamic date plist as data from URL %s with error: %@
+Failed to lock MobileAsset content (dynamic dates).
+Failed to parse %s
+Failed to reclaim any stale lock for [%s:%s]: %@
+Falling back to a generic scene after %sms.
+Fatal error
+FetchResult
+Fetched scene for %s mode in %sms, which exceeded the timeout.
+Fetched scene for %s mode in %sms.
+Fetching birthdays from birthday manager.
+FhZacK
+FileAttributeKey
+FileAttributeType
+FileManager failed to enumerate scenes bundle at url: %s.
+FocusCodingKeys
+FocusMode
+FocusSource
+FocusSource has no boost identifier "%s"!
+Forecast for %s has WeatherKit condition: %s. Mapping to Esterbrook condition: %s.
+ForefrontCodingKeys
+ForegroundCodingKeys
+Foundation
+FrecencyDictionary
+FrecencyDictionary failed to look up scene [%s] in the scene store!
+FrecencyStore
+FrecencyStore has no boost identifier "%s"!
+FrecencyStore is an async scene boost provider!
+FreezeCodingKeys
+Frequency and recency history was reset via esterbrookctl.
+F{zs
+G10conditions_t
+GAQGAAyAAyAAyAlQGA3_GAYGAAyAAyAAyAAy
+GAQGACyACyACyAlQGA3_GAYGACyACyACyACy
+GASGADyADyADyAnSGA5_GA_GADyADyADyADy
+GGACGAEGAGySdGGAAyAAyAAyAAyAJyAKy
+GGAEGAGGAIySdGGAAyAAyAAyAAyALyACyAByACyAD_ARQPGG_AAyAAyAdJGAWGQPGGA13_GAEGAGGA17_GQPGG
+GGAEGAGGAIySdGGACyACyACyACyALyAByAAyAByAD_ARQPGG_ACyACyAdJGAWGQPGGA13_GAEGAGGA17_GQPGG
+GGAFGAHGAJySdGGADyADyADyADyAMyACy
+GGAYGAWyAEGGA101_GAWyA94_GG
+GGAYGAWyAEGGA101_GAWyA94_GGAUG
+GGG_G
+GGSgAByAByABy
+GG_AAyAAyAAyAByACy
+GG_ACyACyACyAAyABy
+GG_ADyAAyAAyA10_AWySSSgGGA46_GSgAAyAAyA41_AWy
+GG_ADyACyACyA10_AWySSSgGGA46_GSgACyACyA41_AWy
+GG_ADyADyADyAEyACy
+GG_AFyADyADyA12_AYySSSgGGA48_GSgADyADyA43_AYy
+GIgyy_
+GSg_ACt
+GSg_ADt
+G_AAy
+G_AXQo_
+G_AXQo__Qo_
+GenericCodingKeys
+GroundCodingKeys
+GroupRecency
+GroupRecencyRecord
+G{ypuj
+G{yr
+G|yr
+HEP[
+Hand
+HandAttributes
+HandCodingKeys
+HandSize
+Headline
+Health store awaiting first unlock.
+Health store notified of first unlock.
+HealthCategory
+HealthCodingKeys
+HealthSource
+HealthSource has no boost identifier "%s"!
+Hkh8
+Hkh8I
+Horizontal
+HorizontalCodingKeys
+HourCodingKeys
+Hourly condition is now: %s
+Hss03
+H|ypui
+IdealizedCodingKeys
+Ieg_
+Iegn_
+Iegy_
+IgnoredCodingKeys
+Ignoring prepareNextScene(%s) while a scene is forced via esterbrookctl.
+Ii(8
+Incorrect actor executor assumption; Expected same executor as 
+IndexMappingBehavior
+Initialized scene coordinator.
+Interest in [%s] registered against a set that is not yet serviced (%ld).
+Invalid dynamic event "%s": end date (%s) is before start date (%s)! Skipping.
+Invalid number of keys found, expected one.
+IrZ]iQ>
+I|yqti
+JA@9
+JnZZ\\ppsxtk
+JnZ[]\
+J|Ix_
+Kc=sFh
+Kia8
+Kiv8
+Kix8
+Knfsk;
+KqZ^jR>
+K|QuXyb
+K}yq
+K}ys
+LNgXy
+Laying out spriteView for [%s] of scene [%s] for mode [%s] with [%s].
+LeftCodingKeys
+Loaded dynamic dates from: %s
+Loading [%s] for mode [%s]
+Loading sprite views of scene [%s] for mode [%s]
+Location %s.
+Location manager did change authorization: %s
+Location manager failed with error: %@
+Location permission is indeterminate. No location will be available to support the face unless it is granted.
+Location permission not granted. No location will be available to support the face.
+LoopCodingKeys
+LoopIntroCodingKeys
+LoopOutroCodingKeys
+LoopingState
+Low power mode is now %s.
+LowPowerModeMonitor
+LowerHalfCodingKeys
+LsHPjU
+LunarNewYear
+L}hvW
+MA@9
+MA@9j
+MRNowPlayingController indicated that playback has started, though we were already in that state.
+MRNowPlayingController indicated that playback has started.
+MRNowPlayingController indicated that playback has stopped, though we were already in that state.
+MRNowPlayingController indicated that playback has stopped, though we were already in the cooldown state.
+MRNowPlayingController indicated that playback has stopped.
+MRNowPlayingController reports playback state is %s
+MRNowPlayingController request returned an error: "%s"
+MRNowPlayingControllerDelegate
+MRPlaybackState
+Marking %s as rendered at %s.
+Marking scene [%s] as rendered at %s.
+MiddleCodingKeys
+MidgroundCodingKeys
+MinuteCodingKeys
+MobileAsset outstanding scene count: %ld (%ld downloading, %ld with nothing published)
+MobileAsset-supplied dynamic dates are not available for use.
+MobileassetCodingKeys
+Morning routine interval is from %s to %s.
+MultiUserBirthdayManager
+MusicCodingKeys
+M|YpOxWzQ
+M}B@GMqf{U
+NCFStringRef
+NCGImageRef
+NNSFileAttributeKey
+NNSFileAttributeType
+NNSURLResourceKey
+NSCoding
+NSCopying
+NSObject
+NSSecureCoding
+NSUIDisplayStyle
+NTKEsterbrookDensity
+NTKEsterbrookFaceViewClearOverrideTime
+NTKEsterbrookFaceViewUpdateOverrideTime
+NTKEsterbrookSceneBackgroundView
+NTKEsterbrookSceneDialView
+NTKEsterbrookSceneLoader
+NTKEsterbrookScenePalette
+NTKEsterbrookSceneTimeOverrideManager
+NTKEsterbrookSceneTritiumSupport
+NTKEsterbrookSceneView
+NTKFaceState
+NTKScreenState
+NightModeCodingKeys
+NightModeSource
+NightModeSource has no boost identifier "%s"!
+No downloaded content to lock for [%s] (%ld).
+No dynamic dates URL given, dynamic dates will not be considered!
+No image name for frame index: %ld
+No need to refresh forecast at this time.
+No need to refresh forecast at this time: a fetch has already been initiated.
+No stale lock to reclaim for [%s].
+Noise state is now: %s.
+NoiseCodingKeys
+NoiseSource
+NoiseSource has no boost identifier "%s"!
+NoiseType
+NoneCodingKeys
+NortheastCodingKeys
+NorthwestCodingKeys
+Not yet time to prepare the next scene for auto-animation.
+NotableDate
+NotableDateType
+NotableDates that do not use fixed DateComponents should subclass and override isToday()!
+NotificationPayload
+NotificationType
+Notifying finished playback for scene:[%s]
+Notifying started playback for scene:[%s]
+Now Playing state is now: %s.
+NowPlayingSource
+NowPlayingSource has no boost identifier "%s"!
+Nss04
+N|I{WmJy`
+N|Xj_jz~yz
+N|ZrO|a
+N}B?EKrj~T
+N}ZqO|`
+OS/2
+ObjectWillChangePublisher
+Okfvokmn
+Optional<String>
+OrRuJwz
+Orientation
+OtaYlWxm
+Out of bound frame; requested (%ld) but there are only %s frames)
+O|UvZze~f\
+PRPosterEnvironment
+PRPosterRenderingEnvironment
+PRRenderingMode
+PassiveCameraState
+Pausable
+Pausing live animation for scene [%s].
+Perihelion
+PinCodingKeys
+Pivot
+Placeable
+PlaceholderCodingKeys
+Placement
+Plane
+Point
+PosterKit
+PosterView
+Pr60qPH
+Predrawing failed for image at index: %ld with name: %s
+PreferredCodingKeys
+Preparing the next scene due to auto-animation timer firing.
+Presence (far) has been detected.
+Presence (near) has been detected.
+Presence is no longer detected.
+PresenceState
+ProfileStore has no enrolled accounts; no birthday functionality possible.
+ProgressingCodingKeys
+PtZlg^
+PtaZlWyl
+P}Ws1.B,us
+QgjQtCh
+QvYxZ
+R,ij
+RangeCodingKeys
+RawValue
+Received a day changed notification.
+Received a significant location change notification.
+Received a significant time change notification.
+Received a time zone change notification.
+Received a time zone or significant time change notification.
+Received an error from MRNowPlayingController: "%s"
+Received for [%s]: %s
+Received: MTTimerManagerFiringTimerChanged.
+Received: MTTimerManagerStateReset.
+Received: MTTimerManagerTimersChanged.
+Received: TUCallCenterCallStatusChanged.
+Reclaimed a stale lock left over from a previous launch for [%s].
+RelativeCodingKeys
+RemoveCodingKeys
+Removing sprite views for mode [%s]
+Requesting current workout snapshot returned an error: %s
+RequiredCodingKeys
+ResourceBundleClass
+Restarting sound recogntion task for identifier [%s]
+Returning undrawn frame at index %ld
+RightCodingKeys
+Rn)a
+Rotation
+RoutineCodingKeys
+RoutineSource
+RoutineSource has no boost identifier "%s"!
+RoutineType
+Rq93rQH
+Running sound recogntion request for identifier [%s]
+R}Y{UwVwY{b
+SDyS2SG
+SDyS2SGSg
+SDySS
+SDySSScTyyt
+SDySi
+SDySiSo7CALayerCG
+SNySiG
+SS3key_
+SS3key_t
+SSIego_
+SSSg
+SSSgz_Xx
+SS_SSt
+STARTUP_ACTIVATED
+SaySSG
+SaySSGSg
+SaySSGz_Xx
+SaySo25MAAutoAssetSetAtomicEntryCGSg
+SaySo25MAAutoAssetSetAtomicEntryCGSgz_Xx
+SaySo7MTTimerCG
+SayyXlG
+SbSg
+ScA_pSg
+ScCySaySo7MTTimerCG
+ScCySo20MAAutoAssetSetStatusCSg
+ScCySo7NSErrorCSg
+ScCyyt
+ScPSg
+ScTyyt
+SccySo8NSNumberCSg_ACt
+Scene
+Scene History by Scene Name:
+Scene History by Time:
+Scene [%s] utilizing DayDigit(%ld, %ld) providing sprite x-offset: %f
+Scene already loaded!
+Scene coordinator added notification observers.
+Scene coordinator deinitialized.
+Scene coordinator paused.
+Scene coordinator removed notification observers.
+Scene coordinator resuming.
+Scene loaded; displayMode=.live and animatingState=.playing, starting animation
+Scene request timeout stats: 
+Scene scorer failed to look up winning scene [%s] in the scene store!
+Scene scorer result was accessed multiple times! (state: %s)
+Scene scorer state: %s
+Scene scorer task was cancelled.
+Scene scorer will score all %ld available scenes [%s].
+Scene store is initializing.
+Scene store loaded %ld scenes.
+SceneBackgroundView
+SceneBoost
+SceneBoostAsyncProvider
+SceneBoostProvider
+SceneBoostValue
+SceneContainerView
+SceneDecodingError
+SceneDescriptionModel
+SceneDialLayout
+SceneDialView
+SceneDisplayMode
+SceneEngine
+SceneEngine paused.
+SceneEngine resuming.
+SceneInfo
+SceneLayout
+SceneLayoutAttributes
+SceneListResponse
+SceneLoader
+ScenePalette
+ScenePlaybackDelegate
+SceneRequestState
+SceneRequestStats
+SceneScore
+SceneScorer
+SceneScorerDataProvider
+SceneStore
+SceneStore checking for availability of MobileAsset-supplied scene content.
+SceneStore failed to observe [%s] for [%s]: %u
+SceneStore failed to observe mobileassetd startup: %u
+SceneStore found %ld loaded MobileAsset scene(s) whose content is gone!
+SceneStore has every scene's assets on disk; no MobileAsset delivery to await.
+SceneStore notified that MobileAsset eliminated the content for [%s].
+SceneStore notified that MobileAsset finished downloading [%s].
+SceneStore notified that MobileAsset has no content published for [%s].
+SceneStore notified that mobileassetd restarted; re-expressing needs and reconciling.
+SceneStore observing MobileAsset delivery for %ld scene(s).
+SceneStore re-verified loaded MobileAsset scenes; all still vendable.
+SceneStore re-verifying %ld loaded MobileAsset scene(s) after daemon restart.
+SceneStore returning [%s] to the MobileAsset pool: its content is no longer lockable.
+SceneTimeOverrideManager
+SceneView
+Scorer determined winning scene: %s [%s].
+Scorer determining winning scene from %ld possibilities.
+Scorer was unable to compute a best scene, returning a random generic scene instead!
+Scoring resulted in multiple winning scenes; chosing one at random.
+Sd9remaining_t
+SdSg
+Season almanac: %s
+SeasonAlmanac
+SeasonAlmanacAnnual
+SeasonAlmanacJSONAnnual
+SeasonAlmanacJSONEntry
+SeasonAlmanacJSONPhenom
+Settings query failed to return an allowPersonalContentAccess value for [%s].
+Settings query for [%s] threw: %@
+SgGG
+SgGGAAyAAyAAyAByACyA__A_A_A_QPGGAUGA3_GAQGAAyAAyAAyAByACyAAyAAyAAyA10_A23_GAOGAWySSGG_AAyAAyAAyAAy
+SgGGACyACyACyAAyAByA__A_A_A_QPGGAUGA3_GAQGACyACyACyAAyAByACyACyACyA10_A23_GAOGAWySSGG_ACyACyACyACy
+SgGGADy
+SgGGADyADyADyAEyACyA1__A1_A1_A1_QPGGAWGA5_GASGADyADyADyAEyACyADyADyADyA12_A25_GAQGAYySSGG_ADyADyADyADy
+SgGGAGy
+SgGGAIy
+SgGGAJy
+SgGGQPGG
+SgGGQPGG_AAyAAyAE
+SgGGQPGG_ADyADyAC
+SgGGQPGG_AFyAFyAE
+SgGGt
+SgIegg_
+SgXw
+SgXwz_Xx
+Sg_ABt
+Should refresh forecast: last fetch attempt resulted in an error.
+Should refresh forecast: last fetch was for a previous hourly forecast.
+Should refresh forecast: last fetch was in the future.
+Should refresh forecast: minimum distance change threshold crossed.
+Should refresh forecast: minimum refresh interval exceeded.
+Should refresh forecast: we've acquired an almanac since the last fetch.
+ShuffledSceneProvider
+ShuffledSceneProvider tried to pop a scene when the shuffled array is already empty! (scene count: %ld)
+ShySSG
+Si4unit_t
+Si5index_Si5countt
+Si5start_Si3end
+Si5start_Si3endt
+Si6offset_
+SiSg
+SiSpy
+Side
+SignificantTimeChangeNotification
+Skipping dynamic event "%s": current region "%s" is in disallowed region set: %s
+Skipping dynamic event "%s": current region "%s" not in required region set: %s
+SkylineCodingKeys
+SleepMonitor
+SleepMonitor.eveningInterval failed to retrieve no-context evening interval dates!
+SleepMonitor.morningInterval failed to retrieve no-context morning interval dates!
+Snoopy Scene Coordinator
+Snoopy is animating a scene
+Snoopy look name
+SnoopyDistance
+SnoopyFeatureFlags
+SnoopyLook
+SnoopyModel
+SnoopyPoster
+SnoopyPoster.NTKFaceState
+SnoopyPoster.SceneBackgroundView
+SnoopyPoster.SceneDialView
+SnoopyPoster.ScenePalette
+SnoopyPoster.SleepMonitor
+SnoopyPoster.SpriteAnimator
+SnoopyPoster.SpriteView
+SnoopyPoster/SnoopyPosterController.swift
+SnoopyPosterController
+SnoopyPosterExtension
+SnoopyPosterModel
+SnoopyPresence
+SnoopySceneCoordinator
+SnoopySceneCoordinatorDelegate
+So10CLLocationC
+So10CLLocationCSg
+So12TUCallCenterC
+So13CADisplayLinkCSg
+So13HKHealthStoreCSg
+So14CNContactStoreCSg
+So14MTTimerManagerC
+So14UPProfileStoreC
+So15CNKeyDescriptor_p
+So15NSDateFormatterC
+So15NSDateFormatterCSg
+So16NSDateComponentsCSg
+So17CLLocationManagerC
+So17NSMutableIndexSetC
+So17OS_dispatch_queueC
+So18CLKClockTimerTokenCSg
+So18_HKWorkoutObserverCSg
+So20MAAutoAssetSetStatusCSg
+So22MRNowPlayingControllerC
+So22UIViewPropertyAnimatorCSg
+So27NSRelativeDateTimeFormatterCSg
+So28PRPosterRenderingEnvironment_p
+So33AKAppleIDAuthenticationControllerCSg
+So6UIFontC
+So6UIViewC
+So6UIViewCSg
+So7CALayerCSg
+So7NSErrorCSg
+So7NSTimerCSg
+So7UIColorC
+So7UILabelCSg
+So8CAAction_p
+So8NSObjectC
+So8NSObjectCSg
+So8NSObject_p
+So8NSStringC
+Solstice
+Sound recognition session failed for identifier [%s]: %@
+SoundRecognizer
+SoundRecognizerDelegate
+SoutheastCodingKeys
+SouthwestCodingKeys
+Sprite
+Sprite animator's display link is already animating. Don't do anything.
+SpriteAnimationAttributes
+SpriteAnimator
+SpriteAnimator has no animation observer, cannot notify of first rendered frame of %s!
+SpriteAnimatorObserver
+SpriteView
+SpriteViewDelegate
+Started listening to the EntityKit stream.
+Started location updates.
+Starting auto-animation timer updates.
+Starting live animation for scene [%s].
+Starting sound recogntion task for identifier [%s]
+Starting sprite animator animation for [%s].
+State
+Stopped listening to the EntityKit stream.
+Stopped location updates.
+Stopping clock timer updates.
+Stopping sprite animator animation for [%s].
+Storage
+SwatchView
+Switching to presence-driven animations.
+Switching to timer-driven animations.
+System/Library/PrivateFrameworks/NanoTimeKitAssets.bundle
+SystemUITraits
+T(yj
+T(yu
+T)(@m+0Am
+T)ih
+T*ih
+T@"<PRPosterAmbientEnvironment>",R,N
+T@"<PRPosterContents>",R,N
+T@"CALayer",N,&
+T@"NSBundle",N,R
+T@"NSDate",N,R
+T@"NSString",?,R,C
+T@"NSString",N,R
+T@"NSString",R,C
+T@"NSString",R,C,N
+T@"NSString",R,N
+T@"NTKEsterbrookScenePalette",N,R
+T@"NTKEsterbrookSceneTimeOverrideManager",N,R
+T@"PRPosterContentOcclusionRectSet",R,N
+T@"PRPosterEnvironmentContext",R,N
+T@"PRPosterHostContext",R,N
+T@"PRTimeFontConfiguration",R,N
+T@"UIColor",N,R,Vbackground
+T@"UIColor",N,R,Voverlay
+T@"UIColor",N,R,VsecondHand
+T@"UIColor",R,N
+T@"UITraitCollection",R,N
+TB,N,VshowDebugHelpers
+TB,N,VshowSpriteDebugHelpers
+TB,R
+TB,R,N
+TB,R,N,GisDepthEffectDisabled
+TB,R,N,GisEditorPreview
+TB,R,N,GisIdle
+TB,R,N,GisLowLuminance
+TB,R,N,GisParallaxEnabled
+TB,R,N,GisPreview
+TB,R,N,GisSensitiveUIEnabled
+TB,R,N,GisSnapshot
+TH{s
+TH{y
+TH{|
+TICA9*
+TJ-@
+TJyk
+TQ,N,Vdensity
+TQ,R
+TQ,R,N
+TS{u
+TUCallCenter indicated that a call is active, though we were already in that state.
+TUCallCenter indicated that a call is active.
+TUCallCenter indicated that here are no active calls, though we were already in the cooldown state.
+TUCallCenter indicated that there are no active calls, though we were already in that state.
+TUCallCenter indicated that there are no active calls.
+T[yh
+T`rB
+Td,N
+Td,N,VtritiumProgress
+Td,R,N
+TelephonyCodingKeys
+TelephonySource
+TelephonySource has no boost identifier "%s"!
+Thanksgiving
+The simulated weather condition has been cleared.
+The simulated weather condition is now: %s
+TheaterModeMonitor
+There are %ld running timer(s).
+There are no running timers.
+There are now %ld running timer(s).
+There are now no running timers. Starting cooldown period.
+Thyy
+Thz{
+Th{s
+Th{w
+Th{z
+Th{|
+TimeAttributes
+TimeRule
+TimeUnit
+Timeline
+Timer state is now: %s.
+TimerCodingKeys
+TimerSource
+TimerSource has no boost identifier "%s"!
+TimestampQueue
+Timing
+TipCodingKeys
+Today is %s!
+Today is %s! (region: "%s")
+TopCodingKeys
+Tpks8
+Tq,R,N
+TranslatedCodingKeys
+Tried to start animation but no scene loaded.
+Tried to start animation but no spriteViews available for scene.
+TritiumCodingKeys
+TsVVuS
+Tsk(
+Ttjw
+Ttj|
+Ttk@
+Tto@
+Ttw@
+Tt{@
+Tw{t
+Txs@
+Tx{w
+Tyyh
+Tyzv
+Ty{x
+T{CGRect={CGPoint=dd}{CGSize=dd}},R,N
+T{CGSize=dd},R,N
+T{zz
+UCUD[>}u
+UIViewType
+URLForResource:withExtension:
+URLForResource:withExtension:subdirectory:
+URLResourceKey
+UlmfhY[Gh?v+
+Unable to create CGImage for frame index: %ld with image name: %s
+Unable to create CGImage for imageName: %s
+Unable to determine birthday for [%s]
+Unable to load [%s] for mode [%s]: failed to lock MobileAsset!
+Unable to proceed with MobileAsset-supplied dynamic data data; will use defaults.
+Unknown CLAuthorizationStatus value: %s
+Unloaded scene for %s mode.
+Unloading current live scene in order to transition %s night mode.
+Unloading scene at for mode [%s]
+UpCodingKeys
+Updated birthdays in boost map.
+Updated scene view state to [%s]!
+UpperHalfCodingKeys
+User tapped on the face while an esterbrookctl-forced scene was active; treating as a reset.
+User tapped on the face, but we are already have a scene loaded.
+User tapped on the face, preparing next scene.
+VEUD\?|s
+Vertical
+VerticalCodingKeys
+ViewportCodingKeys
+VlmSwK
+VqX^ppueyg
+Vt'j3k0
+Vv16@0:8
+WGnX~
+WIDGET_DAY_MONTH
+Waiting to hear our location authorization before starting location updates.
+WatchFacesWallpaperSupport
+Water lock cooldown period has expired.
+WaterLockMonitor
+We appear to be in the %s hemisphere. The current season is %s.
+Weather forecast fetch failed: %s
+Weather forecast fetched.
+Weather forecast will be fetched.
+Weather source notification observers added.
+Weather source notification observers removed.
+WeatherCodingKeys
+WeatherCondition
+WeatherFetchInfo
+WeatherSource
+WeatherSource has no boost identifier "%s"!
+Will not fetch weather forecast yet; awaiting location information.
+Will not load %s scene: a load is already in flight.
+Will not load live scene: isSnapshot=%{bool}d isPreview=%{bool}d isIdle=%{bool}d
+Will not load live scene: our rendering mode (%s) indicates we are no longer active.
+Will not load live scene: the backlight is in low-luminance mode.
+Will not load live scene: we have not yet received an initial value of displayStyle from the face view.
+Workout cooldown period has expired.
+Workout state is %s.
+WorkoutMonitor
+W}Tt0*@,vs
+XovQ
+Xtaibj
+XuZS
+X{do^w
+X|[pi
+X~Mrgp}
+YDhO
+YmZph
+Ynldk]ZEh>u(
+Yqwq
+Yubick
+Zb t 
+Zcahofmv}M
+Ze`yt
+ZnVij
+ZnmRyQ
+Zpwp
+Zuj{smf_
+[%s] "%s" contains multiple focus mode tags and will be ignored!
+[%s] SpriteView animationDidFinish.
+[%s] SpriteView animationDidStart.
+[@xz
+[Pfe.{~
+[e^df[
+[e_eeZ
+[jigtvvp
+[xh#
+\mRfnz
+\oZo`anZ
+\ulsk_NUX1|q
+\umtk^NVX2|r
+\v9F7Jdw
+\xkpng
+\yVfuaql
+] december-solstice:[
+] june-solstice:[
+] september-equinox:[
+]m[rj
+]xEc
+]}mwtg
+]~dzuf
+^Sce4||
+^r+Vj
+^tV~m
+^ts^fn
+^w4D7Hcv
+^xPrVVsNpF
+^{_NSZone=}16@0:8
+^|vt
+_$observationRegistrar
+_A1_QPGGAWG
+_A30_QPGGAOGAWySbGGSgQPGG
+_A30_QPGGAOGAWySbGGSgQPGGA18_y
+_A30_QPGGAOGAWySbGGSgt
+_A32_QPGGAQGAYySbGGSgQPGG
+_A3CQPGG
+_A3DQPGG
+_AAt
+_AAtSg
+_AAy
+_AAyAAyAAyAAy
+_ACQPGG
+_ADQPGG
+_HKWorkoutObserverDelegate
+_NSRange
+_ObjectiveCType
+_Qo_
+_Qo_AAy
+_Qo_AAyABy
+_Qo_ABy
+_Qo_ACyAAy
+_Qo_ADyAEy
+_Qo_AEy
+_Qo__Qo_
+_Qo__Qo__Qo_
+_Say
+_Sbt
+_SbtG
+_ScTyyt
+__Esterbrook
+_`ZdNr}
+_attention
+_background
+_displayStyle
+_distance
+_forcedDate
+_header
+_idealizedDateComponents
+_location
+_look
+_loopExpireTime
+_loopRemainingString
+_loopTimer
+_loopingState
+_openURL
+_os_unfair_lock_opaque
+_pG5valuet
+_pGG
+_pGSg
+_pGt
+_pIgrzo_
+_pSg
+_pSgXw
+_palcl
+_passiveCameraState
+_posterModel
+_presenceState
+_presenceTask
+_ptG
+_rawValue
+_renderingForEditorPreview
+_renderingForOtherPreview
+_renderingForSnapshot
+_sceneName
+_selectedPropertyIdentifier
+_shuffledSequence
+_solveForInput:
+_systemColorScheme
+_text
+_ticker
+_tickerToken
+_tn|g
+_value
+_version
+_ypt
+_yptG
+_yvh
+_yyct
+`"Am
+`Om?w9
+`VORG
+`msMZ@
+`tm|g
+`voZel
+`wApuS^9
+`xo_y^[
+`yag2m-n+
+`~gzhu:YB2r!o
+aClass
+aOm?w9
+addFailureBlock:
+addIndex:
+addIndexesInRange:
+addObject:
+addObserver:selector:name:
+addObserver:selector:name:object:
+addObserverForName:object:queue:usingBlock:
+addSublayer:
+addSubview:
+addSuccessBlock:
+addToRunLoop:forMode:
+addUnlockHandlerWithIdentifier:block:
+adjustableSalientContentMaxYAbsoluteMax
+adjustableSalientContentMaxYCeiling
+adjustableSalientContentMaxYFloor
+allEvents
+allObjects
+allSceneURLsAt:
+allSceneURLsIn:
+ambientEnvironment
+ambientSensingMonitor
+americanFootball
+anchorPoint
+animatingState
+animationObserver
+applyDensityTransitionWithFraction:from:to:
+aprilFools
+aprilFoolsDay
+arrow.trianglehead.clockwise.rotate.90
+assetBaseName
+assetRects
+assetSize
+assetType
+atomicInstance
+attributesOfItemAtPath:error:
+authController
+authorizationStatus
+authorizationStatusForEntityType:
+autoAssetInterestInContent(withSpecifier:)
+autoAssetLockContent(withSpecifier:forReason:)
+autoAssetUnlockContent(withLock:forReason:)
+autoupdatingCalendar
+availability(forSpecifier:)
+availableForUseError
+avp_
+a{g{dZ_P
+a~gwlr{~}v
+a~xq
+background-dots-white
+backgroundContainerView
+backgroundDotsLayer
+backgroundHorizonLineFraction
+backgroundHorizonSkylineFraction
+backlightProgress
+beachTeal
+beginLoadingUpdates
+birthdayManager
+bjg{wVIXZ%x
+bji{vYKU[+x
+blackColor
+blanketBlue
+boostMap
+boundingShape
+bundleForClass:
+b|hybY_O
+c@9hb@9
+cacheIsolationQueue
+cacheStrategy
+cachedIndexes
+calendarEvents
+calendarRecencies
+calendarSource
+callCenter
+callState
+campfireOrange
+canvasSize
+caseColor
+centerPin
+circularHourOffsets
+circularHourRadii
+clearColor
+clearOverrideTimeNotificationName
+clearSimulatedSceneCustomOverrides
+clientDomain
+clientName
+clockTimerToken
+clockface.esterbrook.calendar
+clockface.esterbrook.healthstore
+collegeBasketball
+colorNamed:inBundle:compatibleWithTraitCollection:
+colors/nightMode/background
+colors/nightMode/foreground
+com.apple.AtlasImageCache.cacheIsolationQueue
+com.apple.AtlasImageCache.frameGenerationQueue
+com.apple.MobileAsset.CharacterFace
+com.apple.MobileAsset.MAAutoAsset
+com.apple.MobileAssetError.AutoAsset
+com.apple.NanoTimeKit
+com.apple.SnoopyPoster
+com.apple.SnoopyPoster.AssetManager
+com.apple.SnoopyPoster.DisplayStyleManager
+com.apple.nanotimekit.Esterbrook.ShuffledSceneProvider
+configure(forRenderingContext:idealized:)
+conformsToProtocol:
+contactStore
+contentCutoutBounds
+contentOcclusionRectangles
+contentsMultiplyColor
+controller:clientPropertiesDidChangeFrom:to:
+controller:contentItemsDidUpdate:
+controller:contentItemsDidUpdateWithContentItemChanges:
+controller:deviceLastPlayingDateDidChange:
+controller:didFailWithError:
+controller:didLoadArtworkForContentItems:
+controller:didLoadResponse:
+controller:didUpdateResponse:
+controller:playbackQueueDidChangeFrom:to:
+controller:playbackRateDidChangeFrom:to:
+controller:playbackStateDidChangeFrom:to:
+controller:playerLastPlayingDateDidChange:
+controller:playerPathDidChange:
+controller:repeatModeDidChangeFrom:to:
+controller:shuffleModeDidChangeFrom:to:
+controller:supportedCommandsDidChangeFrom:to:
+controllerWillReloadForInvalidation:
+copyWithZone:
+createDirectoryAtURL:withIntermediateDirectories:attributes:error:
+currentBoostMap
+currentDevice
+currentFrame
+currentImage
+currentSeason(for:date:)
+currentSetStatus:
+currentTraitCollection
+currentWorkoutSnapshotWithCompletion:
+cwOpl
+dataCorrupted
+dataProvider
+dateChangedNotification
+dateEnd
+dateFormatter
+dateFromString:
+dateManager
+dateStart
+date_reset
+date_set
+date_show
+dayRule
+debugContainerView
+debugDescription
+debugFrameIndexLabel
+debugLoopingIndicator
+debugNormalsView
+debugPresenceIndicator
+debugSceneLabel
+debug_labelPositioning
+decemberSolstice
+decodingFailed
+defaultCenter
+defaultDotsSize
+defaultManager
+demoMoreScenes
+depthEffectDisabled
+desiredContentSize
+detectorIdentifiers
+deviceMotionRotation
+deviceMotionUpdateInterval
+deviceOrientation
+devicePitch
+deviceRoll
+deviceYaw
+didNotifyLiveSceneFinishedPlayback
+didNotifyLiveSceneStartedPlayback
+didUpdateWorkoutSnapshot:
+directoryAttributes
+disallowedRegions
+displayLink
+displayLinkFired
+displayLinkWithTarget:selector:
+displayStyleManagerToken
+displayType
+distanceFromLocation:
+dlkkU{
+dmljU{~
+dnitn|y^x
+doNotDisturb
+doesDate(_:conformToCalendarEvent:)
+doghouseRed
+downloadProgress
+downloadingMAScenes
+downloadingScenes
+ds_wX
+ds`xX
+dv/k4k:
+dygxn~vhPe
+dynamicDateStore
+dynamicDateStoreMobileAssetLockReason
+dynamicDatesSpecifier
+dzwmrnvotpvnT@TAU?|y|x|xpdodpdl[nYk\
+d~hxnt{~}w
+eL|qodo
+e\]c\ftyszq|
+editorPreview
+effectiveMotionEffectsMode
+encodeWithCoder:
+endAtomicLock:ofAtomicInstance:completion:
+endBehavior
+endDate
+endLoadingUpdates
+enumerateIndexesUsingBlock:
+enumerateRangesInRange:options:usingBlock:
+es-8R
+esterbrookBundle
+esterbrookFontDescriptor
+esterbrook_payload_
+esterbrookctl: clearing forced scene, resuming dynamic behavior.
+esterbrookctl: clearing user-mocked date.
+esterbrookctl: could not construct a forced date (day %ld) for scene [%s].
+esterbrookctl: could not construct a user-forced date from %s.
+esterbrookctl: currently mocking date: %s.
+esterbrookctl: forcing date to day %ld for date-interacting scene [%s] (digit %ld).
+esterbrookctl: forcing scene named [%s].
+esterbrookctl: mocking date%s to %s.
+esterbrookctl: no date is currently mocked.
+esterbrookctl: notified of a date_set but "%s" is not a valid date.
+esterbrookctl: notified of a date_set but no date was found in the payload %s.
+esterbrookctl: notified of a scene_set but no sceneName was found in the payload %s.
+esterbrookctl: reporting %ld available and %ld pending scene(s) 
+esterbrookctl: scene_set for [%s] but no live coordinator to receive it.
+esterbrookctl: unable to force unknown scene named [%s].
+es|WjI
+eu2l5l<
+fMwjqca
+f]_d]grxszp{
+fadeOut
+failedToLoadData
+fetchBirthdayForAltDSID:completion:
+fetchTimersAsync()
+floatingObscurableBounds
+fojjjjiiggocukql{f
+foj|xcYISCzu
+fontDescriptorForSectName:fromMachO:
+fontName
+fontSize
+fontWithDescriptor:size:
+forcedDayDate
+forcedScene
+forefrontContainerView
+foregroundContainerView
+frameCache
+frameCacheIsValid
+frameGenerationQueue
+frecencyDictionary
+ftA{?oG
+fvd|r
+f|zxqs
+genericEvents
+genericScenes
+gne`qetiXE
+gni}ycYHRB{t
+greatPumpkin
+groupRecency
+gvfud|t
+g}}yxl
+h&Am
+h@yFr
+h@yK
+h@yL
+h@yRs
+h@yi
+h@yuD
+hadAlmanac
+handAttributes
+handleDayChange
+handleMeCardChange
+handleSignificantLocationChange
+handleSignificantTimeChange
+handleTimeChangeNotification
+handleTimeZoneChange
+hasCurrentCalls
+haveAttention
+havePresence
+hb@9
+hb@9h
+hc@9
+healthStore
+hf@9
+history_list
+history_reset
+hkx8?
+holidaySeason
+hostContext
+hourCenters
+hourLayers
+hr`o
+hrj}zaWHQ?zt
+htH-x<}t
+hwdte|u
+hxt}zw
+hzr]tn`T[XW]
+h||pxk
+h}gwXn>
+i#tCNN8}m
+i]jm
+idealizedContainerView
+idealizedScenes
+if@9
+ih]~zmxm
+ii8_
+ik}i
+il|n
+imageNamed:inBundle:compatibleWithTraitCollection:
+imageNamed:inBundle:withConfiguration:
+imageWithRenderingMode:
+images/dots_gallery
+imi{~}
+in8.
+indexMappingBehavior
+init()
+init(frame:)
+initForAssetType:withAssetSpecifier:
+initUsingClientDomain:forClientName:forAssetSetIdentifier:comprisedOfEntries:error:
+initWithCoder:
+initWithControlPoints::::
+initWithDouble:
+initWithDuration:curve:animations:
+initWithFrame:
+initWithHealthStore:
+initWithIndexSet:
+initWithIndexesInRange:
+initWithPath:
+initWithRed:green:blue:alpha:
+initialSide
+integerValue
+interpolateWithStart:end:fraction:
+introLoop
+isDepthEffectDisabled
+isEditorPreview
+isEqual:
+isEqualToIndexSet:
+isHealthDataAvailable
+isIdealized
+isIdle
+isKindOfClass:
+isLowLuminance
+isLowPowerModeEnabled
+isMemberOfClass:
+isParallaxEnabled
+isPreview
+isProxy
+isSensitiveUIEnabled
+isSimulatingScene
+isSleepScheduleEnabled
+isSnapshot
+isTheaterModeEnabled
+it?a
+it?b
+ivF+w=}v
+ivbs`
+ixutyXb[d<}
+i|ze}k
+i}Yw
+i~mtss
+i~ry
+j(8ab
+j]uU
+jbkbrZ}pmG
+jh8(
+jh8)
+jh8*
+jh8?
+ji8(
+jqj~zaWGP>{w
+juneSolstice
+jw_qa
+j}Ygegnpvt{c
+j}{oyn
+k%tBMM8}l
+k'tBNN8}j
+keyNotFound
+keysToFetch
+kh8?
+kh|v
+kpl}}a`^hLu{
+kry}yq
+ktrovh_Au
+kzi|u
+k{xtvw
+k}re
+k~m}@hTQZMtob9
+k~uvzo
+l$t@MM7}k
+l%uCKL9}i
+l%zSYQYuz
+l&yR[PWuz
+l&zT\Q[ty
+l4V<EZ}
+l4W<FZ~
+languageCode
+lastLoadToken
+lastRequestedIndex
+lastSelectedSceneID
+lastWeatherFetchInfo
+latestDowloadedAtomicInstanceEntries
+latestDownloadedAtomicInstance
+layoutForDateChange
+layoutSubviews
+layoutTime
+li`8
+lineHeight
+linearBacklightProgress
+liveProgress
+liveSceneDescription
+liveTransitionAnimation
+li~[
+loadedScenes
+localContentURL
+localRouteController
+locationManager
+locationManager:didChangeAuthorizationStatus:
+locationManager:didDetermineState:forRegion:
+locationManager:didEnterRegion:
+locationManager:didExitRegion:
+locationManager:didFailRangingBeaconsForConstraint:error:
+locationManager:didFailWithError:
+locationManager:didFinishDeferredUpdatesWithError:
+locationManager:didRangeBeacons:inRegion:
+locationManager:didRangeBeacons:satisfyingConstraint:
+locationManager:didStartMonitoringForRegion:
+locationManager:didUpdateHeading:
+locationManager:didUpdateLocations:
+locationManager:didUpdateToLocation:fromLocation:
+locationManager:didVisit:
+locationManager:monitoringDidFailForRegion:withError:
+locationManager:rangingBeaconsDidFailForRegion:withError:
+locationManagerDidChangeAuthorization:
+locationManagerDidPauseLocationUpdates:
+locationManagerDidResumeLocationUpdates:
+locationManagerShouldDisplayHeadingCalibration:
+lockAtomic:forAtomicInstance:withTimeout:completion:
+lockedAssets
+lockedDateStart
+lockedSeasonLocation
+lockedSimulatedDate
+lookupGeneration
+loopIntro
+loopIntroMaxInterval
+loopIntroStartTime
+loopOutro
+lowLuminance
+lowPowerMode
+lowPowerModeMonitor
+lowerHalf
+lrx|zs
+lsmzd|z
+lucyBlue
+lunarLavender
+lunarNewYear
+luww{VaJhBws
+lxtsuorjsgufq_xD}T
+lytysi^h^_h
+lzywy\_Td>}
+mH$]
+mXlXqU
+maDaemonStartupToken
+maNotifyTokens
+magentaColor
+mainBundle
+mainQueue
+mainRunLoop
+mainScreen
+marchEquinox
+matchesAnimationFrame
+midgroundContainerView
+minimumContentSize
+mobileAssetURL
+mqwk~f{n}h
+mrController
+mv|Wq9tZ
+mxusuprjsivfq^xE}To
+mzk~myx
+mz{t
+m}AjRN[Orlb:
+m~>iRMYMtnd:
+m~l~=iSMYMsle:
+m~vX
+nA@9l
+nIz@tB
+needForAtomic:completion:
+needRegistered
+needsInitialLayout
+newYears
+newYearsDay
+newerAtomicInstanceDiscovered
+nightMode
+nightModeSource
+nlr~~``ZePq}
+nn_zZ
+noiseSource
+noiseState
+nominalWidth
+notLooping
+notStaged
+notStarted
+nothingPublished
+notificationObservers
+notifyRegistrationName:forAssetSetIdentifier:
+notifyRegistrationName:forAssetType:
+nowPlaying
+nowPlayingSource
+nt|dxm
+nuwx|VaIfAxt
+nw]}\{Y
+nx\~[yY
+nyu}s
+nzp{
+nz|rvp
+n~sxi4vZ
+o ij
+oSzw
+oh}d{l
+onCall
+os_unfair_lock_s
+outroLoop
+ovnyh}p
+ow]yv|daOX
+ozF}C
+o{qK
+o|vZ
+o|yh
+o~tx
+o~yi
+parallaxEnabled
+pc~s
+pendingLoadTokens
+peppermintPatty
+performRequestWithCompletion:
+performSelector:
+performSelector:withObject:
+performSelector:withObject:withObject:
+person.fill.checkmark
+person.fill.xmark
+pkq~
+playbackState
+posterModel
+powerStateDidChange
+prepareNextScene: %s
+presenceState
+preserveYear
+previousLocation
+processInfo
+profileStore
+p{po]r]p^
+p|rvibx\
+p~XvSsb
+q 1Hz
+q`{Zs`
+qrmoj}hr]
+qvM_TD
+qvY}
+qwM^SD
+qxM^QF
+qyt}vfS_XSgy
+q{vtm~Gm>wEo
+q|srbpbw\~nyi{q
+q}k}iKga
+q~~yxq~]
+rB^@T_swrth
+rD`>U`qvrqf
+rT|NxM
+randomGenericSceneProvider
+randomIdealizedSceneProvider
+raw]yZ
+reclaimLocks(forSpecifier:)
+reclaimTasks
+rectangularHourCenters
+remainingMAScenes
+removeAllIndexes
+removeFromSuperlayer
+removeFromSuperview
+removeIndexes:
+removeItemAtPath:error:
+removeItemAtURL:error:
+removeObject:
+removeObserver:
+removeObserver:name:object:
+removeUnlockHandlerWithIdentifier:
+renderer:didInitializeWithEnvironment:
+renderer:didUpdateEnvironment:withTransition:
+rendererDidInvalidate:
+requiredRegions
+respondsToSelector:
+retainCount
+reycy]
+rl`p\
+rln~
+rname`
+routineBedtime
+routineBoost(withNormalizedValue:forRoutine:)
+routineEvening
+routineMorning
+routineRecencies
+routineSchool
+routineSource
+routineWakeUp
+routineWork
+rrCh
+rtVpUtU
+runActionForKey:object:arguments:
+rvL_TD
+rwJ^SC
+rwN_RF
+rwss|o
+rxK]RD
+rxO[QI
+rxgwk{d
+rxuxsx}
+ryO[PH
+r{zs
+r|rxQ_k=nA
+r|u~{yx|y}wy~x~z
+r}sr`pcv[
+sF`>Wapuqpd
+sX|k
+salientContentRectangle
+sceneCoordinator
+sceneDescription
+sceneDirectory
+sceneHourOverride
+sceneMinuteOverride
+scenePalette
+sceneSecondOverride
+sceneStore
+sceneSubdirectory
+sceneView
+sceneViewMobileAssetLockReason
+scene_list
+scene_list_response
+scene_reset
+scene_set
+scheduledTimerWithTimeInterval:repeats:block:
+schulzBirthday
+scoutGreen
+screenCenter
+screenSize
+screenState
+seasonAlmanac
+secondHand
+sensitiveUIEnabled
+septemberEquinox
+sessionState
+setActions:
+setAdjustsFontSizeToFitWidth:
+setAllowedUnits:
+setAlpha:
+setAnchorPoint:
+setAttributes:ofItemAtPath:error:
+setBackgroundColor:
+setBackgroundDotsLayer:
+setBorderColor:
+setBorderWidth:
+setBounds:
+setCenter:
+setContents:
+setContentsMultiplyColor:
+setDateFormat:
+setDelegate:
+setDensity:
+setDesiredAccuracy:
+setDisableActions:
+setFont:
+setFrame:
+setImage:
+setLocale:
+setMaximumFractionDigits:
+setMinimumFractionDigits:
+setMinimumIntegerDigits:
+setNeedsDisplay
+setOpacity:
+setPosition:
+setPreferredFrameRateRange:
+setShowDebugHelpers:
+setShowSpriteDebugHelpers:
+setText:
+setTextAlignment:
+setTextColor:
+setTimeZone:
+setTintColor:
+setTransform:
+setTritiumProgress:
+setUnitsStyle:
+setZeroFormattingBehavior:
+sharedInstance
+sharedManager
+sharedPreferences
+shouldAutoTriggerAnimations
+shouldRestartIntroLoop()
+showDebugHelpers
+showSpriteDebugHelpers
+shuffledScenes
+significantEventsCounter
+simulatedSceneCustomOverrideHour
+simulatedSceneCustomOverrideMinute
+simulatedSceneCustomOverrideSecond
+simulatedSceneOverrideDate
+simulatedSceneTimeRuleOverrideMinute
+sleepMonitor
+sleepScheduleBedtime
+sleepScheduleWakeup
+snoopy_debug_presence_indicator
+snoopy_debug_scene_label
+snoopy_demo_looping_indicator
+snoopy_demo_more_scenes
+soGq=x?
+sourceTimeFontConfiguration
+spriteLayer
+spriteViews
+srDh
+stVpUtU
+startAnimation
+startDate
+startSecondUpdatesWithHandler:identificationLog:
+startUpdatingLocation
+stopAnimation:
+stopUpdatesForToken:
+stopUpdatingLocation
+stringFromDate:
+stringFromNumber:
+stringFromTimeInterval:
+subdirectoryOverrideName
+sundaySurprise
+sunsetPink
+supportsSecureCoding
+sx^u\x[
+sxn|l
+symbolFont
+symbolFontLarge
+symbolFontSmall
+systemFontOfSize:
+systemImageNamed:
+syvz{q~v
+s{{qpixi}
+s|[JpY~
+s~`ooks
+s~{z{vz{{{z{
+s~|z|wz{zzz{
+tDW9Watxqtj
+telephonySource
+theaterMode
+theaterModeMonitor
+timeAttributes
+timeRule
+timeRules
+timeWidth
+timedOut
+timerManager
+timerSource
+timerState
+titleAlignment
+tj?kCj@zj{izjx^y_x^
+tmnf{f
+tn`}_
+traitCollection
+tritiumContainerView
+tritiumPalette
+tritiumProgress
+tritiumScenes
+tuyy}
+tuyy}sxtupzx
+tw]u\xZ
+twa~yfhwhR$
+tx}w
+tydxf~]
+tyn}n
+tyo}o
+typeMismatch
+tzuyuy}
+tz}uzn
+tz~uzo}o
+t}sy}
+t}ua
+t~wc
+t~xri_d
+uiFont
+ujL?0@y
+unlockProgress
+unlockedSinceBoot
+unpublishedMAScenes
+unpublishedScenes
+updateBirthdays()
+updateOverrideTimeNotificationName
+upperHalf
+useAssetsBundle
+userCharacteristicsChangeToken
+userForcedDate
+userInfo
+userInterfaceStyle
+uttutusxn{xs
+ut|x|`j`iO|y
+uuJt
+uz~i~q
+uz~v
+u{uy
+u{vx
+u|u~ybRaUOex
+u~qn
+u~rxeyfyf
+u~y~ywq
+v16@?0@"NSArray"8
+v16@?0@"NSDate"8
+v16@?0@"NSError"8
+v16@?0@"NSNotification"8
+v16@?0@"NSTimer"8
+v24@0:8@"CLLocationManager"16
+v24@0:8@"MRNowPlayingController"16
+v24@0:8@"NSCoder"16
+v24@0:8@"_HKCurrentWorkoutSnapshot"16
+v24@?0@"MAAutoAssetSetStatus"8@"NSError"16
+v24@?0@"MRNowPlayingPlayerResponse"8@"NSError"16
+v24@?0@"NSString"8@"NSError"16
+v24@?0@"_HKCurrentWorkoutSnapshot"8@"NSError"16
+v28@0:8@"CLLocationManager"16i24
+v32@0:8@"CLLocationManager"16@"CLHeading"24
+v32@0:8@"CLLocationManager"16@"CLRegion"24
+v32@0:8@"CLLocationManager"16@"CLVisit"24
+v32@0:8@"CLLocationManager"16@"NSArray"24
+v32@0:8@"CLLocationManager"16@"NSError"24
+v32@0:8@"MRNowPlayingController"16@"MRNowPlayingPlayerResponse"24
+v32@0:8@"MRNowPlayingController"16@"MRPlayerPath"24
+v32@0:8@"MRNowPlayingController"16@"NSArray"24
+v32@0:8@"MRNowPlayingController"16@"NSDate"24
+v32@0:8@"MRNowPlayingController"16@"NSError"24
+v32@0:8@"MRNowPlayingController"16I24I28
+v32@0:8@"MRNowPlayingController"16f24f28
+v32@0:8@"MRNowPlayingController"16i24i28
+v32@?0@"NSNumber"8@"NSNumber"16@"NSError"24
+v32@?0@"NSString"8@"NSArray"16@"NSError"24
+v32@?0{_NSRange=QQ}8^B24
+v40@0:8@"CLLocationManager"16@"CLBeaconIdentityConstraint"24@"NSError"32
+v40@0:8@"CLLocationManager"16@"CLBeaconRegion"24@"NSError"32
+v40@0:8@"CLLocationManager"16@"CLLocation"24@"CLLocation"32
+v40@0:8@"CLLocationManager"16@"CLRegion"24@"NSError"32
+v40@0:8@"CLLocationManager"16@"NSArray"24@"CLBeaconIdentityConstraint"32
+v40@0:8@"CLLocationManager"16@"NSArray"24@"CLBeaconRegion"32
+v40@0:8@"CLLocationManager"16q24@"CLRegion"32
+v40@0:8@"MRNowPlayingController"16@"MRClient"24@"MRClient"32
+v40@0:8@"MRNowPlayingController"16@"MRPlaybackQueue"24@"MRPlaybackQueue"32
+v40@0:8@"MRNowPlayingController"16@"NSArray"24@"NSArray"32
+v40@0:8@"NSString"16@24@"NSDictionary"32
+v`(\'_(zj{k{jx`y_y_
+valentinesDay
+validLanguages
+validRegions
+validSiriLanguages
+valueNotFound
+va~s
+vendingAtomicInstanceForConfiguredEntries
+vgMH3>yx
+viewportBounds
+violetGray
+vj(8
+vp}z
+vrLtIvG"
+vu|x|ak_gP}y
+vw;jMMelx]
+vxBj
+vyt{s|
+vyvyvyw{{vyyllkkrf
+vzp{q
+vzp}p
+vzv|t|
+vz~o
+vz~tzo
+v{jqtb
+v}qy
+v}~hkW
+v~B`UG`B
+v~sv~vK
+v~||{zzyy
+wakeSourceIsSwipeToUnlock
+wantsLocationUpdates
+waterLock
+waterLockMonitor
+weakObjectsHashTable
+weatherRecencies
+weatherSource
+weather_list
+weather_reset
+weather_set
+wfy{
+wh~dze{hwizi
+wj(8
+wj)8
+woodstockYellow
+workoutMonitor
+workoutObserver
+wpMv
+wpOk
+wpWLaOvv
+wqGl
+wq[i
+wq~H
+wuxt~q|m
+wwi~e{f{gwizi
+wyBi
+wzr|xopwurvkwl~g
+w{Wzf
+w|[z]vb
+w|jt
+w|vys
+w}uxs
+w}z~w{sn
+xOffset
+xeOdPgN
+xfOdRgN}r|s|r
+xgwk{d
+xgx{
+xj7u[
+xjzg{f
+xkzg{g
+xlUUcLut
+xmWsSrQ
+xsVl
+xtYz
+xtyr~n
+x{owp~k
+x|1eEHdmy]
+x|dt
+x|fm
+x|krp`
+x|uywt
+x|wx
+x}Kx
+x}y~zYor
+x~\yh
+yAAy
+yAAyAAy
+yAAyAAyAAy
+yAAyAAyAAyAAy
+yAAyAAyAAyAAyAAy
+yAAyAAyAAyAAyAAyAAy
+yAAyAAyAAyAAyAAyAAyAAy
+yAAyAAyAByACy
+yAAyAAyAbGySSSgGGAVGSgAAyAAyAqGy
+yAAyAAyAdIySSSgGGAWGSgAAyAAyArIy
+yAAyAByACyACyAAyABy
+yABy
+yAByAByABy
+yAByACyAAyAAyAByACy
+yAByACyACyACy
+yAByACyACyACyAGA21_GAWy
+yACy
+yACyAAyAAyAAy
+yACyAAyAAyAAyAGA21_GAWy
+yACyAAyABy
+yACyACy
+yACyACyAdIySSSgGGAWGSgACyACyArIy
+yACyADyADyADy
+yACyADyADyADyAIA23_GAYy
+yACyADyADyAEyACy
+yACyAE_ASQPGG_ADyADyAeKGAXGQPGGA14_GAFGAHGA18_GQPGG
+yADy
+yADyADy
+yADyADyADyADy
+yADyADyAeJySSSgGGAXGSgADyADyAsJy
+yAEyAEyAEy
+yAFy
+yAGyAGyAGyAGy
+yAKyAB_AQQPGG_AAyAAyAbHGAVGQPGGA12_GACGAEGA16_Gt
+yOffset
+yP{IsS
+ySDy
+ySSGGAFy
+ySSGGAGy
+ySSGGAHy
+ySSGG_AAyAAyAAyAAy
+ySSGG_ACyACyACyACy
+ySSGG_ADyADyADyADy
+ySSScTyyt
+ySSSgG
+ySSSgGG
+ySS_
+ySS_SStG
+ySay
+ySbG
+ySiG
+ySiSo7CALayerCG
+ySi_
+ySny
+ySnySiGG
+ySo10CLLocationCSg
+ySo10CLLocationCSgG
+ySo10CLLocationCSg_G
+ySo13HKHealthStoreCSg6health_So09CNContactB0CSg8contactst
+ySo13HKHealthStoreCSg6health_So09CNContactB0CSg8contactstG
+ySo16NSDateComponentsCSgG
+yfyx}j|l
+ygwl{e
+ypSg
+ypXmT_
+ypXp
+ypXp4type_t
+ypXp5value_t
+yquwagj_h`
+yszp{q
+ytIeAgHr_
+ytSg
+ytSgIeAgHr_
+ytVvT
+ytXvT
+ytwtty}
+yue-CN
+yv_{
+yv}t
+yxpz}pys\^vWuO
+yyXlG
+yyyy-MM-dd HH:mm
+yyyy-MM-dd HH:mm:ss
+yyyy-MM-dd HH:mm:ss zzz
+y{ptdz`ya{gzfzf~m
+y}c~aP
+y}gm
+y}w|wzy{w
+y}z~y~ZiWX~E
+y~9Rd
+zM{~
+zRotations
+zSj?O
+zXyWyX
+zfWzSzB
+zfyumitc|`jO
+zh-CN
+zh-HK
+zh-TW
+zjp_
+zmy|
+znbwW|S
+zny|
+zsrk`
+zt{u
+zuUd
+zw}s
+zx}{
+z{y|z{1D1BH,ulrm{f
+z|xo
+z~a|bP
+z~pvr
+{<SeasonAlmanac failed to determine current year!>}
+{<SeasonAlmanac has no almanac data!>}
+{<SeasonAlmanac is missing an entry for 
+{CGRect={CGPoint=dd}{CGSize=dd}}16@0:8
+{CGSize=dd}16@0:8
+{Today is within %s!
+{U?JL9[z
+{WAJN<[y
+{dwark|yl
+{march-equinox:[
+{mxmmz
+{rMxIwJ
+{rux|q
+{rzs|s
+{sd~Z|[~f}f}fq:}8{.
+{sszxwdb^j]jy
+{v`h]XlZn}
+{w[ld
+{xpM
+{{nm
+{|M}TyP
+{|e~kjxgvg
+{|hw[uZwY
+{|hw\u[xZ
+{|iw]u\xZ
+{}fx 
+{}xz
+|CA9
+|`cuioz
+|gpg
+|lKrEjK
+|lvv
+|qJj
+|qzs|q
+|sSt
+|sis
+|sux|r
+|syq
+|syr
+|s{s{sylymyl
+|wxr
+|yxzs
+|z{yz{yzzz
+|{|xyzz
+|{|yzyy
+||hz
+|||yx
+|~qwr
+}Au/A~Q
+}fsK
+}jwnxo
+}tfogY*
+}t}w|w[MKBHbx
+}wYzTuY|gufxj
+}ytm~i
+}z|{}z}zfq
+}{zzy
+}|hz
+}|rRyh
+}|rtw|q
+}|sTxi
+}|~xx
+}}ir
+}}yk
+}}yv{y~~
+~k]uU
+~ld^p`q
+~md^q`q~
+~sf}_x_
+~ujvisl
+~wd{bya
+~x{wy}y~v
+~|npv
+~~}~}txn|l

@@ -1,0 +1,4 @@
+# Bundle: System/Library/PrivateFrameworks/SonicKit.framework
+# Files: Localizable.strings
+# Keys: 1
+OK = OK

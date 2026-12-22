@@ -1,0 +1,1222 @@
+{
+ "file": "System/Library/PrivateFrameworks/PhotosPosterUI.framework/WallpaperExtended.caar",
+ "archiver": "NSKeyedArchiver",
+ "version": 100000,
+ "rootLayer": {
+  "uid": 38,
+  "class": "CALayer",
+  "allowsEdgeAntialiasing": true,
+  "allowsGroupOpacity": true,
+  "bounds": {
+   "type": "CGRect",
+   "x": 0.0,
+   "y": 0.0,
+   "width": 40.0,
+   "height": 40.0
+  },
+  "contentsFormat": "RGBA8",
+  "cornerCurve": "circular",
+  "name": "Root Layer",
+  "position": {
+   "type": "CGPoint",
+   "x": 20.0,
+   "y": 20.0
+  },
+  "_frame": {
+   "x": 0.0,
+   "y": 0.0,
+   "width": 40.0,
+   "height": 40.0
+  },
+  "_name": "Root Layer",
+  "sublayers": [
+   {
+    "uid": 47,
+    "class": "CALayer",
+    "allowsEdgeAntialiasing": true,
+    "allowsGroupOpacity": true,
+    "bounds": {
+     "type": "CGRect",
+     "x": 0.0,
+     "y": 0.0,
+     "width": 0.0,
+     "height": 0.0
+    },
+    "contentsFormat": "RGBA8",
+    "cornerCurve": "circular",
+    "name": "parent",
+    "position": {
+     "type": "CGPoint",
+     "x": 20.0,
+     "y": 20.0
+    },
+    "transform": {
+     "type": "CATransform3D",
+     "m11": 0.33333298563957214,
+     "m12": 0.0,
+     "m13": 0.0,
+     "m14": 0.0,
+     "m21": 0.0,
+     "m22": 0.33333298563957214,
+     "m23": 0.0,
+     "m24": 0.0,
+     "m31": 0.0,
+     "m32": 0.0,
+     "m33": 1.0,
+     "m34": 0.0,
+     "m41": 0.0,
+     "m42": 0.0,
+     "m43": 0.0,
+     "m44": 1.0
+    },
+    "_frame": {
+     "x": 20.0,
+     "y": 20.0,
+     "width": 0.0,
+     "height": 0.0
+    },
+    "_name": "parent",
+    "sublayers": [
+     {
+      "uid": 53,
+      "class": "CALayer",
+      "allowsEdgeAntialiasing": true,
+      "allowsGroupOpacity": true,
+      "bounds": {
+       "type": "CGRect",
+       "x": 0.0,
+       "y": 0.0,
+       "width": 0.0,
+       "height": 0.0
+      },
+      "contentsFormat": "RGBA8",
+      "cornerCurve": "circular",
+      "hidden": false,
+      "name": "scaler",
+      "position": {
+       "type": "CGPoint",
+       "x": 0.0,
+       "y": -14.0
+      },
+      "transform": {
+       "type": "CATransform3D",
+       "m11": 1.100000023841858,
+       "m12": 0.0,
+       "m13": 0.0,
+       "m14": 0.0,
+       "m21": 0.0,
+       "m22": 1.100000023841858,
+       "m23": 0.0,
+       "m24": 0.0,
+       "m31": 0.0,
+       "m32": 0.0,
+       "m33": 1.0,
+       "m34": 0.0,
+       "m41": 0.0,
+       "m42": 0.0,
+       "m43": 0.0,
+       "m44": 1.0
+      },
+      "_frame": {
+       "x": 0.0,
+       "y": -14.0,
+       "width": 0.0,
+       "height": 0.0
+      },
+      "_name": "scaler",
+      "sublayers": [
+       {
+        "uid": 59,
+        "class": "CALayer",
+        "allowsEdgeAntialiasing": true,
+        "allowsGroupOpacity": true,
+        "bounds": {
+         "type": "CGRect",
+         "x": 0.0,
+         "y": 0.0,
+         "width": 0.0,
+         "height": 0.0
+        },
+        "contentsFormat": "RGBA8",
+        "cornerCurve": "circular",
+        "duration": 0.0,
+        "name": "sorigin",
+        "position": {
+         "type": "CGPoint",
+         "x": 0.0,
+         "y": 0.0
+        },
+        "repeatCount": "inf",
+        "_frame": {
+         "x": 0.0,
+         "y": 0.0,
+         "width": 0.0,
+         "height": 0.0
+        },
+        "_name": "sorigin",
+        "sublayers": [
+         {
+          "uid": 66,
+          "class": "CALayer",
+          "allowsEdgeAntialiasing": true,
+          "allowsGroupOpacity": true,
+          "backgroundColor": {
+           "r": 1.0,
+           "g": 1.0,
+           "b": 1.0,
+           "a": 0.0,
+           "hex": "#FFFFFF",
+           "rgba255": [
+            255,
+            255,
+            255,
+            0
+           ]
+          },
+          "borderColor": {
+           "r": 1.0,
+           "g": 1.0,
+           "b": 1.0,
+           "a": 1.0,
+           "hex": "#FFFFFF",
+           "rgba255": [
+            255,
+            255,
+            255,
+            255
+           ]
+          },
+          "borderWidth": 5.0,
+          "bounds": {
+           "type": "CGRect",
+           "x": 0.0,
+           "y": 0.0,
+           "width": 52.0,
+           "height": 78.0
+          },
+          "contentsFormat": "RGBA8",
+          "cornerCurve": "continuous",
+          "cornerRadius": 15.0,
+          "hidden": false,
+          "name": "phone frame",
+          "position": {
+           "type": "CGPoint",
+           "x": 0.0,
+           "y": 0.0
+          },
+          "_frame": {
+           "x": -26.0,
+           "y": -39.0,
+           "width": 52.0,
+           "height": 78.0
+          },
+          "_name": "phone frame",
+          "_path": "Root Layer/parent/scaler/sorigin/phone frame"
+         },
+         {
+          "uid": 90,
+          "class": "CALayer",
+          "allowsEdgeAntialiasing": true,
+          "allowsGroupOpacity": true,
+          "bounds": {
+           "type": "CGRect",
+           "x": 0.0,
+           "y": 0.0,
+           "width": 0.0,
+           "height": 0.0
+          },
+          "contentsFormat": "RGBA8",
+          "cornerCurve": "circular",
+          "hidden": false,
+          "name": "image composite",
+          "position": {
+           "type": "CGPoint",
+           "x": 0.0,
+           "y": 0.0
+          },
+          "_frame": {
+           "x": 0.0,
+           "y": 0.0,
+           "width": 0.0,
+           "height": 0.0
+          },
+          "_name": "image composite",
+          "sublayers": [
+           {
+            "uid": 96,
+            "class": "CALayer",
+            "CALayerAnimationKeys": [
+             "animation-1",
+             "animation-2",
+             "animation"
+            ],
+            "CALayerAnimations": [
+             {
+              "type": "CASpringAnimation",
+              "uid": 108,
+              "autoreverses": true,
+              "beginTime": 1.0000000000000001e-100,
+              "damping": 12.1042,
+              "duration": 1.33506,
+              "enabled": true,
+              "fromValue": 0.6000000000000001,
+              "keyPath": "opacity",
+              "mica_autorecalculatesDuration": true,
+              "removedOnCompletion": false,
+              "repeatCount": "inf",
+              "stiffness": 44.0,
+              "timingFunction": {
+               "type": "CAMediaTimingFunction",
+               "c1x": 0.5282099843025208,
+               "c1y": 0.0,
+               "c2x": 0.7851300239562988,
+               "c2y": 1.0
+              },
+              "toValue": 1
+             },
+             {
+              "type": "CAKeyframeAnimation",
+              "uid": 133,
+              "autoreverses": true,
+              "beginTime": 1.0000000000000001e-100,
+              "duration": 0.4,
+              "enabled": false,
+              "keyPath": "opacity",
+              "removedOnCompletion": false,
+              "repeatCount": "inf",
+              "timingFunction": {
+               "type": "CAMediaTimingFunction",
+               "c1x": 0.5282099843025208,
+               "c1y": 0.0,
+               "c2x": 0.5902600288391113,
+               "c2y": 0.9948700070381165
+              },
+              "values": [
+               0.4,
+               1
+              ]
+             },
+             {
+              "type": "CASpringAnimation",
+              "uid": 145,
+              "autoreverses": true,
+              "beginTime": 1.0000000000000001e-100,
+              "damping": 12.1042,
+              "duration": 1.33506,
+              "fromValue": 40,
+              "keyPath": "bounds.size.height",
+              "mica_autorecalculatesDuration": true,
+              "removedOnCompletion": false,
+              "repeatCount": "inf",
+              "stiffness": 44.0,
+              "timingFunction": {
+               "type": "CAMediaTimingFunction",
+               "c1x": 0.5282099843025208,
+               "c1y": 0.0,
+               "c2x": 0.7851300239562988,
+               "c2y": 1.0
+              },
+              "toValue": 61
+             }
+            ],
+            "allowsEdgeAntialiasing": true,
+            "allowsGroupOpacity": true,
+            "anchorPoint": {
+             "type": "CGPoint",
+             "x": 0.5,
+             "y": 0.0
+            },
+            "backgroundColor": {
+             "r": 1.0,
+             "g": 1.0,
+             "b": 1.0,
+             "a": 1.0,
+             "hex": "#FFFFFF",
+             "rgba255": [
+              255,
+              255,
+              255,
+              255
+             ]
+            },
+            "borderColor": {
+             "r": 1.0,
+             "g": 1.0,
+             "b": 1.0,
+             "a": 0.0,
+             "hex": "#FFFFFF",
+             "rgba255": [
+              255,
+              255,
+              255,
+              0
+             ]
+            },
+            "borderWidth": 4.0,
+            "bounds": {
+             "type": "CGRect",
+             "x": 0.0,
+             "y": 0.0,
+             "width": 34.0,
+             "height": 61.0
+            },
+            "contentsFormat": "RGBA8",
+            "cornerCurve": "continuous",
+            "cornerRadius": 6.0,
+            "hidden": false,
+            "name": "picture 1",
+            "position": {
+             "type": "CGPoint",
+             "x": 0.0,
+             "y": -30.5
+            },
+            "_frame": {
+             "x": -17.0,
+             "y": -30.5,
+             "width": 34.0,
+             "height": 61.0
+            },
+            "_name": "picture 1",
+            "_path": "Root Layer/parent/scaler/sorigin/image composite/picture 1"
+           },
+           {
+            "uid": 158,
+            "class": "CALayer",
+            "CALayerAnimationKeys": [
+             "animation-1",
+             "animation-2",
+             "animation"
+            ],
+            "CALayerAnimations": [
+             {
+              "type": "CASpringAnimation",
+              "uid": 168,
+              "autoreverses": true,
+              "beginTime": 1.0000000000000001e-100,
+              "damping": 12.1042,
+              "duration": 1.33506,
+              "enabled": true,
+              "fromValue": 1,
+              "keyPath": "opacity",
+              "mica_autorecalculatesDuration": true,
+              "removedOnCompletion": false,
+              "repeatCount": "inf",
+              "stiffness": 44.0,
+              "timingFunction": {
+               "type": "CAMediaTimingFunction",
+               "c1x": 0.5282099843025208,
+               "c1y": 0.0,
+               "c2x": 0.7851300239562988,
+               "c2y": 1.0
+              },
+              "toValue": 0
+             },
+             {
+              "type": "CAKeyframeAnimation",
+              "uid": 175,
+              "autoreverses": true,
+              "beginTime": 1.0000000000000001e-100,
+              "duration": 0.4,
+              "enabled": false,
+              "keyPath": "opacity",
+              "removedOnCompletion": false,
+              "repeatCount": "inf",
+              "timingFunction": {
+               "type": "CAMediaTimingFunction",
+               "c1x": 0.5282099843025208,
+               "c1y": 0.0,
+               "c2x": 0.5902600288391113,
+               "c2y": 0.9948700070381165
+              },
+              "values": [
+               0.4,
+               1
+              ]
+             },
+             {
+              "type": "CASpringAnimation",
+              "uid": 183,
+              "autoreverses": true,
+              "beginTime": 1.0000000000000001e-100,
+              "damping": 12.1042,
+              "duration": 1.33506,
+              "enabled": true,
+              "fromValue": 18,
+              "keyPath": "bounds.size.height",
+              "mica_autorecalculatesDuration": true,
+              "removedOnCompletion": false,
+              "repeatCount": "inf",
+              "stiffness": 44.0,
+              "timingFunction": {
+               "type": "CAMediaTimingFunction",
+               "c1x": 0.5282099843025208,
+               "c1y": 0.0,
+               "c2x": 0.7851300239562988,
+               "c2y": 1.0
+              },
+              "toValue": 0
+             }
+            ],
+            "allowsEdgeAntialiasing": true,
+            "allowsGroupOpacity": true,
+            "anchorPoint": {
+             "type": "CGPoint",
+             "x": 0.5,
+             "y": 1.0
+            },
+            "backgroundColor": {
+             "r": 1.0,
+             "g": 1.0,
+             "b": 1.0,
+             "a": 1.0,
+             "hex": "#FFFFFF",
+             "rgba255": [
+              255,
+              255,
+              255,
+              255
+             ]
+            },
+            "borderColor": {
+             "r": 1.0,
+             "g": 1.0,
+             "b": 1.0,
+             "a": 0.0,
+             "hex": "#FFFFFF",
+             "rgba255": [
+              255,
+              255,
+              255,
+              0
+             ]
+            },
+            "borderWidth": 4.0,
+            "bounds": {
+             "type": "CGRect",
+             "x": 0.0,
+             "y": 0.0,
+             "width": 34.0,
+             "height": 18.0
+            },
+            "contentsFormat": "RGBA8",
+            "cornerCurve": "continuous",
+            "cornerRadius": 7.0,
+            "hidden": false,
+            "name": "picture 2",
+            "position": {
+             "type": "CGPoint",
+             "x": 0.0,
+             "y": 30.5
+            },
+            "_frame": {
+             "x": -17.0,
+             "y": 12.5,
+             "width": 34.0,
+             "height": 18.0
+            },
+            "_name": "picture 2",
+            "_path": "Root Layer/parent/scaler/sorigin/image composite/picture 2"
+           }
+          ],
+          "_path": "Root Layer/parent/scaler/sorigin/image composite"
+         },
+         {
+          "uid": 194,
+          "class": "CALayer",
+          "allowsEdgeAntialiasing": true,
+          "allowsGroupOpacity": true,
+          "bounds": {
+           "type": "CGRect",
+           "x": 0.0,
+           "y": 0.0,
+           "width": 0.0,
+           "height": 0.0
+          },
+          "compositingFilter": {
+           "type": "CAFilter",
+           "filterType": "destOut",
+           "name": "destOut",
+           "inputs": null
+          },
+          "contentsFormat": "RGBA8",
+          "cornerCurve": "circular",
+          "name": "mask",
+          "position": {
+           "type": "CGPoint",
+           "x": 0.0,
+           "y": 52.0
+          },
+          "_frame": {
+           "x": 0.0,
+           "y": 52.0,
+           "width": 0.0,
+           "height": 0.0
+          },
+          "_name": "mask",
+          "sublayers": [
+           {
+            "uid": 203,
+            "class": "CALayer",
+            "allowsEdgeAntialiasing": true,
+            "allowsGroupOpacity": true,
+            "backgroundColor": {
+             "r": 1.0,
+             "g": 1.0,
+             "b": 1.0,
+             "a": 1.0,
+             "hex": "#FFFFFF",
+             "rgba255": [
+              255,
+              255,
+              255,
+              255
+             ]
+            },
+            "bounds": {
+             "type": "CGRect",
+             "x": 0.0,
+             "y": 0.0,
+             "width": 90.0,
+             "height": 70.0
+            },
+            "contentsFormat": "RGBA8",
+            "cornerCurve": "circular",
+            "name": "Layer 5",
+            "position": {
+             "type": "CGPoint",
+             "x": 1.2263902729719306e-13,
+             "y": -96.0
+            },
+            "_frame": {
+             "x": -45.0,
+             "y": -131.0,
+             "width": 90.0,
+             "height": 70.0
+            },
+            "_name": "Layer 5",
+            "_path": "Root Layer/parent/scaler/sorigin/mask/Layer 5"
+           },
+           {
+            "uid": 209,
+            "class": "CALayer",
+            "allowsEdgeAntialiasing": true,
+            "allowsGroupOpacity": true,
+            "backgroundColor": {
+             "r": 1.0,
+             "g": 1.0,
+             "b": 1.0,
+             "a": 1.0,
+             "hex": "#FFFFFF",
+             "rgba255": [
+              255,
+              255,
+              255,
+              255
+             ]
+            },
+            "bounds": {
+             "type": "CGRect",
+             "x": 0.0,
+             "y": 0.0,
+             "width": 90.0,
+             "height": 70.0
+            },
+            "contentsFormat": "RGBA8",
+            "cornerCurve": "circular",
+            "hidden": true,
+            "name": "Layer 6",
+            "position": {
+             "type": "CGPoint",
+             "x": 1.2263902729719306e-13,
+             "y": -100.0
+            },
+            "_frame": {
+             "x": -45.0,
+             "y": -135.0,
+             "width": 90.0,
+             "height": 70.0
+            },
+            "_name": "Layer 6",
+            "_path": "Root Layer/parent/scaler/sorigin/mask/Layer 6"
+           },
+           {
+            "uid": 215,
+            "class": "CAGradientLayer",
+            "allowsEdgeAntialiasing": true,
+            "allowsGroupOpacity": true,
+            "bounds": {
+             "type": "CGRect",
+             "x": 0.0,
+             "y": 0.0,
+             "width": 90.0,
+             "height": 13.391845703125
+            },
+            "colors": [
+             {
+              "r": 1.0,
+              "g": 1.0,
+              "b": 1.0,
+              "a": 1.0,
+              "hex": "#FFFFFF",
+              "rgba255": [
+               255,
+               255,
+               255,
+               255
+              ]
+             },
+             {
+              "r": 1.0,
+              "g": 1.0,
+              "b": 1.0,
+              "a": 0.0,
+              "hex": "#FFFFFF",
+              "rgba255": [
+               255,
+               255,
+               255,
+               0
+              ]
+             }
+            ],
+            "contentsFormat": "RGBA8",
+            "cornerCurve": "circular",
+            "hidden": true,
+            "interpolations": [
+             {
+              "type": "CAMediaTimingFunction",
+              "c1x": 0.41999998688697815,
+              "c1y": 0.0,
+              "c2x": 0.5799999833106995,
+              "c2y": 1.0
+             }
+            ],
+            "name": "Gradient Layer 1",
+            "position": {
+             "type": "CGPoint",
+             "x": 4.033602404450616e-14,
+             "y": -58.30409240722656
+            },
+            "_frame": {
+             "x": -45.0,
+             "y": -65.0,
+             "width": 90.0,
+             "height": 13.391845703125
+            },
+            "_name": "Gradient Layer 1",
+            "_path": "Root Layer/parent/scaler/sorigin/mask/Gradient Layer 1"
+           }
+          ],
+          "_path": "Root Layer/parent/scaler/sorigin/mask"
+         }
+        ],
+        "_path": "Root Layer/parent/scaler/sorigin"
+       }
+      ],
+      "_path": "Root Layer/parent/scaler"
+     }
+    ],
+    "_path": "Root Layer/parent"
+   }
+  ],
+  "_path": "Root Layer"
+ },
+ "document": {
+  "dynamicGuidesEnabled": true,
+  "multitouchEnabled": false,
+  "showsTouches": true,
+  "plugins": [],
+  "loopStart": 0.0,
+  "presentationMouseEventsEnabled": true,
+  "presentationTouchEventsEnabled": false,
+  "interactiveShowsCursor": true,
+  "interactiveMouseEventsEnabled": true,
+  "unitsInPixelsInPlayer": true,
+  "geometryFlipped": false,
+  "touchesColor": "1 1 0 0.8",
+  "assetManifest": "assetManifest.caml",
+  "guidesEnabled": true,
+  "presentationShowsCursor": true,
+  "documentWidth": 40.0,
+  "multitouchDisablesMouse": false,
+  "loopingEnabled": true,
+  "rootDocument": "main.caml",
+  "documentHeight": 40.0,
+  "interactiveTouchEventsEnabled": false,
+  "savesWindowFrame": false,
+  "scalesToFitInPlayer": false,
+  "documentResizesToView": false,
+  "snappingEnabled": true,
+  "loopEnd": "inf",
+  "timelineMarkers": "[]"
+ },
+ "states": [],
+ "stateTransitions": [],
+ "summary": {
+  "documentWidth": 40.0,
+  "documentHeight": 40.0,
+  "layers": [
+   {
+    "depth": 0,
+    "path": "Root Layer",
+    "uid": 38,
+    "class": "CALayer",
+    "name": "Root Layer",
+    "bounds": {
+     "type": "CGRect",
+     "x": 0.0,
+     "y": 0.0,
+     "width": 40.0,
+     "height": 40.0
+    },
+    "position": {
+     "type": "CGPoint",
+     "x": 20.0,
+     "y": 20.0
+    },
+    "_frame": {
+     "x": 0.0,
+     "y": 0.0,
+     "width": 40.0,
+     "height": 40.0
+    },
+    "cornerCurve": "circular",
+    "allowsGroupOpacity": true,
+    "contentsFormat": "RGBA8"
+   },
+   {
+    "depth": 1,
+    "path": "Root Layer/parent",
+    "uid": 47,
+    "class": "CALayer",
+    "name": "parent",
+    "bounds": {
+     "type": "CGRect",
+     "x": 0.0,
+     "y": 0.0,
+     "width": 0.0,
+     "height": 0.0
+    },
+    "position": {
+     "type": "CGPoint",
+     "x": 20.0,
+     "y": 20.0
+    },
+    "_frame": {
+     "x": 20.0,
+     "y": 20.0,
+     "width": 0.0,
+     "height": 0.0
+    },
+    "cornerCurve": "circular",
+    "transform": {
+     "type": "CATransform3D",
+     "m11": 0.33333298563957214,
+     "m12": 0.0,
+     "m13": 0.0,
+     "m14": 0.0,
+     "m21": 0.0,
+     "m22": 0.33333298563957214,
+     "m23": 0.0,
+     "m24": 0.0,
+     "m31": 0.0,
+     "m32": 0.0,
+     "m33": 1.0,
+     "m34": 0.0,
+     "m41": 0.0,
+     "m42": 0.0,
+     "m43": 0.0,
+     "m44": 1.0
+    },
+    "allowsGroupOpacity": true,
+    "contentsFormat": "RGBA8"
+   },
+   {
+    "depth": 2,
+    "path": "Root Layer/parent/scaler",
+    "uid": 53,
+    "class": "CALayer",
+    "name": "scaler",
+    "bounds": {
+     "type": "CGRect",
+     "x": 0.0,
+     "y": 0.0,
+     "width": 0.0,
+     "height": 0.0
+    },
+    "position": {
+     "type": "CGPoint",
+     "x": 0.0,
+     "y": -14.0
+    },
+    "_frame": {
+     "x": 0.0,
+     "y": -14.0,
+     "width": 0.0,
+     "height": 0.0
+    },
+    "cornerCurve": "circular",
+    "hidden": false,
+    "transform": {
+     "type": "CATransform3D",
+     "m11": 1.100000023841858,
+     "m12": 0.0,
+     "m13": 0.0,
+     "m14": 0.0,
+     "m21": 0.0,
+     "m22": 1.100000023841858,
+     "m23": 0.0,
+     "m24": 0.0,
+     "m31": 0.0,
+     "m32": 0.0,
+     "m33": 1.0,
+     "m34": 0.0,
+     "m41": 0.0,
+     "m42": 0.0,
+     "m43": 0.0,
+     "m44": 1.0
+    },
+    "allowsGroupOpacity": true,
+    "contentsFormat": "RGBA8"
+   },
+   {
+    "depth": 3,
+    "path": "Root Layer/parent/scaler/sorigin",
+    "uid": 59,
+    "class": "CALayer",
+    "name": "sorigin",
+    "bounds": {
+     "type": "CGRect",
+     "x": 0.0,
+     "y": 0.0,
+     "width": 0.0,
+     "height": 0.0
+    },
+    "position": {
+     "type": "CGPoint",
+     "x": 0.0,
+     "y": 0.0
+    },
+    "_frame": {
+     "x": 0.0,
+     "y": 0.0,
+     "width": 0.0,
+     "height": 0.0
+    },
+    "cornerCurve": "circular",
+    "allowsGroupOpacity": true,
+    "contentsFormat": "RGBA8"
+   },
+   {
+    "depth": 4,
+    "path": "Root Layer/parent/scaler/sorigin/phone frame",
+    "uid": 66,
+    "class": "CALayer",
+    "name": "phone frame",
+    "bounds": {
+     "type": "CGRect",
+     "x": 0.0,
+     "y": 0.0,
+     "width": 52.0,
+     "height": 78.0
+    },
+    "position": {
+     "type": "CGPoint",
+     "x": 0.0,
+     "y": 0.0
+    },
+    "_frame": {
+     "x": -26.0,
+     "y": -39.0,
+     "width": 52.0,
+     "height": 78.0
+    },
+    "cornerRadius": 15.0,
+    "cornerCurve": "continuous",
+    "backgroundColor": {
+     "r": 1.0,
+     "g": 1.0,
+     "b": 1.0,
+     "a": 0.0,
+     "hex": "#FFFFFF",
+     "rgba255": [
+      255,
+      255,
+      255,
+      0
+     ]
+    },
+    "hidden": false,
+    "allowsGroupOpacity": true,
+    "contentsFormat": "RGBA8"
+   },
+   {
+    "depth": 4,
+    "path": "Root Layer/parent/scaler/sorigin/image composite",
+    "uid": 90,
+    "class": "CALayer",
+    "name": "image composite",
+    "bounds": {
+     "type": "CGRect",
+     "x": 0.0,
+     "y": 0.0,
+     "width": 0.0,
+     "height": 0.0
+    },
+    "position": {
+     "type": "CGPoint",
+     "x": 0.0,
+     "y": 0.0
+    },
+    "_frame": {
+     "x": 0.0,
+     "y": 0.0,
+     "width": 0.0,
+     "height": 0.0
+    },
+    "cornerCurve": "circular",
+    "hidden": false,
+    "allowsGroupOpacity": true,
+    "contentsFormat": "RGBA8"
+   },
+   {
+    "depth": 5,
+    "path": "Root Layer/parent/scaler/sorigin/image composite/picture 1",
+    "uid": 96,
+    "class": "CALayer",
+    "name": "picture 1",
+    "bounds": {
+     "type": "CGRect",
+     "x": 0.0,
+     "y": 0.0,
+     "width": 34.0,
+     "height": 61.0
+    },
+    "position": {
+     "type": "CGPoint",
+     "x": 0.0,
+     "y": -30.5
+    },
+    "_frame": {
+     "x": -17.0,
+     "y": -30.5,
+     "width": 34.0,
+     "height": 61.0
+    },
+    "anchorPoint": {
+     "type": "CGPoint",
+     "x": 0.5,
+     "y": 0.0
+    },
+    "cornerRadius": 6.0,
+    "cornerCurve": "continuous",
+    "backgroundColor": {
+     "r": 1.0,
+     "g": 1.0,
+     "b": 1.0,
+     "a": 1.0,
+     "hex": "#FFFFFF",
+     "rgba255": [
+      255,
+      255,
+      255,
+      255
+     ]
+    },
+    "hidden": false,
+    "allowsGroupOpacity": true,
+    "contentsFormat": "RGBA8"
+   },
+   {
+    "depth": 5,
+    "path": "Root Layer/parent/scaler/sorigin/image composite/picture 2",
+    "uid": 158,
+    "class": "CALayer",
+    "name": "picture 2",
+    "bounds": {
+     "type": "CGRect",
+     "x": 0.0,
+     "y": 0.0,
+     "width": 34.0,
+     "height": 18.0
+    },
+    "position": {
+     "type": "CGPoint",
+     "x": 0.0,
+     "y": 30.5
+    },
+    "_frame": {
+     "x": -17.0,
+     "y": 12.5,
+     "width": 34.0,
+     "height": 18.0
+    },
+    "anchorPoint": {
+     "type": "CGPoint",
+     "x": 0.5,
+     "y": 1.0
+    },
+    "cornerRadius": 7.0,
+    "cornerCurve": "continuous",
+    "backgroundColor": {
+     "r": 1.0,
+     "g": 1.0,
+     "b": 1.0,
+     "a": 1.0,
+     "hex": "#FFFFFF",
+     "rgba255": [
+      255,
+      255,
+      255,
+      255
+     ]
+    },
+    "hidden": false,
+    "allowsGroupOpacity": true,
+    "contentsFormat": "RGBA8"
+   },
+   {
+    "depth": 4,
+    "path": "Root Layer/parent/scaler/sorigin/mask",
+    "uid": 194,
+    "class": "CALayer",
+    "name": "mask",
+    "bounds": {
+     "type": "CGRect",
+     "x": 0.0,
+     "y": 0.0,
+     "width": 0.0,
+     "height": 0.0
+    },
+    "position": {
+     "type": "CGPoint",
+     "x": 0.0,
+     "y": 52.0
+    },
+    "_frame": {
+     "x": 0.0,
+     "y": 52.0,
+     "width": 0.0,
+     "height": 0.0
+    },
+    "cornerCurve": "circular",
+    "allowsGroupOpacity": true,
+    "contentsFormat": "RGBA8"
+   },
+   {
+    "depth": 5,
+    "path": "Root Layer/parent/scaler/sorigin/mask/Layer 5",
+    "uid": 203,
+    "class": "CALayer",
+    "name": "Layer 5",
+    "bounds": {
+     "type": "CGRect",
+     "x": 0.0,
+     "y": 0.0,
+     "width": 90.0,
+     "height": 70.0
+    },
+    "position": {
+     "type": "CGPoint",
+     "x": 1.2263902729719306e-13,
+     "y": -96.0
+    },
+    "_frame": {
+     "x": -45.0,
+     "y": -131.0,
+     "width": 90.0,
+     "height": 70.0
+    },
+    "cornerCurve": "circular",
+    "backgroundColor": {
+     "r": 1.0,
+     "g": 1.0,
+     "b": 1.0,
+     "a": 1.0,
+     "hex": "#FFFFFF",
+     "rgba255": [
+      255,
+      255,
+      255,
+      255
+     ]
+    },
+    "allowsGroupOpacity": true,
+    "contentsFormat": "RGBA8"
+   },
+   {
+    "depth": 5,
+    "path": "Root Layer/parent/scaler/sorigin/mask/Layer 6",
+    "uid": 209,
+    "class": "CALayer",
+    "name": "Layer 6",
+    "bounds": {
+     "type": "CGRect",
+     "x": 0.0,
+     "y": 0.0,
+     "width": 90.0,
+     "height": 70.0
+    },
+    "position": {
+     "type": "CGPoint",
+     "x": 1.2263902729719306e-13,
+     "y": -100.0
+    },
+    "_frame": {
+     "x": -45.0,
+     "y": -135.0,
+     "width": 90.0,
+     "height": 70.0
+    },
+    "cornerCurve": "circular",
+    "backgroundColor": {
+     "r": 1.0,
+     "g": 1.0,
+     "b": 1.0,
+     "a": 1.0,
+     "hex": "#FFFFFF",
+     "rgba255": [
+      255,
+      255,
+      255,
+      255
+     ]
+    },
+    "hidden": true,
+    "allowsGroupOpacity": true,
+    "contentsFormat": "RGBA8"
+   },
+   {
+    "depth": 5,
+    "path": "Root Layer/parent/scaler/sorigin/mask/Gradient Layer 1",
+    "uid": 215,
+    "class": "CAGradientLayer",
+    "name": "Gradient Layer 1",
+    "bounds": {
+     "type": "CGRect",
+     "x": 0.0,
+     "y": 0.0,
+     "width": 90.0,
+     "height": 13.391845703125
+    },
+    "position": {
+     "type": "CGPoint",
+     "x": 4.033602404450616e-14,
+     "y": -58.30409240722656
+    },
+    "_frame": {
+     "x": -45.0,
+     "y": -65.0,
+     "width": 90.0,
+     "height": 13.391845703125
+    },
+    "cornerCurve": "circular",
+    "hidden": true,
+    "allowsGroupOpacity": true,
+    "contentsFormat": "RGBA8"
+   }
+  ],
+  "stateNames": [],
+  "transitionCount": 0
+ }
+}

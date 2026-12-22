@@ -1,0 +1,19 @@
+
+// ===== FUNCTION patchworkLimitNode =====
+// args: ptr addrspace(1) %0, ptr addrspace(1) %1, ptr addrspace(2) noundef readonly align 16 captures(none) dereferenceable(32) "air-buffer-no-alias" %2, <2 x i32> noundef %3
+  %5 = cast<air.convert.f.v2f32.u.v2i32>(%3)
+  %6 = %5 + splat (float 5.000000e-01)
+  %7 = get_width_texture_2d(readonly captures(none) %0, 0)
+  %8 = cast<air.convert.f.f32.u.i32>(%7)
+  %9 = ins(undef, [0]=%8)
+  %10 = get_height_texture_2d(readonly captures(none) %0, 0)
+  %11 = cast<air.convert.f.f32.u.i32>(%10)
+  %12 = ins(%9, [1]=%11)
+  %13 = %6 / %12
+  %14 = sample_texture_2d.v4f32(readonly captures(none) %1, readonly captures(none) @__air_sampler_state, %13, true, zeroinitializer, false, 0.000000e+00, 0.000000e+00, 0)
+  %15 = %14.f0
+  %17 = s_LimitArguments.limitLower  // <4 x float> @0
+  %19 = s_LimitArguments.limitUpper  // <4 x float> @16
+  %20 = clamp(%15, %17, %19)
+  tail call void @air.write_texture_2d.v4f32(ptr addrspace(1) captures(none) %0, <2 x i32> %3, <4 x float> %20, i32 0, i32 2) #8, !alias.scope !24, !noalias !27
+  ret void

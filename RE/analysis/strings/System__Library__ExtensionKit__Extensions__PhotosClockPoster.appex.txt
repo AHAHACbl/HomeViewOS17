@@ -1,0 +1,10 @@
+# Bundle: System/Library/ExtensionKit/Extensions/PhotosClockPoster.appex
+# Files: Localizable.strings
+# Keys: 7
+APPINTENTS_DONOTSHOW_PHOTO_DESCRIPTION = Do not show this photo
+APPINTENTS_DONOTSHOW_PHOTO_TITLE = Do Not Show Photo
+APPINTENTS_NAVIGATE_TO_NEXT_PHOTO_DESCRIPTION = Navigate to the next photo
+APPINTENTS_NAVIGATE_TO_PREVIOUS_PHOTO_DESCRIPTION = Navigate to the previous photo
+APPINTENTS_NEXT_PHOTO_TITLE = Next Photo
+APPINTENTS_PREVIOUS_PHOTO_TITLE = Previous Photo
+PHOTOSCLOCK_DESCRIPTOR_TITLE = Photos

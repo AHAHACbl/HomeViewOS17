@@ -1,0 +1,7 @@
+# Bundle: Applications/Messages.app
+# Files: InfoPlist.strings, Localizable.strings
+# Keys: 4
+InfoPlist.strings:CFBundleDisplayName = Messages
+InfoPlist.strings:CFBundleName = Messages
+MISSING_USER_SHELL_TITLE = Messages
+Unable to load = Unable to load

@@ -1,0 +1,1857 @@
+{
+ "com.apple.AvatarUI.AvatarPosterExtension": {
+  "BBUsePebbleUI": null,
+  "CFBundleName": "AvatarPosterExtension",
+  "PRSupportedRoles": [
+   "PRPosterRoleIncomingCall"
+  ],
+  "descriptorCount": 0,
+  "descriptors": {},
+  "displayName": "Avatar",
+  "infoPlistStrings": {},
+  "path": "System/Library/ExtensionKit/Extensions/AvatarPosterExtension.appex",
+  "resourceCount": 2,
+  "resources": [
+   "AvatarPosterExtension",
+   "InfoPlist.strings"
+  ],
+  "strings": {
+   "Localizable.strings": 5
+  }
+ },
+ "com.apple.CalendarPebble.CalendarPosterExtension": {
+  "BBUsePebbleUI": null,
+  "CFBundleName": "CalendarPosterExtension",
+  "PRSupportedRoles": null,
+  "descriptorCount": 4,
+  "descriptors": {
+   "default-color-1": {
+    "displayNameKey": "CALENDAR_TITLE",
+    "galleryDisplayBehavior": "hidden",
+    "posterData": {
+     "background": "dynamic",
+     "header": {
+      "dateFormat": {
+       "_0": {
+        "format": "E h:mm",
+        "title": "Day and Time"
+       }
+      }
+     },
+     "look": {
+      "colors": [],
+      "customIdentifier": "Red-Blue",
+      "typeIdentifier": "uncustomizable"
+     },
+     "numerals": "arabic",
+     "style": "month",
+     "typeface": "newYork",
+     "version": 1
+    },
+    "role": "PRPosterRoleAmbient"
+   },
+   "default-color-2": {
+    "displayNameKey": "CALENDAR_TITLE",
+    "galleryDisplayBehavior": "hidden",
+    "posterData": {
+     "background": "dynamic",
+     "header": {
+      "dateFormat": {
+       "_0": {
+        "format": "E h:mm",
+        "title": "Day and Time"
+       }
+      }
+     },
+     "look": {
+      "colors": [],
+      "customIdentifier": "Neon-Blue",
+      "typeIdentifier": "uncustomizable"
+     },
+     "numerals": "arabic",
+     "style": "month",
+     "typeface": "soft",
+     "version": 1
+    },
+    "role": "PRPosterRoleAmbient"
+   },
+   "default-color-3": {
+    "displayNameKey": "CALENDAR_TITLE",
+    "galleryDisplayBehavior": "hidden",
+    "posterData": {
+     "background": "dynamic",
+     "header": {
+      "dateFormat": {
+       "_0": {
+        "format": "E h:mm",
+        "title": "Day and Time"
+       }
+      }
+     },
+     "look": {
+      "colors": [],
+      "customIdentifier": "Blue-Orange",
+      "typeIdentifier": "uncustomizable"
+     },
+     "numerals": "arabic",
+     "style": "month",
+     "typeface": "stencil",
+     "version": 1
+    },
+    "role": "PRPosterRoleAmbient"
+   },
+   "default-color-4": {
+    "displayNameKey": "CALENDAR_TITLE",
+    "galleryDisplayBehavior": "hidden",
+    "posterData": {
+     "background": "dynamic",
+     "header": {
+      "dateFormat": {
+       "_0": {
+        "format": "E h:mm",
+        "title": "Day and Time"
+       }
+      }
+     },
+     "look": {
+      "colors": [],
+      "customIdentifier": "Orange-Purple",
+      "typeIdentifier": "uncustomizable"
+     },
+     "numerals": "arabic",
+     "style": "month",
+     "typeface": "newYork",
+     "version": 1
+    },
+    "role": "PRPosterRoleAmbient"
+   }
+  },
+  "displayName": "Calendar",
+  "infoPlistStrings": {},
+  "path": "Applications/CalendarPebble.app/Extensions/CalendarPosterExtension.appex",
+  "resourceCount": 2,
+  "resources": [
+   "Assets.car",
+   "CalendarPosterExtension"
+  ],
+  "strings": {
+   "Localizable.strings": 1
+  }
+ },
+ "com.apple.ClockFacePosters.DimensionalAnalogPosterExtension": {
+  "BBUsePebbleUI": null,
+  "CFBundleName": "DimensionalAnalogPosterExtension",
+  "PRSupportedRoles": [
+   "PRPosterRoleAmbient"
+  ],
+  "descriptorCount": 4,
+  "descriptors": {
+   "default-color-1": {
+    "displayNameKey": "RESPONSIVE_ANALOG_CLOCK_TITLE",
+    "galleryDisplayBehavior": "hidden",
+    "posterData": {
+     "background": "dynamic",
+     "deboss": {
+      "rawValue": 2
+     },
+     "layout": 0,
+     "look": "silver",
+     "version": 1
+    },
+    "role": "PRPosterRoleAmbient"
+   },
+   "default-color-2": {
+    "displayNameKey": "RESPONSIVE_ANALOG_CLOCK_TITLE",
+    "galleryDisplayBehavior": "hidden",
+    "posterData": {
+     "background": "dynamic",
+     "deboss": {
+      "rawValue": 2
+     },
+     "layout": 0,
+     "look": "gray",
+     "version": 1
+    },
+    "role": "PRPosterRoleAmbient"
+   },
+   "default-color-3": {
+    "displayNameKey": "RESPONSIVE_ANALOG_CLOCK_TITLE",
+    "galleryDisplayBehavior": "hidden",
+    "posterData": {
+     "background": "dynamic",
+     "deboss": {
+      "rawValue": 2
+     },
+     "layout": 0,
+     "look": "gold",
+     "version": 1
+    },
+    "role": "PRPosterRoleAmbient"
+   },
+   "default-color-4": {
+    "displayNameKey": "RESPONSIVE_ANALOG_CLOCK_TITLE",
+    "galleryDisplayBehavior": "hidden",
+    "posterData": {
+     "background": "dynamic",
+     "deboss": {
+      "rawValue": 2
+     },
+     "layout": 0,
+     "look": "rosegold",
+     "version": 1
+    },
+    "role": "PRPosterRoleAmbient"
+   }
+  },
+  "displayName": "Fade",
+  "infoPlistStrings": {},
+  "path": "System/Library/PrivateFrameworks/ClockFacePosters.framework/PlugIns/DimensionalAnalogPosterExtension.appex",
+  "resourceCount": 7,
+  "resources": [
+   "Assets.car",
+   "CenterPost.obj",
+   "DimensionalAnalogPosterExtension",
+   "HourHandNew.obj",
+   "MinuteHandNew.obj",
+   "SecondHandNew.obj",
+   "default.metallib"
+  ],
+  "strings": {
+   "Localizable.strings": 69
+  }
+ },
+ "com.apple.ClockFacePosters.ResponsiveArtPosterExtension": {
+  "BBUsePebbleUI": true,
+  "CFBundleName": "ResponsiveArtPosterExtension",
+  "PRSupportedRoles": [
+   "PRPosterRoleAmbient"
+  ],
+  "descriptorCount": 0,
+  "descriptors": {},
+  "displayName": "ResponsiveArtPosterExtension",
+  "infoPlistStrings": {
+   "CFBundleDisplayName": "Flow"
+  },
+  "path": "System/Library/PrivateFrameworks/ClockFacePosters.framework/PlugIns/ResponsiveArtPosterExtension.appex",
+  "resourceCount": 7,
+  "resources": [
+   "Assets.car",
+   "PatchworkScenes_PatchworkScenes.bundle/default.metallib",
+   "Patchwork_Patchwork.bundle/default.metallib",
+   "ResponsiveArt.binary.metallib",
+   "ResponsiveArtPosterExtension",
+   "face.json",
+   "gallery_placeholder.heic"
+  ],
+  "strings": {
+   "InfoPlist.strings": 1,
+   "Localizable.strings": 55
+  }
+ },
+ "com.apple.ClockFacePosters.SimpleClockPosterExtension": {
+  "BBUsePebbleUI": true,
+  "CFBundleName": "SimpleClockPosterExtension",
+  "PRSupportedRoles": [
+   "PRPosterRoleAmbient"
+  ],
+  "descriptorCount": 4,
+  "descriptors": {
+   "default-color-1": {
+    "displayNameKey": "ANALOG_CLOCK_TITLE",
+    "galleryDisplayBehavior": "hidden",
+    "posterData": {
+     "background": "dynamic",
+     "dialStyle": "square",
+     "layout": "numeralsLarge",
+     "look": {
+      "colors": [
+       {
+        "identifier": "purple"
+       }
+      ],
+      "customIdentifier": "purple",
+      "typeIdentifier": "color"
+     },
+     "numerals": "arabic",
+     "primaryWidget": {
+      "dateFormat": {
+       "_0": {
+        "format": "h:mm:ss",
+        "title": "Digital Time"
+       }
+      }
+     },
+     "typeface": "soft",
+     "version": 1
+    },
+    "role": "PRPosterRoleAmbient"
+   },
+   "default-color-2": {
+    "displayNameKey": "ANALOG_CLOCK_TITLE",
+    "galleryDisplayBehavior": "hidden",
+    "posterData": {
+     "background": "dynamic",
+     "dialStyle": "square",
+     "layout": "numeralsLarge",
+     "look": {
+      "colors": [
+       {
+        "identifier": "green"
+       }
+      ],
+      "customIdentifier": "green",
+      "typeIdentifier": "color"
+     },
+     "numerals": "arabic",
+     "primaryWidget": {
+      "dateFormat": {
+       "_0": {
+        "format": "h:mm:ss",
+        "title": "Digital Time"
+       }
+      }
+     },
+     "typeface": "soft",
+     "version": 1
+    },
+    "role": "PRPosterRoleAmbient"
+   },
+   "default-color-3": {
+    "displayNameKey": "ANALOG_CLOCK_TITLE",
+    "galleryDisplayBehavior": "hidden",
+    "posterData": {
+     "background": "dynamic",
+     "dialStyle": "square",
+     "layout": "numeralsLarge",
+     "look": {
+      "colors": [
+       {
+        "identifier": "blue"
+       }
+      ],
+      "customIdentifier": "blue",
+      "typeIdentifier": "color"
+     },
+     "numerals": "arabic",
+     "primaryWidget": {
+      "dateFormat": {
+       "_0": {
+        "format": "h:mm:ss",
+        "title": "Digital Time"
+       }
+      }
+     },
+     "typeface": "soft",
+     "version": 1
+    },
+    "role": "PRPosterRoleAmbient"
+   },
+   "default-color-4": {
+    "displayNameKey": "ANALOG_CLOCK_TITLE",
+    "galleryDisplayBehavior": "hidden",
+    "posterData": {
+     "background": "dynamic",
+     "dialStyle": "square",
+     "layout": "numeralsLarge",
+     "look": {
+      "colors": [
+       {
+        "identifier": "pink"
+       }
+      ],
+      "customIdentifier": "pink",
+      "typeIdentifier": "color"
+     },
+     "numerals": "arabic",
+     "primaryWidget": {
+      "dateFormat": {
+       "_0": {
+        "format": "h:mm:ss",
+        "title": "Digital Time"
+       }
+      }
+     },
+     "typeface": "soft",
+     "version": 1
+    },
+    "role": "PRPosterRoleAmbient"
+   }
+  },
+  "displayName": "SimpleClockPosterExtension",
+  "infoPlistStrings": {
+   "CFBundleDisplayName": "Analog"
+  },
+  "path": "System/Library/PrivateFrameworks/ClockFacePosters.framework/PlugIns/SimpleClockPosterExtension.appex",
+  "resourceCount": 2,
+  "resources": [
+   "Assets.car",
+   "SimpleClockPosterExtension"
+  ],
+  "strings": {
+   "InfoPlist.strings": 1,
+   "Localizable.strings": 80
+  }
+ },
+ "com.apple.ClockFacePosters.SimpleDigitalPosterExtension": {
+  "BBUsePebbleUI": true,
+  "CFBundleName": "SimpleDigitalPosterExtension",
+  "PRSupportedRoles": [
+   "PRPosterRoleAmbient"
+  ],
+  "descriptorCount": 4,
+  "descriptors": {
+   "default-color-1": {
+    "displayNameKey": "DIGITAL_CLOCK_TITLE",
+    "galleryDisplayBehavior": "hidden",
+    "posterData": {
+     "background": "dynamic",
+     "layout": "largeStacked",
+     "look": {
+      "colors": [
+       {
+        "identifier": "yellow-1"
+       }
+      ],
+      "customIdentifier": "yellow-1",
+      "typeIdentifier": "color"
+     },
+     "numerals": "arabic",
+     "primaryWidget": {
+      "widget": {
+       "widget": {
+        "id": "1A62BBE3-04D9-4A35-A331-FD756B3977F9",
+        "widget": "YnBsaXN0MDDUAQIDBAUGBwpYJHZlcnNpb25ZJGFyY2hpdmVyVCR0b3BYJG9iamVjdHMSAAGGoF8QD05TS2V5ZWRBcmNoaXZlctEICVRyb290gAGoCwwbIyQlLC1VJG51bGzXDQ4PEBESExQVFhYWGRpWJGNsYXNzVmZhbWlseV8QEXBlcnNvbmFJZGVudGlmaWVyXxASYWN0aXZpdHlJZGVudGlmaWVyV2ludGVudDJUa2luZF8QEWV4dGVuc2lvbklkZW50aXR5gAcQDIAAgACAAIAGgALUHB0eDRYgISJfEBBkZXZpY2VJZGVudGlmaWVyXxAZY29udGFpbmVyQnVuZGxlSWRlbnRpZmllcl8QGWV4dGVuc2lvbkJ1bmRsZUlkZW50aWZpZXKAAIAEgAOABV8QJGNvbS5hcHBsZS53ZWF0aGVyLm5vblBlcnNvbmFsLndpZGdldF8QHWNvbS5hcHBsZS53ZWF0aGVyLm5vblBlcnNvbmFs0iYnKClaJGNsYXNzbmFtZVgkY2xhc3Nlc18QFENIU0V4dGVuc2lvbklkZW50aXR5oiorXxAUQ0hTRXh0ZW5zaW9uSWRlbnRpdHlYTlNPYmplY3RfECljb20uYXBwbGUud2VhdGhlci5jb21wbGljYXRpb24uY29uZGl0aW9uc9ImJy4vWUNIU1dpZGdldKIuKwAIABEAGgAkACkAMgA3AEkATABRAFMAXABiAHEAeAB/AJMAqACwALUAyQDLAM0AzwDRANMA1QDXAOAA8wEPASsBLQEvATEBMwFaAXoBfwGKAZMBqgGtAcQBzQH5Af4CCAAAAAAAAAIBAAAAAAAAADAAAAAAAAAAAAAAAAAAAAIL"
+       }
+      }
+     },
+     "primaryWidget_decoded": {
+      "activityIdentifier": "$null",
+      "extensionIdentity": {
+       "containerBundleIdentifier": "com.apple.weather.nonPersonal",
+       "deviceIdentifier": "$null",
+       "extensionBundleIdentifier": "com.apple.weather.nonPersonal.widget"
+      },
+      "family": 12,
+      "id": "1A62BBE3-04D9-4A35-A331-FD756B3977F9",
+      "intent2": "<binary intent>",
+      "kind": "com.apple.weather.complication.conditions",
+      "personaIdentifier": "$null"
+     },
+     "secondaryWidget": {
+      "widget": {
+       "widget": {
+        "id": "1C052847-2486-46BB-9B6A-91D637F38B2A",
+        "widget": "YnBsaXN0MDDUAQIDBAUGBwpYJHZlcnNpb25ZJGFyY2hpdmVyVCR0b3BYJG9iamVjdHMSAAGGoF8QD05TS2V5ZWRBcmNoaXZlctEICVRyb290gAGoCwwbIyQlLC1VJG51bGzXDQ4PEBESExQVFhYWGRpWJGNsYXNzVmZhbWlseV8QEXBlcnNvbmFJZGVudGlmaWVyXxASYWN0aXZpdHlJZGVudGlmaWVyV2ludGVudDJUa2luZF8QEWV4dGVuc2lvbklkZW50aXR5gAcQDIAAgACAAIAGgALUHB0eDRYgISJfEBBkZXZpY2VJZGVudGlmaWVyXxAZY29udGFpbmVyQnVuZGxlSWRlbnRpZmllcl8QGWV4dGVuc2lvbkJ1bmRsZUlkZW50aWZpZXKAAIAEgAOABV8QJGNvbS5hcHBsZS53ZWF0aGVyLm5vblBlcnNvbmFsLndpZGdldF8QHWNvbS5hcHBsZS53ZWF0aGVyLm5vblBlcnNvbmFs0iYnKClaJGNsYXNzbmFtZVgkY2xhc3Nlc18QFENIU0V4dGVuc2lvbklkZW50aXR5oiorXxAUQ0hTRXh0ZW5zaW9uSWRlbnRpdHlYTlNPYmplY3RfEChjb20uYXBwbGUud2VhdGhlci5jb21wbGljYXRpb24uc3VuRXZlbnRz0iYnLi9ZQ0hTV2lkZ2V0oi4rAAgAEQAaACQAKQAyADcASQBMAFEAUwBcAGIAcQB4AH8AkwCoALAAtQDJAMsAzQDPANEA0wDVANcA4ADzAQ8BKwEtAS8BMQEzAVoBegF/AYoBkwGqAa0BxAHNAfgB/QIHAAAAAAAAAgEAAAAAAAAAMAAAAAAAAAAAAAAAAAAAAgo="
+       }
+      }
+     },
+     "secondaryWidget_decoded": {
+      "activityIdentifier": "$null",
+      "extensionIdentity": {
+       "containerBundleIdentifier": "com.apple.weather.nonPersonal",
+       "deviceIdentifier": "$null",
+       "extensionBundleIdentifier": "com.apple.weather.nonPersonal.widget"
+      },
+      "family": 12,
+      "id": "1C052847-2486-46BB-9B6A-91D637F38B2A",
+      "intent2": "<binary intent>",
+      "kind": "com.apple.weather.complication.sunEvents",
+      "personaIdentifier": "$null"
+     },
+     "typeface": "softNumeric",
+     "version": 1
+    },
+    "role": "PRPosterRoleAmbient"
+   },
+   "default-color-2": {
+    "displayNameKey": "DIGITAL_CLOCK_TITLE",
+    "galleryDisplayBehavior": "hidden",
+    "posterData": {
+     "background": "dynamic",
+     "layout": "largeStacked",
+     "look": {
+      "colors": [
+       {
+        "identifier": "purple-1"
+       }
+      ],
+      "customIdentifier": "purple-1",
+      "typeIdentifier": "color"
+     },
+     "numerals": "arabic",
+     "primaryWidget": {
+      "widget": {
+       "widget": {
+        "id": "1A62BBE3-04D9-4A35-A331-FD756B3977F9",
+        "widget": "YnBsaXN0MDDUAQIDBAUGBwpYJHZlcnNpb25ZJGFyY2hpdmVyVCR0b3BYJG9iamVjdHMSAAGGoF8QD05TS2V5ZWRBcmNoaXZlctEICVRyb290gAGoCwwbIyQlLC1VJG51bGzXDQ4PEBESExQVFhYWGRpWJGNsYXNzVmZhbWlseV8QEXBlcnNvbmFJZGVudGlmaWVyXxASYWN0aXZpdHlJZGVudGlmaWVyV2ludGVudDJUa2luZF8QEWV4dGVuc2lvbklkZW50aXR5gAcQDIAAgACAAIAGgALUHB0eDRYgISJfEBBkZXZpY2VJZGVudGlmaWVyXxAZY29udGFpbmVyQnVuZGxlSWRlbnRpZmllcl8QGWV4dGVuc2lvbkJ1bmRsZUlkZW50aWZpZXKAAIAEgAOABV8QJGNvbS5hcHBsZS53ZWF0aGVyLm5vblBlcnNvbmFsLndpZGdldF8QHWNvbS5hcHBsZS53ZWF0aGVyLm5vblBlcnNvbmFs0iYnKClaJGNsYXNzbmFtZVgkY2xhc3Nlc18QFENIU0V4dGVuc2lvbklkZW50aXR5oiorXxAUQ0hTRXh0ZW5zaW9uSWRlbnRpdHlYTlNPYmplY3RfECljb20uYXBwbGUud2VhdGhlci5jb21wbGljYXRpb24uY29uZGl0aW9uc9ImJy4vWUNIU1dpZGdldKIuKwAIABEAGgAkACkAMgA3AEkATABRAFMAXABiAHEAeAB/AJMAqACwALUAyQDLAM0AzwDRANMA1QDXAOAA8wEPASsBLQEvATEBMwFaAXoBfwGKAZMBqgGtAcQBzQH5Af4CCAAAAAAAAAIBAAAAAAAAADAAAAAAAAAAAAAAAAAAAAIL"
+       }
+      }
+     },
+     "primaryWidget_decoded": {
+      "activityIdentifier": "$null",
+      "extensionIdentity": {
+       "containerBundleIdentifier": "com.apple.weather.nonPersonal",
+       "deviceIdentifier": "$null",
+       "extensionBundleIdentifier": "com.apple.weather.nonPersonal.widget"
+      },
+      "family": 12,
+      "id": "1A62BBE3-04D9-4A35-A331-FD756B3977F9",
+      "intent2": "<binary intent>",
+      "kind": "com.apple.weather.complication.conditions",
+      "personaIdentifier": "$null"
+     },
+     "secondaryWidget": {
+      "widget": {
+       "widget": {
+        "id": "1C052847-2486-46BB-9B6A-91D637F38B2A",
+        "widget": "YnBsaXN0MDDUAQIDBAUGBwpYJHZlcnNpb25ZJGFyY2hpdmVyVCR0b3BYJG9iamVjdHMSAAGGoF8QD05TS2V5ZWRBcmNoaXZlctEICVRyb290gAGoCwwbIyQlLC1VJG51bGzXDQ4PEBESExQVFhYWGRpWJGNsYXNzVmZhbWlseV8QEXBlcnNvbmFJZGVudGlmaWVyXxASYWN0aXZpdHlJZGVudGlmaWVyV2ludGVudDJUa2luZF8QEWV4dGVuc2lvbklkZW50aXR5gAcQDIAAgACAAIAGgALUHB0eDRYgISJfEBBkZXZpY2VJZGVudGlmaWVyXxAZY29udGFpbmVyQnVuZGxlSWRlbnRpZmllcl8QGWV4dGVuc2lvbkJ1bmRsZUlkZW50aWZpZXKAAIAEgAOABV8QJGNvbS5hcHBsZS53ZWF0aGVyLm5vblBlcnNvbmFsLndpZGdldF8QHWNvbS5hcHBsZS53ZWF0aGVyLm5vblBlcnNvbmFs0iYnKClaJGNsYXNzbmFtZVgkY2xhc3Nlc18QFENIU0V4dGVuc2lvbklkZW50aXR5oiorXxAUQ0hTRXh0ZW5zaW9uSWRlbnRpdHlYTlNPYmplY3RfEChjb20uYXBwbGUud2VhdGhlci5jb21wbGljYXRpb24uc3VuRXZlbnRz0iYnLi9ZQ0hTV2lkZ2V0oi4rAAgAEQAaACQAKQAyADcASQBMAFEAUwBcAGIAcQB4AH8AkwCoALAAtQDJAMsAzQDPANEA0wDVANcA4ADzAQ8BKwEtAS8BMQEzAVoBegF/AYoBkwGqAa0BxAHNAfgB/QIHAAAAAAAAAgEAAAAAAAAAMAAAAAAAAAAAAAAAAAAAAgo="
+       }
+      }
+     },
+     "secondaryWidget_decoded": {
+      "activityIdentifier": "$null",
+      "extensionIdentity": {
+       "containerBundleIdentifier": "com.apple.weather.nonPersonal",
+       "deviceIdentifier": "$null",
+       "extensionBundleIdentifier": "com.apple.weather.nonPersonal.widget"
+      },
+      "family": 12,
+      "id": "1C052847-2486-46BB-9B6A-91D637F38B2A",
+      "intent2": "<binary intent>",
+      "kind": "com.apple.weather.complication.sunEvents",
+      "personaIdentifier": "$null"
+     },
+     "typeface": "softNumeric",
+     "version": 1
+    },
+    "role": "PRPosterRoleAmbient"
+   },
+   "default-color-3": {
+    "displayNameKey": "DIGITAL_CLOCK_TITLE",
+    "galleryDisplayBehavior": "hidden",
+    "posterData": {
+     "background": "dynamic",
+     "layout": "largeStacked",
+     "look": {
+      "colors": [
+       {
+        "identifier": "orange-1"
+       }
+      ],
+      "customIdentifier": "orange-1",
+      "typeIdentifier": "color"
+     },
+     "numerals": "arabic",
+     "primaryWidget": {
+      "widget": {
+       "widget": {
+        "id": "1A62BBE3-04D9-4A35-A331-FD756B3977F9",
+        "widget": "YnBsaXN0MDDUAQIDBAUGBwpYJHZlcnNpb25ZJGFyY2hpdmVyVCR0b3BYJG9iamVjdHMSAAGGoF8QD05TS2V5ZWRBcmNoaXZlctEICVRyb290gAGoCwwbIyQlLC1VJG51bGzXDQ4PEBESExQVFhYWGRpWJGNsYXNzVmZhbWlseV8QEXBlcnNvbmFJZGVudGlmaWVyXxASYWN0aXZpdHlJZGVudGlmaWVyV2ludGVudDJUa2luZF8QEWV4dGVuc2lvbklkZW50aXR5gAcQDIAAgACAAIAGgALUHB0eDRYgISJfEBBkZXZpY2VJZGVudGlmaWVyXxAZY29udGFpbmVyQnVuZGxlSWRlbnRpZmllcl8QGWV4dGVuc2lvbkJ1bmRsZUlkZW50aWZpZXKAAIAEgAOABV8QJGNvbS5hcHBsZS53ZWF0aGVyLm5vblBlcnNvbmFsLndpZGdldF8QHWNvbS5hcHBsZS53ZWF0aGVyLm5vblBlcnNvbmFs0iYnKClaJGNsYXNzbmFtZVgkY2xhc3Nlc18QFENIU0V4dGVuc2lvbklkZW50aXR5oiorXxAUQ0hTRXh0ZW5zaW9uSWRlbnRpdHlYTlNPYmplY3RfECljb20uYXBwbGUud2VhdGhlci5jb21wbGljYXRpb24uY29uZGl0aW9uc9ImJy4vWUNIU1dpZGdldKIuKwAIABEAGgAkACkAMgA3AEkATABRAFMAXABiAHEAeAB/AJMAqACwALUAyQDLAM0AzwDRANMA1QDXAOAA8wEPASsBLQEvATEBMwFaAXoBfwGKAZMBqgGtAcQBzQH5Af4CCAAAAAAAAAIBAAAAAAAAADAAAAAAAAAAAAAAAAAAAAIL"
+       }
+      }
+     },
+     "primaryWidget_decoded": {
+      "activityIdentifier": "$null",
+      "extensionIdentity": {
+       "containerBundleIdentifier": "com.apple.weather.nonPersonal",
+       "deviceIdentifier": "$null",
+       "extensionBundleIdentifier": "com.apple.weather.nonPersonal.widget"
+      },
+      "family": 12,
+      "id": "1A62BBE3-04D9-4A35-A331-FD756B3977F9",
+      "intent2": "<binary intent>",
+      "kind": "com.apple.weather.complication.conditions",
+      "personaIdentifier": "$null"
+     },
+     "secondaryWidget": {
+      "widget": {
+       "widget": {
+        "id": "1C052847-2486-46BB-9B6A-91D637F38B2A",
+        "widget": "YnBsaXN0MDDUAQIDBAUGBwpYJHZlcnNpb25ZJGFyY2hpdmVyVCR0b3BYJG9iamVjdHMSAAGGoF8QD05TS2V5ZWRBcmNoaXZlctEICVRyb290gAGoCwwbIyQlLC1VJG51bGzXDQ4PEBESExQVFhYWGRpWJGNsYXNzVmZhbWlseV8QEXBlcnNvbmFJZGVudGlmaWVyXxASYWN0aXZpdHlJZGVudGlmaWVyV2ludGVudDJUa2luZF8QEWV4dGVuc2lvbklkZW50aXR5gAcQDIAAgACAAIAGgALUHB0eDRYgISJfEBBkZXZpY2VJZGVudGlmaWVyXxAZY29udGFpbmVyQnVuZGxlSWRlbnRpZmllcl8QGWV4dGVuc2lvbkJ1bmRsZUlkZW50aWZpZXKAAIAEgAOABV8QJGNvbS5hcHBsZS53ZWF0aGVyLm5vblBlcnNvbmFsLndpZGdldF8QHWNvbS5hcHBsZS53ZWF0aGVyLm5vblBlcnNvbmFs0iYnKClaJGNsYXNzbmFtZVgkY2xhc3Nlc18QFENIU0V4dGVuc2lvbklkZW50aXR5oiorXxAUQ0hTRXh0ZW5zaW9uSWRlbnRpdHlYTlNPYmplY3RfEChjb20uYXBwbGUud2VhdGhlci5jb21wbGljYXRpb24uc3VuRXZlbnRz0iYnLi9ZQ0hTV2lkZ2V0oi4rAAgAEQAaACQAKQAyADcASQBMAFEAUwBcAGIAcQB4AH8AkwCoALAAtQDJAMsAzQDPANEA0wDVANcA4ADzAQ8BKwEtAS8BMQEzAVoBegF/AYoBkwGqAa0BxAHNAfgB/QIHAAAAAAAAAgEAAAAAAAAAMAAAAAAAAAAAAAAAAAAAAgo="
+       }
+      }
+     },
+     "secondaryWidget_decoded": {
+      "activityIdentifier": "$null",
+      "extensionIdentity": {
+       "containerBundleIdentifier": "com.apple.weather.nonPersonal",
+       "deviceIdentifier": "$null",
+       "extensionBundleIdentifier": "com.apple.weather.nonPersonal.widget"
+      },
+      "family": 12,
+      "id": "1C052847-2486-46BB-9B6A-91D637F38B2A",
+      "intent2": "<binary intent>",
+      "kind": "com.apple.weather.complication.sunEvents",
+      "personaIdentifier": "$null"
+     },
+     "typeface": "softNumeric",
+     "version": 1
+    },
+    "role": "PRPosterRoleAmbient"
+   },
+   "default-color-4": {
+    "displayNameKey": "DIGITAL_CLOCK_TITLE",
+    "galleryDisplayBehavior": "hidden",
+    "posterData": {
+     "background": "dynamic",
+     "layout": "largeStacked",
+     "look": {
+      "colors": [
+       {
+        "identifier": "green-1"
+       }
+      ],
+      "customIdentifier": "green-1",
+      "typeIdentifier": "color"
+     },
+     "numerals": "arabic",
+     "primaryWidget": {
+      "widget": {
+       "widget": {
+        "id": "1A62BBE3-04D9-4A35-A331-FD756B3977F9",
+        "widget": "YnBsaXN0MDDUAQIDBAUGBwpYJHZlcnNpb25ZJGFyY2hpdmVyVCR0b3BYJG9iamVjdHMSAAGGoF8QD05TS2V5ZWRBcmNoaXZlctEICVRyb290gAGoCwwbIyQlLC1VJG51bGzXDQ4PEBESExQVFhYWGRpWJGNsYXNzVmZhbWlseV8QEXBlcnNvbmFJZGVudGlmaWVyXxASYWN0aXZpdHlJZGVudGlmaWVyV2ludGVudDJUa2luZF8QEWV4dGVuc2lvbklkZW50aXR5gAcQDIAAgACAAIAGgALUHB0eDRYgISJfEBBkZXZpY2VJZGVudGlmaWVyXxAZY29udGFpbmVyQnVuZGxlSWRlbnRpZmllcl8QGWV4dGVuc2lvbkJ1bmRsZUlkZW50aWZpZXKAAIAEgAOABV8QJGNvbS5hcHBsZS53ZWF0aGVyLm5vblBlcnNvbmFsLndpZGdldF8QHWNvbS5hcHBsZS53ZWF0aGVyLm5vblBlcnNvbmFs0iYnKClaJGNsYXNzbmFtZVgkY2xhc3Nlc18QFENIU0V4dGVuc2lvbklkZW50aXR5oiorXxAUQ0hTRXh0ZW5zaW9uSWRlbnRpdHlYTlNPYmplY3RfECljb20uYXBwbGUud2VhdGhlci5jb21wbGljYXRpb24uY29uZGl0aW9uc9ImJy4vWUNIU1dpZGdldKIuKwAIABEAGgAkACkAMgA3AEkATABRAFMAXABiAHEAeAB/AJMAqACwALUAyQDLAM0AzwDRANMA1QDXAOAA8wEPASsBLQEvATEBMwFaAXoBfwGKAZMBqgGtAcQBzQH5Af4CCAAAAAAAAAIBAAAAAAAAADAAAAAAAAAAAAAAAAAAAAIL"
+       }
+      }
+     },
+     "primaryWidget_decoded": {
+      "activityIdentifier": "$null",
+      "extensionIdentity": {
+       "containerBundleIdentifier": "com.apple.weather.nonPersonal",
+       "deviceIdentifier": "$null",
+       "extensionBundleIdentifier": "com.apple.weather.nonPersonal.widget"
+      },
+      "family": 12,
+      "id": "1A62BBE3-04D9-4A35-A331-FD756B3977F9",
+      "intent2": "<binary intent>",
+      "kind": "com.apple.weather.complication.conditions",
+      "personaIdentifier": "$null"
+     },
+     "secondaryWidget": {
+      "widget": {
+       "widget": {
+        "id": "1C052847-2486-46BB-9B6A-91D637F38B2A",
+        "widget": "YnBsaXN0MDDUAQIDBAUGBwpYJHZlcnNpb25ZJGFyY2hpdmVyVCR0b3BYJG9iamVjdHMSAAGGoF8QD05TS2V5ZWRBcmNoaXZlctEICVRyb290gAGoCwwbIyQlLC1VJG51bGzXDQ4PEBESExQVFhYWGRpWJGNsYXNzVmZhbWlseV8QEXBlcnNvbmFJZGVudGlmaWVyXxASYWN0aXZpdHlJZGVudGlmaWVyV2ludGVudDJUa2luZF8QEWV4dGVuc2lvbklkZW50aXR5gAcQDIAAgACAAIAGgALUHB0eDRYgISJfEBBkZXZpY2VJZGVudGlmaWVyXxAZY29udGFpbmVyQnVuZGxlSWRlbnRpZmllcl8QGWV4dGVuc2lvbkJ1bmRsZUlkZW50aWZpZXKAAIAEgAOABV8QJGNvbS5hcHBsZS53ZWF0aGVyLm5vblBlcnNvbmFsLndpZGdldF8QHWNvbS5hcHBsZS53ZWF0aGVyLm5vblBlcnNvbmFs0iYnKClaJGNsYXNzbmFtZVgkY2xhc3Nlc18QFENIU0V4dGVuc2lvbklkZW50aXR5oiorXxAUQ0hTRXh0ZW5zaW9uSWRlbnRpdHlYTlNPYmplY3RfEChjb20uYXBwbGUud2VhdGhlci5jb21wbGljYXRpb24uc3VuRXZlbnRz0iYnLi9ZQ0hTV2lkZ2V0oi4rAAgAEQAaACQAKQAyADcASQBMAFEAUwBcAGIAcQB4AH8AkwCoALAAtQDJAMsAzQDPANEA0wDVANcA4ADzAQ8BKwEtAS8BMQEzAVoBegF/AYoBkwGqAa0BxAHNAfgB/QIHAAAAAAAAAgEAAAAAAAAAMAAAAAAAAAAAAAAAAAAAAgo="
+       }
+      }
+     },
+     "secondaryWidget_decoded": {
+      "activityIdentifier": "$null",
+      "extensionIdentity": {
+       "containerBundleIdentifier": "com.apple.weather.nonPersonal",
+       "deviceIdentifier": "$null",
+       "extensionBundleIdentifier": "com.apple.weather.nonPersonal.widget"
+      },
+      "family": 12,
+      "id": "1C052847-2486-46BB-9B6A-91D637F38B2A",
+      "intent2": "<binary intent>",
+      "kind": "com.apple.weather.complication.sunEvents",
+      "personaIdentifier": "$null"
+     },
+     "typeface": "softNumeric",
+     "version": 1
+    },
+    "role": "PRPosterRoleAmbient"
+   }
+  },
+  "displayName": "SimpleDigitalPosterExtension",
+  "infoPlistStrings": {
+   "CFBundleDisplayName": "Digital"
+  },
+  "path": "System/Library/PrivateFrameworks/ClockFacePosters.framework/PlugIns/SimpleDigitalPosterExtension.appex",
+  "resourceCount": 2,
+  "resources": [
+   "Assets.car",
+   "SimpleDigitalPosterExtension"
+  ],
+  "strings": {
+   "InfoPlist.strings": 1,
+   "Localizable.strings": 34
+  }
+ },
+ "com.apple.ContactsUI.MonogramPosterExtension": {
+  "BBUsePebbleUI": null,
+  "CFBundleName": "MonogramPosterExtension",
+  "PRSupportedRoles": [
+   "PRPosterRoleIncomingCall"
+  ],
+  "descriptorCount": 0,
+  "descriptors": {},
+  "displayName": "Monogram",
+  "infoPlistStrings": {
+   "CFBundleDisplayName": "Monogram"
+  },
+  "path": "System/Library/Frameworks/ContactsUI.framework/PlugIns/MonogramPosterExtension.appex",
+  "resourceCount": 2,
+  "resources": [
+   "MonogramPosterExtension",
+   "default.metallib"
+  ],
+  "strings": {
+   "InfoPlist.strings": 1,
+   "Localizable.strings": 5
+  }
+ },
+ "com.apple.Home.CameraFace": {
+  "BBUsePebbleUI": true,
+  "CFBundleName": "CameraFace",
+  "PRSupportedRoles": [
+   "PRPosterRoleAmbient"
+  ],
+  "descriptorCount": 0,
+  "descriptors": {},
+  "displayName": "Home Cameras",
+  "infoPlistStrings": {
+   "CFBundleDisplayName": "Home Cameras",
+   "CFBundleName": "CameraFace",
+   "NSHumanReadableCopyright": "Copyright \u00a9 2024 Apple. All rights reserved."
+  },
+  "path": "Applications/Home.app/Extensions/CameraFace.appex",
+  "resourceCount": 2,
+  "resources": [
+   "Assets.car",
+   "CameraFace"
+  ],
+  "strings": {
+   "InfoPlist.strings": 3,
+   "Localizable.strings": 11
+  }
+ },
+ "com.apple.Home.HomeFace": {
+  "BBUsePebbleUI": true,
+  "CFBundleName": "HomeFace",
+  "PRSupportedRoles": [
+   "PRPosterRoleAmbient"
+  ],
+  "descriptorCount": 5,
+  "descriptors": {
+   "default-installer-color-0": {
+    "displayNameKey": "Home Modular",
+    "galleryDisplayBehavior": "hidden",
+    "posterData": {
+     "background": "material1",
+     "colorLook": {
+      "glass": {}
+     },
+     "items": [
+      {
+       "identifier": "93B16B4A-97FE-41D8-9C0D-F1C72729C2EC",
+       "type": {
+        "placeholder": {}
+       }
+      },
+      {
+       "identifier": "93B16B4A-97FE-41D8-9C0D-F1C72729C2EC",
+       "type": {
+        "placeholder": {}
+       }
+      },
+      {
+       "identifier": "93B16B4A-97FE-41D8-9C0D-F1C72729C2EC",
+       "type": {
+        "placeholder": {}
+       }
+      },
+      {
+       "identifier": "93B16B4A-97FE-41D8-9C0D-F1C72729C2EC",
+       "type": {
+        "placeholder": {}
+       }
+      },
+      {
+       "identifier": "93B16B4A-97FE-41D8-9C0D-F1C72729C2EC",
+       "type": {
+        "placeholder": {}
+       }
+      },
+      {
+       "identifier": "93B16B4A-97FE-41D8-9C0D-F1C72729C2EC",
+       "type": {
+        "placeholder": {}
+       }
+      },
+      {
+       "identifier": "93B16B4A-97FE-41D8-9C0D-F1C72729C2EC",
+       "type": {
+        "placeholder": {}
+       }
+      },
+      {
+       "identifier": "93B16B4A-97FE-41D8-9C0D-F1C72729C2EC",
+       "type": {
+        "placeholder": {}
+       }
+      },
+      {
+       "identifier": "93B16B4A-97FE-41D8-9C0D-F1C72729C2EC",
+       "type": {
+        "placeholder": {}
+       }
+      }
+     ],
+     "overrideColorScheme": "automatic",
+     "style": "threeColumnSixItems",
+     "version": 1.2
+    },
+    "role": "PRPosterRoleAmbient"
+   },
+   "default-installer-color-1": {
+    "displayNameKey": "Home Modular",
+    "galleryDisplayBehavior": "hidden",
+    "posterData": {
+     "background": "material1",
+     "colorLook": {
+      "glass": {}
+     },
+     "items": [
+      {
+       "identifier": "F374C5BB-19DE-4A8A-945A-A244D29D225F",
+       "type": {
+        "placeholder": {}
+       }
+      },
+      {
+       "identifier": "F374C5BB-19DE-4A8A-945A-A244D29D225F",
+       "type": {
+        "placeholder": {}
+       }
+      },
+      {
+       "identifier": "F374C5BB-19DE-4A8A-945A-A244D29D225F",
+       "type": {
+        "placeholder": {}
+       }
+      },
+      {
+       "identifier": "F374C5BB-19DE-4A8A-945A-A244D29D225F",
+       "type": {
+        "placeholder": {}
+       }
+      },
+      {
+       "identifier": "F374C5BB-19DE-4A8A-945A-A244D29D225F",
+       "type": {
+        "placeholder": {}
+       }
+      },
+      {
+       "identifier": "F374C5BB-19DE-4A8A-945A-A244D29D225F",
+       "type": {
+        "placeholder": {}
+       }
+      },
+      {
+       "identifier": "F374C5BB-19DE-4A8A-945A-A244D29D225F",
+       "type": {
+        "placeholder": {}
+       }
+      },
+      {
+       "identifier": "F374C5BB-19DE-4A8A-945A-A244D29D225F",
+       "type": {
+        "placeholder": {}
+       }
+      },
+      {
+       "identifier": "F374C5BB-19DE-4A8A-945A-A244D29D225F",
+       "type": {
+        "placeholder": {}
+       }
+      }
+     ],
+     "overrideColorScheme": "automatic",
+     "style": "threeColumnSixItems",
+     "version": 1.2
+    },
+    "role": "PRPosterRoleAmbient"
+   },
+   "default-installer-color-2": {
+    "displayNameKey": "Home Modular",
+    "galleryDisplayBehavior": "hidden",
+    "posterData": {
+     "background": "material2",
+     "colorLook": {
+      "glass": {}
+     },
+     "items": [
+      {
+       "identifier": "F74A64C9-0613-4543-88D0-B66BFE4CA86A",
+       "type": {
+        "placeholder": {}
+       }
+      },
+      {
+       "identifier": "F74A64C9-0613-4543-88D0-B66BFE4CA86A",
+       "type": {
+        "placeholder": {}
+       }
+      },
+      {
+       "identifier": "F74A64C9-0613-4543-88D0-B66BFE4CA86A",
+       "type": {
+        "placeholder": {}
+       }
+      },
+      {
+       "identifier": "F74A64C9-0613-4543-88D0-B66BFE4CA86A",
+       "type": {
+        "placeholder": {}
+       }
+      },
+      {
+       "identifier": "F74A64C9-0613-4543-88D0-B66BFE4CA86A",
+       "type": {
+        "placeholder": {}
+       }
+      },
+      {
+       "identifier": "F74A64C9-0613-4543-88D0-B66BFE4CA86A",
+       "type": {
+        "placeholder": {}
+       }
+      },
+      {
+       "identifier": "F74A64C9-0613-4543-88D0-B66BFE4CA86A",
+       "type": {
+        "placeholder": {}
+       }
+      },
+      {
+       "identifier": "F74A64C9-0613-4543-88D0-B66BFE4CA86A",
+       "type": {
+        "placeholder": {}
+       }
+      },
+      {
+       "identifier": "F74A64C9-0613-4543-88D0-B66BFE4CA86A",
+       "type": {
+        "placeholder": {}
+       }
+      }
+     ],
+     "overrideColorScheme": "automatic",
+     "style": "threeColumnSixItems",
+     "version": 1.2
+    },
+    "role": "PRPosterRoleAmbient"
+   },
+   "default-installer-color-3": {
+    "displayNameKey": "Home Modular",
+    "galleryDisplayBehavior": "hidden",
+    "posterData": {
+     "background": "material4",
+     "colorLook": {
+      "glass": {}
+     },
+     "items": [
+      {
+       "identifier": "C75BA723-DAD4-45E2-8648-1BCE2E5EF326",
+       "type": {
+        "placeholder": {}
+       }
+      },
+      {
+       "identifier": "C75BA723-DAD4-45E2-8648-1BCE2E5EF326",
+       "type": {
+        "placeholder": {}
+       }
+      },
+      {
+       "identifier": "C75BA723-DAD4-45E2-8648-1BCE2E5EF326",
+       "type": {
+        "placeholder": {}
+       }
+      },
+      {
+       "identifier": "C75BA723-DAD4-45E2-8648-1BCE2E5EF326",
+       "type": {
+        "placeholder": {}
+       }
+      },
+      {
+       "identifier": "C75BA723-DAD4-45E2-8648-1BCE2E5EF326",
+       "type": {
+        "placeholder": {}
+       }
+      },
+      {
+       "identifier": "C75BA723-DAD4-45E2-8648-1BCE2E5EF326",
+       "type": {
+        "placeholder": {}
+       }
+      },
+      {
+       "identifier": "C75BA723-DAD4-45E2-8648-1BCE2E5EF326",
+       "type": {
+        "placeholder": {}
+       }
+      },
+      {
+       "identifier": "C75BA723-DAD4-45E2-8648-1BCE2E5EF326",
+       "type": {
+        "placeholder": {}
+       }
+      },
+      {
+       "identifier": "C75BA723-DAD4-45E2-8648-1BCE2E5EF326",
+       "type": {
+        "placeholder": {}
+       }
+      }
+     ],
+     "overrideColorScheme": "automatic",
+     "style": "threeColumnSixItems",
+     "version": 1.2
+    },
+    "role": "PRPosterRoleAmbient"
+   },
+   "default-installer-color-4": {
+    "displayNameKey": "Home Modular",
+    "galleryDisplayBehavior": "hidden",
+    "posterData": {
+     "background": "material3",
+     "colorLook": {
+      "glass": {}
+     },
+     "items": [
+      {
+       "identifier": "EC55179E-6D7B-4AE5-8FC1-7EAF0DE85A2D",
+       "type": {
+        "placeholder": {}
+       }
+      },
+      {
+       "identifier": "EC55179E-6D7B-4AE5-8FC1-7EAF0DE85A2D",
+       "type": {
+        "placeholder": {}
+       }
+      },
+      {
+       "identifier": "EC55179E-6D7B-4AE5-8FC1-7EAF0DE85A2D",
+       "type": {
+        "placeholder": {}
+       }
+      },
+      {
+       "identifier": "EC55179E-6D7B-4AE5-8FC1-7EAF0DE85A2D",
+       "type": {
+        "placeholder": {}
+       }
+      },
+      {
+       "identifier": "EC55179E-6D7B-4AE5-8FC1-7EAF0DE85A2D",
+       "type": {
+        "placeholder": {}
+       }
+      },
+      {
+       "identifier": "EC55179E-6D7B-4AE5-8FC1-7EAF0DE85A2D",
+       "type": {
+        "placeholder": {}
+       }
+      },
+      {
+       "identifier": "EC55179E-6D7B-4AE5-8FC1-7EAF0DE85A2D",
+       "type": {
+        "placeholder": {}
+       }
+      },
+      {
+       "identifier": "EC55179E-6D7B-4AE5-8FC1-7EAF0DE85A2D",
+       "type": {
+        "placeholder": {}
+       }
+      },
+      {
+       "identifier": "EC55179E-6D7B-4AE5-8FC1-7EAF0DE85A2D",
+       "type": {
+        "placeholder": {}
+       }
+      }
+     ],
+     "overrideColorScheme": "automatic",
+     "style": "threeColumnSixItems",
+     "version": 1.2
+    },
+    "role": "PRPosterRoleAmbient"
+   }
+  },
+  "displayName": "Home Modular",
+  "infoPlistStrings": {
+   "CFBundleDisplayName": "Home Modular",
+   "CFBundleName": "HomeFace",
+   "NSHumanReadableCopyright": "Copyright \u00a9 2023 Apple. All rights reserved."
+  },
+  "path": "Applications/Home.app/Extensions/HomeFace.appex",
+  "resourceCount": 2,
+  "resources": [
+   "Assets.car",
+   "HomeFace"
+  ],
+  "strings": {
+   "InfoPlist.strings": 3,
+   "Localizable-Argentium.strings": 1,
+   "Localizable.strings": 90
+  }
+ },
+ "com.apple.PhotosUIPrivate.PhotosClockPoster": {
+  "BBUsePebbleUI": null,
+  "CFBundleName": "PhotosClockPoster",
+  "PRSupportedRoles": [
+   "PRPosterRoleAmbient"
+  ],
+  "descriptorCount": 1,
+  "descriptors": {
+   "default-color-1": {
+    "displayNameKey": "PHOTOSCLOCK_DESCRIPTOR_TITLE",
+    "galleryDisplayBehavior": "hidden",
+    "posterData": {
+     "codableSelection": {
+      "ambientSelection": null,
+      "assetCollectionIdentifiers": [],
+      "assetIdentifiers": [],
+      "fallbackAssetIdentifiers": [],
+      "isAutoCuratedDefault": false,
+      "mode": 0,
+      "peopleIdentifiers": [],
+      "sharedAlbumIdentifiers": [],
+      "smartAlbumSubtypes": [],
+      "socialGroupIdentifiers": [],
+      "transientCollectionIdentifiers": []
+     },
+     "containsFallbackAssets": false,
+     "glassFrostLevel": 0.3,
+     "internalSettings": {
+      "ignoresSegmentationScore": false,
+      "maxDigitOverlap": "0.33",
+      "showsDebugInfo": false,
+      "shufflesAssets": false,
+      "simulatesBacklightState": false,
+      "useMaterialClock": false
+     },
+     "lastProcessedDate": -63114076800,
+     "lastShuffleSeed": 0,
+     "needsDefaultSelection": true,
+     "numberSystem": "arabicWestern",
+     "processedAssetLocalIdentifiers": [],
+     "processingState": "unknown",
+     "shuffleFrequency": 1,
+     "timeAppearance": "glass",
+     "timeLayout": {
+      "horizontalDynamic": {}
+     },
+     "version": 1
+    },
+    "role": "PRPosterRoleAmbient"
+   }
+  },
+  "displayName": "Photos",
+  "infoPlistStrings": {},
+  "path": "System/Library/ExtensionKit/Extensions/PhotosClockPoster.appex",
+  "resourceCount": 3,
+  "resources": [
+   "Metadata.appintents/extract.actionsdata",
+   "Metadata.appintents/version.json",
+   "PhotosClockPoster"
+  ],
+  "strings": {
+   "Localizable.strings": 7
+  }
+ },
+ "com.apple.PhotosUIPrivate.PhotosMemoriesPoster": {
+  "BBUsePebbleUI": null,
+  "CFBundleName": "PhotosMemoriesPoster",
+  "PRSupportedRoles": [
+   "PRPosterRoleAmbient"
+  ],
+  "descriptorCount": 0,
+  "descriptors": {},
+  "displayName": "Photos",
+  "infoPlistStrings": {},
+  "path": "System/Library/ExtensionKit/Extensions/PhotosMemoriesPoster.appex",
+  "resourceCount": 3,
+  "resources": [
+   "Metadata.appintents/extract.actionsdata",
+   "Metadata.appintents/version.json",
+   "PhotosMemoriesPoster"
+  ],
+  "strings": {
+   "Localizable.strings": 17
+  }
+ },
+ "com.apple.PhotosUIPrivate.PhotosPosterProvider": {
+  "BBUsePebbleUI": null,
+  "CFBundleName": "PhotosPosterProvider",
+  "PRSupportedRoles": [
+   "PRPosterRoleLockScreen",
+   "PRPosterRoleIncomingCall",
+   "PRPosterRoleBackdrop"
+  ],
+  "descriptorCount": 2,
+  "descriptors": {
+   "CreateAFacePhotos": {
+    "displayNameKey": "PHOTOS_WALLPAPER_SWITCHER_TITLE_PHOTOS",
+    "galleryDisplayBehavior": null,
+    "posterData": null,
+    "role": "PRPosterRoleLockScreen"
+   },
+   "CreateAFaceShuffle": {
+    "displayNameKey": "PHOTOS_WALLPAPER_SWITCHER_TITLE_SHUFFLE",
+    "galleryDisplayBehavior": null,
+    "posterData": null,
+    "role": "PRPosterRoleLockScreen"
+   }
+  },
+  "displayName": "Photos",
+  "infoPlistStrings": {},
+  "path": "System/Library/ExtensionKit/Extensions/PhotosPosterProvider.appex",
+  "resourceCount": 12,
+  "resources": [
+   "Assets.car",
+   "CPAnalyticsConfig-PhotosPosterProvider.json",
+   "CreateAFacePhotos.ca/assetManifest.caml",
+   "CreateAFacePhotos.ca/assets/Artboard Copy 2.png",
+   "CreateAFacePhotos.ca/assets/Artboard Copy 3.png",
+   "CreateAFacePhotos.ca/assets/Artboard_Copy_2.png_1.js",
+   "CreateAFacePhotos.ca/assets/Artboard_Copy_2.png_2.js",
+   "CreateAFacePhotos.ca/index.xml",
+   "CreateAFacePhotos.ca/main.caml",
+   "CreateAFaceShuffle.ca/index.xml",
+   "CreateAFaceShuffle.ca/main.caml",
+   "PhotosPosterProvider"
+  ],
+  "strings": {
+   "Localizable.strings": 16
+  }
+ },
+ "com.apple.Posters.NullPoster": {
+  "BBUsePebbleUI": null,
+  "CFBundleName": "NullPoster",
+  "PRSupportedRoles": [
+   "PRPosterRoleLockScreen"
+  ],
+  "descriptorCount": 0,
+  "descriptors": {},
+  "displayName": "NullPoster",
+  "infoPlistStrings": {},
+  "path": "System/Library/ExtensionKit/Extensions/NullPoster.appex",
+  "resourceCount": 1,
+  "resources": [
+   "NullPoster"
+  ],
+  "strings": {}
+ },
+ "com.apple.WatchFacesWallpaperSupport.SnoopyPoster": {
+  "BBUsePebbleUI": true,
+  "CFBundleName": "SnoopyPoster",
+  "PRSupportedRoles": [
+   "PRPosterRoleAmbient"
+  ],
+  "descriptorCount": 4,
+  "descriptors": {
+   "default-color-1": {
+    "displayNameKey": "SNOOPY_TITLE",
+    "galleryDisplayBehavior": "hidden",
+    "posterData": {
+     "background": "dynamic",
+     "header": {
+      "dateFormat": {
+       "_0": {
+        "format": "E h:mm",
+        "title": "Day/Time"
+       }
+      }
+     },
+     "look": "sundaySurprise",
+     "version": 1
+    },
+    "role": "PRPosterRoleAmbient"
+   },
+   "default-color-2": {
+    "displayNameKey": "SNOOPY_TITLE",
+    "galleryDisplayBehavior": "hidden",
+    "posterData": {
+     "background": "dynamic",
+     "header": {
+      "dateFormat": {
+       "_0": {
+        "format": "E h:mm",
+        "title": "Day/Time"
+       }
+      }
+     },
+     "look": "sundaySurprise",
+     "version": 1
+    },
+    "role": "PRPosterRoleAmbient"
+   },
+   "default-color-3": {
+    "displayNameKey": "SNOOPY_TITLE",
+    "galleryDisplayBehavior": "hidden",
+    "posterData": {
+     "background": "dynamic",
+     "header": {
+      "dateFormat": {
+       "_0": {
+        "format": "E h:mm",
+        "title": "Day/Time"
+       }
+      }
+     },
+     "look": "sundaySurprise",
+     "version": 1
+    },
+    "role": "PRPosterRoleAmbient"
+   },
+   "default-color-4": {
+    "displayNameKey": "SNOOPY_TITLE",
+    "galleryDisplayBehavior": "hidden",
+    "posterData": {
+     "background": "dynamic",
+     "header": {
+      "dateFormat": {
+       "_0": {
+        "format": "E h:mm",
+        "title": "Day/Time"
+       }
+      }
+     },
+     "look": "sundaySurprise",
+     "version": 1
+    },
+    "role": "PRPosterRoleAmbient"
+   }
+  },
+  "displayName": "Snoopy",
+  "infoPlistStrings": {
+   "CFBundleDisplayName": "Snoopy",
+   "NSLocationWhenInUseUsageDescription": "Snoopy uses your location to choose animations that suit your season and weather."
+  },
+  "path": "System/Library/PrivateFrameworks/WatchFacesWallpaperSupport.framework/PlugIns/SnoopyPoster.appex",
+  "resourceCount": 191,
+  "resources": [
+   "Assets.car",
+   "DefaultDynamicDates.plist",
+   "SnoopyPoster",
+   "season_almanac.json",
+   "suppertime_bedtime_01.plist",
+   "suppertime_bedtime_02.plist",
+   "suppertime_bedtime_03.plist",
+   "suppertime_bedtime_04.plist",
+   "suppertime_bedtime_05.plist",
+   "suppertime_birthday_01.plist",
+   "suppertime_birthday_02.plist",
+   "suppertime_birthday_03.plist",
+   "suppertime_calendar_americanfootball_01.plist",
+   "suppertime_calendar_aprilfools_01.plist",
+   "suppertime_calendar_baseball_01.plist",
+   "suppertime_calendar_basketball_01.plist",
+   "suppertime_calendar_christmas_01.plist",
+   "suppertime_calendar_christmas_02.plist",
+   "suppertime_calendar_christmas_03.plist",
+   "suppertime_calendar_college_basketball_01.plist",
+   "suppertime_calendar_football_01.plist",
+   "suppertime_calendar_golf_01.plist",
+   "suppertime_calendar_halloween_01.plist",
+   "suppertime_calendar_halloween_02.plist",
+   "suppertime_calendar_halloween_03.plist",
+   "suppertime_calendar_holiday_season_01.plist",
+   "suppertime_calendar_holiday_season_02.plist",
+   "suppertime_calendar_holiday_season_03.plist",
+   "suppertime_calendar_newyear_01.plist",
+   "suppertime_calendar_redcarpet_01.plist",
+   "suppertime_calendar_tennis_01.plist",
+   "suppertime_calendar_thanksgiving_01.plist",
+   "suppertime_calendar_thanksgiving_02.plist",
+   "suppertime_calendar_thanksgiving_03.plist",
+   "suppertime_calendar_valentines_01.plist",
+   "suppertime_calendar_valentines_02.plist",
+   "suppertime_calendar_valentines_03.plist",
+   "suppertime_date_00_01.plist",
+   "suppertime_date_00_02.plist",
+   "suppertime_date_00_03.plist",
+   "suppertime_date_01_01.plist",
+   "suppertime_date_01_02.plist",
+   "suppertime_date_01_03.plist",
+   "suppertime_date_01_04.plist",
+   "suppertime_date_01_05.plist",
+   "suppertime_date_02_01.plist",
+   "suppertime_date_02_02.plist",
+   "suppertime_date_02_03.plist",
+   "suppertime_date_02_04.plist",
+   "suppertime_date_02_05.plist",
+   "suppertime_date_03_01.plist",
+   "suppertime_date_03_02.plist",
+   "suppertime_date_03_03.plist",
+   "suppertime_date_04_01.plist",
+   "suppertime_date_04_02.plist",
+   "suppertime_date_04_03.plist",
+   "suppertime_date_05_01.plist",
+   "suppertime_date_05_02.plist",
+   "suppertime_date_05_03.plist",
+   "suppertime_date_06_01.plist",
+   "suppertime_date_06_02.plist",
+   "suppertime_date_06_03.plist",
+   "suppertime_date_07_01.plist",
+   "suppertime_date_07_02.plist",
+   "suppertime_date_07_03.plist",
+   "suppertime_date_08_01.plist",
+   "suppertime_date_08_02.plist",
+   "suppertime_date_08_03.plist",
+   "suppertime_date_09_01.plist",
+   "suppertime_date_09_02.plist",
+   "suppertime_date_09_03.plist",
+   "suppertime_evening_01.plist",
+   "suppertime_evening_02.plist",
+   "suppertime_evening_03.plist",
+   "suppertime_evening_04.plist",
+   "suppertime_evening_05.plist",
+   "suppertime_friday_01.plist",
+   "suppertime_generic_01.plist",
+   "suppertime_generic_02.plist",
+   "suppertime_generic_03.plist"
+  ],
+  "strings": {
+   "InfoPlist.strings": 2,
+   "Localizable.strings": 207
+  }
+ },
+ "com.apple.WidgetFace.WidgetFaceExtension": {
+  "BBUsePebbleUI": true,
+  "CFBundleName": "WidgetFaceExtension",
+  "PRSupportedRoles": [
+   "PRPosterRoleAmbient"
+  ],
+  "descriptorCount": 4,
+  "descriptors": {
+   "default-color-1": {
+    "displayNameKey": "WIDGETFACE_TITLE",
+    "galleryDisplayBehavior": "hidden",
+    "posterData": {
+     "posterColorScheme": {
+      "automatic": {}
+     },
+     "tintColor": "curated_4",
+     "version": 1,
+     "widgetA": {
+      "widget": {
+       "_0": {
+        "id": "2A277F48-5E5C-4F70-B12B-4F1F754D005F",
+        "widget": "YnBsaXN0MDDUAQIDBAUGBwpYJHZlcnNpb25ZJGFyY2hpdmVyVCR0b3BYJG9iamVjdHMSAAGGoF8QD05TS2V5ZWRBcmNoaXZlctEICVRyb290gAGoCwwbIyQlLC1VJG51bGzXDQ4PEBESExQVFhYWGRpWJGNsYXNzVmZhbWlseV8QEXBlcnNvbmFJZGVudGlmaWVyXxASYWN0aXZpdHlJZGVudGlmaWVyV2ludGVudDJUa2luZF8QEWV4dGVuc2lvbklkZW50aXR5gAcQAYAAgACAAIAGgALUHB0eDRYgISJfEBBkZXZpY2VJZGVudGlmaWVyXxAZY29udGFpbmVyQnVuZGxlSWRlbnRpZmllcl8QGWV4dGVuc2lvbkJ1bmRsZUlkZW50aWZpZXKAAIAEgAOABV8QPGNvbS5hcHBsZS5DYWxlbmRhclBlYmJsZS5ub25QZXJzb25hbC5DYWxlbmRhcldpZGdldEV4dGVuc2lvbl8QJGNvbS5hcHBsZS5DYWxlbmRhclBlYmJsZS5ub25QZXJzb25hbNImJygpWiRjbGFzc25hbWVYJGNsYXNzZXNfEBRDSFNFeHRlbnNpb25JZGVudGl0eaIqK18QFENIU0V4dGVuc2lvbklkZW50aXR5WE5TT2JqZWN0XxArY29tLmFwcGxlLkNhbGVuZGFyV2lkZ2V0LkNhbGVuZGFyRGF0ZVdpZGdldNImJy4vWUNIU1dpZGdldKIuKwAIABEAGgAkACkAMgA3AEkATABRAFMAXABiAHEAeAB/AJMAqACwALUAyQDLAM0AzwDRANMA1QDXAOAA8wEPASsBLQEvATEBMwFyAZkBngGpAbIByQHMAeMB7AIaAh8CKQAAAAAAAAIBAAAAAAAAADAAAAAAAAAAAAAAAAAAAAIs"
+       }
+      }
+     },
+     "widgetA_decoded": {
+      "activityIdentifier": "$null",
+      "extensionIdentity": {
+       "containerBundleIdentifier": "com.apple.CalendarPebble.nonPersonal",
+       "deviceIdentifier": "$null",
+       "extensionBundleIdentifier": "com.apple.CalendarPebble.nonPersonal.CalendarWidgetExtension"
+      },
+      "family": 1,
+      "id": "2A277F48-5E5C-4F70-B12B-4F1F754D005F",
+      "intent2": "<binary intent>",
+      "kind": "com.apple.CalendarWidget.CalendarDateWidget",
+      "personaIdentifier": "$null"
+     },
+     "widgetB": {
+      "widget": {
+       "_0": {
+        "id": "42470B99-DE0C-407F-A6DF-3D7F0A838D19",
+        "widget": "YnBsaXN0MDDUAQIDBAUGBwpYJHZlcnNpb25ZJGFyY2hpdmVyVCR0b3BYJG9iamVjdHMSAAGGoF8QD05TS2V5ZWRBcmNoaXZlctEICVRyb290gAGoCwwbIyQlLC1VJG51bGzXDQ4PEBESExQVFhYWGRpWJGNsYXNzVmZhbWlseV8QEXBlcnNvbmFJZGVudGlmaWVyXxASYWN0aXZpdHlJZGVudGlmaWVyV2ludGVudDJUa2luZF8QEWV4dGVuc2lvbklkZW50aXR5gAcQAYAAgACAAIAGgALUHB0eDRYgISJfEBBkZXZpY2VJZGVudGlmaWVyXxAZY29udGFpbmVyQnVuZGxlSWRlbnRpZmllcl8QGWV4dGVuc2lvbkJ1bmRsZUlkZW50aWZpZXKAAIAEgAOABV8QMmNvbS5hcHBsZS5tb2JpbGV0aW1lci5Xb3JsZENsb2Nrcy5Xb3JsZENsb2NrV2lkZ2V0XxAhY29tLmFwcGxlLm1vYmlsZXRpbWVyLldvcmxkQ2xvY2tz0iYnKClaJGNsYXNzbmFtZVgkY2xhc3Nlc18QFENIU0V4dGVuc2lvbklkZW50aXR5oiorXxAUQ0hTRXh0ZW5zaW9uSWRlbnRpdHlYTlNPYmplY3RfEB5jb20uYXBwbGUubW9iaWxldGltZXIuZGF0ZXRpbWXSJicuL1lDSFNXaWRnZXSiLisACAARABoAJAApADIANwBJAEwAUQBTAFwAYgBxAHgAfwCTAKgAsAC1AMkAywDNAM8A0QDTANUA1wDgAPMBDwErAS0BLwExATMBaAGMAZEBnAGlAbwBvwHWAd8CAAIFAg8AAAAAAAACAQAAAAAAAAAwAAAAAAAAAAAAAAAAAAACEg=="
+       }
+      }
+     },
+     "widgetB_decoded": {
+      "activityIdentifier": "$null",
+      "extensionIdentity": {
+       "containerBundleIdentifier": "com.apple.mobiletimer.WorldClocks",
+       "deviceIdentifier": "$null",
+       "extensionBundleIdentifier": "com.apple.mobiletimer.WorldClocks.WorldClockWidget"
+      },
+      "family": 1,
+      "id": "42470B99-DE0C-407F-A6DF-3D7F0A838D19",
+      "intent2": "<binary intent>",
+      "kind": "com.apple.mobiletimer.datetime",
+      "personaIdentifier": "$null"
+     },
+     "widgetC": {
+      "widget": {
+       "_0": {
+        "id": "567262E7-1E8E-4379-9024-5CDF8762588C",
+        "widget": "YnBsaXN0MDDUAQIDBAUGBwpYJHZlcnNpb25ZJGFyY2hpdmVyVCR0b3BYJG9iamVjdHMSAAGGoF8QD05TS2V5ZWRBcmNoaXZlctEICVRyb290gAGoCwwbIyQlLC1VJG51bGzXDQ4PEBESExQVFhYWGRpWJGNsYXNzVmZhbWlseV8QEXBlcnNvbmFJZGVudGlmaWVyXxASYWN0aXZpdHlJZGVudGlmaWVyV2ludGVudDJUa2luZF8QEWV4dGVuc2lvbklkZW50aXR5gAcQAYAAgACAAIAGgALUHB0eDRYgISJfEBBkZXZpY2VJZGVudGlmaWVyXxAZY29udGFpbmVyQnVuZGxlSWRlbnRpZmllcl8QGWV4dGVuc2lvbkJ1bmRsZUlkZW50aWZpZXKAAIAEgAOABV8QPGNvbS5hcHBsZS5DYWxlbmRhclBlYmJsZS5ub25QZXJzb25hbC5DYWxlbmRhcldpZGdldEV4dGVuc2lvbl8QJGNvbS5hcHBsZS5DYWxlbmRhclBlYmJsZS5ub25QZXJzb25hbNImJygpWiRjbGFzc25hbWVYJGNsYXNzZXNfEBRDSFNFeHRlbnNpb25JZGVudGl0eaIqK18QFENIU0V4dGVuc2lvbklkZW50aXR5WE5TT2JqZWN0XxAsY29tLmFwcGxlLkNhbGVuZGFyV2lkZ2V0LkNhbGVuZGFyTW9udGhXaWRnZXTSJicuL1lDSFNXaWRnZXSiLisACAARABoAJAApADIANwBJAEwAUQBTAFwAYgBxAHgAfwCTAKgAsAC1AMkAywDNAM8A0QDTANUA1wDgAPMBDwErAS0BLwExATMBcgGZAZ4BqQGyAckBzAHjAewCGwIgAioAAAAAAAACAQAAAAAAAAAwAAAAAAAAAAAAAAAAAAACLQ=="
+       }
+      }
+     },
+     "widgetC_decoded": {
+      "activityIdentifier": "$null",
+      "extensionIdentity": {
+       "containerBundleIdentifier": "com.apple.CalendarPebble.nonPersonal",
+       "deviceIdentifier": "$null",
+       "extensionBundleIdentifier": "com.apple.CalendarPebble.nonPersonal.CalendarWidgetExtension"
+      },
+      "family": 1,
+      "id": "567262E7-1E8E-4379-9024-5CDF8762588C",
+      "intent2": "<binary intent>",
+      "kind": "com.apple.CalendarWidget.CalendarMonthWidget",
+      "personaIdentifier": "$null"
+     },
+     "widgetD": {
+      "widget": {
+       "_0": {
+        "id": "37947E5F-4DEB-46A5-A876-2B4A18058189",
+        "widget": "YnBsaXN0MDDUAQIDBAUGBwpYJHZlcnNpb25ZJGFyY2hpdmVyVCR0b3BYJG9iamVjdHMSAAGGoF8QD05TS2V5ZWRBcmNoaXZlctEICVRyb290gAGrCwwbIyQlLC0zNDhVJG51bGzXDQ4PEBESExQVFhYYGRpWJGNsYXNzVmZhbWlseV8QEXBlcnNvbmFJZGVudGlmaWVyXxASYWN0aXZpdHlJZGVudGlmaWVyV2ludGVudDJUa2luZF8QEWV4dGVuc2lvbklkZW50aXR5gAoQAYAAgACAB4AGgALUHB0eDRYgISJfEBBkZXZpY2VJZGVudGlmaWVyXxAZY29udGFpbmVyQnVuZGxlSWRlbnRpZmllcl8QGWV4dGVuc2lvbkJ1bmRsZUlkZW50aWZpZXKAAIAEgAOABV8QJGNvbS5hcHBsZS53ZWF0aGVyLm5vblBlcnNvbmFsLndpZGdldF8QHWNvbS5hcHBsZS53ZWF0aGVyLm5vblBlcnNvbmFs0iYnKClaJGNsYXNzbmFtZVgkY2xhc3Nlc18QFENIU0V4dGVuc2lvbklkZW50aXR5oiorXxAUQ0hTRXh0ZW5zaW9uSWRlbnRpdHlYTlNPYmplY3RfEBFjb20uYXBwbGUud2VhdGhlctMuLw0wMTJVaWRhdGFac3RhYmxlSGFzaIAIExHlVJYRlLnSgAlPEQhJ5E1faW5kZXhpbmdIYXNoM9K5lBGWVOURVXBhcmFtZXRlckNvbWJpbmF0aW9uc9LS0ORRdGl0bGVGb3JtYXRTdHJpbmdbU2hvdyB3ZWF0aGVyIGluIE15IExvY2F0aW9uVnRpdGxlRm9ybWF0U3RyaW5nTG9jSURGaVVXa0FNW3N1cHBvcnRzQmFja2dyb3VuZEV4ZWN1dGlvbgFSX2xvY2FsaXphdGlvblRhYmxl4lBidW5kbGVJZGVudGlmaWVyYSRjb20uYXBwbGUud2VhdGhlci5ub25QZXJzb25hbC53aWRnZXRJdGFibGVOYW1lTldlYXRoZXJJbnRlbnRz0tFIbG9jYXRpb27ko1tTaG93IHdlYXRoZXIgaW4gJHtsb2NhdGlvbn2lRmQ0RUhQQ6cBqOKpqqusSmlkZW50aWZpZXJhJDQ4Q0VBMzQxLUFEMTktNEVFRi04MUM2LUZDMEEzMTJCRDkwRExiYWNraW5nU3RvcmXkSGRlc2NUeXBlDEVieXRlc5FqKhgKCWxvY2FsQ2l0eRILTXkgTG9jYXRpb276/x9MggEEVmlld1gBEhFjb20uYXBwbGUud2VhdGhlcjogY29tLmFwcGxlLndlYXRoZXIuV2VhdGhlckludGVudHN4APgB5JeK9Z3QuZHlAVlfbm9uTmlsUmVwZWF0ZWRBdHRyaWJ1dGVz0Fdjb2RhYmxlRGVzY3JpcHRpb25CeXRlc+9WZWxpZ2libGVGb3JTdWdnZXN0aW9ucwFUZGVzY3JpcHRpdmVUZXh0TG9jSURGN1VwVVplTnZlcnNpb25pbmdIYXNoM+SLot6B5iLlXXJlZmVyZW5jZWRDb2RhYmxlRGVzY3JpcHRpb25z0dIL50tkaXNwbGF5TmFtZVBXZWF0aGVyIExvY2F0aW9uqOKpqqusWWludGVudERlZmluaXRpb25OYW1lc3BhY2VGd252YzhwSWNsYXNzTmFtZU9XZWF0aGVyTG9jYXRpb25QZGlzcGxheU5hbWVMb2NJREZQM0JGSkRIdHlwZU5hbWXBI0phdHRyaWJ1dGVz5w3nTHByb3BlcnR5TmFtZU5zdWJ0aXRsZVN0cmluZ0VfdHlwZQpSdW5zdXBwb3J0ZWRSZWFzb25z0FNkaXNwbGF5UHJpb3JpdHlSYW5rB0htb2RpZmllcglNcHJvbXB0RGlhbG9nc9BEdHlwZQ8J7FZfYXJyYXlTaXplc0J5U2l6ZUNsYXNz4EhtZXRhZGF0YeFEbmFtZUZTdHJpbmdKd2luZG93U2l6ZQ7BLtDBK9DBLw/BKLDBLQnBLAlMcmVsYXRpb25zaGlw4EtfdHlwZVN0cmluZ8EzwSoKMGXuwSoMwTDgTWRpc3BsYXlOYW1lSURGZFdDd0pOwTHhwTJJUGxhY2VtYXJrwTQOwS7QwSvQwShLZ2VvbG9jYXRpb27BLQnBLA3BNeDBNsE6vsE7wSbBOg7nwShMZGlzcGxheUltYWdlwSoMwSvQwSwHwS0JwS7QwSZFSW1hZ2UK7MEw4MEx4cEywTPBNA7BLtDBK9DBLw/BKE1kaXNwbGF5U3RyaW5nwS0JwSwKwTXgwTbBM8EqCgvswTDgwTHhwTLBM8E0DsEu0MEr0MEvD8EoUXByb251bmNpYXRpb25IaW50wS0JwSwLwTXgwTbBM8EqCgzrwShbYWx0ZXJuYXRpdmVTcGVha2FibGVNYXRjaGVzwTDgwTZPU3BlYWthYmxlU3RyaW5nwSvQwSwMwSoMwS7QwTXgwTHhwTLBM8E0DsEmwUFEdmVyYkRWaWV3wSJNV2VhdGhlckludGVudExjb25maWd1cmFibGUBUmVsaWdpYmxlRm9yV2lkZ2V0cwFPZGVzY3JpcHRpdmVUZXh0YT5TaG93cyBhbmQgZ2V0cyB0aGUgY3VycmVudCB3ZWF0aGVyIGZvciB0aGUgc3BlY2lmaWVkIGxvY2F0aW9uLkp0aXRsZUxvY0lERnh6WnVMWkV0aXRsZUxTaG93IFdlYXRoZXKo4qmqq6xRX2tleUF0dHJpYnV0ZU5hbWWtS2VudGl0eVZlcmJz0MDBIcEn4zL//wAA58EoSV9tZXRhZGF0YcEqDMEr0MEsB8EtCcEu0MEmU19JTlBCSW50ZW50TWV0YWRhdGEN71JzdXBwb3J0c1Jlc29sdXRpb24BwSoNwThGTnVOQlNvwTDgTm9iamVjdFR5cGVOYW1lwSPBNA7BRQHBLtLiTGZvcm1hdFN0cmluZ05XaGF0IGxvY2F0aW9uP05mb3JtYXRTdHJpbmdJREZ0RkdwcjPiwVVhK0VudGVyIGEgY2l0eSwgemlwIGNvZGUsIG9yIGFpcnBvcnQgbG9jYXRpb27BV0ZrOGlZR2vBK9BOc3VwcG9ydHNTZWFyY2gBwSitWnN1cHBvcnRzRHluYW1pY0VudW1lcmF0aW9uAcEtCVNvYmplY3RUeXBlTmFtZXNwYWNlwSHBLAnBNeDBNkZPYmplY3S+SExvY2F0aW9uwSbBXgMZ7sEqDMEw4ME4RmxiY05OasEx5VBmYWxzZURpc3BsYXlOYW1lRWZhbHNlUXRydWVEaXNwbGF5TmFtZUlERk14WG5EUsEyR0Jvb2xlYW5SZmFsc2VEaXNwbGF5TmFtZUlERlZVeDc1Rk90cnVlRGlzcGxheU5hbWVEdHJ1ZcE0DsEu0MEr0MEoU2lzUHJlZGljdGVkTG9jYXRpb27BLQnBLArBNeDBNsFlvlVJcyBQcmVkaWN0ZWQgTG9jYXRpb27BJsFlwSZHV2VhdGhlck5pbnRlbnRDYXRlZ29yeQkD0iYnNTZfEBJDSFNJbnRlbnRSZWZlcmVuY2WiNytfEBJDSFNJbnRlbnRSZWZlcmVuY2XSJic5OllDSFNXaWRnZXSiOSsACAARABoAJAApADIANwBJAEwAUQBTAF8AZQB0AHsAggCWAKsAswC4AMwAzgDQANIA1ADWANgA2gDjAPYBEgEuATABMgE0ATYBXQF9AYIBjQGWAa0BsAHHAdAB5AHrAfEB/AH+AgcCCQpWClsKcApzCogKjQqXAAAAAAAAAgEAAAAAAAAAOwAAAAAAAAAAAAAAAAAACpo="
+       }
+      }
+     },
+     "widgetD_decoded": {
+      "activityIdentifier": "$null",
+      "extensionIdentity": {
+       "containerBundleIdentifier": "com.apple.weather.nonPersonal",
+       "deviceIdentifier": "$null",
+       "extensionBundleIdentifier": "com.apple.weather.nonPersonal.widget"
+      },
+      "family": 1,
+      "id": "37947E5F-4DEB-46A5-A876-2B4A18058189",
+      "intent2": "<binary intent>",
+      "kind": "com.apple.weather",
+      "personaIdentifier": "$null"
+     }
+    },
+    "role": "PRPosterRoleAmbient"
+   },
+   "default-color-2": {
+    "displayNameKey": "WIDGETFACE_TITLE",
+    "galleryDisplayBehavior": "hidden",
+    "posterData": {
+     "posterColorScheme": {
+      "automatic": {}
+     },
+     "tintColor": "curated_2",
+     "version": 1,
+     "widgetA": {
+      "widget": {
+       "_0": {
+        "id": "2A277F48-5E5C-4F70-B12B-4F1F754D005F",
+        "widget": "YnBsaXN0MDDUAQIDBAUGBwpYJHZlcnNpb25ZJGFyY2hpdmVyVCR0b3BYJG9iamVjdHMSAAGGoF8QD05TS2V5ZWRBcmNoaXZlctEICVRyb290gAGoCwwbIyQlLC1VJG51bGzXDQ4PEBESExQVFhYWGRpWJGNsYXNzVmZhbWlseV8QEXBlcnNvbmFJZGVudGlmaWVyXxASYWN0aXZpdHlJZGVudGlmaWVyV2ludGVudDJUa2luZF8QEWV4dGVuc2lvbklkZW50aXR5gAcQAYAAgACAAIAGgALUHB0eDRYgISJfEBBkZXZpY2VJZGVudGlmaWVyXxAZY29udGFpbmVyQnVuZGxlSWRlbnRpZmllcl8QGWV4dGVuc2lvbkJ1bmRsZUlkZW50aWZpZXKAAIAEgAOABV8QPGNvbS5hcHBsZS5DYWxlbmRhclBlYmJsZS5ub25QZXJzb25hbC5DYWxlbmRhcldpZGdldEV4dGVuc2lvbl8QJGNvbS5hcHBsZS5DYWxlbmRhclBlYmJsZS5ub25QZXJzb25hbNImJygpWiRjbGFzc25hbWVYJGNsYXNzZXNfEBRDSFNFeHRlbnNpb25JZGVudGl0eaIqK18QFENIU0V4dGVuc2lvbklkZW50aXR5WE5TT2JqZWN0XxArY29tLmFwcGxlLkNhbGVuZGFyV2lkZ2V0LkNhbGVuZGFyRGF0ZVdpZGdldNImJy4vWUNIU1dpZGdldKIuKwAIABEAGgAkACkAMgA3AEkATABRAFMAXABiAHEAeAB/AJMAqACwALUAyQDLAM0AzwDRANMA1QDXAOAA8wEPASsBLQEvATEBMwFyAZkBngGpAbIByQHMAeMB7AIaAh8CKQAAAAAAAAIBAAAAAAAAADAAAAAAAAAAAAAAAAAAAAIs"
+       }
+      }
+     },
+     "widgetA_decoded": {
+      "activityIdentifier": "$null",
+      "extensionIdentity": {
+       "containerBundleIdentifier": "com.apple.CalendarPebble.nonPersonal",
+       "deviceIdentifier": "$null",
+       "extensionBundleIdentifier": "com.apple.CalendarPebble.nonPersonal.CalendarWidgetExtension"
+      },
+      "family": 1,
+      "id": "2A277F48-5E5C-4F70-B12B-4F1F754D005F",
+      "intent2": "<binary intent>",
+      "kind": "com.apple.CalendarWidget.CalendarDateWidget",
+      "personaIdentifier": "$null"
+     },
+     "widgetB": {
+      "widget": {
+       "_0": {
+        "id": "42470B99-DE0C-407F-A6DF-3D7F0A838D19",
+        "widget": "YnBsaXN0MDDUAQIDBAUGBwpYJHZlcnNpb25ZJGFyY2hpdmVyVCR0b3BYJG9iamVjdHMSAAGGoF8QD05TS2V5ZWRBcmNoaXZlctEICVRyb290gAGoCwwbIyQlLC1VJG51bGzXDQ4PEBESExQVFhYWGRpWJGNsYXNzVmZhbWlseV8QEXBlcnNvbmFJZGVudGlmaWVyXxASYWN0aXZpdHlJZGVudGlmaWVyV2ludGVudDJUa2luZF8QEWV4dGVuc2lvbklkZW50aXR5gAcQAYAAgACAAIAGgALUHB0eDRYgISJfEBBkZXZpY2VJZGVudGlmaWVyXxAZY29udGFpbmVyQnVuZGxlSWRlbnRpZmllcl8QGWV4dGVuc2lvbkJ1bmRsZUlkZW50aWZpZXKAAIAEgAOABV8QMmNvbS5hcHBsZS5tb2JpbGV0aW1lci5Xb3JsZENsb2Nrcy5Xb3JsZENsb2NrV2lkZ2V0XxAhY29tLmFwcGxlLm1vYmlsZXRpbWVyLldvcmxkQ2xvY2tz0iYnKClaJGNsYXNzbmFtZVgkY2xhc3Nlc18QFENIU0V4dGVuc2lvbklkZW50aXR5oiorXxAUQ0hTRXh0ZW5zaW9uSWRlbnRpdHlYTlNPYmplY3RfEB5jb20uYXBwbGUubW9iaWxldGltZXIuZGF0ZXRpbWXSJicuL1lDSFNXaWRnZXSiLisACAARABoAJAApADIANwBJAEwAUQBTAFwAYgBxAHgAfwCTAKgAsAC1AMkAywDNAM8A0QDTANUA1wDgAPMBDwErAS0BLwExATMBaAGMAZEBnAGlAbwBvwHWAd8CAAIFAg8AAAAAAAACAQAAAAAAAAAwAAAAAAAAAAAAAAAAAAACEg=="
+       }
+      }
+     },
+     "widgetB_decoded": {
+      "activityIdentifier": "$null",
+      "extensionIdentity": {
+       "containerBundleIdentifier": "com.apple.mobiletimer.WorldClocks",
+       "deviceIdentifier": "$null",
+       "extensionBundleIdentifier": "com.apple.mobiletimer.WorldClocks.WorldClockWidget"
+      },
+      "family": 1,
+      "id": "42470B99-DE0C-407F-A6DF-3D7F0A838D19",
+      "intent2": "<binary intent>",
+      "kind": "com.apple.mobiletimer.datetime",
+      "personaIdentifier": "$null"
+     },
+     "widgetC": {
+      "widget": {
+       "_0": {
+        "id": "567262E7-1E8E-4379-9024-5CDF8762588C",
+        "widget": "YnBsaXN0MDDUAQIDBAUGBwpYJHZlcnNpb25ZJGFyY2hpdmVyVCR0b3BYJG9iamVjdHMSAAGGoF8QD05TS2V5ZWRBcmNoaXZlctEICVRyb290gAGoCwwbIyQlLC1VJG51bGzXDQ4PEBESExQVFhYWGRpWJGNsYXNzVmZhbWlseV8QEXBlcnNvbmFJZGVudGlmaWVyXxASYWN0aXZpdHlJZGVudGlmaWVyV2ludGVudDJUa2luZF8QEWV4dGVuc2lvbklkZW50aXR5gAcQAYAAgACAAIAGgALUHB0eDRYgISJfEBBkZXZpY2VJZGVudGlmaWVyXxAZY29udGFpbmVyQnVuZGxlSWRlbnRpZmllcl8QGWV4dGVuc2lvbkJ1bmRsZUlkZW50aWZpZXKAAIAEgAOABV8QPGNvbS5hcHBsZS5DYWxlbmRhclBlYmJsZS5ub25QZXJzb25hbC5DYWxlbmRhcldpZGdldEV4dGVuc2lvbl8QJGNvbS5hcHBsZS5DYWxlbmRhclBlYmJsZS5ub25QZXJzb25hbNImJygpWiRjbGFzc25hbWVYJGNsYXNzZXNfEBRDSFNFeHRlbnNpb25JZGVudGl0eaIqK18QFENIU0V4dGVuc2lvbklkZW50aXR5WE5TT2JqZWN0XxAsY29tLmFwcGxlLkNhbGVuZGFyV2lkZ2V0LkNhbGVuZGFyTW9udGhXaWRnZXTSJicuL1lDSFNXaWRnZXSiLisACAARABoAJAApADIANwBJAEwAUQBTAFwAYgBxAHgAfwCTAKgAsAC1AMkAywDNAM8A0QDTANUA1wDgAPMBDwErAS0BLwExATMBcgGZAZ4BqQGyAckBzAHjAewCGwIgAioAAAAAAAACAQAAAAAAAAAwAAAAAAAAAAAAAAAAAAACLQ=="
+       }
+      }
+     },
+     "widgetC_decoded": {
+      "activityIdentifier": "$null",
+      "extensionIdentity": {
+       "containerBundleIdentifier": "com.apple.CalendarPebble.nonPersonal",
+       "deviceIdentifier": "$null",
+       "extensionBundleIdentifier": "com.apple.CalendarPebble.nonPersonal.CalendarWidgetExtension"
+      },
+      "family": 1,
+      "id": "567262E7-1E8E-4379-9024-5CDF8762588C",
+      "intent2": "<binary intent>",
+      "kind": "com.apple.CalendarWidget.CalendarMonthWidget",
+      "personaIdentifier": "$null"
+     },
+     "widgetD": {
+      "widget": {
+       "_0": {
+        "id": "37947E5F-4DEB-46A5-A876-2B4A18058189",
+        "widget": "YnBsaXN0MDDUAQIDBAUGBwpYJHZlcnNpb25ZJGFyY2hpdmVyVCR0b3BYJG9iamVjdHMSAAGGoF8QD05TS2V5ZWRBcmNoaXZlctEICVRyb290gAGrCwwbIyQlLC0zNDhVJG51bGzXDQ4PEBESExQVFhYYGRpWJGNsYXNzVmZhbWlseV8QEXBlcnNvbmFJZGVudGlmaWVyXxASYWN0aXZpdHlJZGVudGlmaWVyV2ludGVudDJUa2luZF8QEWV4dGVuc2lvbklkZW50aXR5gAoQAYAAgACAB4AGgALUHB0eDRYgISJfEBBkZXZpY2VJZGVudGlmaWVyXxAZY29udGFpbmVyQnVuZGxlSWRlbnRpZmllcl8QGWV4dGVuc2lvbkJ1bmRsZUlkZW50aWZpZXKAAIAEgAOABV8QJGNvbS5hcHBsZS53ZWF0aGVyLm5vblBlcnNvbmFsLndpZGdldF8QHWNvbS5hcHBsZS53ZWF0aGVyLm5vblBlcnNvbmFs0iYnKClaJGNsYXNzbmFtZVgkY2xhc3Nlc18QFENIU0V4dGVuc2lvbklkZW50aXR5oiorXxAUQ0hTRXh0ZW5zaW9uSWRlbnRpdHlYTlNPYmplY3RfEBFjb20uYXBwbGUud2VhdGhlctMuLw0wMTJVaWRhdGFac3RhYmxlSGFzaIAIExHlVJYRlLnSgAlPEQhJ5E1faW5kZXhpbmdIYXNoM9K5lBGWVOURVXBhcmFtZXRlckNvbWJpbmF0aW9uc9LS0ORRdGl0bGVGb3JtYXRTdHJpbmdbU2hvdyB3ZWF0aGVyIGluIE15IExvY2F0aW9uVnRpdGxlRm9ybWF0U3RyaW5nTG9jSURGaVVXa0FNW3N1cHBvcnRzQmFja2dyb3VuZEV4ZWN1dGlvbgFSX2xvY2FsaXphdGlvblRhYmxl4lBidW5kbGVJZGVudGlmaWVyYSRjb20uYXBwbGUud2VhdGhlci5ub25QZXJzb25hbC53aWRnZXRJdGFibGVOYW1lTldlYXRoZXJJbnRlbnRz0tFIbG9jYXRpb27ko1tTaG93IHdlYXRoZXIgaW4gJHtsb2NhdGlvbn2lRmQ0RUhQQ6cBqOKpqqusSmlkZW50aWZpZXJhJDQ4Q0VBMzQxLUFEMTktNEVFRi04MUM2LUZDMEEzMTJCRDkwRExiYWNraW5nU3RvcmXkSGRlc2NUeXBlDEVieXRlc5FqKhgKCWxvY2FsQ2l0eRILTXkgTG9jYXRpb276/x9MggEEVmlld1gBEhFjb20uYXBwbGUud2VhdGhlcjogY29tLmFwcGxlLndlYXRoZXIuV2VhdGhlckludGVudHN4APgB5JeK9Z3QuZHlAVlfbm9uTmlsUmVwZWF0ZWRBdHRyaWJ1dGVz0Fdjb2RhYmxlRGVzY3JpcHRpb25CeXRlc+9WZWxpZ2libGVGb3JTdWdnZXN0aW9ucwFUZGVzY3JpcHRpdmVUZXh0TG9jSURGN1VwVVplTnZlcnNpb25pbmdIYXNoM+SLot6B5iLlXXJlZmVyZW5jZWRDb2RhYmxlRGVzY3JpcHRpb25z0dIL50tkaXNwbGF5TmFtZVBXZWF0aGVyIExvY2F0aW9uqOKpqqusWWludGVudERlZmluaXRpb25OYW1lc3BhY2VGd252YzhwSWNsYXNzTmFtZU9XZWF0aGVyTG9jYXRpb25QZGlzcGxheU5hbWVMb2NJREZQM0JGSkRIdHlwZU5hbWXBI0phdHRyaWJ1dGVz5w3nTHByb3BlcnR5TmFtZU5zdWJ0aXRsZVN0cmluZ0VfdHlwZQpSdW5zdXBwb3J0ZWRSZWFzb25z0FNkaXNwbGF5UHJpb3JpdHlSYW5rB0htb2RpZmllcglNcHJvbXB0RGlhbG9nc9BEdHlwZQ8J7FZfYXJyYXlTaXplc0J5U2l6ZUNsYXNz4EhtZXRhZGF0YeFEbmFtZUZTdHJpbmdKd2luZG93U2l6ZQ7BLtDBK9DBLw/BKLDBLQnBLAlMcmVsYXRpb25zaGlw4EtfdHlwZVN0cmluZ8EzwSoKMGXuwSoMwTDgTWRpc3BsYXlOYW1lSURGZFdDd0pOwTHhwTJJUGxhY2VtYXJrwTQOwS7QwSvQwShLZ2VvbG9jYXRpb27BLQnBLA3BNeDBNsE6vsE7wSbBOg7nwShMZGlzcGxheUltYWdlwSoMwSvQwSwHwS0JwS7QwSZFSW1hZ2UK7MEw4MEx4cEywTPBNA7BLtDBK9DBLw/BKE1kaXNwbGF5U3RyaW5nwS0JwSwKwTXgwTbBM8EqCgvswTDgwTHhwTLBM8E0DsEu0MEr0MEvD8EoUXByb251bmNpYXRpb25IaW50wS0JwSwLwTXgwTbBM8EqCgzrwShbYWx0ZXJuYXRpdmVTcGVha2FibGVNYXRjaGVzwTDgwTZPU3BlYWthYmxlU3RyaW5nwSvQwSwMwSoMwS7QwTXgwTHhwTLBM8E0DsEmwUFEdmVyYkRWaWV3wSJNV2VhdGhlckludGVudExjb25maWd1cmFibGUBUmVsaWdpYmxlRm9yV2lkZ2V0cwFPZGVzY3JpcHRpdmVUZXh0YT5TaG93cyBhbmQgZ2V0cyB0aGUgY3VycmVudCB3ZWF0aGVyIGZvciB0aGUgc3BlY2lmaWVkIGxvY2F0aW9uLkp0aXRsZUxvY0lERnh6WnVMWkV0aXRsZUxTaG93IFdlYXRoZXKo4qmqq6xRX2tleUF0dHJpYnV0ZU5hbWWtS2VudGl0eVZlcmJz0MDBIcEn4zL//wAA58EoSV9tZXRhZGF0YcEqDMEr0MEsB8EtCcEu0MEmU19JTlBCSW50ZW50TWV0YWRhdGEN71JzdXBwb3J0c1Jlc29sdXRpb24BwSoNwThGTnVOQlNvwTDgTm9iamVjdFR5cGVOYW1lwSPBNA7BRQHBLtLiTGZvcm1hdFN0cmluZ05XaGF0IGxvY2F0aW9uP05mb3JtYXRTdHJpbmdJREZ0RkdwcjPiwVVhK0VudGVyIGEgY2l0eSwgemlwIGNvZGUsIG9yIGFpcnBvcnQgbG9jYXRpb27BV0ZrOGlZR2vBK9BOc3VwcG9ydHNTZWFyY2gBwSitWnN1cHBvcnRzRHluYW1pY0VudW1lcmF0aW9uAcEtCVNvYmplY3RUeXBlTmFtZXNwYWNlwSHBLAnBNeDBNkZPYmplY3S+SExvY2F0aW9uwSbBXgMZ7sEqDMEw4ME4RmxiY05OasEx5VBmYWxzZURpc3BsYXlOYW1lRWZhbHNlUXRydWVEaXNwbGF5TmFtZUlERk14WG5EUsEyR0Jvb2xlYW5SZmFsc2VEaXNwbGF5TmFtZUlERlZVeDc1Rk90cnVlRGlzcGxheU5hbWVEdHJ1ZcE0DsEu0MEr0MEoU2lzUHJlZGljdGVkTG9jYXRpb27BLQnBLArBNeDBNsFlvlVJcyBQcmVkaWN0ZWQgTG9jYXRpb27BJsFlwSZHV2VhdGhlck5pbnRlbnRDYXRlZ29yeQkD0iYnNTZfEBJDSFNJbnRlbnRSZWZlcmVuY2WiNytfEBJDSFNJbnRlbnRSZWZlcmVuY2XSJic5OllDSFNXaWRnZXSiOSsACAARABoAJAApADIANwBJAEwAUQBTAF8AZQB0AHsAggCWAKsAswC4AMwAzgDQANIA1ADWANgA2gDjAPYBEgEuATABMgE0ATYBXQF9AYIBjQGWAa0BsAHHAdAB5AHrAfEB/AH+AgcCCQpWClsKcApzCogKjQqXAAAAAAAAAgEAAAAAAAAAOwAAAAAAAAAAAAAAAAAACpo="
+       }
+      }
+     },
+     "widgetD_decoded": {
+      "activityIdentifier": "$null",
+      "extensionIdentity": {
+       "containerBundleIdentifier": "com.apple.weather.nonPersonal",
+       "deviceIdentifier": "$null",
+       "extensionBundleIdentifier": "com.apple.weather.nonPersonal.widget"
+      },
+      "family": 1,
+      "id": "37947E5F-4DEB-46A5-A876-2B4A18058189",
+      "intent2": "<binary intent>",
+      "kind": "com.apple.weather",
+      "personaIdentifier": "$null"
+     }
+    },
+    "role": "PRPosterRoleAmbient"
+   },
+   "default-color-3": {
+    "displayNameKey": "WIDGETFACE_TITLE",
+    "galleryDisplayBehavior": "hidden",
+    "posterData": {
+     "posterColorScheme": {
+      "automatic": {}
+     },
+     "tintColor": "curated_3",
+     "version": 1,
+     "widgetA": {
+      "widget": {
+       "_0": {
+        "id": "2A277F48-5E5C-4F70-B12B-4F1F754D005F",
+        "widget": "YnBsaXN0MDDUAQIDBAUGBwpYJHZlcnNpb25ZJGFyY2hpdmVyVCR0b3BYJG9iamVjdHMSAAGGoF8QD05TS2V5ZWRBcmNoaXZlctEICVRyb290gAGoCwwbIyQlLC1VJG51bGzXDQ4PEBESExQVFhYWGRpWJGNsYXNzVmZhbWlseV8QEXBlcnNvbmFJZGVudGlmaWVyXxASYWN0aXZpdHlJZGVudGlmaWVyV2ludGVudDJUa2luZF8QEWV4dGVuc2lvbklkZW50aXR5gAcQAYAAgACAAIAGgALUHB0eDRYgISJfEBBkZXZpY2VJZGVudGlmaWVyXxAZY29udGFpbmVyQnVuZGxlSWRlbnRpZmllcl8QGWV4dGVuc2lvbkJ1bmRsZUlkZW50aWZpZXKAAIAEgAOABV8QPGNvbS5hcHBsZS5DYWxlbmRhclBlYmJsZS5ub25QZXJzb25hbC5DYWxlbmRhcldpZGdldEV4dGVuc2lvbl8QJGNvbS5hcHBsZS5DYWxlbmRhclBlYmJsZS5ub25QZXJzb25hbNImJygpWiRjbGFzc25hbWVYJGNsYXNzZXNfEBRDSFNFeHRlbnNpb25JZGVudGl0eaIqK18QFENIU0V4dGVuc2lvbklkZW50aXR5WE5TT2JqZWN0XxArY29tLmFwcGxlLkNhbGVuZGFyV2lkZ2V0LkNhbGVuZGFyRGF0ZVdpZGdldNImJy4vWUNIU1dpZGdldKIuKwAIABEAGgAkACkAMgA3AEkATABRAFMAXABiAHEAeAB/AJMAqACwALUAyQDLAM0AzwDRANMA1QDXAOAA8wEPASsBLQEvATEBMwFyAZkBngGpAbIByQHMAeMB7AIaAh8CKQAAAAAAAAIBAAAAAAAAADAAAAAAAAAAAAAAAAAAAAIs"
+       }
+      }
+     },
+     "widgetA_decoded": {
+      "activityIdentifier": "$null",
+      "extensionIdentity": {
+       "containerBundleIdentifier": "com.apple.CalendarPebble.nonPersonal",
+       "deviceIdentifier": "$null",
+       "extensionBundleIdentifier": "com.apple.CalendarPebble.nonPersonal.CalendarWidgetExtension"
+      },
+      "family": 1,
+      "id": "2A277F48-5E5C-4F70-B12B-4F1F754D005F",
+      "intent2": "<binary intent>",
+      "kind": "com.apple.CalendarWidget.CalendarDateWidget",
+      "personaIdentifier": "$null"
+     },
+     "widgetB": {
+      "widget": {
+       "_0": {
+        "id": "42470B99-DE0C-407F-A6DF-3D7F0A838D19",
+        "widget": "YnBsaXN0MDDUAQIDBAUGBwpYJHZlcnNpb25ZJGFyY2hpdmVyVCR0b3BYJG9iamVjdHMSAAGGoF8QD05TS2V5ZWRBcmNoaXZlctEICVRyb290gAGoCwwbIyQlLC1VJG51bGzXDQ4PEBESExQVFhYWGRpWJGNsYXNzVmZhbWlseV8QEXBlcnNvbmFJZGVudGlmaWVyXxASYWN0aXZpdHlJZGVudGlmaWVyV2ludGVudDJUa2luZF8QEWV4dGVuc2lvbklkZW50aXR5gAcQAYAAgACAAIAGgALUHB0eDRYgISJfEBBkZXZpY2VJZGVudGlmaWVyXxAZY29udGFpbmVyQnVuZGxlSWRlbnRpZmllcl8QGWV4dGVuc2lvbkJ1bmRsZUlkZW50aWZpZXKAAIAEgAOABV8QMmNvbS5hcHBsZS5tb2JpbGV0aW1lci5Xb3JsZENsb2Nrcy5Xb3JsZENsb2NrV2lkZ2V0XxAhY29tLmFwcGxlLm1vYmlsZXRpbWVyLldvcmxkQ2xvY2tz0iYnKClaJGNsYXNzbmFtZVgkY2xhc3Nlc18QFENIU0V4dGVuc2lvbklkZW50aXR5oiorXxAUQ0hTRXh0ZW5zaW9uSWRlbnRpdHlYTlNPYmplY3RfEB5jb20uYXBwbGUubW9iaWxldGltZXIuZGF0ZXRpbWXSJicuL1lDSFNXaWRnZXSiLisACAARABoAJAApADIANwBJAEwAUQBTAFwAYgBxAHgAfwCTAKgAsAC1AMkAywDNAM8A0QDTANUA1wDgAPMBDwErAS0BLwExATMBaAGMAZEBnAGlAbwBvwHWAd8CAAIFAg8AAAAAAAACAQAAAAAAAAAwAAAAAAAAAAAAAAAAAAACEg=="
+       }
+      }
+     },
+     "widgetB_decoded": {
+      "activityIdentifier": "$null",
+      "extensionIdentity": {
+       "containerBundleIdentifier": "com.apple.mobiletimer.WorldClocks",
+       "deviceIdentifier": "$null",
+       "extensionBundleIdentifier": "com.apple.mobiletimer.WorldClocks.WorldClockWidget"
+      },
+      "family": 1,
+      "id": "42470B99-DE0C-407F-A6DF-3D7F0A838D19",
+      "intent2": "<binary intent>",
+      "kind": "com.apple.mobiletimer.datetime",
+      "personaIdentifier": "$null"
+     },
+     "widgetC": {
+      "widget": {
+       "_0": {
+        "id": "567262E7-1E8E-4379-9024-5CDF8762588C",
+        "widget": "YnBsaXN0MDDUAQIDBAUGBwpYJHZlcnNpb25ZJGFyY2hpdmVyVCR0b3BYJG9iamVjdHMSAAGGoF8QD05TS2V5ZWRBcmNoaXZlctEICVRyb290gAGoCwwbIyQlLC1VJG51bGzXDQ4PEBESExQVFhYWGRpWJGNsYXNzVmZhbWlseV8QEXBlcnNvbmFJZGVudGlmaWVyXxASYWN0aXZpdHlJZGVudGlmaWVyV2ludGVudDJUa2luZF8QEWV4dGVuc2lvbklkZW50aXR5gAcQAYAAgACAAIAGgALUHB0eDRYgISJfEBBkZXZpY2VJZGVudGlmaWVyXxAZY29udGFpbmVyQnVuZGxlSWRlbnRpZmllcl8QGWV4dGVuc2lvbkJ1bmRsZUlkZW50aWZpZXKAAIAEgAOABV8QPGNvbS5hcHBsZS5DYWxlbmRhclBlYmJsZS5ub25QZXJzb25hbC5DYWxlbmRhcldpZGdldEV4dGVuc2lvbl8QJGNvbS5hcHBsZS5DYWxlbmRhclBlYmJsZS5ub25QZXJzb25hbNImJygpWiRjbGFzc25hbWVYJGNsYXNzZXNfEBRDSFNFeHRlbnNpb25JZGVudGl0eaIqK18QFENIU0V4dGVuc2lvbklkZW50aXR5WE5TT2JqZWN0XxAsY29tLmFwcGxlLkNhbGVuZGFyV2lkZ2V0LkNhbGVuZGFyTW9udGhXaWRnZXTSJicuL1lDSFNXaWRnZXSiLisACAARABoAJAApADIANwBJAEwAUQBTAFwAYgBxAHgAfwCTAKgAsAC1AMkAywDNAM8A0QDTANUA1wDgAPMBDwErAS0BLwExATMBcgGZAZ4BqQGyAckBzAHjAewCGwIgAioAAAAAAAACAQAAAAAAAAAwAAAAAAAAAAAAAAAAAAACLQ=="
+       }
+      }
+     },
+     "widgetC_decoded": {
+      "activityIdentifier": "$null",
+      "extensionIdentity": {
+       "containerBundleIdentifier": "com.apple.CalendarPebble.nonPersonal",
+       "deviceIdentifier": "$null",
+       "extensionBundleIdentifier": "com.apple.CalendarPebble.nonPersonal.CalendarWidgetExtension"
+      },
+      "family": 1,
+      "id": "567262E7-1E8E-4379-9024-5CDF8762588C",
+      "intent2": "<binary intent>",
+      "kind": "com.apple.CalendarWidget.CalendarMonthWidget",
+      "personaIdentifier": "$null"
+     },
+     "widgetD": {
+      "widget": {
+       "_0": {
+        "id": "37947E5F-4DEB-46A5-A876-2B4A18058189",
+        "widget": "YnBsaXN0MDDUAQIDBAUGBwpYJHZlcnNpb25ZJGFyY2hpdmVyVCR0b3BYJG9iamVjdHMSAAGGoF8QD05TS2V5ZWRBcmNoaXZlctEICVRyb290gAGrCwwbIyQlLC0zNDhVJG51bGzXDQ4PEBESExQVFhYYGRpWJGNsYXNzVmZhbWlseV8QEXBlcnNvbmFJZGVudGlmaWVyXxASYWN0aXZpdHlJZGVudGlmaWVyV2ludGVudDJUa2luZF8QEWV4dGVuc2lvbklkZW50aXR5gAoQAYAAgACAB4AGgALUHB0eDRYgISJfEBBkZXZpY2VJZGVudGlmaWVyXxAZY29udGFpbmVyQnVuZGxlSWRlbnRpZmllcl8QGWV4dGVuc2lvbkJ1bmRsZUlkZW50aWZpZXKAAIAEgAOABV8QJGNvbS5hcHBsZS53ZWF0aGVyLm5vblBlcnNvbmFsLndpZGdldF8QHWNvbS5hcHBsZS53ZWF0aGVyLm5vblBlcnNvbmFs0iYnKClaJGNsYXNzbmFtZVgkY2xhc3Nlc18QFENIU0V4dGVuc2lvbklkZW50aXR5oiorXxAUQ0hTRXh0ZW5zaW9uSWRlbnRpdHlYTlNPYmplY3RfEBFjb20uYXBwbGUud2VhdGhlctMuLw0wMTJVaWRhdGFac3RhYmxlSGFzaIAIExHlVJYRlLnSgAlPEQhJ5E1faW5kZXhpbmdIYXNoM9K5lBGWVOURVXBhcmFtZXRlckNvbWJpbmF0aW9uc9LS0ORRdGl0bGVGb3JtYXRTdHJpbmdbU2hvdyB3ZWF0aGVyIGluIE15IExvY2F0aW9uVnRpdGxlRm9ybWF0U3RyaW5nTG9jSURGaVVXa0FNW3N1cHBvcnRzQmFja2dyb3VuZEV4ZWN1dGlvbgFSX2xvY2FsaXphdGlvblRhYmxl4lBidW5kbGVJZGVudGlmaWVyYSRjb20uYXBwbGUud2VhdGhlci5ub25QZXJzb25hbC53aWRnZXRJdGFibGVOYW1lTldlYXRoZXJJbnRlbnRz0tFIbG9jYXRpb27ko1tTaG93IHdlYXRoZXIgaW4gJHtsb2NhdGlvbn2lRmQ0RUhQQ6cBqOKpqqusSmlkZW50aWZpZXJhJDQ4Q0VBMzQxLUFEMTktNEVFRi04MUM2LUZDMEEzMTJCRDkwRExiYWNraW5nU3RvcmXkSGRlc2NUeXBlDEVieXRlc5FqKhgKCWxvY2FsQ2l0eRILTXkgTG9jYXRpb276/x9MggEEVmlld1gBEhFjb20uYXBwbGUud2VhdGhlcjogY29tLmFwcGxlLndlYXRoZXIuV2VhdGhlckludGVudHN4APgB5JeK9Z3QuZHlAVlfbm9uTmlsUmVwZWF0ZWRBdHRyaWJ1dGVz0Fdjb2RhYmxlRGVzY3JpcHRpb25CeXRlc+9WZWxpZ2libGVGb3JTdWdnZXN0aW9ucwFUZGVzY3JpcHRpdmVUZXh0TG9jSURGN1VwVVplTnZlcnNpb25pbmdIYXNoM+SLot6B5iLlXXJlZmVyZW5jZWRDb2RhYmxlRGVzY3JpcHRpb25z0dIL50tkaXNwbGF5TmFtZVBXZWF0aGVyIExvY2F0aW9uqOKpqqusWWludGVudERlZmluaXRpb25OYW1lc3BhY2VGd252YzhwSWNsYXNzTmFtZU9XZWF0aGVyTG9jYXRpb25QZGlzcGxheU5hbWVMb2NJREZQM0JGSkRIdHlwZU5hbWXBI0phdHRyaWJ1dGVz5w3nTHByb3BlcnR5TmFtZU5zdWJ0aXRsZVN0cmluZ0VfdHlwZQpSdW5zdXBwb3J0ZWRSZWFzb25z0FNkaXNwbGF5UHJpb3JpdHlSYW5rB0htb2RpZmllcglNcHJvbXB0RGlhbG9nc9BEdHlwZQ8J7FZfYXJyYXlTaXplc0J5U2l6ZUNsYXNz4EhtZXRhZGF0YeFEbmFtZUZTdHJpbmdKd2luZG93U2l6ZQ7BLtDBK9DBLw/BKLDBLQnBLAlMcmVsYXRpb25zaGlw4EtfdHlwZVN0cmluZ8EzwSoKMGXuwSoMwTDgTWRpc3BsYXlOYW1lSURGZFdDd0pOwTHhwTJJUGxhY2VtYXJrwTQOwS7QwSvQwShLZ2VvbG9jYXRpb27BLQnBLA3BNeDBNsE6vsE7wSbBOg7nwShMZGlzcGxheUltYWdlwSoMwSvQwSwHwS0JwS7QwSZFSW1hZ2UK7MEw4MEx4cEywTPBNA7BLtDBK9DBLw/BKE1kaXNwbGF5U3RyaW5nwS0JwSwKwTXgwTbBM8EqCgvswTDgwTHhwTLBM8E0DsEu0MEr0MEvD8EoUXByb251bmNpYXRpb25IaW50wS0JwSwLwTXgwTbBM8EqCgzrwShbYWx0ZXJuYXRpdmVTcGVha2FibGVNYXRjaGVzwTDgwTZPU3BlYWthYmxlU3RyaW5nwSvQwSwMwSoMwS7QwTXgwTHhwTLBM8E0DsEmwUFEdmVyYkRWaWV3wSJNV2VhdGhlckludGVudExjb25maWd1cmFibGUBUmVsaWdpYmxlRm9yV2lkZ2V0cwFPZGVzY3JpcHRpdmVUZXh0YT5TaG93cyBhbmQgZ2V0cyB0aGUgY3VycmVudCB3ZWF0aGVyIGZvciB0aGUgc3BlY2lmaWVkIGxvY2F0aW9uLkp0aXRsZUxvY0lERnh6WnVMWkV0aXRsZUxTaG93IFdlYXRoZXKo4qmqq6xRX2tleUF0dHJpYnV0ZU5hbWWtS2VudGl0eVZlcmJz0MDBIcEn4zL//wAA58EoSV9tZXRhZGF0YcEqDMEr0MEsB8EtCcEu0MEmU19JTlBCSW50ZW50TWV0YWRhdGEN71JzdXBwb3J0c1Jlc29sdXRpb24BwSoNwThGTnVOQlNvwTDgTm9iamVjdFR5cGVOYW1lwSPBNA7BRQHBLtLiTGZvcm1hdFN0cmluZ05XaGF0IGxvY2F0aW9uP05mb3JtYXRTdHJpbmdJREZ0RkdwcjPiwVVhK0VudGVyIGEgY2l0eSwgemlwIGNvZGUsIG9yIGFpcnBvcnQgbG9jYXRpb27BV0ZrOGlZR2vBK9BOc3VwcG9ydHNTZWFyY2gBwSitWnN1cHBvcnRzRHluYW1pY0VudW1lcmF0aW9uAcEtCVNvYmplY3RUeXBlTmFtZXNwYWNlwSHBLAnBNeDBNkZPYmplY3S+SExvY2F0aW9uwSbBXgMZ7sEqDMEw4ME4RmxiY05OasEx5VBmYWxzZURpc3BsYXlOYW1lRWZhbHNlUXRydWVEaXNwbGF5TmFtZUlERk14WG5EUsEyR0Jvb2xlYW5SZmFsc2VEaXNwbGF5TmFtZUlERlZVeDc1Rk90cnVlRGlzcGxheU5hbWVEdHJ1ZcE0DsEu0MEr0MEoU2lzUHJlZGljdGVkTG9jYXRpb27BLQnBLArBNeDBNsFlvlVJcyBQcmVkaWN0ZWQgTG9jYXRpb27BJsFlwSZHV2VhdGhlck5pbnRlbnRDYXRlZ29yeQkD0iYnNTZfEBJDSFNJbnRlbnRSZWZlcmVuY2WiNytfEBJDSFNJbnRlbnRSZWZlcmVuY2XSJic5OllDSFNXaWRnZXSiOSsACAARABoAJAApADIANwBJAEwAUQBTAF8AZQB0AHsAggCWAKsAswC4AMwAzgDQANIA1ADWANgA2gDjAPYBEgEuATABMgE0ATYBXQF9AYIBjQGWAa0BsAHHAdAB5AHrAfEB/AH+AgcCCQpWClsKcApzCogKjQqXAAAAAAAAAgEAAAAAAAAAOwAAAAAAAAAAAAAAAAAACpo="
+       }
+      }
+     },
+     "widgetD_decoded": {
+      "activityIdentifier": "$null",
+      "extensionIdentity": {
+       "containerBundleIdentifier": "com.apple.weather.nonPersonal",
+       "deviceIdentifier": "$null",
+       "extensionBundleIdentifier": "com.apple.weather.nonPersonal.widget"
+      },
+      "family": 1,
+      "id": "37947E5F-4DEB-46A5-A876-2B4A18058189",
+      "intent2": "<binary intent>",
+      "kind": "com.apple.weather",
+      "personaIdentifier": "$null"
+     }
+    },
+    "role": "PRPosterRoleAmbient"
+   },
+   "default-color-4": {
+    "displayNameKey": "WIDGETFACE_TITLE",
+    "galleryDisplayBehavior": "hidden",
+    "posterData": {
+     "posterColorScheme": {
+      "automatic": {}
+     },
+     "tintColor": "curated_1",
+     "version": 1,
+     "widgetA": {
+      "widget": {
+       "_0": {
+        "id": "2A277F48-5E5C-4F70-B12B-4F1F754D005F",
+        "widget": "YnBsaXN0MDDUAQIDBAUGBwpYJHZlcnNpb25ZJGFyY2hpdmVyVCR0b3BYJG9iamVjdHMSAAGGoF8QD05TS2V5ZWRBcmNoaXZlctEICVRyb290gAGoCwwbIyQlLC1VJG51bGzXDQ4PEBESExQVFhYWGRpWJGNsYXNzVmZhbWlseV8QEXBlcnNvbmFJZGVudGlmaWVyXxASYWN0aXZpdHlJZGVudGlmaWVyV2ludGVudDJUa2luZF8QEWV4dGVuc2lvbklkZW50aXR5gAcQAYAAgACAAIAGgALUHB0eDRYgISJfEBBkZXZpY2VJZGVudGlmaWVyXxAZY29udGFpbmVyQnVuZGxlSWRlbnRpZmllcl8QGWV4dGVuc2lvbkJ1bmRsZUlkZW50aWZpZXKAAIAEgAOABV8QPGNvbS5hcHBsZS5DYWxlbmRhclBlYmJsZS5ub25QZXJzb25hbC5DYWxlbmRhcldpZGdldEV4dGVuc2lvbl8QJGNvbS5hcHBsZS5DYWxlbmRhclBlYmJsZS5ub25QZXJzb25hbNImJygpWiRjbGFzc25hbWVYJGNsYXNzZXNfEBRDSFNFeHRlbnNpb25JZGVudGl0eaIqK18QFENIU0V4dGVuc2lvbklkZW50aXR5WE5TT2JqZWN0XxArY29tLmFwcGxlLkNhbGVuZGFyV2lkZ2V0LkNhbGVuZGFyRGF0ZVdpZGdldNImJy4vWUNIU1dpZGdldKIuKwAIABEAGgAkACkAMgA3AEkATABRAFMAXABiAHEAeAB/AJMAqACwALUAyQDLAM0AzwDRANMA1QDXAOAA8wEPASsBLQEvATEBMwFyAZkBngGpAbIByQHMAeMB7AIaAh8CKQAAAAAAAAIBAAAAAAAAADAAAAAAAAAAAAAAAAAAAAIs"
+       }
+      }
+     },
+     "widgetA_decoded": {
+      "activityIdentifier": "$null",
+      "extensionIdentity": {
+       "containerBundleIdentifier": "com.apple.CalendarPebble.nonPersonal",
+       "deviceIdentifier": "$null",
+       "extensionBundleIdentifier": "com.apple.CalendarPebble.nonPersonal.CalendarWidgetExtension"
+      },
+      "family": 1,
+      "id": "2A277F48-5E5C-4F70-B12B-4F1F754D005F",
+      "intent2": "<binary intent>",
+      "kind": "com.apple.CalendarWidget.CalendarDateWidget",
+      "personaIdentifier": "$null"
+     },
+     "widgetB": {
+      "widget": {
+       "_0": {
+        "id": "42470B99-DE0C-407F-A6DF-3D7F0A838D19",
+        "widget": "YnBsaXN0MDDUAQIDBAUGBwpYJHZlcnNpb25ZJGFyY2hpdmVyVCR0b3BYJG9iamVjdHMSAAGGoF8QD05TS2V5ZWRBcmNoaXZlctEICVRyb290gAGoCwwbIyQlLC1VJG51bGzXDQ4PEBESExQVFhYWGRpWJGNsYXNzVmZhbWlseV8QEXBlcnNvbmFJZGVudGlmaWVyXxASYWN0aXZpdHlJZGVudGlmaWVyV2ludGVudDJUa2luZF8QEWV4dGVuc2lvbklkZW50aXR5gAcQAYAAgACAAIAGgALUHB0eDRYgISJfEBBkZXZpY2VJZGVudGlmaWVyXxAZY29udGFpbmVyQnVuZGxlSWRlbnRpZmllcl8QGWV4dGVuc2lvbkJ1bmRsZUlkZW50aWZpZXKAAIAEgAOABV8QMmNvbS5hcHBsZS5tb2JpbGV0aW1lci5Xb3JsZENsb2Nrcy5Xb3JsZENsb2NrV2lkZ2V0XxAhY29tLmFwcGxlLm1vYmlsZXRpbWVyLldvcmxkQ2xvY2tz0iYnKClaJGNsYXNzbmFtZVgkY2xhc3Nlc18QFENIU0V4dGVuc2lvbklkZW50aXR5oiorXxAUQ0hTRXh0ZW5zaW9uSWRlbnRpdHlYTlNPYmplY3RfEB5jb20uYXBwbGUubW9iaWxldGltZXIuZGF0ZXRpbWXSJicuL1lDSFNXaWRnZXSiLisACAARABoAJAApADIANwBJAEwAUQBTAFwAYgBxAHgAfwCTAKgAsAC1AMkAywDNAM8A0QDTANUA1wDgAPMBDwErAS0BLwExATMBaAGMAZEBnAGlAbwBvwHWAd8CAAIFAg8AAAAAAAACAQAAAAAAAAAwAAAAAAAAAAAAAAAAAAACEg=="
+       }
+      }
+     },
+     "widgetB_decoded": {
+      "activityIdentifier": "$null",
+      "extensionIdentity": {
+       "containerBundleIdentifier": "com.apple.mobiletimer.WorldClocks",
+       "deviceIdentifier": "$null",
+       "extensionBundleIdentifier": "com.apple.mobiletimer.WorldClocks.WorldClockWidget"
+      },
+      "family": 1,
+      "id": "42470B99-DE0C-407F-A6DF-3D7F0A838D19",
+      "intent2": "<binary intent>",
+      "kind": "com.apple.mobiletimer.datetime",
+      "personaIdentifier": "$null"
+     },
+     "widgetC": {
+      "widget": {
+       "_0": {
+        "id": "567262E7-1E8E-4379-9024-5CDF8762588C",
+        "widget": "YnBsaXN0MDDUAQIDBAUGBwpYJHZlcnNpb25ZJGFyY2hpdmVyVCR0b3BYJG9iamVjdHMSAAGGoF8QD05TS2V5ZWRBcmNoaXZlctEICVRyb290gAGoCwwbIyQlLC1VJG51bGzXDQ4PEBESExQVFhYWGRpWJGNsYXNzVmZhbWlseV8QEXBlcnNvbmFJZGVudGlmaWVyXxASYWN0aXZpdHlJZGVudGlmaWVyV2ludGVudDJUa2luZF8QEWV4dGVuc2lvbklkZW50aXR5gAcQAYAAgACAAIAGgALUHB0eDRYgISJfEBBkZXZpY2VJZGVudGlmaWVyXxAZY29udGFpbmVyQnVuZGxlSWRlbnRpZmllcl8QGWV4dGVuc2lvbkJ1bmRsZUlkZW50aWZpZXKAAIAEgAOABV8QPGNvbS5hcHBsZS5DYWxlbmRhclBlYmJsZS5ub25QZXJzb25hbC5DYWxlbmRhcldpZGdldEV4dGVuc2lvbl8QJGNvbS5hcHBsZS5DYWxlbmRhclBlYmJsZS5ub25QZXJzb25hbNImJygpWiRjbGFzc25hbWVYJGNsYXNzZXNfEBRDSFNFeHRlbnNpb25JZGVudGl0eaIqK18QFENIU0V4dGVuc2lvbklkZW50aXR5WE5TT2JqZWN0XxAsY29tLmFwcGxlLkNhbGVuZGFyV2lkZ2V0LkNhbGVuZGFyTW9udGhXaWRnZXTSJicuL1lDSFNXaWRnZXSiLisACAARABoAJAApADIANwBJAEwAUQBTAFwAYgBxAHgAfwCTAKgAsAC1AMkAywDNAM8A0QDTANUA1wDgAPMBDwErAS0BLwExATMBcgGZAZ4BqQGyAckBzAHjAewCGwIgAioAAAAAAAACAQAAAAAAAAAwAAAAAAAAAAAAAAAAAAACLQ=="
+       }
+      }
+     },
+     "widgetC_decoded": {
+      "activityIdentifier": "$null",
+      "extensionIdentity": {
+       "containerBundleIdentifier": "com.apple.CalendarPebble.nonPersonal",
+       "deviceIdentifier": "$null",
+       "extensionBundleIdentifier": "com.apple.CalendarPebble.nonPersonal.CalendarWidgetExtension"
+      },
+      "family": 1,
+      "id": "567262E7-1E8E-4379-9024-5CDF8762588C",
+      "intent2": "<binary intent>",
+      "kind": "com.apple.CalendarWidget.CalendarMonthWidget",
+      "personaIdentifier": "$null"
+     },
+     "widgetD": {
+      "widget": {
+       "_0": {
+        "id": "37947E5F-4DEB-46A5-A876-2B4A18058189",
+        "widget": "YnBsaXN0MDDUAQIDBAUGBwpYJHZlcnNpb25ZJGFyY2hpdmVyVCR0b3BYJG9iamVjdHMSAAGGoF8QD05TS2V5ZWRBcmNoaXZlctEICVRyb290gAGrCwwbIyQlLC0zNDhVJG51bGzXDQ4PEBESExQVFhYYGRpWJGNsYXNzVmZhbWlseV8QEXBlcnNvbmFJZGVudGlmaWVyXxASYWN0aXZpdHlJZGVudGlmaWVyV2ludGVudDJUa2luZF8QEWV4dGVuc2lvbklkZW50aXR5gAoQAYAAgACAB4AGgALUHB0eDRYgISJfEBBkZXZpY2VJZGVudGlmaWVyXxAZY29udGFpbmVyQnVuZGxlSWRlbnRpZmllcl8QGWV4dGVuc2lvbkJ1bmRsZUlkZW50aWZpZXKAAIAEgAOABV8QJGNvbS5hcHBsZS53ZWF0aGVyLm5vblBlcnNvbmFsLndpZGdldF8QHWNvbS5hcHBsZS53ZWF0aGVyLm5vblBlcnNvbmFs0iYnKClaJGNsYXNzbmFtZVgkY2xhc3Nlc18QFENIU0V4dGVuc2lvbklkZW50aXR5oiorXxAUQ0hTRXh0ZW5zaW9uSWRlbnRpdHlYTlNPYmplY3RfEBFjb20uYXBwbGUud2VhdGhlctMuLw0wMTJVaWRhdGFac3RhYmxlSGFzaIAIExHlVJYRlLnSgAlPEQhJ5E1faW5kZXhpbmdIYXNoM9K5lBGWVOURVXBhcmFtZXRlckNvbWJpbmF0aW9uc9LS0ORRdGl0bGVGb3JtYXRTdHJpbmdbU2hvdyB3ZWF0aGVyIGluIE15IExvY2F0aW9uVnRpdGxlRm9ybWF0U3RyaW5nTG9jSURGaVVXa0FNW3N1cHBvcnRzQmFja2dyb3VuZEV4ZWN1dGlvbgFSX2xvY2FsaXphdGlvblRhYmxl4lBidW5kbGVJZGVudGlmaWVyYSRjb20uYXBwbGUud2VhdGhlci5ub25QZXJzb25hbC53aWRnZXRJdGFibGVOYW1lTldlYXRoZXJJbnRlbnRz0tFIbG9jYXRpb27ko1tTaG93IHdlYXRoZXIgaW4gJHtsb2NhdGlvbn2lRmQ0RUhQQ6cBqOKpqqusSmlkZW50aWZpZXJhJDQ4Q0VBMzQxLUFEMTktNEVFRi04MUM2LUZDMEEzMTJCRDkwRExiYWNraW5nU3RvcmXkSGRlc2NUeXBlDEVieXRlc5FqKhgKCWxvY2FsQ2l0eRILTXkgTG9jYXRpb276/x9MggEEVmlld1gBEhFjb20uYXBwbGUud2VhdGhlcjogY29tLmFwcGxlLndlYXRoZXIuV2VhdGhlckludGVudHN4APgB5JeK9Z3QuZHlAVlfbm9uTmlsUmVwZWF0ZWRBdHRyaWJ1dGVz0Fdjb2RhYmxlRGVzY3JpcHRpb25CeXRlc+9WZWxpZ2libGVGb3JTdWdnZXN0aW9ucwFUZGVzY3JpcHRpdmVUZXh0TG9jSURGN1VwVVplTnZlcnNpb25pbmdIYXNoM+SLot6B5iLlXXJlZmVyZW5jZWRDb2RhYmxlRGVzY3JpcHRpb25z0dIL50tkaXNwbGF5TmFtZVBXZWF0aGVyIExvY2F0aW9uqOKpqqusWWludGVudERlZmluaXRpb25OYW1lc3BhY2VGd252YzhwSWNsYXNzTmFtZU9XZWF0aGVyTG9jYXRpb25QZGlzcGxheU5hbWVMb2NJREZQM0JGSkRIdHlwZU5hbWXBI0phdHRyaWJ1dGVz5w3nTHByb3BlcnR5TmFtZU5zdWJ0aXRsZVN0cmluZ0VfdHlwZQpSdW5zdXBwb3J0ZWRSZWFzb25z0FNkaXNwbGF5UHJpb3JpdHlSYW5rB0htb2RpZmllcglNcHJvbXB0RGlhbG9nc9BEdHlwZQ8J7FZfYXJyYXlTaXplc0J5U2l6ZUNsYXNz4EhtZXRhZGF0YeFEbmFtZUZTdHJpbmdKd2luZG93U2l6ZQ7BLtDBK9DBLw/BKLDBLQnBLAlMcmVsYXRpb25zaGlw4EtfdHlwZVN0cmluZ8EzwSoKMGXuwSoMwTDgTWRpc3BsYXlOYW1lSURGZFdDd0pOwTHhwTJJUGxhY2VtYXJrwTQOwS7QwSvQwShLZ2VvbG9jYXRpb27BLQnBLA3BNeDBNsE6vsE7wSbBOg7nwShMZGlzcGxheUltYWdlwSoMwSvQwSwHwS0JwS7QwSZFSW1hZ2UK7MEw4MEx4cEywTPBNA7BLtDBK9DBLw/BKE1kaXNwbGF5U3RyaW5nwS0JwSwKwTXgwTbBM8EqCgvswTDgwTHhwTLBM8E0DsEu0MEr0MEvD8EoUXByb251bmNpYXRpb25IaW50wS0JwSwLwTXgwTbBM8EqCgzrwShbYWx0ZXJuYXRpdmVTcGVha2FibGVNYXRjaGVzwTDgwTZPU3BlYWthYmxlU3RyaW5nwSvQwSwMwSoMwS7QwTXgwTHhwTLBM8E0DsEmwUFEdmVyYkRWaWV3wSJNV2VhdGhlckludGVudExjb25maWd1cmFibGUBUmVsaWdpYmxlRm9yV2lkZ2V0cwFPZGVzY3JpcHRpdmVUZXh0YT5TaG93cyBhbmQgZ2V0cyB0aGUgY3VycmVudCB3ZWF0aGVyIGZvciB0aGUgc3BlY2lmaWVkIGxvY2F0aW9uLkp0aXRsZUxvY0lERnh6WnVMWkV0aXRsZUxTaG93IFdlYXRoZXKo4qmqq6xRX2tleUF0dHJpYnV0ZU5hbWWtS2VudGl0eVZlcmJz0MDBIcEn4zL//wAA58EoSV9tZXRhZGF0YcEqDMEr0MEsB8EtCcEu0MEmU19JTlBCSW50ZW50TWV0YWRhdGEN71JzdXBwb3J0c1Jlc29sdXRpb24BwSoNwThGTnVOQlNvwTDgTm9iamVjdFR5cGVOYW1lwSPBNA7BRQHBLtLiTGZvcm1hdFN0cmluZ05XaGF0IGxvY2F0aW9uP05mb3JtYXRTdHJpbmdJREZ0RkdwcjPiwVVhK0VudGVyIGEgY2l0eSwgemlwIGNvZGUsIG9yIGFpcnBvcnQgbG9jYXRpb27BV0ZrOGlZR2vBK9BOc3VwcG9ydHNTZWFyY2gBwSitWnN1cHBvcnRzRHluYW1pY0VudW1lcmF0aW9uAcEtCVNvYmplY3RUeXBlTmFtZXNwYWNlwSHBLAnBNeDBNkZPYmplY3S+SExvY2F0aW9uwSbBXgMZ7sEqDMEw4ME4RmxiY05OasEx5VBmYWxzZURpc3BsYXlOYW1lRWZhbHNlUXRydWVEaXNwbGF5TmFtZUlERk14WG5EUsEyR0Jvb2xlYW5SZmFsc2VEaXNwbGF5TmFtZUlERlZVeDc1Rk90cnVlRGlzcGxheU5hbWVEdHJ1ZcE0DsEu0MEr0MEoU2lzUHJlZGljdGVkTG9jYXRpb27BLQnBLArBNeDBNsFlvlVJcyBQcmVkaWN0ZWQgTG9jYXRpb27BJsFlwSZHV2VhdGhlck5pbnRlbnRDYXRlZ29yeQkD0iYnNTZfEBJDSFNJbnRlbnRSZWZlcmVuY2WiNytfEBJDSFNJbnRlbnRSZWZlcmVuY2XSJic5OllDSFNXaWRnZXSiOSsACAARABoAJAApADIANwBJAEwAUQBTAF8AZQB0AHsAggCWAKsAswC4AMwAzgDQANIA1ADWANgA2gDjAPYBEgEuATABMgE0ATYBXQF9AYIBjQGWAa0BsAHHAdAB5AHrAfEB/AH+AgcCCQpWClsKcApzCogKjQqXAAAAAAAAAgEAAAAAAAAAOwAAAAAAAAAAAAAAAAAACpo="
+       }
+      }
+     },
+     "widgetD_decoded": {
+      "activityIdentifier": "$null",
+      "extensionIdentity": {
+       "containerBundleIdentifier": "com.apple.weather.nonPersonal",
+       "deviceIdentifier": "$null",
+       "extensionBundleIdentifier": "com.apple.weather.nonPersonal.widget"
+      },
+      "family": 1,
+      "id": "37947E5F-4DEB-46A5-A876-2B4A18058189",
+      "intent2": "<binary intent>",
+      "kind": "com.apple.weather",
+      "personaIdentifier": "$null"
+     }
+    },
+    "role": "PRPosterRoleAmbient"
+   }
+  },
+  "displayName": "WidgetFaceExtension",
+  "infoPlistStrings": {
+   "CFBundleDisplayName": "Modular"
+  },
+  "path": "System/Library/ExtensionKit/Extensions/WidgetFaceExtension.appex",
+  "resourceCount": 2,
+  "resources": [
+   "Assets.car",
+   "WidgetFaceExtension"
+  ],
+  "strings": {
+   "InfoPlist.strings": 1,
+   "Localizable.strings": 105
+  }
+ },
+ "com.apple.weather.face": {
+  "BBUsePebbleUI": true,
+  "CFBundleName": "WeatherFace",
+  "PRSupportedRoles": [
+   "PRPosterRoleAmbient"
+  ],
+  "descriptorCount": 1,
+  "descriptors": {
+   "weather": {
+    "displayNameKey": "WEATHER_FACE_DESCRIPTOR",
+    "galleryDisplayBehavior": null,
+    "posterData": {
+     "complication": "automatic",
+     "style": "Complication",
+     "version": 0.1
+    },
+    "role": "PRPosterRoleAmbient"
+   }
+  },
+  "displayName": "Weather",
+  "infoPlistStrings": {},
+  "path": "Applications/Weather.app/PlugIns/WeatherFace.appex",
+  "resourceCount": 2,
+  "resources": [
+   "Assets.car",
+   "WeatherFace"
+  ],
+  "strings": {
+   "Localizable.strings": 41
+  }
+ }
+}

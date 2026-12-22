@@ -1,0 +1,15 @@
+# Bundle: System/Library/PrivateFrameworks/HomeKitClips.framework
+# Files: Localizable.strings
+# Keys: 12
+Animal = Animal
+Insufficient Analysis = Insufficient Analysis
+Motion = Motion
+Package = Package
+People = People
+Someone = Someone
+Someone else = Someone else
+Vehicle = Vehicle
+others = others
+people = people
+someone = someone
+someone else = someone else

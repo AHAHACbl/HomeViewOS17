@@ -1,0 +1,111 @@
+
+// ===== FUNCTION compositeConstant =====
+// args: ptr addrspace(1) %0, ptr addrspace(1) %1, ptr addrspace(2) noundef readonly align 4 captures(none) dereferenceable(4) "air-buffer-no-alias" %2, ptr addrspace(2) noundef readonly align 16 captures(none) dereferenceable(16) "air-buffer-no-alias" %3, ptr addrspace(2) noundef readonly align 16 captures(none) dereferenceable(80) "air-buffer-no-alias" %4, ptr addrspace(2) noundef readonly align 1 captures(none) dereferenceable(1) "air-buffer-no-alias" %5, <2 x i32> noundef %6
+  %8 = cast<air.convert.f.v2f32.u.v2i32>(%6)
+  %9 = %8 + splat (float 5.000000e-01)
+  %10 = get_width_texture_2d(readonly captures(none) %0, 0)
+  %11 = cast<air.convert.f.f32.u.i32>(%10)
+  %12 = ins(undef, [0]=%11)
+  %13 = get_height_texture_2d(readonly captures(none) %0, 0)
+  %14 = cast<air.convert.f.f32.u.i32>(%13)
+  %15 = ins(%12, [1]=%14)
+  %16 = %9 / %15
+  %17 = load <4 x float>, ptr addrspace(2) %3, align 16
+  %18 = sample_texture_2d.v4f32(readonly captures(none) %1, readonly captures(none) @__air_sampler_state, %16, true, zeroinitializer, false, 0.000000e+00, 0.000000e+00, 0)
+  %19 = %18.f0
+  %21 = s_ColorMatrixNodeShaderArgument.col1To4  // <4 x float> @0
+  %23 = s_ColorMatrixNodeShaderArgument.col1To4  // <4 x float> @0
+  %25 = s_ColorMatrixNodeShaderArgument.col1To4  // <4 x float> @0
+  %27 = s_ColorMatrixNodeShaderArgument.col1To4  // <4 x float> @0
+  %29 = s_ColorMatrixNodeShaderArgument.col5  // <4 x float> @64
+  %30 = dot(%19, %21)
+  %31 = ins(undef, [0]=%30)
+  %32 = dot(%19, %23)
+  %33 = ins(%31, [1]=%32)
+  %34 = dot(%19, %25)
+  %35 = ins(%33, [2]=%34)
+  %36 = dot(%19, %27)
+  %37 = ins(%35, [3]=%36)
+  %38 = %37 + %29
+  %39 = load i8, ptr addrspace(2) %5, align 1
+  %40 = %39 eq 0
+  %41 = %40 ? %38 : %17
+  %42 = %40 ? %17 : %38
+  %43 = load i32, ptr addrspace(2) %2, align 4
+  switch i32 %43, label %92 [
+  i32 0, label %44
+  i32 1, label %69
+  i32 2, label %83
+  i32 3, label %85
+  i32 4, label %87
+  i32 5, label %90
+  ]
+
+44:
+  %45 = %42[3]
+  %46 = %41[3]
+  %47 = 1.000000e+00 - %45
+  %48 = %47 * %46
+  %49 = %48 + %45
+  %50 = %49 ogt 0.000000e+00
+  br i1 %50, label %51, label %65
+
+51:
+  %52 = shufflevector <4 x float> %42, <4 x float> undef, <3 x i32> <i32 0, i32 1, i32 2>
+  %53 = shufflevector <4 x float> %42, <4 x float> undef, <3 x i32> <i32 3, i32 3, i32 3>
+  %54 = %52 * %53
+  %55 = shufflevector <4 x float> %41, <4 x float> undef, <3 x i32> <i32 0, i32 1, i32 2>
+  %56 = shufflevector <4 x float> %41, <4 x float> undef, <3 x i32> <i32 3, i32 3, i32 3>
+  %57 = %55 * %56
+  %58 = ins(undef, [0]=%47)
+  %59 = shufflevector <3 x float> %58, <3 x float> undef, <3 x i32> zeroinitializer
+  %60 = %57 * %59
+  %61 = %60 + %54
+  %62 = ins(undef, [0]=%49)
+  %63 = shufflevector <3 x float> %62, <3 x float> undef, <3 x i32> zeroinitializer
+  %64 = %61 / %63
+  br label %65
+
+65:
+  %66 = phi(fast <3 x float> [ %64, %51 ], [ zeroinitializer, %44 ])
+  %67 = shufflevector <3 x float> %66, <3 x float> undef, <4 x i32> <i32 0, i32 1, i32 2, i32 undef>
+  %68 = ins(%67, [3]=%49)
+  br label %92
+
+69:
+  %70 = %42[3]
+  %71 = %41[3]
+  %72 = 1.000000e+00 - %70
+  %73 = %72 * %71
+  %74 = %73 + %70
+  %75 = shufflevector <4 x float> %42, <4 x float> undef, <3 x i32> <i32 0, i32 1, i32 2>
+  %76 = shufflevector <4 x float> %41, <4 x float> undef, <3 x i32> <i32 0, i32 1, i32 2>
+  %77 = ins(undef, [0]=%72)
+  %78 = shufflevector <3 x float> %77, <3 x float> undef, <3 x i32> zeroinitializer
+  %79 = %78 * %76
+  %80 = %79 + %75
+  %81 = shufflevector <3 x float> %80, <3 x float> undef, <4 x i32> <i32 0, i32 1, i32 2, i32 undef>
+  %82 = ins(%81, [3]=%74)
+  br label %92
+
+83:
+  %84 = %41 + %42
+  br label %92
+
+85:
+  %86 = %42 - %41
+  br label %92
+
+87:
+  %88 = %41 + %42
+  %89 = %88 * splat (float 5.000000e-01)
+  br label %92
+
+90:
+  %91 = %41 * %42
+  br label %92
+
+92:
+  %93 = phi(<4 x float> [ undef, %7 ], [ %91, %90 ], [ %89, %87 ], [ %86, %85 ], [ %84, %83 ], [ %82, %69 ], [ %68, %65 ])
+  tail call void @air.write_texture_2d.v4f32(ptr addrspace(1) captures(none) %0, <2 x i32> %6, <4 x float> %93, i32 0, i32 2) #8, !alias.scope !27, !noalias !30
+  ret void

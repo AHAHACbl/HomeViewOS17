@@ -1,0 +1,236 @@
+{
+ "dir": "System/Library/Frameworks/_GroupActivities_UIKit.framework/ReactionEffectView.ca",
+ "index": {
+  "assetManifest": "assetManifest.caml",
+  "documentHeight": 1334.0,
+  "documentResizesToView": false,
+  "documentWidth": 750.0,
+  "dontEmbedPluginsInApplcation": true,
+  "dynamicGuidesEnabled": true,
+  "geometryFlipped": false,
+  "guidesEnabled": true,
+  "interactiveMouseEventsEnabled": true,
+  "interactiveTouchEventsEnabled": false,
+  "loopEnd": Infinity,
+  "loopStart": 0.0,
+  "loopingEnabled": true,
+  "multitouchDisablesMouse": false,
+  "multitouchEnabled": true,
+  "presentationMouseEventsEnabled": false,
+  "presentationTouchEventsEnabled": true,
+  "publishedObjectNames": [
+   "whatevs",
+   "myEmitter"
+  ],
+  "rootDocument": "main.caml",
+  "savesWindowFrame": false,
+  "showsTouches": false,
+  "snappingEnabled": true,
+  "timelineMarkers": "[(null)]",
+  "touchesColor": "1 1 0 0.8"
+ },
+ "root": {
+  "_tag": "CALayer",
+  "attrs": {
+   "allowsEdgeAntialiasing": "1",
+   "allowsGroupOpacity": "1",
+   "bounds": "0 0 750 1334",
+   "contentsFormat": "RGBA8",
+   "masksToBounds": "0",
+   "name": "root",
+   "position": "375 667"
+  },
+  "props": {
+   "backgroundColor": {
+    "opacity": "0",
+    "value": "0 0 0"
+   }
+  },
+  "sublayers": [
+   {
+    "_tag": "CALayer",
+    "attrs": {
+     "id": "whatevs",
+     "allowsEdgeAntialiasing": "1",
+     "allowsGroupOpacity": "1",
+     "bounds": "0 0 750 1334",
+     "contentsFormat": "RGBA8",
+     "hidden": "0",
+     "masksToBounds": "0",
+     "name": "whatevs",
+     "position": "375 667"
+    },
+    "props": {},
+    "sublayers": [
+     {
+      "_tag": "CAEmitterLayer",
+      "attrs": {
+       "id": "myEmitter",
+       "emitterPosition": "375 667",
+       "emitterShape": "cuboid",
+       "emitterSize": "50 0",
+       "renderMode": "backToFront",
+       "spin": "0",
+       "velocity": "0",
+       "allowsEdgeAntialiasing": "1",
+       "allowsGroupBlending": "1",
+       "allowsGroupOpacity": "1",
+       "bounds": "0 0 750 1334",
+       "contentsFormat": "RGBA8",
+       "geometryFlipped": "0",
+       "hidden": "0",
+       "name": "myEmitter",
+       "position": "375 667"
+      },
+      "props": {
+       "emitterCells": [
+        [
+         "CAEmitterCell",
+         {
+          "alphaRange": "0",
+          "alphaSpeed": "0",
+          "autoreverses": "0",
+          "beginTime": "0",
+          "birthRate": "0.7",
+          "blueRange": "0",
+          "blueSpeed": "0",
+          "color": "1 1 1",
+          "contentsFrameCount": "0",
+          "contentsFrameMode": "single",
+          "contentsFramesPerRow": "0",
+          "contentsRect": "0 0 1 1",
+          "contentsScale": "1",
+          "duration": "inf",
+          "emissionLatitude": "0",
+          "emissionLongitude": "0",
+          "emissionRange": "0",
+          "enabled": "1",
+          "fillMode": "removed",
+          "greenRange": "0",
+          "greenSpeed": "0",
+          "lifetime": "0.9",
+          "lifetimeRange": "0",
+          "mass": "1",
+          "massRange": "0",
+          "name": "1",
+          "orientationLatitude": "0",
+          "orientationLongitude": "0",
+          "orientationRange": "0",
+          "particleType": "sprite",
+          "redRange": "0",
+          "redSpeed": "0",
+          "repeatCount": "0",
+          "repeatDuration": "0",
+          "rotation": "0",
+          "rotationRange": "0",
+          "scale": "1.3",
+          "scaleRange": "0",
+          "scaleSpeed": "0",
+          "speed": "1",
+          "spin": "0",
+          "spinRange": "0",
+          "timeOffset": "0",
+          "velocity": "0",
+          "velocityRange": "0",
+          "xAcceleration": "0",
+          "yAcceleration": "700",
+          "zAcceleration": "0"
+         }
+        ]
+       ]
+      },
+      "animations": [
+       {
+        "_tag": "animation",
+        "type": "CAKeyframeAnimation",
+        "calculationMode": "linear",
+        "keyPath": "birthRate",
+        "beginTime": "1.56317",
+        "duration": "0.0225777",
+        "fillMode": "both",
+        "removedOnCompletion": "0",
+        "_children": {
+         "keyTimes": [
+          {
+           "_tag": "keyTimes",
+           "attrs": {},
+           "children": [
+            {
+             "_tag": "integer",
+             "value": "0"
+            },
+            {
+             "_tag": "integer",
+             "value": "1"
+            }
+           ]
+          }
+         ],
+         "timingFunctions": [
+          {
+           "_tag": "timingFunctions"
+          }
+         ],
+         "values": [
+          {
+           "_tag": "values",
+           "attrs": {},
+           "children": [
+            {
+             "_tag": "integer",
+             "value": "6"
+            },
+            {
+             "_tag": "integer",
+             "value": "0"
+            }
+           ]
+          }
+         ]
+        }
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "summary": {
+  "documentWidth": 750.0,
+  "documentHeight": 1334.0,
+  "layers": [
+   {
+    "depth": 0,
+    "path": "root",
+    "tag": "CALayer",
+    "name": "root",
+    "bounds": "0 0 750 1334",
+    "position": "375 667",
+    "backgroundColor": {
+     "opacity": "0",
+     "value": "0 0 0"
+    }
+   },
+   {
+    "depth": 1,
+    "path": "root/whatevs",
+    "tag": "CALayer",
+    "id": "whatevs",
+    "name": "whatevs",
+    "bounds": "0 0 750 1334",
+    "position": "375 667",
+    "hidden": "0"
+   },
+   {
+    "depth": 2,
+    "path": "root/whatevs/myEmitter",
+    "tag": "CAEmitterLayer",
+    "id": "myEmitter",
+    "name": "myEmitter",
+    "bounds": "0 0 750 1334",
+    "position": "375 667",
+    "hidden": "0"
+   }
+  ]
+ }
+}

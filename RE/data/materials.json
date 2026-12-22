@@ -1,0 +1,3928 @@
+{
+ "Applications/CupBoard.app/expandedMenu.materialrecipe": {
+  "baseMaterial": {
+   "materialFiltering": {
+    "backdropScale": 1,
+    "blurAtEnd": true,
+    "blurRadius": 2.0,
+    "zoom": 0.02
+   }
+  },
+  "materialSettingsVersion": 2
+ },
+ "Applications/CupBoard.app/passthroughMaterial.materialrecipe": {
+  "baseMaterial": {
+   "materialFiltering": {
+    "colorMatrix": {
+     "m11": 1.0000001,
+     "m12": 0.0,
+     "m13": 0.0,
+     "m14": 0.0,
+     "m15": 0.0,
+     "m21": 0.0,
+     "m22": 1.0,
+     "m23": 0.0,
+     "m24": 0.0,
+     "m25": 0.0,
+     "m31": 0.0,
+     "m32": 0.0,
+     "m33": 1.0,
+     "m34": 0.0,
+     "m35": 0.0,
+     "m41": 0.0,
+     "m42": 0.0,
+     "m43": 0.0,
+     "m44": 1.0,
+     "m45": 0.0
+    }
+   }
+  },
+  "materialSettingsVersion": 2
+ },
+ "Applications/Weather.app/weather-material.materialrecipe": {
+  "baseMaterial": {
+   "materialFiltering": {
+    "blurAtEnd": true,
+    "blurRadius": 15,
+    "brightness": 0.0,
+    "luminanceAmount": 0.4,
+    "luminanceValues": [
+     0.25,
+     0.1,
+     0.666667,
+     0.33
+    ],
+    "saturation": 2.0
+   }
+  },
+  "materialSettingsVersion": 2
+ },
+ "System/Library/AccessibilityBundles/LiveSpeechUIService.axuiservice/blurryBackground.materialrecipe": {
+  "baseMaterial": {
+   "materialFiltering": {
+    "backdropScale": 1,
+    "blurAtEnd": true,
+    "blurRadius": 24,
+    "luminanceAmount": 0.4,
+    "luminanceValues": [
+     0.38,
+     0,
+     1,
+     0.76
+    ],
+    "saturation": 1.6
+   }
+  },
+  "materialSettingsVersion": 2,
+  "styles": {
+   "fill": "platformFillLight",
+   "stroke": "platformStrokeLight"
+  }
+ },
+ "System/Library/AccessibilityBundles/LiveSpeechUIService.axuiservice/submoduleBackground.materialrecipe": {
+  "baseMaterial": {
+   "materialFiltering": {
+    "colorMatrix": {
+     "m11": 1.394,
+     "m12": -0.358,
+     "m13": -0.036,
+     "m14": 0.0,
+     "m15": 0.12,
+     "m21": -0.106,
+     "m22": 1.1424,
+     "m23": -0.036,
+     "m24": 0.0,
+     "m25": 0.12,
+     "m31": -0.106,
+     "m32": -0.358,
+     "m33": 1.464,
+     "m34": 0.0,
+     "m35": 0.12,
+     "m41": 0.0,
+     "m42": 0.0,
+     "m43": 0.0,
+     "m44": 1.0,
+     "m45": 0.0
+    }
+   }
+  },
+  "materialSettingsVersion": 2
+ },
+ "System/Library/AccessibilityBundles/PebbleAccessibilityShortcutManager.axuiservice/blurryBackground.materialrecipe": {
+  "baseMaterial": {
+   "materialFiltering": {
+    "backdropScale": 1,
+    "blurAtEnd": true,
+    "blurRadius": 24,
+    "luminanceAmount": 0.4,
+    "luminanceValues": [
+     0.38,
+     0,
+     1,
+     0.76
+    ],
+    "saturation": 1.6
+   }
+  },
+  "materialSettingsVersion": 2,
+  "styles": {
+   "fill": "platformFillLight",
+   "stroke": "platformStrokeLight"
+  }
+ },
+ "System/Library/AccessibilityBundles/PebbleAccessibilityShortcutManager.axuiservice/moduleSelectedBackground.materialrecipe": {
+  "baseMaterial": {
+   "materialFiltering": {
+    "colorMatrix": {
+     "m11": 0.266,
+     "m12": -0.215,
+     "m13": -0.022,
+     "m14": 0.0,
+     "m15": 0.97,
+     "m21": -0.064,
+     "m22": 0.115,
+     "m23": -0.022,
+     "m24": 0.0,
+     "m25": 0.97,
+     "m31": -0.064,
+     "m32": -0.215,
+     "m33": 0.308,
+     "m34": 0.0,
+     "m35": 0.97,
+     "m41": 0.0,
+     "m42": 0.0,
+     "m43": 0.0,
+     "m44": 1.0,
+     "m45": 0.0
+    }
+   }
+  },
+  "materialSettingsVersion": 2
+ },
+ "System/Library/AccessibilityBundles/PebbleAccessibilityShortcutManager.axuiservice/submoduleBackground.materialrecipe": {
+  "baseMaterial": {
+   "materialFiltering": {
+    "colorMatrix": {
+     "m11": 1.394,
+     "m12": -0.358,
+     "m13": -0.036,
+     "m14": 0.0,
+     "m15": 0.12,
+     "m21": -0.106,
+     "m22": 1.1424,
+     "m23": -0.036,
+     "m24": 0.0,
+     "m25": 0.12,
+     "m31": -0.106,
+     "m32": -0.358,
+     "m33": 1.464,
+     "m34": 0.0,
+     "m35": 0.12,
+     "m41": 0.0,
+     "m42": 0.0,
+     "m43": 0.0,
+     "m44": 1.0,
+     "m45": 0.0
+    }
+   }
+  },
+  "materialSettingsVersion": 2
+ },
+ "System/Library/Frameworks/SwiftUI.framework/MultimodalNavigationChrome.materialrecipe": {
+  "baseMaterial": {
+   "materialFiltering": {
+    "backdropScale": 0.125,
+    "blurAtEnd": true,
+    "blurRadius": 25,
+    "brightness": 0.0,
+    "luminanceAmount": 0.0,
+    "saturation": 1.0
+   }
+  },
+  "materialSettingsVersion": 2
+ },
+ "System/Library/PrivateFrameworks/AssistantUI.framework/dashBoardPasscodeBackground.materialrecipe": {
+  "baseMaterial": {
+   "materialFiltering": {
+    "blurRadius": 20.0
+   },
+   "tinting": {
+    "tintAlpha": 0.15,
+    "tintColor": {
+     "alpha": 1,
+     "white": 0
+    }
+   }
+  },
+  "materialSettingsVersion": 2
+ },
+ "System/Library/PrivateFrameworks/Charcuterie.framework/appDrawerBackground.materialrecipe": {
+  "baseMaterial": {
+   "materialFiltering": {
+    "backdropScale": 1,
+    "blurAtEnd": true,
+    "blurRadius": 30.0,
+    "colorMatrix": {
+     "m11": 0.921,
+     "m12": -0.265,
+     "m13": -0.027,
+     "m14": 0,
+     "m15": 0.235,
+     "m21": -0.079,
+     "m22": 0.735,
+     "m23": -0.027,
+     "m24": 0,
+     "m25": 0.235,
+     "m31": -0.079,
+     "m32": -0.265,
+     "m33": 0.973,
+     "m34": 0,
+     "m35": 0.235,
+     "m41": 0,
+     "m42": 0,
+     "m43": 0,
+     "m44": 1.0,
+     "m45": 0
+    },
+    "zoom": 0.05
+   }
+  },
+  "materialSettingsVersion": 2
+ },
+ "System/Library/PrivateFrameworks/Charcuterie.framework/appSwitcher.materialrecipe": {
+  "baseMaterial": {
+   "materialFiltering": {
+    "blurRadius": 12.0,
+    "zoom": 0.06
+   },
+   "tinting": {
+    "tintAlpha": 0.5,
+    "tintColor": {
+     "alpha": 1.0,
+     "white": 0
+    }
+   }
+  },
+  "materialSettingsVersion": 2
+ },
+ "System/Library/PrivateFrameworks/Charcuterie.framework/controlCenter.materialrecipe": {
+  "baseMaterial": {
+   "materialFiltering": {
+    "blurRadius": 6.0,
+    "colorMatrix": {
+     "m11": 0.391,
+     "m12": -0.029,
+     "m13": -0.003,
+     "m14": 0.0,
+     "m15": 0.04,
+     "m21": -0.008,
+     "m22": 0.371,
+     "m23": -0.003,
+     "m24": 0.0,
+     "m25": 0.04,
+     "m31": -0.009,
+     "m32": -0.029,
+     "m33": 0.397,
+     "m34": 0.0,
+     "m35": 0.04,
+     "m41": 0.0,
+     "m42": 0.0,
+     "m43": 0.0,
+     "m44": 1.0,
+     "m45": 0.0
+    }
+   }
+  },
+  "materialSettingsVersion": 2
+ },
+ "System/Library/PrivateFrameworks/Charcuterie.framework/labelVisibility.materialrecipe": {
+  "baseMaterial": {
+   "materialFiltering": {
+    "averageColorEnabled": true,
+    "luminanceAmount": 0.75,
+    "luminanceValues": [
+     1000.0,
+     1000.0,
+     -1000.0,
+     1.0
+    ]
+   }
+  },
+  "materialSettingsVersion": 2
+ },
+ "System/Library/PrivateFrameworks/Charcuterie.framework/userPickerMenu.materialrecipe": {
+  "baseMaterial": {
+   "materialFiltering": {
+    "backdropScale": 1,
+    "blurAtEnd": true,
+    "blurRadius": 15.0,
+    "zoom": 0.07
+   }
+  },
+  "materialSettingsVersion": 2
+ },
+ "System/Library/PrivateFrameworks/CoreMaterial.framework/ambientCompact.materialrecipe": {
+  "baseMaterial": {
+   "materialFiltering": {
+    "backdropScale": 0.25,
+    "blurAtEnd": true,
+    "blurRadius": 40,
+    "curvesValues": {
+     "inputBlueValues": [
+      0,
+      0.7,
+      0.88,
+      0.88
+     ],
+     "inputGreenValues": [
+      0,
+      0.7,
+      0.88,
+      0.88
+     ],
+     "inputRedValues": [
+      0,
+      0.7,
+      0.88,
+      0.88
+     ]
+    }
+   }
+  },
+  "materialSettingsVersion": 2
+ },
+ "System/Library/PrivateFrameworks/CoreMaterial.framework/carPlayPlatters.materialrecipe": {
+  "baseMaterial": {
+   "materialFiltering": {
+    "blurRadius": 15
+   },
+   "tinting": {
+    "tintAlpha": 0.65,
+    "tintColor": {
+     "alpha": 1,
+     "white": 0.95
+    }
+   }
+  },
+  "materialSettingsVersion": 2
+ },
+ "System/Library/PrivateFrameworks/CoreMaterial.framework/carPlayPlattersDark.materialrecipe": {
+  "baseMaterial": {
+   "materialFiltering": {
+    "blurRadius": 15
+   },
+   "tinting": {
+    "tintAlpha": 0.65,
+    "tintColor": {
+     "alpha": 1,
+     "white": 0.1
+    }
+   }
+  },
+  "materialSettingsVersion": 2
+ },
+ "System/Library/PrivateFrameworks/CoreMaterial.framework/dockDark.materialrecipe": {
+  "baseMaterial": {
+   "materialFiltering": {
+    "backdropScale": 0.25,
+    "blurAtEnd": true,
+    "blurRadius": 30,
+    "luminanceAmount": 0.5,
+    "luminanceValues": [
+     0.29,
+     -0.2,
+     0.375,
+     0.65
+    ],
+    "saturation": 1.6
+   }
+  },
+  "materialSettingsVersion": 2
+ },
+ "System/Library/PrivateFrameworks/CoreMaterial.framework/dockLight.materialrecipe": {
+  "baseMaterial": {
+   "materialFiltering": {
+    "backdropScale": 0.25,
+    "blurAtEnd": true,
+    "blurRadius": 30,
+    "brightness": 0.08,
+    "luminanceAmount": 0.5,
+    "luminanceValues": [
+     0.3,
+     0.5,
+     1.0,
+     0.77
+    ],
+    "saturation": 1.8
+   }
+  },
+  "materialSettingsVersion": 2
+ },
+ "System/Library/PrivateFrameworks/CoreMaterial.framework/highContrastStyle.visualstyleset": {
+  "primary": "highContrast",
+  "quaternary": "highContrast",
+  "secondary": "highContrast",
+  "styles": {
+   "highContrastPrimary": {
+    "tinting": {
+     "tintColor": {
+      "alpha": 1.0,
+      "white": 0
+     }
+    }
+   },
+   "highContrastSecondary": {
+    "tinting": {
+     "tintColor": {
+      "alpha": 1.0,
+      "blue": 0.64,
+      "green": 0.64,
+      "red": 0.64
+     }
+    }
+   }
+  },
+  "tertiary": "highContrast",
+  "visualStyleSetVersion": 1
+ },
+ "System/Library/PrivateFrameworks/CoreMaterial.framework/knowledgeBackground.materialrecipe": {
+  "baseMaterial": {
+   "materialFiltering": {
+    "backdropScale": 0.45,
+    "blurAtEnd": true,
+    "blurRadius": 29.5,
+    "luminanceAmount": 0.47,
+    "luminanceValues": [
+     0,
+     0.13,
+     0.13,
+     0
+    ],
+    "saturation": 1.35
+   }
+  },
+  "materialSettingsVersion": 2,
+  "styles": {
+   "fill": "platterFillLight",
+   "stroke": "platterStrokeLight"
+  }
+ },
+ "System/Library/PrivateFrameworks/CoreMaterial.framework/knowledgeBackgroundDark.materialrecipe": {
+  "baseMaterial": {
+   "materialFiltering": {
+    "backdropScale": 0.45,
+    "blurAtEnd": true,
+    "blurRadius": 29.5,
+    "luminanceAmount": 0.57,
+    "luminanceValues": [
+     -0.1,
+     0.03,
+     0.03,
+     -0.1
+    ],
+    "saturation": 1.45
+   }
+  },
+  "materialSettingsVersion": 2
+ },
+ "System/Library/PrivateFrameworks/CoreMaterial.framework/knowledgePlatters.materialrecipe": {
+  "baseMaterial": {
+   "materialFiltering": {
+    "backdropScale": 0.25,
+    "blurAtEnd": true,
+    "blurRadius": 15.0,
+    "colorMatrix": {
+     "m11": 0.920517,
+     "m12": -0.451026,
+     "m13": -0.0869913,
+     "m14": 0,
+     "m15": 0.65875,
+     "m21": -0.229326,
+     "m22": 0.699512,
+     "m23": -0.0876859,
+     "m24": 0,
+     "m25": 0.65875,
+     "m31": -0.230021,
+     "m32": -0.449984,
+     "m33": 1.06251,
+     "m34": 0,
+     "m35": 0.65875,
+     "m41": 0,
+     "m42": 0,
+     "m43": 0,
+     "m44": 1.0,
+     "m45": 0
+    }
+   }
+  },
+  "materialSettingsVersion": 2,
+  "styles": {
+   "fill": "platterFillLight",
+   "stroke": "platterStrokeLight"
+  }
+ },
+ "System/Library/PrivateFrameworks/CoreMaterial.framework/knowledgePlattersDark.materialrecipe": {
+  "baseMaterial": {
+   "materialFiltering": {
+    "backdropScale": 0.25,
+    "blurAtEnd": true,
+    "blurRadius": 15.0,
+    "colorMatrix": {
+     "m11": 1.04989,
+     "m12": -0.084126,
+     "m13": -0.0157665,
+     "m14": 0,
+     "m15": 0.095,
+     "m21": -0.0424589,
+     "m22": 1.00889,
+     "m23": -0.0164264,
+     "m24": 0,
+     "m25": 0.095,
+     "m31": -0.0431188,
+     "m32": -0.0831362,
+     "m33": 1.07625,
+     "m34": 0,
+     "m35": 0.095,
+     "m41": 0,
+     "m42": 0,
+     "m43": 0,
+     "m44": 1.0,
+     "m45": 0
+    }
+   }
+  },
+  "materialSettingsVersion": 2,
+  "styles": {
+   "fill": "platterFillDark",
+   "stroke": "platterStrokeDark"
+  }
+ },
+ "System/Library/PrivateFrameworks/CoreMaterial.framework/knowledgePlattersSheer.materialrecipe": {
+  "baseMaterial": {
+   "materialFiltering": {
+    "backdropScale": 0.25,
+    "blurAtEnd": true,
+    "blurRadius": 30,
+    "luminanceAmount": 0.6,
+    "luminanceValues": [
+     0.775,
+     0.85,
+     1.05,
+     0.94
+    ],
+    "saturation": 2.4
+   }
+  },
+  "materialSettingsVersion": 2,
+  "styles": {
+   "fill": "platterFillLight",
+   "stroke": "platterStrokeLight"
+  }
+ },
+ "System/Library/PrivateFrameworks/CoreMaterial.framework/knowledgePlattersSheerDark.materialrecipe": {
+  "baseMaterial": {
+   "materialFiltering": {
+    "backdropScale": 0.25,
+    "blurAtEnd": true,
+    "blurRadius": 30,
+    "brightness": -0.03,
+    "luminanceAmount": 0.4,
+    "luminanceValues": [
+     0.41,
+     -0.4,
+     0.3,
+     0
+    ],
+    "saturation": 1.4
+   }
+  },
+  "materialSettingsVersion": 2,
+  "styles": {
+   "fill": "platterFillDark",
+   "stroke": "platterStrokeDark"
+  }
+ },
+ "System/Library/PrivateFrameworks/CoreMaterial.framework/moduleFill.visualstyleset": {
+  "highlight": "moduleHighlight",
+  "quaternary": "moduleRuleOnDark",
+  "secondary": "moduleItemOff",
+  "separator": "moduleRuleOnDark",
+  "styles": {
+   "moduleHighlight": {
+    "filtering": {
+     "filterProperties": {
+      "inputBackdropAware": true,
+      "inputColorMatrix": {
+       "m11": 0.266,
+       "m12": -0.215,
+       "m13": -0.022,
+       "m14": 0,
+       "m15": 0.97,
+       "m21": -0.064,
+       "m22": 0.115,
+       "m23": -0.022,
+       "m24": 0,
+       "m25": 0.97,
+       "m31": -0.064,
+       "m32": -0.215,
+       "m33": 0.308,
+       "m34": 0,
+       "m35": 0.97,
+       "m41": 0,
+       "m42": 0,
+       "m43": 0,
+       "m44": 1.0,
+       "m45": 0
+      }
+     },
+     "filterType": "vibrantColorMatrix"
+    },
+    "tinting": {
+     "tintColor": {
+      "alpha": 1.0,
+      "white": 1
+     }
+    }
+   },
+   "moduleItemOff": {
+    "filtering": {
+     "filterProperties": {
+      "inputBackdropAware": true,
+      "inputColorMatrix": {
+       "m11": 1.3937,
+       "m12": -0.3576,
+       "m13": -0.0361,
+       "m14": 0,
+       "m15": 0.12,
+       "m21": -0.1063,
+       "m22": 1.1424,
+       "m23": -0.0361,
+       "m24": 0,
+       "m25": 0.12,
+       "m31": -0.1063,
+       "m32": -0.3576,
+       "m33": 1.4639,
+       "m34": 0,
+       "m35": 0.12,
+       "m41": 0,
+       "m42": 0,
+       "m43": 0,
+       "m44": 1.0,
+       "m45": 0
+      }
+     },
+     "filterType": "vibrantColorMatrix"
+    },
+    "tinting": {
+     "tintColor": {
+      "alpha": 1.0,
+      "white": 1.0
+     }
+    }
+   },
+   "moduleListTint": {
+    "blending": {
+     "compositingFilter": "plusD"
+    },
+    "tinting": {
+     "tintColor": {
+      "alpha": 0.05,
+      "white": 0
+     }
+    }
+   },
+   "moduleRuleOnDark": {
+    "filtering": {
+     "filterProperties": {
+      "colorDodge": {
+       "alpha": 1.0,
+       "blue": 0.45,
+       "green": 0.45,
+       "red": 0.45
+      },
+      "colorLighten": {
+       "alpha": 0.38,
+       "white": 1.0
+      },
+      "inputReversed": false
+     },
+     "filterType": "vibrantDark"
+    },
+    "tinting": {
+     "tintColor": {
+      "alpha": 1.0,
+      "white": 1.0
+     }
+    }
+   },
+   "moduleRuleOnDarkSubtle": {
+    "blending": {
+     "compositingFilter": "plusL"
+    },
+    "tinting": {
+     "tintColor": {
+      "alpha": 0.12,
+      "white": 1
+     }
+    }
+   },
+   "moduleRuleOnLight": {
+    "blending": {
+     "compositingFilter": "plusD"
+    },
+    "tinting": {
+     "tintColor": {
+      "alpha": 0.6,
+      "white": 0
+     }
+    }
+   },
+   "moduleRuleOnLightSubtle": {
+    "blending": {
+     "compositingFilter": "plusD"
+    },
+    "tinting": {
+     "tintColor": {
+      "alpha": 0.12,
+      "white": 0
+     }
+    }
+   }
+  },
+  "tertiary": "moduleHighlight",
+  "visualStyleSetVersion": 1
+ },
+ "System/Library/PrivateFrameworks/CoreMaterial.framework/moduleStroke.visualstyleset": {
+  "primary": "modulePrimary",
+  "quaternary": "moduleRuleOnDark",
+  "secondary": "moduleSecondary",
+  "separator": "moduleRuleOnDark",
+  "styles": {
+   "modulePrimary": {
+    "tinting": {
+     "tintColor": {
+      "alpha": 1.0,
+      "white": 1.0
+     }
+    }
+   },
+   "modulePrimaryOnLight": {
+    "tinting": {
+     "tintColor": {
+      "alpha": 1.0,
+      "white": 0
+     }
+    }
+   },
+   "moduleRuleOnDark": {
+    "filtering": {
+     "filterProperties": {
+      "colorDodge": {
+       "alpha": 1.0,
+       "blue": 0.45,
+       "green": 0.45,
+       "red": 0.45
+      },
+      "colorLighten": {
+       "alpha": 0.38,
+       "white": 1.0
+      },
+      "inputReversed": false
+     },
+     "filterType": "vibrantDark"
+    },
+    "tinting": {
+     "tintColor": {
+      "alpha": 1.0,
+      "white": 1.0
+     }
+    }
+   },
+   "moduleSecondary": {
+    "filtering": {
+     "filterProperties": {
+      "inputBackdropAware": true,
+      "inputColorMatrix": {
+       "m11": 1,
+       "m12": 0,
+       "m13": 0,
+       "m14": 0,
+       "m15": 0.35,
+       "m21": 0,
+       "m22": 1,
+       "m23": 0,
+       "m24": 0,
+       "m25": 0.35,
+       "m31": 0,
+       "m32": 0,
+       "m33": 1,
+       "m34": 0,
+       "m35": 0.35,
+       "m41": 0,
+       "m42": 0,
+       "m43": 0,
+       "m44": 1.0,
+       "m45": 0.35
+      }
+     },
+     "filterType": "vibrantColorMatrix"
+    },
+    "tinting": {
+     "tintColor": {
+      "alpha": 1.0,
+      "white": 1
+     }
+    }
+   },
+   "moduleSecondaryOnLight": {
+    "filtering": {
+     "filterProperties": {
+      "inputBackdropAware": true,
+      "inputColorMatrix": {
+       "m11": 0.4,
+       "m12": 0,
+       "m13": 0,
+       "m14": 0,
+       "m15": 0.141176477,
+       "m21": 0,
+       "m22": 0.4,
+       "m23": 0,
+       "m24": 0,
+       "m25": 0.141,
+       "m31": 0,
+       "m32": 0,
+       "m33": 0.4,
+       "m34": 0,
+       "m35": 0.157647073,
+       "m41": 0,
+       "m42": 0,
+       "m43": 0,
+       "m44": 0.4,
+       "m45": 0.6
+      }
+     },
+     "filterType": "vibrantColorMatrix"
+    },
+    "tinting": {
+     "tintColor": {
+      "alpha": 1.0,
+      "white": 1
+     }
+    }
+   }
+  },
+  "tertiary": "moduleRuleOnDark",
+  "visualStyleSetVersion": 1
+ },
+ "System/Library/PrivateFrameworks/CoreMaterial.framework/modules.materialrecipe": {
+  "baseMaterial": {
+   "materialFiltering": {
+    "colorMatrix": {
+     "m11": 0.924,
+     "m12": -0.175,
+     "m13": -0.018,
+     "m14": 0,
+     "m15": -0.061,
+     "m21": -0.052,
+     "m22": 0.801,
+     "m23": -0.018,
+     "m24": 0,
+     "m25": -0.061,
+     "m31": -0.052,
+     "m32": -0.175,
+     "m33": 0.958,
+     "m34": 0,
+     "m35": -0.061,
+     "m41": 0,
+     "m42": 0,
+     "m43": 0,
+     "m44": 1.0,
+     "m45": 0
+    }
+   }
+  },
+  "materialSettingsVersion": 2,
+  "styles": {
+   "fill": "moduleFill",
+   "stroke": "moduleStroke"
+  }
+ },
+ "System/Library/PrivateFrameworks/CoreMaterial.framework/modulesBackground.materialrecipe": {
+  "baseMaterial": {
+   "materialFiltering": {
+    "blurRadius": 25,
+    "luminanceAmount": 0.4,
+    "luminanceValues": [
+     0.38,
+     0,
+     1,
+     0.76
+    ],
+    "saturation": 1.6,
+    "zoom": 0.04
+   }
+  },
+  "materialSettingsVersion": 2,
+  "styles": {
+   "fill": "moduleFill",
+   "stroke": "moduleStroke"
+  }
+ },
+ "System/Library/PrivateFrameworks/CoreMaterial.framework/modulesBackgroundSheer.descendantrecipe": {
+  "ancestorRecipe": "modulesBackground",
+  "descendantDescription": {
+   "baseMaterial": {
+    "materialFiltering": {
+     "backdropScale": 0.25,
+     "blurInputQuality": "medium",
+     "blurRadius": 10.0,
+     "saturation": 1.45,
+     "zoom": 0.01
+    },
+    "tinting": {
+     "tintAlpha": 0.06,
+     "tintColor": {
+      "alpha": 1.0,
+      "blue": 0.584,
+      "green": 0.545,
+      "red": 0.518
+     }
+    }
+   }
+  }
+ },
+ "System/Library/PrivateFrameworks/CoreMaterial.framework/modulesSheer.descendantrecipe": {
+  "ancestorRecipe": "modules",
+  "descendantDescription": {
+   "baseMaterial": {
+    "materialFiltering": {
+     "backdropScale": 0.05,
+     "blurInputQuality": "low",
+     "blurRadius": 15.0
+    }
+   }
+  }
+ },
+ "System/Library/PrivateFrameworks/CoreMaterial.framework/platformChromeDark.materialrecipe": {
+  "baseMaterial": {
+   "materialFiltering": {
+    "backdropScale": 0.25,
+    "blurAtEnd": true,
+    "blurRadius": 22.5,
+    "brightness": -0.1,
+    "luminanceAmount": 0.75,
+    "luminanceValues": [
+     0.23,
+     0.52,
+     0.27,
+     0.255
+    ],
+    "saturation": 2.0
+   }
+  },
+  "materialSettingsVersion": 2,
+  "styles": {
+   "fill": "platformChromeFillDark",
+   "stroke": "platformStrokeDark"
+  }
+ },
+ "System/Library/PrivateFrameworks/CoreMaterial.framework/platformChromeDarkReduceTransparency.materialrecipe": {
+  "baseMaterial": {
+   "materialFiltering": {
+    "averageColorEnabled": true,
+    "backdropScale": 0.25,
+    "brightness": -0.1,
+    "luminanceAmount": 0.85,
+    "luminanceValues": [
+     0.225,
+     0.31,
+     0.25,
+     0.2
+    ]
+   }
+  },
+  "materialSettingsVersion": 2,
+  "styles": {
+   "fill": "platformChromeFillDark",
+   "stroke": "platformStrokeDark"
+  }
+ },
+ "System/Library/PrivateFrameworks/CoreMaterial.framework/platformChromeDarkReduceTransparencyLayer1.descendantrecipe": {
+  "ancestorRecipe": "platformChromeDarkReduceTransparency",
+  "descendantDescription": {
+   "baseMaterial": {
+    "materialFiltering": {
+     "brightness": -0.04
+    }
+   }
+  }
+ },
+ "System/Library/PrivateFrameworks/CoreMaterial.framework/platformChromeFillDark.descendantstyleset": {
+  "ancestorStyleSet": "platformFillDark",
+  "descendantDescription": {
+   "primary": "platformChromeTabBarText",
+   "styles": {
+    "platformChromeTabBarText": {
+     "filtering": {
+      "filterProperties": {
+       "inputColorMatrix": {
+        "m11": 0.6603,
+        "m12": -0.1764285,
+        "m13": -0.0338715,
+        "m14": 0,
+        "m15": 0.46,
+        "m21": -0.089598,
+        "m22": 0.5739225,
+        "m23": -0.03432451,
+        "m24": 0,
+        "m25": 0.46,
+        "m31": -0.090051,
+        "m32": -0.175749,
+        "m33": 0.7158,
+        "m34": 0,
+        "m35": 0.46,
+        "m41": 0,
+        "m42": 0,
+        "m43": 0,
+        "m44": 1.0,
+        "m45": 0
+       }
+      },
+      "filterType": "vibrantColorMatrix"
+     },
+     "tinting": {
+      "tintColor": {
+       "alpha": 1.0,
+       "white": 1
+      }
+     }
+    }
+   },
+   "visualStyleSetVersion": 1
+  }
+ },
+ "System/Library/PrivateFrameworks/CoreMaterial.framework/platformChromeFillLight.descendantstyleset": {
+  "ancestorStyleSet": "platformFillLight",
+  "descendantDescription": {
+   "primary": "platformChromeTabBarText",
+   "styles": {
+    "platformChromeTabBarText": {
+     "filtering": {
+      "filterProperties": {
+       "inputColorMatrix": {
+        "m11": 1.201,
+        "m12": -0.587657,
+        "m13": -0.113343,
+        "m14": 0,
+        "m15": 0.1,
+        "m21": -0.298796,
+        "m22": 0.913045,
+        "m23": -0.114249,
+        "m24": 0,
+        "m25": 0.1,
+        "m31": -0.299702,
+        "m32": -0.586298,
+        "m33": 1.386,
+        "m34": 0,
+        "m35": 0.1,
+        "m41": 0,
+        "m42": 0,
+        "m43": 0,
+        "m44": 1.0,
+        "m45": 0
+       }
+      },
+      "filterType": "vibrantColorMatrix"
+     },
+     "tinting": {
+      "tintColor": {
+       "alpha": 1.0,
+       "white": 1
+      }
+     }
+    }
+   },
+   "visualStyleSetVersion": 1
+  }
+ },
+ "System/Library/PrivateFrameworks/CoreMaterial.framework/platformChromeLight.materialrecipe": {
+  "baseMaterial": {
+   "materialFiltering": {
+    "backdropScale": 0.25,
+    "blurAtEnd": true,
+    "blurRadius": 22.5,
+    "brightness": 0.1,
+    "luminanceAmount": 0.75,
+    "luminanceValues": [
+     0.8,
+     0.9,
+     1.1,
+     0.825
+    ],
+    "saturation": 1.1
+   }
+  },
+  "materialSettingsVersion": 2,
+  "styles": {
+   "fill": "platformChromeFillLight",
+   "stroke": "platformStrokeLight"
+  }
+ },
+ "System/Library/PrivateFrameworks/CoreMaterial.framework/platformChromeLightReduceTransparency.materialrecipe": {
+  "baseMaterial": {
+   "materialFiltering": {
+    "averageColorEnabled": true,
+    "backdropScale": 0.25,
+    "brightness": 0.1,
+    "luminanceAmount": 0.75,
+    "luminanceValues": [
+     0.95,
+     0.9,
+     1.1,
+     0.825
+    ],
+    "saturation": 0.8
+   }
+  },
+  "materialSettingsVersion": 2,
+  "styles": {
+   "fill": "platformChromeFillLight",
+   "stroke": "platformStrokeLight"
+  }
+ },
+ "System/Library/PrivateFrameworks/CoreMaterial.framework/platformColorsDark.descendantstyleset": {
+  "ancestorStyleSet": "platformColorsLight",
+  "descendantDescription": {
+   "platformBlue": "platformBlueDark",
+   "platformGray": "platformGrayDark",
+   "platformTeal": "platformTealDark",
+   "styles": {
+    "platformBlueDark": {
+     "filtering": {
+      "filterProperties": {
+       "inputColorMatrix": {
+        "m11": 0.0560625,
+        "m12": 0.110063,
+        "m13": 0.021375,
+        "m14": 0,
+        "m15": 0.022213,
+        "m21": 0.0804609,
+        "m22": 0.157962,
+        "m23": 0.0306774,
+        "m24": 0,
+        "m25": 0.496058,
+        "m31": 0.112125,
+        "m32": 0.220125,
+        "m33": 0.04275,
+        "m34": 0,
+        "m35": 1.04443,
+        "m41": 0,
+        "m42": 0,
+        "m43": 0,
+        "m44": 1.0,
+        "m45": 0
+       }
+      },
+      "filterType": "vibrantColorMatrix"
+     },
+     "tinting": {
+      "tintColor": {
+       "alpha": 1.0,
+       "white": 1
+      }
+     }
+    },
+    "platformGrayDark": {
+     "filtering": {
+      "filterProperties": {
+       "inputColorMatrix": {
+        "m11": 1.0701,
+        "m12": -0.0591818,
+        "m13": -0.0109182,
+        "m14": 0,
+        "m15": 0.06,
+        "m21": -0.0297504,
+        "m22": 1.04133,
+        "m23": -0.0115826,
+        "m24": 0,
+        "m25": 0.06,
+        "m31": -0.0304148,
+        "m32": -0.0581852,
+        "m33": 1.0886,
+        "m34": 0,
+        "m35": 0.0600001,
+        "m41": 0,
+        "m42": 0,
+        "m43": 0,
+        "m44": 1.0,
+        "m45": 0
+       }
+      },
+      "filterType": "vibrantColorMatrix"
+     },
+     "tinting": {
+      "tintColor": {
+       "alpha": 1.0,
+       "white": 1
+      }
+     }
+    },
+    "platformOrangeDark": {
+     "filtering": {
+      "filterProperties": {
+       "inputColorMatrix": {
+        "m11": 0,
+        "m12": 0,
+        "m13": 0,
+        "m14": 0,
+        "m15": 1,
+        "m21": 0,
+        "m22": 0,
+        "m23": 0,
+        "m24": 0,
+        "m25": 0.581249,
+        "m31": 0,
+        "m32": 0,
+        "m33": 0,
+        "m34": 0,
+        "m35": 0.018462,
+        "m41": -0.0897,
+        "m42": -0.1761,
+        "m43": -0.0342,
+        "m44": 1.0,
+        "m45": 0.28
+       }
+      },
+      "filterType": "vibrantColorMatrix"
+     },
+     "tinting": {
+      "tintColor": {
+       "alpha": 1.0,
+       "white": 1
+      }
+     }
+    },
+    "platformTealDark": {
+     "filtering": {
+      "filterProperties": {
+       "inputColorMatrix": {
+        "m11": 0,
+        "m12": 0,
+        "m13": 0,
+        "m14": 0,
+        "m15": 0.158311,
+        "m21": 0,
+        "m22": 0,
+        "m23": 0,
+        "m24": 0,
+        "m25": 0.740335,
+        "m31": 0,
+        "m32": 0,
+        "m33": 0,
+        "m34": 0,
+        "m35": 0.902769,
+        "m41": -0.0897,
+        "m42": -0.1761,
+        "m43": -0.0342,
+        "m44": 1,
+        "m45": 0.28
+       }
+      },
+      "filterType": "vibrantColorMatrix"
+     },
+     "tinting": {
+      "tintColor": {
+       "alpha": 1.0,
+       "white": 1
+      }
+     }
+    }
+   },
+   "visualStyleSetVersion": 1
+  }
+ },
+ "System/Library/PrivateFrameworks/CoreMaterial.framework/platformColorsLight.visualstyleset": {
+  "platformBlue": "platformBlueLight",
+  "platformGray": "platformGrayLight",
+  "platformGreen": "platformGreenLight",
+  "platformOrange": "platformOrangeLight",
+  "platformTeal": "platformTealLight",
+  "styles": {
+   "platformBlueLight": {
+    "filtering": {
+     "filterProperties": {
+      "inputColorMatrix": {
+       "m11": -0.147322,
+       "m12": -0.289224,
+       "m13": -0.0561696,
+       "m14": 0,
+       "m15": 0.443676,
+       "m21": -0.194856,
+       "m22": -0.382542,
+       "m23": -0.0742928,
+       "m24": 0,
+       "m25": 0.964455,
+       "m31": -0.246675,
+       "m32": -0.484275,
+       "m33": -0.09405,
+       "m34": 0,
+       "m35": 1.74288,
+       "m41": 0,
+       "m42": 0,
+       "m43": 0,
+       "m44": 1.0,
+       "m45": 0.1
+      }
+     },
+     "filterType": "vibrantColorMatrix"
+    },
+    "tinting": {
+     "tintColor": {
+      "alpha": 1.0,
+      "white": 1
+     }
+    }
+   },
+   "platformGrayLight": {
+    "filtering": {
+     "filterProperties": {
+      "inputColorMatrix": {
+       "m11": 1.0701,
+       "m12": -0.0591818,
+       "m13": -0.0109182,
+       "m14": 0,
+       "m15": -0.08,
+       "m21": -0.0297504,
+       "m22": 1.04133,
+       "m23": -0.0115826,
+       "m24": 0,
+       "m25": -0.08,
+       "m31": -0.0304148,
+       "m32": -0.0581852,
+       "m33": 1.0886,
+       "m34": 0,
+       "m35": -0.08,
+       "m41": 0,
+       "m42": 0,
+       "m43": 0,
+       "m44": 1.0,
+       "m45": 0
+      }
+     },
+     "filterType": "vibrantColorMatrix"
+    },
+    "tinting": {
+     "tintColor": {
+      "alpha": 1.0,
+      "white": 1
+     }
+    }
+   },
+   "platformGreenLight": {
+    "filtering": {
+     "filterProperties": {
+      "inputColorMatrix": {
+       "m11": -0.0723896,
+       "m12": 0.000889868,
+       "m13": 0.000134727,
+       "m14": 0,
+       "m15": 0.177077,
+       "m21": 0.0155487,
+       "m22": -0.289381,
+       "m23": 0.000692411,
+       "m24": 0,
+       "m25": 0.936432,
+       "m31": 0.00877353,
+       "m32": 0.00175226,
+       "m33": -0.162916,
+       "m34": 0,
+       "m35": 0.380563,
+       "m41": -0.1196,
+       "m42": -0.2348,
+       "m43": -0.0456,
+       "m44": 1.0,
+       "m45": 0.1
+      }
+     },
+     "filterType": "vibrantColorMatrix"
+    },
+    "tinting": {
+     "tintColor": {
+      "alpha": 1.0,
+      "white": 1
+     }
+    }
+   },
+   "platformOrangeLight": {
+    "filtering": {
+     "filterProperties": {
+      "inputColorMatrix": {
+       "m11": -0.46412,
+       "m12": 0.070659,
+       "m13": 0.013461,
+       "m14": 0,
+       "m15": 1.52438,
+       "m21": 0.02514,
+       "m22": -0.301562,
+       "m23": 0.00966162,
+       "m24": 0,
+       "m25": 0.93276,
+       "m31": 0,
+       "m32": 0,
+       "m33": 0,
+       "m34": 0,
+       "m35": 0,
+       "m41": 0.1794,
+       "m42": 0.3522,
+       "m43": 0.0684,
+       "m44": 1.0,
+       "m45": -0.4
+      }
+     },
+     "filterType": "vibrantColorMatrix"
+    },
+    "tinting": {
+     "tintColor": {
+      "alpha": 1.0,
+      "white": 1
+     }
+    }
+   },
+   "platformTealLight": {
+    "filtering": {
+     "filterProperties": {
+      "inputColorMatrix": {
+       "m11": -0.0560625,
+       "m12": -0.110063,
+       "m13": -0.021375,
+       "m14": 0,
+       "m15": 0.30641,
+       "m21": -0.095637,
+       "m22": -0.187756,
+       "m23": -0.0364636,
+       "m24": 0,
+       "m25": 0.890516,
+       "m31": -0.112125,
+       "m32": -0.220125,
+       "m33": -0.04275,
+       "m34": 0,
+       "m35": 1.24044,
+       "m41": -0.0897,
+       "m42": -0.1761,
+       "m43": -0.0342,
+       "m44": 1.0,
+       "m45": 0.45
+      }
+     },
+     "filterType": "vibrantColorMatrix"
+    },
+    "tinting": {
+     "tintColor": {
+      "alpha": 1.0,
+      "white": 1
+     }
+    }
+   }
+  },
+  "visualStyleSetVersion": 1
+ },
+ "System/Library/PrivateFrameworks/CoreMaterial.framework/platformContentDark.materialrecipe": {
+  "baseMaterial": {
+   "materialFiltering": {
+    "backdropScale": 0.25,
+    "blurAtEnd": true,
+    "blurRadius": 30,
+    "brightness": 0,
+    "luminanceAmount": 0.75,
+    "luminanceValues": [
+     0.16,
+     0.26,
+     0.1,
+     0.1
+    ],
+    "saturation": 1.5
+   }
+  },
+  "materialSettingsVersion": 2,
+  "styles": {
+   "fill": "platformFillDark",
+   "stroke": "platformStrokeDark"
+  }
+ },
+ "System/Library/PrivateFrameworks/CoreMaterial.framework/platformContentGlass.materialrecipe": {
+  "baseMaterial": {
+   "materialFiltering": {
+    "blurRadius": 45,
+    "colorMatrix": {
+     "m11": 0.921,
+     "m12": -0.265,
+     "m13": -0.027,
+     "m14": 0,
+     "m15": 0.235,
+     "m21": -0.079,
+     "m22": 0.735,
+     "m23": -0.027,
+     "m24": 0,
+     "m25": 0.235,
+     "m31": -0.079,
+     "m32": -0.265,
+     "m33": 0.973,
+     "m34": 0,
+     "m35": 0.235,
+     "m41": 0,
+     "m42": 0,
+     "m43": 0,
+     "m44": 1.0,
+     "m45": 0
+    }
+   }
+  },
+  "materialSettingsVersion": 2
+ },
+ "System/Library/PrivateFrameworks/CoreMaterial.framework/platformContentGlassDarker.materialrecipe": {
+  "baseMaterial": {
+   "materialFiltering": {
+    "blurRadius": 45,
+    "colorMatrix": {
+     "m11": 0.921,
+     "m12": -0.265,
+     "m13": -0.027,
+     "m14": 0,
+     "m15": 0.235,
+     "m21": -0.079,
+     "m22": 0.735,
+     "m23": -0.027,
+     "m24": 0,
+     "m25": 0.235,
+     "m31": -0.079,
+     "m32": -0.265,
+     "m33": 0.973,
+     "m34": 0,
+     "m35": 0.235,
+     "m41": 0,
+     "m42": 0,
+     "m43": 0,
+     "m44": 1.0,
+     "m45": 0
+    }
+   }
+  },
+  "materialSettingsVersion": 2
+ },
+ "System/Library/PrivateFrameworks/CoreMaterial.framework/platformContentGlassLighter.materialrecipe": {
+  "baseMaterial": {
+   "materialFiltering": {
+    "blurRadius": 45,
+    "colorMatrix": {
+     "m11": 0.921,
+     "m12": -0.265,
+     "m13": -0.027,
+     "m14": 0,
+     "m15": 0.235,
+     "m21": -0.079,
+     "m22": 0.735,
+     "m23": -0.027,
+     "m24": 0,
+     "m25": 0.235,
+     "m31": -0.079,
+     "m32": -0.265,
+     "m33": 0.973,
+     "m34": 0,
+     "m35": 0.235,
+     "m41": 0,
+     "m42": 0,
+     "m43": 0,
+     "m44": 1.0,
+     "m45": 0
+    }
+   }
+  },
+  "materialSettingsVersion": 2
+ },
+ "System/Library/PrivateFrameworks/CoreMaterial.framework/platformContentGlassUltraDarker.materialrecipe": {
+  "baseMaterial": {
+   "materialFiltering": {
+    "blurRadius": 45,
+    "colorMatrix": {
+     "m11": 0.921,
+     "m12": -0.265,
+     "m13": -0.027,
+     "m14": 0,
+     "m15": 0.235,
+     "m21": -0.079,
+     "m22": 0.735,
+     "m23": -0.027,
+     "m24": 0,
+     "m25": 0.235,
+     "m31": -0.079,
+     "m32": -0.265,
+     "m33": 0.973,
+     "m34": 0,
+     "m35": 0.235,
+     "m41": 0,
+     "m42": 0,
+     "m43": 0,
+     "m44": 1.0,
+     "m45": 0
+    }
+   }
+  },
+  "materialSettingsVersion": 2
+ },
+ "System/Library/PrivateFrameworks/CoreMaterial.framework/platformContentLight.materialrecipe": {
+  "baseMaterial": {
+   "materialFiltering": {
+    "backdropScale": 0.25,
+    "blurAtEnd": true,
+    "blurRadius": 30,
+    "brightness": 0.1,
+    "luminanceAmount": 0.75,
+    "luminanceValues": [
+     0.9,
+     0.83,
+     0.925,
+     0.815
+    ],
+    "saturation": 1.5
+   }
+  },
+  "materialSettingsVersion": 2,
+  "styles": {
+   "fill": "platformFillLight",
+   "stroke": "platformStrokeLight"
+  }
+ },
+ "System/Library/PrivateFrameworks/CoreMaterial.framework/platformContentThickDark.materialrecipe": {
+  "baseMaterial": {
+   "materialFiltering": {
+    "backdropScale": 0.25,
+    "blurAtEnd": true,
+    "blurRadius": 45,
+    "brightness": 0,
+    "luminanceAmount": 0.88,
+    "luminanceValues": [
+     0.14,
+     0.16,
+     0.1,
+     0.03
+    ],
+    "saturation": 1.5
+   }
+  },
+  "materialSettingsVersion": 2,
+  "styles": {
+   "fill": "platformFillDark",
+   "stroke": "platformStrokeDark"
+  }
+ },
+ "System/Library/PrivateFrameworks/CoreMaterial.framework/platformContentThickLight.materialrecipe": {
+  "baseMaterial": {
+   "materialFiltering": {
+    "backdropScale": 0.25,
+    "blurAtEnd": true,
+    "blurRadius": 45,
+    "brightness": 0.045,
+    "luminanceAmount": 0.88,
+    "luminanceValues": [
+     0.99,
+     0.95,
+     0.98,
+     0.905
+    ],
+    "saturation": 1.5
+   }
+  },
+  "materialSettingsVersion": 2,
+  "styles": {
+   "fill": "platformFillLight",
+   "stroke": "platformStrokeLight"
+  }
+ },
+ "System/Library/PrivateFrameworks/CoreMaterial.framework/platformContentThickLightShadowed.descendantrecipe": {
+  "ancestorRecipe": "platformContentThickLight",
+  "descendantDescription": {
+   "baseMaterial": {
+    "materialFiltering": {
+     "luminanceValues": [
+      0.99,
+      0.95,
+      0.98,
+      0.955
+     ]
+    }
+   }
+  }
+ },
+ "System/Library/PrivateFrameworks/CoreMaterial.framework/platformContentThinDark.materialrecipe": {
+  "baseMaterial": {
+   "materialFiltering": {
+    "backdropScale": 0.25,
+    "blurAtEnd": true,
+    "blurRadius": 30,
+    "brightness": 0,
+    "luminanceAmount": 0.6,
+    "luminanceValues": [
+     0.2,
+     0.21,
+     0.1,
+     0.15
+    ],
+    "saturation": 1.35
+   }
+  },
+  "materialSettingsVersion": 2,
+  "styles": {
+   "fill": "platformFillDark",
+   "stroke": "platformStrokeThinDark"
+  }
+ },
+ "System/Library/PrivateFrameworks/CoreMaterial.framework/platformContentThinLight.materialrecipe": {
+  "baseMaterial": {
+   "materialFiltering": {
+    "backdropScale": 0.25,
+    "blurAtEnd": true,
+    "blurRadius": 30,
+    "brightness": 0.12,
+    "luminanceAmount": 0.6,
+    "luminanceValues": [
+     0.725,
+     0.825,
+     0.76,
+     0.73
+    ],
+    "saturation": 1.35
+   }
+  },
+  "materialSettingsVersion": 2,
+  "styles": {
+   "fill": "platformFillLight",
+   "stroke": "platformStrokeThinLight"
+  }
+ },
+ "System/Library/PrivateFrameworks/CoreMaterial.framework/platformContentUltraThinDark.materialrecipe": {
+  "baseMaterial": {
+   "materialFiltering": {
+    "backdropScale": 0.25,
+    "blurAtEnd": true,
+    "blurRadius": 22.5,
+    "brightness": 0,
+    "luminanceAmount": 0.5,
+    "luminanceValues": [
+     0.24,
+     0.24,
+     0.3,
+     0.39
+    ],
+    "saturation": 1.1
+   }
+  },
+  "materialSettingsVersion": 2,
+  "styles": {
+   "fill": "platformFillDark",
+   "stroke": "platformStrokeThinDark"
+  }
+ },
+ "System/Library/PrivateFrameworks/CoreMaterial.framework/platformContentUltraThinLight.materialrecipe": {
+  "baseMaterial": {
+   "materialFiltering": {
+    "backdropScale": 0.25,
+    "blurAtEnd": true,
+    "blurRadius": 22.5,
+    "brightness": 0.12,
+    "luminanceAmount": 0.5,
+    "luminanceValues": [
+     0.45,
+     0.55,
+     0.65,
+     0.68
+    ],
+    "saturation": 1.1
+   }
+  },
+  "materialSettingsVersion": 2,
+  "styles": {
+   "fill": "platformFillLight",
+   "stroke": "platformStrokeThinLight"
+  }
+ },
+ "System/Library/PrivateFrameworks/CoreMaterial.framework/platformDisabled.materialrecipe": {
+  "baseMaterial": {
+   "materialFiltering": {
+    "blurRadius": 45,
+    "colorMatrix": {
+     "m11": 0.921,
+     "m12": -0.265,
+     "m13": -0.027,
+     "m14": 0,
+     "m15": 0.235,
+     "m21": -0.079,
+     "m22": 0.735,
+     "m23": -0.027,
+     "m24": 0,
+     "m25": 0.235,
+     "m31": -0.079,
+     "m32": -0.265,
+     "m33": 0.973,
+     "m34": 0,
+     "m35": 0.235,
+     "m41": 0,
+     "m42": 0,
+     "m43": 0,
+     "m44": 1.0,
+     "m45": 0
+    }
+   }
+  },
+  "materialSettingsVersion": 2
+ },
+ "System/Library/PrivateFrameworks/CoreMaterial.framework/platformFillDark.visualstyleset": {
+  "highlight": "platformFillDarkTertiary",
+  "primary": "platformFillDarkPrimary",
+  "quaternary": "platformDarkSeparator",
+  "secondary": "platformFillDarkSecondary",
+  "separator": "platformDarkSeparator",
+  "styles": {
+   "platformDarkSeparator": {
+    "filtering": {
+     "filterProperties": {
+      "inputColorMatrix": {
+       "m11": 1.396216,
+       "m12": -0.5971366,
+       "m13": -0.1150794,
+       "m14": 0,
+       "m15": 0.298,
+       "m21": -0.3035528,
+       "m22": 1.103659,
+       "m23": -0.1161062,
+       "m24": 0,
+       "m25": 0.2979999,
+       "m31": -0.3045796,
+       "m32": -0.5955964,
+       "m33": 1.584176,
+       "m34": 0,
+       "m35": 0.298,
+       "m41": 0,
+       "m42": 0,
+       "m43": 0,
+       "m44": 1.0,
+       "m45": 0
+      }
+     },
+     "filterType": "vibrantColorMatrix"
+    },
+    "tinting": {
+     "tintColor": {
+      "alpha": 1.0,
+      "white": 1
+     }
+    }
+   },
+   "platformFillDarkPrimary": {
+    "filtering": {
+     "filterProperties": {
+      "inputColorMatrix": {
+       "m11": 1.37625,
+       "m12": -0.7345164,
+       "m13": -0.1417335,
+       "m14": 0,
+       "m15": 0.4999999,
+       "m21": -0.373512,
+       "m22": 1.016302,
+       "m23": -0.1427905,
+       "m24": 0,
+       "m25": 0.5,
+       "m31": -0.374569,
+       "m32": -0.732931,
+       "m33": 1.6075,
+       "m34": 0,
+       "m35": 0.4999999,
+       "m41": 0,
+       "m42": 0,
+       "m43": 0,
+       "m44": 1.0,
+       "m45": 0
+      }
+     },
+     "filterType": "vibrantColorMatrix"
+    },
+    "tinting": {
+     "tintColor": {
+      "alpha": 1.0,
+      "white": 1
+     }
+    }
+   },
+   "platformFillDarkSecondary": {
+    "filtering": {
+     "filterProperties": {
+      "inputColorMatrix": {
+       "m11": 1.22658,
+       "m12": -0.3410732,
+       "m13": -0.06550679,
+       "m14": 0,
+       "m15": 0.1799999,
+       "m21": -0.1732296,
+       "m22": 1.059582,
+       "m23": -0.06635241,
+       "m24": 0,
+       "m25": 0.18,
+       "m31": -0.1740752,
+       "m32": -0.3398048,
+       "m33": 1.33388,
+       "m34": 0,
+       "m35": 0.1799999,
+       "m41": 0,
+       "m42": 0,
+       "m43": 0,
+       "m44": 1.0,
+       "m45": 0
+      }
+     },
+     "filterType": "vibrantColorMatrix"
+    },
+    "tinting": {
+     "tintColor": {
+      "alpha": 1.0,
+      "white": 1
+     }
+    }
+   },
+   "platformFillDarkTertiary": {
+    "filtering": {
+     "filterProperties": {
+      "inputColorMatrix": {
+       "m11": 1.060532,
+       "m12": -0.07796578,
+       "m13": -0.0145662,
+       "m14": 0,
+       "m15": 0.12,
+       "m21": -0.03931839,
+       "m22": 1.022549,
+       "m23": -0.01523062,
+       "m24": 0,
+       "m25": 0.12,
+       "m31": -0.03998281,
+       "m32": -0.07696921,
+       "m33": 1.084952,
+       "m34": 0,
+       "m35": 0.1200001,
+       "m41": 0,
+       "m42": 0,
+       "m43": 0,
+       "m44": 1.0,
+       "m45": 0
+      }
+     },
+     "filterType": "vibrantColorMatrix"
+    },
+    "tinting": {
+     "tintColor": {
+      "alpha": 1.0,
+      "white": 1
+     }
+    }
+   }
+  },
+  "tertiary": "platformFillDarkTertiary",
+  "visualStyleSetVersion": 1
+ },
+ "System/Library/PrivateFrameworks/CoreMaterial.framework/platformFillLight.visualstyleset": {
+  "highlight": "platformFillLightTertiary",
+  "primary": "platformFillLightPrimary",
+  "quaternary": "platformLightSeparator",
+  "secondary": "platformFillLightSecondary",
+  "separator": "platformLightSeparator",
+  "styles": {
+   "platformFillLightPrimary": {
+    "filtering": {
+     "filterProperties": {
+      "inputColorMatrix": {
+       "m11": 1.514125,
+       "m12": -0.954751,
+       "m13": -0.184374,
+       "m14": 0,
+       "m15": 0.0625,
+       "m21": -0.485603,
+       "m22": 1.046185,
+       "m23": -0.185582,
+       "m24": 0,
+       "m25": 0.06249997,
+       "m31": -0.486811,
+       "m32": -0.952939,
+       "m33": 1.81475,
+       "m34": 0,
+       "m35": 0.0625,
+       "m41": 0,
+       "m42": 0,
+       "m43": 0,
+       "m44": 1.0,
+       "m45": 0
+      }
+     },
+     "filterType": "vibrantColorMatrix"
+    },
+    "tinting": {
+     "tintColor": {
+      "alpha": 1.0,
+      "white": 1
+     }
+    }
+   },
+   "platformFillLightSecondary": {
+    "filtering": {
+     "filterProperties": {
+      "inputColorMatrix": {
+       "m11": 1.23555,
+       "m12": -0.3234631,
+       "m13": -0.06208679,
+       "m14": 0,
+       "m15": 0,
+       "m21": -0.1642596,
+       "m22": 1.077192,
+       "m23": -0.06293241,
+       "m24": 0,
+       "m25": 0,
+       "m31": -0.1651052,
+       "m32": -0.3221948,
+       "m33": 1.3373,
+       "m34": 0,
+       "m35": 0,
+       "m41": 0,
+       "m42": 0,
+       "m43": 0,
+       "m44": 1.0,
+       "m45": 0
+      }
+     },
+     "filterType": "vibrantColorMatrix"
+    },
+    "tinting": {
+     "tintColor": {
+      "alpha": 1.0,
+      "white": 1
+     }
+    }
+   },
+   "platformFillLightTertiary": {
+    "filtering": {
+     "filterProperties": {
+      "inputColorMatrix": {
+       "m11": 1.177642,
+       "m12": -0.1426014,
+       "m13": -0.02704049,
+       "m14": 0,
+       "m15": -0.08399999,
+       "m21": -0.07218799,
+       "m22": 1.107983,
+       "m23": -0.0277955,
+       "m24": 0,
+       "m25": -0.08399999,
+       "m31": -0.07294299,
+       "m32": -0.141469,
+       "m33": 1.222412,
+       "m34": 0,
+       "m35": -0.08399999,
+       "m41": 0,
+       "m42": 0,
+       "m43": 0,
+       "m44": 1.0,
+       "m45": 0
+      }
+     },
+     "filterType": "vibrantColorMatrix"
+    },
+    "tinting": {
+     "tintColor": {
+      "alpha": 1.0,
+      "white": 1
+     }
+    }
+   },
+   "platformLightSeparator": {
+    "filtering": {
+     "filterProperties": {
+      "inputColorMatrix": {
+       "m11": 1.407578,
+       "m12": -0.5748306,
+       "m13": -0.1107474,
+       "m14": 0,
+       "m15": 0.01900005,
+       "m21": -0.2921908,
+       "m22": 1.125965,
+       "m23": -0.1117742,
+       "m24": 0,
+       "m25": 0.01899996,
+       "m31": -0.2932176,
+       "m32": -0.5732903,
+       "m33": 1.588508,
+       "m34": 0,
+       "m35": 0.01900005,
+       "m41": 0,
+       "m42": 0,
+       "m43": 0,
+       "m44": 1.0,
+       "m45": 0
+      }
+     },
+     "filterType": "vibrantColorMatrix"
+    },
+    "tinting": {
+     "tintColor": {
+      "alpha": 1.0,
+      "white": 1
+     }
+    }
+   }
+  },
+  "tertiary": "platformFillLightTertiary",
+  "visualStyleSetVersion": 1
+ },
+ "System/Library/PrivateFrameworks/CoreMaterial.framework/platformPinched.materialrecipe": {
+  "baseMaterial": {
+   "materialFiltering": {
+    "blurRadius": 45,
+    "colorMatrix": {
+     "m11": 0.921,
+     "m12": -0.265,
+     "m13": -0.027,
+     "m14": 0,
+     "m15": 0.235,
+     "m21": -0.079,
+     "m22": 0.735,
+     "m23": -0.027,
+     "m24": 0,
+     "m25": 0.235,
+     "m31": -0.079,
+     "m32": -0.265,
+     "m33": 0.973,
+     "m34": 0,
+     "m35": 0.235,
+     "m41": 0,
+     "m42": 0,
+     "m43": 0,
+     "m44": 1.0,
+     "m45": 0
+    }
+   }
+  },
+  "materialSettingsVersion": 2
+ },
+ "System/Library/PrivateFrameworks/CoreMaterial.framework/platformSelected.materialrecipe": {
+  "baseMaterial": {
+   "materialFiltering": {
+    "blurRadius": 45,
+    "colorMatrix": {
+     "m11": 0.921,
+     "m12": -0.265,
+     "m13": -0.027,
+     "m14": 0,
+     "m15": 0.235,
+     "m21": -0.079,
+     "m22": 0.735,
+     "m23": -0.027,
+     "m24": 0,
+     "m25": 0.235,
+     "m31": -0.079,
+     "m32": -0.265,
+     "m33": 0.973,
+     "m34": 0,
+     "m35": 0.235,
+     "m41": 0,
+     "m42": 0,
+     "m43": 0,
+     "m44": 1.0,
+     "m45": 0
+    }
+   }
+  },
+  "materialSettingsVersion": 2
+ },
+ "System/Library/PrivateFrameworks/CoreMaterial.framework/platformStrokeDark.visualstyleset": {
+  "primary": "platformStrokeDarkPrimary",
+  "quaternary": "platformStrokeDarkQuaternary",
+  "secondary": "platformStrokeDarkSecondary",
+  "styles": {
+   "platformStrokeDarkPrimary": {
+    "tinting": {
+     "tintColor": {
+      "alpha": 0.96,
+      "white": 1
+     }
+    }
+   },
+   "platformStrokeDarkQuaternary": {
+    "filtering": {
+     "filterProperties": {
+      "inputColorMatrix": {
+       "m11": 1.22658,
+       "m12": -0.3410732,
+       "m13": -0.06550679,
+       "m14": 0,
+       "m15": 0.1799999,
+       "m21": -0.1732296,
+       "m22": 1.059582,
+       "m23": -0.06635241,
+       "m24": 0,
+       "m25": 0.18,
+       "m31": -0.1740752,
+       "m32": -0.3398048,
+       "m33": 1.33388,
+       "m34": 0,
+       "m35": 0.1799999,
+       "m41": 0,
+       "m42": 0,
+       "m43": 0,
+       "m44": 1.0,
+       "m45": 0
+      }
+     },
+     "filterType": "vibrantColorMatrix"
+    },
+    "tinting": {
+     "tintColor": {
+      "alpha": 1.0,
+      "white": 1
+     }
+    }
+   },
+   "platformStrokeDarkSecondary": {
+    "filtering": {
+     "filterProperties": {
+      "inputColorMatrix": {
+       "m11": 1.173492,
+       "m12": -0.641661,
+       "m13": -0.123831,
+       "m14": 0,
+       "m15": 0.556,
+       "m21": -0.326304,
+       "m22": 0.859041,
+       "m23": -0.124737,
+       "m24": 0,
+       "m25": 0.5560001,
+       "m31": -0.32721,
+       "m32": -0.640302,
+       "m33": 1.375512,
+       "m34": 0,
+       "m35": 0.556,
+       "m41": 0,
+       "m42": 0,
+       "m43": 0,
+       "m44": 1.0,
+       "m45": 0
+      }
+     },
+     "filterType": "vibrantColorMatrix"
+    },
+    "tinting": {
+     "tintColor": {
+      "alpha": 1.0,
+      "white": 1
+     }
+    }
+   },
+   "platformStrokeDarkTertiary": {
+    "filtering": {
+     "filterProperties": {
+      "inputColorMatrix": {
+       "m11": 1.396216,
+       "m12": -0.5971366,
+       "m13": -0.1150794,
+       "m14": 0,
+       "m15": 0.298,
+       "m21": -0.3035528,
+       "m22": 1.103659,
+       "m23": -0.1161062,
+       "m24": 0,
+       "m25": 0.2979999,
+       "m31": -0.3045796,
+       "m32": -0.5955964,
+       "m33": 1.584176,
+       "m34": 0,
+       "m35": 0.298,
+       "m41": 0,
+       "m42": 0,
+       "m43": 0,
+       "m44": 1.0,
+       "m45": 0
+      }
+     },
+     "filterType": "vibrantColorMatrix"
+    },
+    "tinting": {
+     "tintColor": {
+      "alpha": 1.0,
+      "white": 1
+     }
+    }
+   }
+  },
+  "tertiary": "platformStrokeDarkTertiary",
+  "visualStyleSetVersion": 1
+ },
+ "System/Library/PrivateFrameworks/CoreMaterial.framework/platformStrokeLight.visualstyleset": {
+  "primary": "platformStrokeLightPrimary",
+  "quaternary": "platformStrokeLightQuaternary",
+  "secondary": "platformStrokeLightSecondary",
+  "styles": {
+   "platformStrokeLightPrimary": {
+    "tinting": {
+     "tintColor": {
+      "alpha": 0.96,
+      "white": 0
+     }
+    }
+   },
+   "platformStrokeLightQuaternary": {
+    "filtering": {
+     "filterProperties": {
+      "inputColorMatrix": {
+       "m11": 1.23555,
+       "m12": -0.3234631,
+       "m13": -0.06208679,
+       "m14": 0,
+       "m15": 0,
+       "m21": -0.1642596,
+       "m22": 1.077192,
+       "m23": -0.06293241,
+       "m24": 0,
+       "m25": 0,
+       "m31": -0.1651052,
+       "m32": -0.3221948,
+       "m33": 1.3373,
+       "m34": 0,
+       "m35": 0,
+       "m41": 0,
+       "m42": 0,
+       "m43": 0,
+       "m44": 1.0,
+       "m45": 0
+      }
+     },
+     "filterType": "vibrantColorMatrix"
+    },
+    "tinting": {
+     "tintColor": {
+      "alpha": 1.0,
+      "white": 1
+     }
+    }
+   },
+   "platformStrokeLightSecondary": {
+    "filtering": {
+     "filterProperties": {
+      "inputColorMatrix": {
+       "m11": 1.551948,
+       "m12": -0.8804954,
+       "m13": -0.169953,
+       "m14": 0,
+       "m15": 0.04425001,
+       "m21": -0.4477795,
+       "m22": 1.12044,
+       "m23": -0.171161,
+       "m24": 0,
+       "m25": 0.04424998,
+       "m31": -0.4489875,
+       "m32": -0.8786834,
+       "m33": 1.829171,
+       "m34": 0,
+       "m35": 0.04425001,
+       "m41": 0,
+       "m42": 0,
+       "m43": 0,
+       "m44": 1.0,
+       "m45": 0
+      }
+     },
+     "filterType": "vibrantColorMatrix"
+    },
+    "tinting": {
+     "tintColor": {
+      "alpha": 1.0,
+      "white": 1
+     }
+    }
+   },
+   "platformStrokeLightTertiary": {
+    "filtering": {
+     "filterProperties": {
+      "inputColorMatrix": {
+       "m11": 1.407578,
+       "m12": -0.5748306,
+       "m13": -0.1107474,
+       "m14": 0,
+       "m15": 0.01900005,
+       "m21": -0.2921908,
+       "m22": 1.125965,
+       "m23": -0.1117742,
+       "m24": 0,
+       "m25": 0.01899996,
+       "m31": -0.2932176,
+       "m32": -0.5732903,
+       "m33": 1.588508,
+       "m34": 0,
+       "m35": 0.01900005,
+       "m41": 0,
+       "m42": 0,
+       "m43": 0,
+       "m44": 1.0,
+       "m45": 0
+      }
+     },
+     "filterType": "vibrantColorMatrix"
+    },
+    "tinting": {
+     "tintColor": {
+      "alpha": 1.0,
+      "white": 1
+     }
+    }
+   }
+  },
+  "tertiary": "platformStrokeLightTertiary",
+  "visualStyleSetVersion": 1
+ },
+ "System/Library/PrivateFrameworks/CoreMaterial.framework/platformStrokeThinDark.descendantstyleset": {
+  "ancestorStyleSet": "platformStrokeDark",
+  "descendantDescription": {
+   "styles": {
+    "platformStrokeDarkSecondary": {
+     "filtering": {
+      "filterProperties": {
+       "inputColorMatrix": {
+        "m11": 0.828075,
+        "m12": -0.337963,
+        "m13": -0.06511199,
+        "m14": 0,
+        "m15": 0.5375,
+        "m21": -0.171789,
+        "m22": 0.662505,
+        "m23": -0.06571601,
+        "m24": 0,
+        "m25": 0.5375001,
+        "m31": -0.172393,
+        "m32": -0.337057,
+        "m33": 0.93445,
+        "m34": 0,
+        "m35": 0.5375,
+        "m41": 0,
+        "m42": 0,
+        "m43": 0,
+        "m44": 1.0,
+        "m45": 0
+       }
+      },
+      "filterType": "vibrantColorMatrix"
+     },
+     "tinting": {
+      "tintColor": {
+       "alpha": 1.0,
+       "white": 1
+      }
+     }
+    },
+    "platformStrokeDarkTertiary": {
+     "filtering": {
+      "filterProperties": {
+       "inputColorMatrix": {
+        "m11": 1.040035,
+        "m12": -0.3145706,
+        "m13": -0.0604644,
+        "m14": 0,
+        "m15": 0.3175,
+        "m21": -0.1598018,
+        "m22": 0.885991,
+        "m23": -0.06118922,
+        "m24": 0,
+        "m25": 0.3175,
+        "m31": -0.1605266,
+        "m32": -0.3134834,
+        "m33": 1.13901,
+        "m34": 0,
+        "m35": 0.3175,
+        "m41": 0,
+        "m42": 0,
+        "m43": 0,
+        "m44": 1.0,
+        "m45": 0
+       }
+      },
+      "filterType": "vibrantColorMatrix"
+     },
+     "tinting": {
+      "tintColor": {
+       "alpha": 1.0,
+       "white": 1
+      }
+     }
+    }
+   },
+   "visualStyleSetVersion": 1
+  }
+ },
+ "System/Library/PrivateFrameworks/CoreMaterial.framework/platformStrokeThinLight.descendantstyleset": {
+  "ancestorStyleSet": "platformStrokeLight",
+  "descendantDescription": {
+   "styles": {
+    "platformStrokeLightSecondary": {
+     "filtering": {
+      "filterProperties": {
+       "inputColorMatrix": {
+        "m11": 0.9362975,
+        "m12": -0.3218643,
+        "m13": -0.0619332,
+        "m14": 0,
+        "m15": 0.04874998,
+        "m21": -0.1635529,
+        "m22": 0.7786505,
+        "m23": -0.06259762,
+        "m24": 0,
+        "m25": 0.04874998,
+        "m31": -0.1642173,
+        "m32": -0.3208677,
+        "m33": 1.037585,
+        "m34": 0,
+        "m35": 0.04875004,
+        "m41": 0,
+        "m42": 0,
+        "m43": 0,
+        "m44": 1.0,
+        "m45": 0
+       }
+      },
+      "filterType": "vibrantColorMatrix"
+     },
+     "tinting": {
+      "tintColor": {
+       "alpha": 1.0,
+       "white": 1
+      }
+     }
+    },
+    "platformStrokeLightTertiary": {
+     "filtering": {
+      "filterProperties": {
+       "inputColorMatrix": {
+        "m11": 0.922559,
+        "m12": -0.152471,
+        "m13": -0.029088,
+        "m14": 0,
+        "m15": 0.01950002,
+        "m21": -0.07730501,
+        "m22": 0.847997,
+        "m23": -0.02969201,
+        "m24": 0,
+        "m25": 0.0195,
+        "m31": -0.07790902,
+        "m32": -0.151565,
+        "m33": 0.9704739,
+        "m34": 0,
+        "m35": 0.01950002,
+        "m41": 0,
+        "m42": 0,
+        "m43": 0,
+        "m44": 1.0,
+        "m45": 0
+       }
+      },
+      "filterType": "vibrantColorMatrix"
+     },
+     "tinting": {
+      "tintColor": {
+       "alpha": 1.0,
+       "white": 1
+      }
+     }
+    }
+   },
+   "visualStyleSetVersion": 1
+  }
+ },
+ "System/Library/PrivateFrameworks/CoreMaterial.framework/platterClientStyle.visualstyleset": {
+  "primary": "platterClientPrimary",
+  "quaternary": "platterClientQuaternary",
+  "secondary": "platterClientSecondary",
+  "styles": {
+   "platterClientPrimary": {
+    "blending": {
+     "compositingFilter": "plusD"
+    },
+    "tinting": {
+     "tintColor": {
+      "alpha": 0.6,
+      "white": 0
+     }
+    }
+   },
+   "platterClientPrimaryHighlight": {
+    "tinting": {
+     "blending": {
+      "compositingFilter": "plusD"
+     },
+     "tintColor": {
+      "alpha": 0.5,
+      "white": 0
+     }
+    }
+   },
+   "platterClientQuaternary": {
+    "blending": {
+     "compositingFilter": "plusD"
+    },
+    "tinting": {
+     "tintColor": {
+      "alpha": 0.05,
+      "white": 0
+     }
+    }
+   },
+   "platterClientSecondary": {
+    "tinting": {
+     "blending": {
+      "compositingFilter": "plusD"
+     },
+     "tintColor": {
+      "alpha": 0.5,
+      "white": 0
+     }
+    }
+   },
+   "platterClientSecondaryHighlight": {
+    "blending": {
+     "compositingFilter": "plusD"
+    },
+    "tinting": {
+     "tintColor": {
+      "alpha": 0.42,
+      "white": 0
+     }
+    }
+   },
+   "platterClientTertiary": {
+    "blending": {
+     "compositingFilter": "plusD"
+    },
+    "tinting": {
+     "tintColor": {
+      "alpha": 0.13,
+      "white": 0
+     }
+    }
+   }
+  },
+  "tertiary": "platterClientTertiary",
+  "visualStyleSetVersion": 1
+ },
+ "System/Library/PrivateFrameworks/CoreMaterial.framework/platterFillDark.visualstyleset": {
+  "highlight": "platterDarkHighlight",
+  "quaternary": "platterDarkSeparator",
+  "separator": "platterDarkSeparator",
+  "styles": {
+   "platterDarkHighlight": {
+    "filtering": {
+     "filterProperties": {
+      "inputColorMatrix": {
+       "m11": 1.0701,
+       "m12": -0.0591818,
+       "m13": -0.0109182,
+       "m14": 0,
+       "m15": 0.06,
+       "m21": -0.0297504,
+       "m22": 1.04133,
+       "m23": -0.0115826,
+       "m24": 0,
+       "m25": 0.06,
+       "m31": -0.0304148,
+       "m32": -0.0581852,
+       "m33": 1.0886,
+       "m34": 0,
+       "m35": 0.0600001,
+       "m41": 0,
+       "m42": 0,
+       "m43": 0,
+       "m44": 1.0,
+       "m45": 0
+      }
+     },
+     "filterType": "vibrantColorMatrix"
+    },
+    "tinting": {
+     "tintColor": {
+      "alpha": 1.0,
+      "white": 1
+     }
+    }
+   },
+   "platterDarkSeparator": {
+    "filtering": {
+     "filterProperties": {
+      "inputColorMatrix": {
+       "m11": 1.35746,
+       "m12": -0.270675,
+       "m13": -0.0517852,
+       "m14": 0,
+       "m15": 0.172,
+       "m21": -0.137337,
+       "m22": 1.22503,
+       "m23": -0.0526882,
+       "m24": 0,
+       "m25": 0.172,
+       "m31": -0.13824,
+       "m32": -0.26932,
+       "m33": 1.44256,
+       "m34": 0,
+       "m35": 0.172,
+       "m41": 0,
+       "m42": 0,
+       "m43": 0,
+       "m44": 1.0,
+       "m45": 0
+      }
+     },
+     "filterType": "vibrantColorMatrix"
+    },
+    "tinting": {
+     "tintColor": {
+      "alpha": 1.0,
+      "white": 1
+     }
+    }
+   }
+  },
+  "tertiary": "platterDarkHighlight",
+  "visualStyleSetVersion": 1
+ },
+ "System/Library/PrivateFrameworks/CoreMaterial.framework/platterFillLight.visualstyleset": {
+  "highlight": "platterLightHighlight",
+  "quaternary": "platterLightSeparator",
+  "separator": "platterLightSeparator",
+  "styles": {
+   "platterLightHighlight": {
+    "filtering": {
+     "filterProperties": {
+      "inputColorMatrix": {
+       "m11": 1.0701,
+       "m12": -0.0591818,
+       "m13": -0.0109182,
+       "m14": 0,
+       "m15": -0.08,
+       "m21": -0.0297504,
+       "m22": 1.04133,
+       "m23": -0.0115826,
+       "m24": 0,
+       "m25": -0.08,
+       "m31": -0.0304148,
+       "m32": -0.0581852,
+       "m33": 1.0886,
+       "m34": 0,
+       "m35": -0.08,
+       "m41": 0,
+       "m42": 0,
+       "m43": 0,
+       "m44": 1.0,
+       "m45": 0
+      }
+     },
+     "filterType": "vibrantColorMatrix"
+    },
+    "tinting": {
+     "tintColor": {
+      "alpha": 1.0,
+      "white": 1
+     }
+    }
+   },
+   "platterLightSeparator": {
+    "filtering": {
+     "filterProperties": {
+      "inputColorMatrix": {
+       "m11": 1.37465,
+       "m12": -0.236922,
+       "m13": -0.0452302,
+       "m14": 0,
+       "m15": -0.313875,
+       "m21": -0.120144,
+       "m22": 1.25878,
+       "m23": -0.0461332,
+       "m24": 0,
+       "m25": -0.313875,
+       "m31": -0.121047,
+       "m32": -0.235568,
+       "m33": 1.44912,
+       "m34": 0,
+       "m35": -0.313875,
+       "m41": 0,
+       "m42": 0,
+       "m43": 0,
+       "m44": 1.0,
+       "m45": 0
+      }
+     },
+     "filterType": "vibrantColorMatrix"
+    },
+    "tinting": {
+     "tintColor": {
+      "alpha": 1.0,
+      "white": 1
+     }
+    }
+   }
+  },
+  "tertiary": "platterLightHighlight",
+  "visualStyleSetVersion": 1
+ },
+ "System/Library/PrivateFrameworks/CoreMaterial.framework/platterStrokeDark.visualstyleset": {
+  "primary": "platterStrokeDarkPrimary",
+  "quaternary": "platterStrokeDarkQuaternary",
+  "secondary": "platterStrokeDarkSecondary",
+  "styles": {
+   "platterStrokeDarkPrimary": {
+    "tinting": {
+     "tintColor": {
+      "alpha": 0.9,
+      "white": 1.0
+     }
+    }
+   },
+   "platterStrokeDarkQuaternary": {
+    "filtering": {
+     "filterProperties": {
+      "inputColorMatrix": {
+       "m11": 1.23437,
+       "m12": -0.239386,
+       "m13": -0.0457813,
+       "m14": 0,
+       "m15": 0.1008,
+       "m21": -0.121449,
+       "m22": 1.11725,
+       "m23": -0.0466003,
+       "m24": 0,
+       "m25": 0.1008,
+       "m31": -0.122268,
+       "m32": -0.238157,
+       "m33": 1.30963,
+       "m34": 0,
+       "m35": 0.1008,
+       "m41": 0,
+       "m42": 0,
+       "m43": 0,
+       "m44": 1.0,
+       "m45": 0
+      }
+     },
+     "filterType": "vibrantColorMatrix"
+    },
+    "tinting": {
+     "tintColor": {
+      "alpha": 1.0,
+      "white": 1
+     }
+    }
+   },
+   "platterStrokeDarkSecondary": {
+    "filtering": {
+     "filterProperties": {
+      "inputColorMatrix": {
+       "m11": 1.00445,
+       "m12": -0.384424,
+       "m13": -0.0740304,
+       "m14": 0,
+       "m15": 0.538,
+       "m21": -0.195383,
+       "m22": 0.816138,
+       "m23": -0.0747552,
+       "m24": 0,
+       "m25": 0.538,
+       "m31": -0.196108,
+       "m32": -0.383336,
+       "m33": 1.12544,
+       "m34": 0,
+       "m35": 0.538,
+       "m41": 0,
+       "m42": 0,
+       "m43": 0,
+       "m44": 1.0,
+       "m45": 0
+      }
+     },
+     "filterType": "vibrantColorMatrix"
+    },
+    "tinting": {
+     "tintColor": {
+      "alpha": 1.0,
+      "white": 1
+     }
+    }
+   },
+   "platterStrokeDarkTertiary": {
+    "filtering": {
+     "filterProperties": {
+      "inputColorMatrix": {
+       "m11": 1.08788,
+       "m12": -0.220651,
+       "m13": -0.0422244,
+       "m14": 0,
+       "m15": 0.2575,
+       "m21": -0.111962,
+       "m22": 0.979911,
+       "m23": -0.0429492,
+       "m24": 0,
+       "m25": 0.2575,
+       "m31": -0.112687,
+       "m32": -0.219563,
+       "m33": 1.15725,
+       "m34": 0,
+       "m35": 0.2575,
+       "m41": 0,
+       "m42": 0,
+       "m43": 0,
+       "m44": 1.0,
+       "m45": 0
+      }
+     },
+     "filterType": "vibrantColorMatrix"
+    },
+    "tinting": {
+     "tintColor": {
+      "alpha": 1.0,
+      "white": 1
+     }
+    }
+   }
+  },
+  "tertiary": "platterStrokeDarkTertiary",
+  "visualStyleSetVersion": 1
+ },
+ "System/Library/PrivateFrameworks/CoreMaterial.framework/platterStrokeLight.visualstyleset": {
+  "primary": "platterStrokeLightPrimary",
+  "quaternary": "platterStrokeLightQuaternary",
+  "secondary": "platterStrokeLightSecondary",
+  "styles": {
+   "platterStrokeLightPrimary": {
+    "tinting": {
+     "tintColor": {
+      "alpha": 0.9,
+      "white": 0
+     }
+    }
+   },
+   "platterStrokeLightQuaternary": {
+    "filtering": {
+     "filterProperties": {
+      "inputColorMatrix": {
+       "m11": 1.17442,
+       "m12": -0.247109,
+       "m13": -0.0473106,
+       "m14": 0,
+       "m15": -0.044,
+       "m21": -0.125403,
+       "m22": 1.0535,
+       "m23": -0.0480958,
+       "m24": 0,
+       "m25": -0.044,
+       "m31": -0.126188,
+       "m32": -0.245932,
+       "m33": 1.25212,
+       "m34": 0,
+       "m35": -0.044,
+       "m41": 0,
+       "m42": 0,
+       "m43": 0,
+       "m44": 1.0,
+       "m45": 0
+      }
+     },
+     "filterType": "vibrantColorMatrix"
+    },
+    "tinting": {
+     "tintColor": {
+      "alpha": 1.0,
+      "white": 1
+     }
+    }
+   },
+   "platterStrokeLightSecondary": {
+    "filtering": {
+     "filterProperties": {
+      "inputColorMatrix": {
+       "m11": 1.03958,
+       "m12": -0.460766,
+       "m13": -0.088818,
+       "m14": 0,
+       "m15": -0.00450003,
+       "m21": -0.234243,
+       "m22": 0.81383,
+       "m23": -0.0895875,
+       "m24": 0,
+       "m25": -0.00449997,
+       "m31": -0.235012,
+       "m32": -0.459612,
+       "m33": 1.18462,
+       "m34": 0,
+       "m35": -0.00450015,
+       "m41": 0,
+       "m42": 0,
+       "m43": 0,
+       "m44": 1.0,
+       "m45": 0
+      }
+     },
+     "filterType": "vibrantColorMatrix"
+    },
+    "tinting": {
+     "tintColor": {
+      "alpha": 1.0,
+      "white": 1
+     }
+    }
+   },
+   "platterStrokeLightTertiary": {
+    "filtering": {
+     "filterProperties": {
+      "inputColorMatrix": {
+       "m11": 1.10112,
+       "m12": -0.339961,
+       "m13": -0.0653568,
+       "m14": 0,
+       "m15": -0.01479,
+       "m21": -0.172708,
+       "m22": 0.934635,
+       "m23": -0.0661263,
+       "m24": 0,
+       "m25": -0.01479,
+       "m31": -0.173478,
+       "m32": -0.338807,
+       "m33": 1.20808,
+       "m34": 0,
+       "m35": -0.0147901,
+       "m41": 0,
+       "m42": 0,
+       "m43": 0,
+       "m44": 1.0,
+       "m45": 0
+      }
+     },
+     "filterType": "vibrantColorMatrix"
+    },
+    "tinting": {
+     "tintColor": {
+      "alpha": 1.0,
+      "white": 1
+     }
+    }
+   }
+  },
+  "tertiary": "platterStrokeLightTertiary",
+  "visualStyleSetVersion": 1
+ },
+ "System/Library/PrivateFrameworks/CoreMaterial.framework/platters.materialrecipe": {
+  "baseMaterial": {
+   "materialFiltering": {
+    "backdropScale": 0.25,
+    "blurAtEnd": true,
+    "blurRadius": 30,
+    "luminanceAmount": 0.6,
+    "luminanceValues": [
+     0.775,
+     0.85,
+     1.05,
+     0.94
+    ],
+    "saturation": 2.4
+   }
+  },
+  "materialSettingsVersion": 2,
+  "styles": {
+   "fill": "platterFillLight",
+   "stroke": "platterStrokeLight"
+  }
+ },
+ "System/Library/PrivateFrameworks/CoreMaterial.framework/plattersDark.materialrecipe": {
+  "baseMaterial": {
+   "materialFiltering": {
+    "backdropScale": 0.25,
+    "blurAtEnd": true,
+    "blurRadius": 30,
+    "brightness": -0.03,
+    "luminanceAmount": 0.4,
+    "luminanceValues": [
+     0.41,
+     -0.4,
+     0.3,
+     0
+    ],
+    "saturation": 1.4
+   }
+  },
+  "materialSettingsVersion": 2,
+  "styles": {
+   "fill": "platterFillDark",
+   "stroke": "platterStrokeDark"
+  }
+ },
+ "System/Library/PrivateFrameworks/CoreMaterial.framework/previewBackground.materialrecipe": {
+  "baseMaterial": {
+   "materialFiltering": {
+    "blurRadius": 11.2,
+    "zoom": 0.024
+   },
+   "tinting": {
+    "tintAlpha": 0.088,
+    "tintColor": {
+     "alpha": 1.0,
+     "white": 0
+    }
+   }
+  },
+  "materialSettingsVersion": 2
+ },
+ "System/Library/PrivateFrameworks/CoreMaterial.framework/tintablePlatters.materialrecipe": {
+  "baseMaterial": {
+   "materialFiltering": {
+    "backdropScale": 0.25,
+    "blurAtEnd": true,
+    "blurRadius": 30,
+    "saturation": 1.8
+   }
+  },
+  "materialSettingsVersion": 2,
+  "styles": {
+   "fill": "platterFillLight",
+   "stroke": "platterStrokeLight"
+  }
+ },
+ "System/Library/PrivateFrameworks/CoreMaterial.framework/toolbarButtonBackground.materialrecipe": {
+  "baseMaterial": {
+   "materialFiltering": {
+    "backdropScale": 0.25,
+    "blurAtEnd": true,
+    "blurRadius": 15,
+    "luminanceAmount": 0.5,
+    "luminanceValues": [
+     0.24,
+     0.24,
+     0.3,
+     0.39
+    ],
+    "saturation": 1.1
+   }
+  },
+  "materialSettingsVersion": 2
+ },
+ "System/Library/PrivateFrameworks/FindMyUICore.framework/button_vibrant_background.materialrecipe": {
+  "baseMaterial": {
+   "materialFiltering": {
+    "blurRadius": 45,
+    "colorMatrix": {
+     "m11": 0.921,
+     "m12": -0.265,
+     "m13": -0.027,
+     "m14": 0,
+     "m15": 0.235,
+     "m21": -0.079,
+     "m22": 0.735,
+     "m23": -0.027,
+     "m24": 0,
+     "m25": 0.235,
+     "m31": -0.079,
+     "m32": -0.265,
+     "m33": 0.973,
+     "m34": 0,
+     "m35": 0.235,
+     "m41": 0,
+     "m42": 0,
+     "m43": 0,
+     "m44": 1.0,
+     "m45": 0
+    }
+   }
+  },
+  "materialSettingsVersion": 2
+ },
+ "System/Library/PrivateFrameworks/MaterialKit.framework/platterVibrantShadowDark.visualstyleset": {
+  "secondary": "platterVibrantShadowLight",
+  "styles": {
+   "platterVibrantShadowLight": {
+    "filtering": {
+     "filterProperties": {
+      "blueYellowContrast": -0.5,
+      "darkenAll": 0.25,
+      "darkenShadowHighlights": -0.5,
+      "redGreenContrast": -0.25,
+      "saturationAdjustment": 0.25
+     },
+     "filterType": "vibrantColorMatrix"
+    }
+   }
+  },
+  "visualStyleSetVersion": 1
+ },
+ "System/Library/PrivateFrameworks/MaterialKit.framework/platterVibrantShadowLight.visualstyleset": {
+  "secondary": "platterVibrantShadowLight",
+  "styles": {
+   "platterVibrantShadowLight": {
+    "filtering": {
+     "filterProperties": {
+      "darkenAll": 0.15,
+      "darkenShadowHighlights": 0,
+      "saturationAdjustment": 0.25
+     },
+     "filterType": "vibrantColorMatrix"
+    }
+   }
+  },
+  "visualStyleSetVersion": 1
+ },
+ "System/Library/PrivateFrameworks/NowPlayingControls.framework/nowPlayingPlatter.materialrecipe": {
+  "baseMaterial": {
+   "materialFiltering": {
+    "backdropScale": 0.1,
+    "blurRadius": 4.0,
+    "brightness": 0.06,
+    "saturation": 1.3
+   }
+  },
+  "materialSettingsVersion": 2
+ },
+ "System/Library/PrivateFrameworks/PebbleNowPlaying.framework/nowPlayingPlatter.materialrecipe": {
+  "baseMaterial": {
+   "materialFiltering": {
+    "backdropScale": 0.1,
+    "blurRadius": 4.0,
+    "brightness": 0.06,
+    "saturation": 1.3
+   }
+  },
+  "materialSettingsVersion": 2
+ },
+ "System/Library/PrivateFrameworks/PebbleUI.framework/expandedMenu.materialrecipe": {
+  "baseMaterial": {
+   "materialFiltering": {
+    "backdropScale": 1,
+    "blurAtEnd": true,
+    "blurRadius": 2.0,
+    "zoom": 0.02
+   }
+  },
+  "materialSettingsVersion": 2
+ },
+ "System/Library/PrivateFrameworks/PebbleUI.framework/passthrough.materialrecipe": {
+  "baseMaterial": {
+   "materialFiltering": {
+    "colorMatrix": {
+     "m11": 1.0000001,
+     "m12": 0.0,
+     "m13": 0.0,
+     "m14": 0.0,
+     "m15": 0.0,
+     "m21": 0.0,
+     "m22": 1.0,
+     "m23": 0.0,
+     "m24": 0.0,
+     "m25": 0.0,
+     "m31": 0.0,
+     "m32": 0.0,
+     "m33": 1.0,
+     "m34": 0.0,
+     "m35": 0.0,
+     "m41": 0.0,
+     "m42": 0.0,
+     "m43": 0.0,
+     "m44": 1.0,
+     "m45": 0.0
+    }
+   }
+  },
+  "materialSettingsVersion": 2
+ },
+ "System/Library/PrivateFrameworks/PhotosUIPrivate.framework/editingButtonDark.materialrecipe": {
+  "baseMaterial": {
+   "materialFiltering": {
+    "backdropScale": 0.125,
+    "blurAtEnd": true,
+    "blurRadius": 30,
+    "brightness": -0.02,
+    "luminanceAmount": 0.5,
+    "luminanceValues": [
+     0.29,
+     -0.2,
+     0.375,
+     0.65
+    ],
+    "saturation": 1.6
+   }
+  },
+  "materialSettingsVersion": 2
+ },
+ "System/Library/PrivateFrameworks/PhotosUIPrivate.framework/editingButtonLight.materialrecipe": {
+  "baseMaterial": {
+   "materialFiltering": {
+    "backdropScale": 0.125,
+    "blurAtEnd": true,
+    "blurRadius": 30,
+    "brightness": 0.12,
+    "luminanceAmount": 0.5,
+    "luminanceValues": [
+     0.3,
+     0.5,
+     1,
+     0.77
+    ],
+    "saturation": 1.8
+   }
+  },
+  "materialSettingsVersion": 2
+ },
+ "System/Library/PrivateFrameworks/PosterKit.framework/editingButtonDark.materialrecipe": {
+  "baseMaterial": {
+   "materialFiltering": {
+    "backdropScale": 0.125,
+    "blurAtEnd": true,
+    "blurRadius": 30,
+    "brightness": -0.02,
+    "luminanceAmount": 0.5,
+    "luminanceValues": [
+     0.29,
+     -0.2,
+     0.375,
+     0.65
+    ],
+    "saturation": 1.6
+   }
+  },
+  "materialSettingsVersion": 2
+ },
+ "System/Library/PrivateFrameworks/PosterKit.framework/editingButtonLight.materialrecipe": {
+  "baseMaterial": {
+   "materialFiltering": {
+    "backdropScale": 0.125,
+    "blurAtEnd": true,
+    "blurRadius": 30,
+    "brightness": 0.12,
+    "luminanceAmount": 0.5,
+    "luminanceValues": [
+     0.3,
+     0.5,
+     1,
+     0.77
+    ],
+    "saturation": 1.8
+   }
+  },
+  "materialSettingsVersion": 2
+ },
+ "System/Library/PrivateFrameworks/PosterKit.framework/widgetGalleryPlatterDark.visualstyleset": {
+  "primary": "widgetGalleryPlatter",
+  "styles": {
+   "widgetGalleryPlatter": {
+    "blending": {
+     "compositingFilter": "plusD"
+    },
+    "tinting": {
+     "tintColor": {
+      "alpha": 1,
+      "white": 0.92
+     }
+    }
+   }
+  },
+  "visualStyleSetVersion": 1
+ },
+ "System/Library/PrivateFrameworks/PosterKit.framework/widgetGalleryPlatterLight.visualstyleset": {
+  "primary": "widgetGalleryPlatter",
+  "styles": {
+   "widgetGalleryPlatter": {
+    "blending": {
+     "compositingFilter": "plusD"
+    },
+    "tinting": {
+     "tintColor": {
+      "alpha": 1,
+      "white": 0.7
+     }
+    }
+   }
+  },
+  "visualStyleSetVersion": 1
+ },
+ "System/Library/PrivateFrameworks/PosterUIFoundation.framework/editingButtonDark.materialrecipe": {
+  "baseMaterial": {
+   "materialFiltering": {
+    "backdropScale": 0.125,
+    "blurAtEnd": true,
+    "blurRadius": 30,
+    "brightness": -0.02,
+    "luminanceAmount": 0.5,
+    "luminanceValues": [
+     0.29,
+     -0.2,
+     0.375,
+     0.65
+    ],
+    "saturation": 1.6
+   }
+  },
+  "materialSettingsVersion": 2
+ },
+ "System/Library/PrivateFrameworks/PosterUIFoundation.framework/editingButtonLight.materialrecipe": {
+  "baseMaterial": {
+   "materialFiltering": {
+    "backdropScale": 0.125,
+    "blurAtEnd": true,
+    "blurRadius": 30,
+    "brightness": 0.12,
+    "luminanceAmount": 0.5,
+    "luminanceValues": [
+     0.3,
+     0.5,
+     1,
+     0.77
+    ],
+    "saturation": 1.8
+   }
+  },
+  "materialSettingsVersion": 2
+ },
+ "System/Library/PrivateFrameworks/PosterUIFoundation.framework/homeScreenLegibility.materialrecipe": {
+  "baseMaterial": {
+   "materialFiltering": {
+    "backdropScale": 0.25,
+    "blurAtEnd": true,
+    "blurRadius": 25
+   },
+   "tinting": {
+    "tintAlpha": 0.05,
+    "tintColor": {
+     "alpha": 1.0,
+     "white": 0
+    }
+   }
+  },
+  "materialSettingsVersion": 2
+ },
+ "System/Library/PrivateFrameworks/SiriSharedUI.framework/fullScreenBannerBackground.materialrecipe": {
+  "baseMaterial": {
+   "materialFiltering": {
+    "backdropScale": 0.25,
+    "blurRadius": 30.0,
+    "zoom": 0.05
+   },
+   "tinting": {
+    "tintAlpha": 0.25,
+    "tintColor": {
+     "alpha": 1.0,
+     "white": 0
+    }
+   }
+  },
+  "materialSettingsVersion": 2
+ },
+ "System/Library/PrivateFrameworks/SpringBoardFoundation.framework/addSheetFeatherBlur.materialrecipe": {
+  "baseMaterial": {
+   "materialFiltering": {
+    "blurAtEnd": true,
+    "blurRadius": 3,
+    "variableBlurInputMaskName": "blurgradient"
+   }
+  },
+  "materialSettingsVersion": 2
+ },
+ "System/Library/PrivateFrameworks/SpringBoardFoundation.framework/controlCenterFeatherBlur.materialrecipe": {
+  "baseMaterial": {
+   "materialFiltering": {
+    "blurAtEnd": true,
+    "blurRadius": 3,
+    "variableBlurInputMaskName": "blurgradient"
+   }
+  },
+  "materialSettingsVersion": 2,
+  "styles": {
+   "fill": "moduleFill",
+   "stroke": "moduleStroke"
+  }
+ },
+ "System/Library/PrivateFrameworks/SpringBoardFoundation.framework/coverSheetStatusBarFeatherBlur-noNotch.materialrecipe": {
+  "baseMaterial": {
+   "materialFiltering": {
+    "blurAtEnd": true,
+    "blurRadius": 3,
+    "variableBlurInputMaskName": "sb_blur_nonotch"
+   }
+  },
+  "materialSettingsVersion": 2
+ },
+ "System/Library/PrivateFrameworks/SpringBoardFoundation.framework/coverSheetStatusBarFeatherBlur.materialrecipe": {
+  "baseMaterial": {
+   "materialFiltering": {
+    "blurAtEnd": true,
+    "blurRadius": 3,
+    "variableBlurInputMaskName": "sb_blur_notch"
+   }
+  },
+  "materialSettingsVersion": 2
+ },
+ "System/Library/PrivateFrameworks/SpringBoardFoundation.framework/librarySearchFeatherBlur.materialrecipe": {
+  "baseMaterial": {
+   "materialFiltering": {
+    "blurAtEnd": true,
+    "blurRadius": 2,
+    "variableBlurInputMaskName": "librarySearchBlurGradient"
+   }
+  },
+  "materialSettingsVersion": 2
+ },
+ "System/Library/PrivateFrameworks/SpringBoardFoundation.framework/overlayFeatherBlur.materialrecipe": {
+  "baseMaterial": {
+   "materialFiltering": {
+    "blurAtEnd": true,
+    "blurRadius": 2,
+    "variableBlurInputMaskName": "blurgradient"
+   }
+  },
+  "materialSettingsVersion": 2
+ },
+ "System/Library/PrivateFrameworks/SpringBoardHome.framework/activityAmbientBackground.descendantrecipe": {
+  "ancestorRecipe": "homeScreenOverlay",
+  "descendantDescription": {
+   "baseMaterial": {
+    "materialFiltering": {
+     "zoom": 0.1
+    }
+   }
+  }
+ },
+ "System/Library/PrivateFrameworks/SpringBoardHome.framework/coplanarLeadingTrailingBackgroundBlur.materialrecipe": {
+  "baseMaterial": {
+   "materialFiltering": {
+    "blurRadius": 9,
+    "brightness": -0.02,
+    "saturation": 1.1
+   }
+  },
+  "materialSettingsVersion": 2
+ },
+ "System/Library/PrivateFrameworks/SpringBoardHome.framework/folderDark.materialrecipe": {
+  "baseMaterial": {
+   "materialFiltering": {
+    "backdropScale": 0.125,
+    "blurAtEnd": true,
+    "blurRadius": 30,
+    "brightness": -0.02,
+    "luminanceAmount": 0.5,
+    "luminanceValues": [
+     0.29,
+     -0.2,
+     0.375,
+     0.65
+    ],
+    "saturation": 1.6
+   }
+  },
+  "materialSettingsVersion": 2
+ },
+ "System/Library/PrivateFrameworks/SpringBoardHome.framework/folderDarkSimplified.materialrecipe": {
+  "baseMaterial": {
+   "materialFiltering": {
+    "backdropScale": 1.0,
+    "colorMatrix": {
+     "m11": 0.338712,
+     "m12": -0.183333,
+     "m13": -0.0353788,
+     "m14": 0,
+     "m15": 0.132,
+     "m21": -0.0932292,
+     "m22": 0.248869,
+     "m23": -0.0356397,
+     "m24": 0,
+     "m25": 0.132,
+     "m31": -0.0934902,
+     "m32": -0.182942,
+     "m33": 0.396432,
+     "m34": 0,
+     "m35": 0.132,
+     "m41": -0.2392,
+     "m42": -0.4696,
+     "m43": -0.0912,
+     "m44": 1,
+     "m45": 0.0
+    }
+   }
+  },
+  "materialSettingsVersion": 2
+ },
+ "System/Library/PrivateFrameworks/SpringBoardHome.framework/folderExpandedBackgroundApp.descendantrecipe": {
+  "ancestorRecipe": "folderExpandedBackgroundHome",
+  "descendantDescription": {
+   "baseMaterial": {
+    "tinting": {
+     "tintAlpha": 0.4,
+     "tintColor": {
+      "alpha": 1.0,
+      "white": 0.1568627451
+     }
+    }
+   }
+  }
+ },
+ "System/Library/PrivateFrameworks/SpringBoardHome.framework/folderExpandedBackgroundHome.materialrecipe": {
+  "baseMaterial": {
+   "materialFiltering": {
+    "backdropScale": 0.25,
+    "blurRadius": 9
+   },
+   "tinting": {
+    "tintAlpha": 0.25,
+    "tintColor": {
+     "alpha": 1.0,
+     "white": 0.1568627451
+    }
+   }
+  },
+  "materialSettingsVersion": 2
+ },
+ "System/Library/PrivateFrameworks/SpringBoardHome.framework/folderExpandedBackgroundHomeSimplified.materialrecipe": {
+  "baseMaterial": {
+   "materialFiltering": {
+    "backdropScale": 0.25,
+    "blurRadius": 30,
+    "saturation": "1.15"
+   },
+   "tinting": {
+    "tintAlpha": 0.25,
+    "tintColor": {
+     "alpha": 1.0,
+     "white": 0.1568627451
+    }
+   }
+  },
+  "materialSettingsVersion": 2
+ },
+ "System/Library/PrivateFrameworks/SpringBoardHome.framework/folderExpandedDark.descendantrecipe": {
+  "ancestorRecipe": "folderDark",
+  "descendantDescription": {
+   "baseMaterial": {
+    "materialFiltering": {
+     "backdropScale": 0.05,
+     "blurRadius": 35
+    }
+   }
+  }
+ },
+ "System/Library/PrivateFrameworks/SpringBoardHome.framework/folderExpandedLight.descendantrecipe": {
+  "ancestorRecipe": "folderLight",
+  "descendantDescription": {
+   "baseMaterial": {
+    "materialFiltering": {
+     "backdropScale": 0.05,
+     "luminanceValues": [
+      0.3,
+      0.5,
+      1,
+      0.65
+     ],
+     "saturation": 1.9
+    }
+   }
+  }
+ },
+ "System/Library/PrivateFrameworks/SpringBoardHome.framework/folderLight.materialrecipe": {
+  "baseMaterial": {
+   "materialFiltering": {
+    "backdropScale": 0.125,
+    "blurAtEnd": true,
+    "blurRadius": 30,
+    "brightness": 0.12,
+    "luminanceAmount": 0.5,
+    "luminanceValues": [
+     0.3,
+     0.5,
+     1,
+     0.77
+    ],
+    "saturation": 1.8
+   }
+  },
+  "materialSettingsVersion": 2
+ },
+ "System/Library/PrivateFrameworks/SpringBoardHome.framework/folderLightSimplified.materialrecipe": {
+  "baseMaterial": {
+   "materialFiltering": {
+    "backdropScale": 1.0,
+    "colorMatrix": {
+     "m11": 0.805949,
+     "m12": -0.381401,
+     "m13": -0.073548,
+     "m14": 0,
+     "m15": 0.5545,
+     "m21": -0.193915,
+     "m22": 0.619067,
+     "m23": -0.074152,
+     "m24": 0,
+     "m25": 0.5545,
+     "m31": -0.194519,
+     "m32": -0.380495,
+     "m33": 0.926014,
+     "m34": 0,
+     "m35": 0.5545,
+     "m41": 0.1794,
+     "m42": 0.3522,
+     "m43": 0.0684,
+     "m44": 1,
+     "m45": -0.6
+    }
+   }
+  },
+  "materialSettingsVersion": 2
+ },
+ "System/Library/PrivateFrameworks/SpringBoardHome.framework/homeScreenOverlay.materialrecipe": {
+  "baseMaterial": {
+   "materialFiltering": {
+    "backdropScale": 0.25,
+    "blurRadius": 30.0,
+    "zoom": 0.05
+   },
+   "tinting": {
+    "tintAlpha": 0.25,
+    "tintColor": {
+     "alpha": 1.0,
+     "white": 0
+    }
+   }
+  },
+  "materialSettingsVersion": 2
+ },
+ "System/Library/PrivateFrameworks/SpringBoardHome.framework/homeScreenOverlayLibrarySearch.descendantrecipe": {
+  "ancestorRecipe": "homeScreenOverlay",
+  "descendantDescription": {
+   "baseMaterial": {
+    "materialFiltering": {
+     "brightness": -0.025
+    }
+   }
+  }
+ },
+ "System/Library/PrivateFrameworks/SpringBoardHome.framework/knowledgeBackgroundDarkZoomed.descendantrecipe": {
+  "ancestorRecipe": "knowledgeBackgroundDark",
+  "descendantDescription": {
+   "baseMaterial": {
+    "materialFiltering": {
+     "zoom": 0.05
+    }
+   }
+  }
+ },
+ "System/Library/PrivateFrameworks/SpringBoardHome.framework/knowledgeBackgroundZoomed.descendantrecipe": {
+  "ancestorRecipe": "knowledgeBackground",
+  "descendantDescription": {
+   "baseMaterial": {
+    "materialFiltering": {
+     "zoom": 0.05
+    }
+   }
+  }
+ },
+ "System/Library/PrivateFrameworks/SpringBoardHome.framework/librarySearchBackgroundSimplified.visualstyleset": {
+  "secondary": "librarySearchBackgroundSimplifiedSecondary",
+  "styles": {
+   "librarySearchBackgroundSimplifiedSecondary": {
+    "filtering": {
+     "filterProperties": {
+      "blueYellowContrast": -0.25,
+      "darkenAll": 0.2,
+      "darkenShadowHighlights": 0.0,
+      "redGreenContrast": -0.25,
+      "saturationAdjustment": 0.25
+     },
+     "filterType": "vibrantColorMatrix"
+    },
+    "tinting": {
+     "tintColor": {
+      "alpha": 1.0,
+      "white": 0.7254901961
+     }
+    }
+   }
+  },
+  "visualStyleSetVersion": 1
+ },
+ "System/Library/PrivateFrameworks/SpringBoardHome.framework/personDetailBackground.materialrecipe": {
+  "baseMaterial": {
+   "materialFiltering": {
+    "blurAtEnd": true,
+    "blurRadius": 7
+   }
+  },
+  "materialSettingsVersion": 2
+ },
+ "System/Library/PrivateFrameworks/SpringBoardHome.framework/podBackgroundViewDark.visualstyleset": {
+  "secondary": "podBackgroundDarkSecondary",
+  "styles": {
+   "podBackgroundDarkSecondary": {
+    "filtering": {
+     "filterProperties": {
+      "inputColorMatrix": {
+       "m11": 0.4274,
+       "m12": -0.350518,
+       "m13": -0.0677564,
+       "m14": 0,
+       "m15": 0.164089,
+       "m21": -0.178326,
+       "m22": 0.255574,
+       "m23": -0.0681223,
+       "m24": 0,
+       "m25": 0.164089,
+       "m31": -0.178692,
+       "m32": -0.349969,
+       "m33": 0.537786,
+       "m34": 0,
+       "m35": 0.164089,
+       "m41": -0.163371,
+       "m42": -0.316695,
+       "m43": -0.0631333,
+       "m44": 1,
+       "m45": -0.2434
+      }
+     },
+     "filterType": "vibrantColorMatrix"
+    },
+    "tinting": {
+     "tintColor": {
+      "alpha": 1.0,
+      "white": 0.7254901961
+     }
+    }
+   }
+  },
+  "visualStyleSetVersion": 1
+ },
+ "System/Library/PrivateFrameworks/SpringBoardHome.framework/podBackgroundViewLight.visualstyleset": {
+  "secondary": "podBackgroundLightSecondary",
+  "styles": {
+   "podBackgroundLightSecondary": {
+    "filtering": {
+     "filterProperties": {
+      "inputColorMatrix": {
+       "m11": 0.994996,
+       "m12": 0.408891,
+       "m13": 0.0798212,
+       "m14": 0,
+       "m15": 0.303892,
+       "m21": 0.208559,
+       "m22": 1.1958,
+       "m23": 0.0793461,
+       "m24": 0,
+       "m25": 0.303892,
+       "m31": 0.208084,
+       "m32": 0.409603,
+       "m33": 0.866021,
+       "m34": 0,
+       "m35": 0.303892,
+       "m41": -0.248182,
+       "m42": -0.487184,
+       "m43": -0.0946347,
+       "m44": 1,
+       "m45": -0.17
+      }
+     },
+     "filterType": "vibrantColorMatrix"
+    },
+    "tinting": {
+     "tintColor": {
+      "alpha": 1.0,
+      "white": 0.7254901961
+     }
+    }
+   }
+  },
+  "visualStyleSetVersion": 1
+ },
+ "System/Library/PrivateFrameworks/SpringBoardHome.framework/stackConfigurationBackground.materialrecipe": {
+  "baseMaterial": {
+   "materialFiltering": {
+    "backdropScale": 0.25,
+    "blurAtEnd": true,
+    "blurRadius": 20
+   }
+  },
+  "materialSettingsVersion": 2
+ },
+ "System/Library/PrivateFrameworks/SpringBoardHome.framework/stackConfigurationForeground.materialrecipe": {
+  "baseMaterial": {
+   "materialFiltering": {
+    "backdropScale": 0.2,
+    "blurAtEnd": true,
+    "blurRadius": 35,
+    "saturation": 1.2
+   }
+  },
+  "materialSettingsVersion": 2
+ },
+ "System/Library/PrivateFrameworks/SpringBoardHome.framework/widgetConfigurationBackground.materialrecipe": {
+  "baseMaterial": {
+   "materialFiltering": {
+    "blurAtEnd": true,
+    "blurRadius": 10
+   }
+  },
+  "materialSettingsVersion": 2
+ }
+}

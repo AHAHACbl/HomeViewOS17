@@ -1,0 +1,151 @@
+
+// ===== FUNCTION compositeNode =====
+// args: ptr addrspace(1) %0, ptr addrspace(1) %1, ptr addrspace(1) %2, ptr addrspace(2) noundef readonly align 4 captures(none) dereferenceable(4) "air-buffer-no-alias" %3, ptr addrspace(2) noundef readonly align 16 captures(none) dereferenceable(80) "air-buffer-no-alias" %4, ptr addrspace(2) noundef readonly align 16 captures(none) dereferenceable(80) "air-buffer-no-alias" %5, ptr addrspace(2) noundef readonly align 16 captures(none) dereferenceable(80) "air-buffer-no-alias" %6, <2 x i32> noundef %7
+  %9 = cast<air.convert.f.v2f32.u.v2i32>(%7)
+  %10 = %9 + splat (float 5.000000e-01)
+  %11 = get_width_texture_2d(readonly captures(none) %0, 0)
+  %12 = cast<air.convert.f.f32.u.i32>(%11)
+  %13 = ins(undef, [0]=%12)
+  %14 = get_height_texture_2d(readonly captures(none) %0, 0)
+  %15 = cast<air.convert.f.f32.u.i32>(%14)
+  %16 = ins(%13, [1]=%15)
+  %17 = %10 / %16
+  %18 = sample_texture_2d.v4f16(readonly captures(none) %1, readonly captures(none) @__air_sampler_state, %17, true, zeroinitializer, false, 0.000000e+00, 0.000000e+00, 0)
+  %19 = %18.f0
+  %21 = s_ColorMatrixNodeShaderArgument.col1To4  // <4 x float> @0
+  %23 = s_ColorMatrixNodeShaderArgument.col1To4  // <4 x float> @0
+  %25 = s_ColorMatrixNodeShaderArgument.col1To4  // <4 x float> @0
+  %27 = s_ColorMatrixNodeShaderArgument.col1To4  // <4 x float> @0
+  %29 = s_ColorMatrixNodeShaderArgument.col5  // <4 x float> @64
+  %30 = cast<air.convert.f.v4f16.f.v4f32>(%21)
+  %31 = cast<air.convert.f.v4f16.f.v4f32>(%23)
+  %32 = cast<air.convert.f.v4f16.f.v4f32>(%25)
+  %33 = cast<air.convert.f.v4f16.f.v4f32>(%27)
+  %34 = dot(%19, %30)
+  %35 = ins(undef, [0]=%34)
+  %36 = dot(%19, %31)
+  %37 = ins(%35, [1]=%36)
+  %38 = dot(%19, %32)
+  %39 = ins(%37, [2]=%38)
+  %40 = dot(%19, %33)
+  %41 = ins(%39, [3]=%40)
+  %42 = cast<air.convert.f.v4f16.f.v4f32>(%29)
+  %43 = %41 + %42
+  %44 = sample_texture_2d.v4f16(readonly captures(none) %2, readonly captures(none) @__air_sampler_state, %17, true, zeroinitializer, false, 0.000000e+00, 0.000000e+00, 0)
+  %45 = %44.f0
+  %47 = s_ColorMatrixNodeShaderArgument.col1To4  // <4 x float> @0
+  %49 = s_ColorMatrixNodeShaderArgument.col1To4  // <4 x float> @0
+  %51 = s_ColorMatrixNodeShaderArgument.col1To4  // <4 x float> @0
+  %53 = s_ColorMatrixNodeShaderArgument.col1To4  // <4 x float> @0
+  %55 = s_ColorMatrixNodeShaderArgument.col5  // <4 x float> @64
+  %56 = cast<air.convert.f.v4f16.f.v4f32>(%47)
+  %57 = cast<air.convert.f.v4f16.f.v4f32>(%49)
+  %58 = cast<air.convert.f.v4f16.f.v4f32>(%51)
+  %59 = cast<air.convert.f.v4f16.f.v4f32>(%53)
+  %60 = dot(%45, %56)
+  %61 = ins(undef, [0]=%60)
+  %62 = dot(%45, %57)
+  %63 = ins(%61, [1]=%62)
+  %64 = dot(%45, %58)
+  %65 = ins(%63, [2]=%64)
+  %66 = dot(%45, %59)
+  %67 = ins(%65, [3]=%66)
+  %68 = cast<air.convert.f.v4f16.f.v4f32>(%55)
+  %69 = %67 + %68
+  %70 = load i32, ptr addrspace(2) %3, align 4
+  switch i32 %70, label %119 [
+  i32 0, label %71
+  i32 1, label %96
+  i32 2, label %110
+  i32 3, label %112
+  i32 4, label %114
+  i32 5, label %117
+  ]
+
+71:
+  %72 = %43[3]
+  %73 = %69[3]
+  %74 = 1 - %72
+  %75 = %73 * %74
+  %76 = %75 + %72
+  %77 = %76 ogt 0
+  br i1 %77, label %78, label %92
+
+78:
+  %79 = shufflevector <4 x half> %43, <4 x half> undef, <3 x i32> <i32 0, i32 1, i32 2>
+  %80 = shufflevector <4 x half> %43, <4 x half> undef, <3 x i32> <i32 3, i32 3, i32 3>
+  %81 = %79 * %80
+  %82 = shufflevector <4 x half> %69, <4 x half> undef, <3 x i32> <i32 0, i32 1, i32 2>
+  %83 = shufflevector <4 x half> %69, <4 x half> undef, <3 x i32> <i32 3, i32 3, i32 3>
+  %84 = ins(undef, [0]=%74)
+  %85 = shufflevector <3 x half> %84, <3 x half> undef, <3 x i32> zeroinitializer
+  %86 = %83 * %85
+  %87 = %86 * %82
+  %88 = %87 + %81
+  %89 = ins(undef, [0]=%76)
+  %90 = shufflevector <3 x half> %89, <3 x half> undef, <3 x i32> zeroinitializer
+  %91 = %88 / %90
+  br label %92
+
+92:
+  %93 = phi(fast <3 x half> [ %91, %78 ], [ zeroinitializer, %71 ])
+  %94 = shufflevector <3 x half> %93, <3 x half> undef, <4 x i32> <i32 0, i32 1, i32 2, i32 undef>
+  %95 = ins(%94, [3]=%76)
+  br label %119
+
+96:
+  %97 = %43[3]
+  %98 = %69[3]
+  %99 = 1 - %97
+  %100 = %98 * %99
+  %101 = %100 + %97
+  %102 = shufflevector <4 x half> %43, <4 x half> undef, <3 x i32> <i32 0, i32 1, i32 2>
+  %103 = shufflevector <4 x half> %69, <4 x half> undef, <3 x i32> <i32 0, i32 1, i32 2>
+  %104 = ins(undef, [0]=%99)
+  %105 = shufflevector <3 x half> %104, <3 x half> undef, <3 x i32> zeroinitializer
+  %106 = %103 * %105
+  %107 = %106 + %102
+  %108 = shufflevector <3 x half> %107, <3 x half> undef, <4 x i32> <i32 0, i32 1, i32 2, i32 undef>
+  %109 = ins(%108, [3]=%101)
+  br label %119
+
+110:
+  %111 = %69 + %43
+  br label %119
+
+112:
+  %113 = %43 - %69
+  br label %119
+
+114:
+  %115 = %69 + %43
+  %116 = %115 * splat (half 0.5)
+  br label %119
+
+117:
+  %118 = %69 * %43
+  br label %119
+
+119:
+  %120 = phi(<4 x half> [ undef, %8 ], [ %118, %117 ], [ %116, %114 ], [ %113, %112 ], [ %111, %110 ], [ %109, %96 ], [ %95, %92 ])
+  %122 = s_ColorMatrixNodeShaderArgument.col1To4  // <4 x float> @0
+  %124 = s_ColorMatrixNodeShaderArgument.col1To4  // <4 x float> @0
+  %126 = s_ColorMatrixNodeShaderArgument.col1To4  // <4 x float> @0
+  %128 = s_ColorMatrixNodeShaderArgument.col1To4  // <4 x float> @0
+  %130 = s_ColorMatrixNodeShaderArgument.col5  // <4 x float> @64
+  %131 = cast<air.convert.f.v4f16.f.v4f32>(%122)
+  %132 = cast<air.convert.f.v4f16.f.v4f32>(%124)
+  %133 = cast<air.convert.f.v4f16.f.v4f32>(%126)
+  %134 = cast<air.convert.f.v4f16.f.v4f32>(%128)
+  %135 = dot(%120, %131)
+  %136 = ins(undef, [0]=%135)
+  %137 = dot(%120, %132)
+  %138 = ins(%136, [1]=%137)
+  %139 = dot(%120, %133)
+  %140 = ins(%138, [2]=%139)
+  %141 = dot(%120, %134)
+  %142 = ins(%140, [3]=%141)
+  %143 = cast<air.convert.f.v4f16.f.v4f32>(%130)
+  %144 = %142 + %143
+  tail call void @air.write_texture_2d.v4f16(ptr addrspace(1) captures(none) %0, <2 x i32> %7, <4 x half> %144, i32 0, i32 2) #8, !alias.scope !28, !noalias !31
+  ret void

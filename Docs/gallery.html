@@ -1,0 +1,380 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HomeViewOS17 — Screenshots</title>
+<style>
+  :root {
+    --bg: #06070a;
+    --panel: rgba(255,255,255,.055);
+    --stroke: rgba(255,255,255,.12);
+    --text: #f5f5f7;
+    --muted: rgba(235,235,245,.6);
+    --accent: #64d2ff;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    color: var(--text);
+    font: 15px/1.45 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", Arial, sans-serif;
+    background:
+      radial-gradient(900px 600px at 8% -10%, rgba(255,196,140,.20), transparent 60%),
+      radial-gradient(900px 700px at 100% 0%, rgba(70,130,255,.22), transparent 60%),
+      radial-gradient(800px 700px at 55% 110%, rgba(180,90,255,.14), transparent 60%),
+      var(--bg);
+    min-height: 100vh;
+  }
+  header {
+    max-width: 1420px;
+    margin: 0 auto;
+    padding: 42px 28px 10px;
+  }
+  .eyebrow {
+    color: var(--accent);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: .14em;
+    text-transform: uppercase;
+  }
+  h1 {
+    font-size: clamp(28px, 4vw, 46px);
+    line-height: 1.05;
+    letter-spacing: -.02em;
+    margin: 10px 0 8px;
+    font-weight: 700;
+  }
+  .sub {
+    color: var(--muted);
+    max-width: 760px;
+    margin: 0 0 18px;
+    font-size: 15px;
+  }
+  .stats { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 16px; }
+  .pill {
+    border: 1px solid var(--stroke);
+    background: var(--panel);
+    border-radius: 999px;
+    padding: 6px 12px;
+    font-size: 12px;
+    color: rgba(255,255,255,.78);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+  }
+  main { max-width: 1420px; margin: 0 auto; padding: 12px 28px 80px; }
+  section { margin-top: 34px; }
+  h2 {
+    font-size: 20px;
+    letter-spacing: -.01em;
+    margin: 0 0 4px;
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+  }
+  h2 span { font-size: 12px; font-weight: 500; color: var(--muted); letter-spacing: 0; }
+  .rule { height: 1px; background: linear-gradient(90deg, var(--stroke), transparent); margin: 10px 0 16px; }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(232px, 1fr));
+    gap: 18px;
+  }
+  .card {
+    position: relative;
+    border: 1px solid var(--stroke);
+    background: var(--panel);
+    border-radius: 22px;
+    overflow: hidden;
+    padding: 8px;
+    cursor: zoom-in;
+    transition: transform .22s cubic-bezier(.2,.8,.2,1), border-color .22s, background .22s;
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+  }
+  .card:hover { transform: translateY(-3px) scale(1.012); border-color: rgba(255,255,255,.28); background: rgba(255,255,255,.085); }
+  .shot {
+    aspect-ratio: 9 / 13.2;
+    width: 100%;
+    border-radius: 15px;
+    overflow: hidden;
+    background: #000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .shot img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .meta { padding: 10px 6px 5px; }
+  .meta b { display: block; font-size: 13.5px; font-weight: 650; letter-spacing: -.005em; }
+  .meta small { color: var(--muted); font-size: 11.5px; }
+  .wide .grid { grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); }
+  .wide .shot { aspect-ratio: 1 / 1; }
+  .shader .grid { grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); }
+  .shader .shot { aspect-ratio: 1 / 1; }
+  footer { color: var(--muted); font-size: 12px; padding: 8px 28px 40px; max-width: 1420px; margin: 0 auto; }
+  /* Lightbox */
+  #lb {
+    position: fixed; inset: 0; z-index: 50; display: none;
+    background: rgba(0,0,0,.82);
+    backdrop-filter: blur(24px); -webkit-backdrop-filter: blur(24px);
+    align-items: center; justify-content: center;
+    padding: 26px;
+  }
+  #lb.on { display: flex; }
+  #lb .frame { display: flex; flex-direction: column; align-items: center; gap: 12px; max-height: 100%; }
+  #lb img {
+    max-width: min(92vw, 760px); max-height: 84vh; border-radius: 26px;
+    box-shadow: 0 30px 90px rgba(0,0,0,.65), 0 0 0 1px rgba(255,255,255,.16);
+    background: #000;
+  }
+  #lb .cap { color: rgba(255,255,255,.86); font-size: 14px; font-weight: 600; text-align: center; }
+  #lb .hint { color: var(--muted); font-size: 12px; margin-top: -5px; }
+  #lb button.close {
+    position: fixed; top: 18px; right: 20px; width: 40px; height: 40px; border-radius: 50%;
+    border: 1px solid rgba(255,255,255,.22); background: rgba(255,255,255,.12); color: white;
+    font-size: 20px; cursor: pointer;
+  }
+  #lb button.nav {
+    position: fixed; top: 50%; transform: translateY(-50%); width: 46px; height: 68px;
+    border-radius: 18px; border: 1px solid rgba(255,255,255,.18); background: rgba(255,255,255,.10);
+    color: white; font-size: 26px; cursor: pointer;
+  }
+  #lb button.prev { left: 18px; } #lb button.next { right: 18px; }
+  @media (max-width: 640px) {
+    header, main { padding-left: 16px; padding-right: 16px; }
+    .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="eyebrow">HomeViewOS17 · iPad Pro 11-inch Simulator · iOS 26 runtime</div>
+  <h1>Apple HomeView, rebuilt in Objective-C</h1>
+  <p class="sub">Captured from the running app: Liquid Glass faces, Widget Gallery, Control Center, 25 apps and system overlays. Click any screenshot to zoom.</p>
+  <div class="stats">
+    <span class="pill">11 Ambient Faces</span>
+    <span class="pill">21 Live Widgets</span>
+    <span class="pill">25 Interactive Apps</span>
+    <span class="pill">18 Metal Entry Points</span>
+    <span class="pill">119 Firmware Material Recipes</span>
+    <span class="pill">658 Original Assets</span>
+  </div>
+</header>
+
+<main>
+  <section>
+    <h2>Home Stage &amp; Shell <span>Home Modular · Cobalt wallpaper · fullscreen mode · Red Night</span></h2>
+    <div class="rule"></div>
+    <div class="grid">
+      <figure class="card" data-src="screenshots/home_modular.jpg" data-cap="Home Modular — original HomeFace wallpaper, reticles, clock art and garden camera">
+        <div class="shot"><img src="screenshots/home_modular.jpg" alt="Home Modular face"></div>
+        <figcaption class="meta"><b>Home Modular</b><small>Real wallpapers, reticles, clock & camera art</small></figcaption>
+      </figure>
+      <figure class="card" data-src="screenshots/home_cobalt.jpg" data-cap="Home Modular — Cobalt wallpaper variant with Liquid Glass tiles">
+        <div class="shot"><img src="screenshots/home_cobalt.jpg" alt="Home Modular cobalt"></div>
+        <figcaption class="meta"><b>Home Modular · Cobalt</b><small>Alternate firmware wallpaper look</small></figcaption>
+      </figure>
+      <figure class="card" data-src="screenshots/fullscreen.jpg" data-cap="Fullscreen iOS 17 stage mode — 4:3 centered HomeFace reticle">
+        <div class="shot"><img src="screenshots/fullscreen.jpg" alt="Fullscreen stage"></div>
+        <figcaption class="meta"><b>Fullscreen Stage Mode</b><small>Square reticle centered on 4:3 display</small></figcaption>
+      </figure>
+      <figure class="card" data-src="screenshots/red_night.jpg" data-cap="Red Night Mode — RedModeTrait optical transform across faces and glass">
+        <div class="shot"><img src="screenshots/red_night.jpg" alt="Red Night mode"></div>
+        <figcaption class="meta"><b>Red Night Mode</b><small>RedModeTrait crimson optical transform</small></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section>
+    <h2>App &amp; Widget Drawer <span>25 apps · 2 Smart Stacks · 4 icon materials</span></h2>
+    <div class="rule"></div>
+    <div class="grid">
+      <figure class="card" data-src="screenshots/drawer.jpg" data-cap="Charcuterie swipe-up drawer — authentic app icons, greeting, Smart Stacks and Widgets button">
+        <div class="shot"><img src="screenshots/drawer.jpg" alt="App and widget drawer"></div>
+        <figcaption class="meta"><b>Charcuterie Drawer</b><small>25 apps, Smart Stacks, Widget Gallery entry</small></figcaption>
+      </figure>
+      <figure class="card" data-src="screenshots/cupboard.jpg" data-cap="CupBoard Control Center — reconstructed sun/volume glyphs, glass tiles and Now Playing">
+        <div class="shot"><img src="screenshots/cupboard.jpg" alt="CupBoard Control Center"></div>
+        <figcaption class="meta"><b>CupBoard Control Center</b><small>Liquid Glass sliders & original glyph state machines</small></figcaption>
+      </figure>
+      <figure class="card" data-src="screenshots/rushmore.jpg" data-cap="Rushmore face switcher at 0.78× with Customize, Widgets and Add Face">
+        <div class="shot"><img src="screenshots/rushmore.jpg" alt="Rushmore face switcher"></div>
+        <figcaption class="meta"><b>Rushmore Switcher</b><small>0.78× carousel, customizer & gallery</small></figcaption>
+      </figure>
+      <figure class="card" data-src="screenshots/widgets.jpg" data-cap="Chrono Widget Gallery — all 21 live widget kinds with category filter">
+        <div class="shot"><img src="screenshots/widgets.jpg" alt="Widget gallery"></div>
+        <figcaption class="meta"><b>Widget Gallery</b><small>21 live widgets, filters & full preview</small></figcaption>
+      </figure>
+      <figure class="card" data-src="screenshots/widget_preview.jpg" data-cap="Widget Gallery preview — Check In live widget with Add Widget / Open App">
+        <div class="shot"><img src="screenshots/widget_preview.jpg" alt="Check In widget preview"></div>
+        <figcaption class="meta"><b>Widget Preview</b><small>Liquid Glass preview + Add Widget</small></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section>
+    <h2>Faces <span>Every face rendered in the simulator</span></h2>
+    <div class="rule"></div>
+    <div class="grid">
+      <figure class="card" data-src="screenshots/face_modular.jpg" data-cap="Modular — Smart Stacks with blue glass theme and Liquid Glass card style">
+        <div class="shot"><img src="screenshots/face_modular.jpg" alt="Modular face"></div>
+        <figcaption class="meta"><b>Modular</b><small>2×2 Smart Stacks · Liquid Glass cards</small></figcaption>
+      </figure>
+      <figure class="card" data-src="screenshots/face_weather.jpg" data-cap="Weather — original WeatherFace StandBy render + condition glyphs + live metrics">
+        <div class="shot"><img src="screenshots/face_weather.jpg" alt="Weather face"></div>
+        <figcaption class="meta"><b>Weather</b><small>Original StandBy art & condition glyph</small></figcaption>
+      </figure>
+      <figure class="card" data-src="screenshots/face_flow.jpg" data-cap="Flow — 8-pass GPU Navier–Stokes fluid with face.json Hermite ramps and glass numerals">
+        <div class="shot"><img src="screenshots/face_flow.jpg" alt="Flow face"></div>
+        <figcaption class="meta"><b>Flow</b><small>GPU Navier–Stokes + Hermite ramps</small></figcaption>
+      </figure>
+      <figure class="card" data-src="screenshots/face_fade.jpg" data-cap="Fade — Dimensional Analog GPU heightfield dial with upright sculpted numerals and 3D hands">
+        <div class="shot"><img src="screenshots/face_fade.jpg" alt="Fade face"></div>
+        <figcaption class="meta"><b>Fade</b><small>GPU heightfield & 3D hand lighting</small></figcaption>
+      </figure>
+      <figure class="card" data-src="screenshots/face_analog.jpg" data-cap="Analog — Forest Modern look with live sweeping hands">
+        <div class="shot"><img src="screenshots/face_analog.jpg" alt="Analog face"></div>
+        <figcaption class="meta"><b>Analog</b><small>8 looks · 6 fonts · 3 styles</small></figcaption>
+      </figure>
+      <figure class="card" data-src="screenshots/face_cameras.jpg" data-cap="Home Cameras — 4-up live camera grid using the original CameraFace backyard still">
+        <div class="shot"><img src="screenshots/face_cameras.jpg" alt="Home Cameras face"></div>
+        <figcaption class="meta"><b>Home Cameras</b><small>Original CameraFace still, 4-up grid</small></figcaption>
+      </figure>
+      <figure class="card" data-src="screenshots/face_snoopy.jpg" data-cap="Snoopy — original suppertime frame animation, original date mask and look palette">
+        <div class="shot"><img src="screenshots/face_snoopy.jpg" alt="Snoopy face"></div>
+        <figcaption class="meta"><b>Snoopy</b><small>277 original frames + date masks</small></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section>
+    <h2>Native Apps <span>Rich Objective-C controllers</span></h2>
+    <div class="rule"></div>
+    <div class="grid">
+      <figure class="card" data-src="screenshots/app_checkin.jpg" data-cap="Check In — active countdown ring with live Check In progress">
+        <div class="shot"><img src="screenshots/app_checkin.jpg" alt="Check In app"></div>
+        <figcaption class="meta"><b>Check In</b><small>Live countdown ring & contacts</small></figcaption>
+      </figure>
+      <figure class="card" data-src="screenshots/app_intercom.jpg" data-cap="Intercom — room picker, Hold to Talk button, animated waveform and announcement feed">
+        <div class="shot"><img src="screenshots/app_intercom.jpg" alt="Intercom app"></div>
+        <figcaption class="meta"><b>Intercom</b><small>Hold-to-talk, rooms, announcements</small></figcaption>
+      </figure>
+      <figure class="card" data-src="screenshots/app_facetime.jpg" data-cap="FaceTime — call stage, self PiP, Center Stage badge and glass call controls">
+        <div class="shot"><img src="screenshots/app_facetime.jpg" alt="FaceTime app"></div>
+        <figcaption class="meta"><b>FaceTime</b><small>Call controls, PiP, reactions</small></figcaption>
+      </figure>
+      <figure class="card" data-src="screenshots/app_findmy.jpg" data-cap="Find My — radar sweep, items and people with distance detail and Play Sound">
+        <div class="shot"><img src="screenshots/app_findmy.jpg" alt="Find My app"></div>
+        <figcaption class="meta"><b>Find My</b><small>Radar sweep, items, Play Sound</small></figcaption>
+      </figure>
+      <figure class="card" data-src="screenshots/app_messages.jpg" data-cap="Messages — conversation threads, iMessage bubbles and composer">
+        <div class="shot"><img src="screenshots/app_messages.jpg" alt="Messages app"></div>
+        <figcaption class="meta"><b>Messages</b><small>Threads, bubbles, simulated replies</small></figcaption>
+      </figure>
+      <figure class="card" data-src="screenshots/app_photos.jpg" data-cap="Photos — Memories collection grid with full-screen viewer">
+        <div class="shot"><img src="screenshots/app_photos.jpg" alt="Photos app"></div>
+        <figcaption class="meta"><b>Photos</b><small>3 collections × 9 memories</small></figcaption>
+      </figure>
+      <figure class="card" data-src="screenshots/app_sing.jpg" data-cap="Sing — synced lyrics, album art and transport controls">
+        <div class="shot"><img src="screenshots/app_sing.jpg" alt="Sing app"></div>
+        <figcaption class="meta"><b>Sing</b><small>Synced lyrics & transport</small></figcaption>
+      </figure>
+      <figure class="card" data-src="screenshots/app_tv.jpg" data-cap="Apple TV — remote D-pad, inputs, volume and playback controls">
+        <div class="shot"><img src="screenshots/app_tv.jpg" alt="Apple TV remote app"></div>
+        <figcaption class="meta"><b>Apple TV</b><small>Remote D-pad, inputs, volume</small></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section>
+    <h2>System Overlays <span>Siri · Cerberus</span></h2>
+    <div class="rule"></div>
+    <div class="grid">
+      <figure class="card" data-src="screenshots/siri.jpg" data-cap="Siri / Apple Intelligence — Metal perimeter wave, floating glass orb and prompt chips">
+        <div class="shot"><img src="screenshots/siri.jpg" alt="Siri overlay"></div>
+        <figcaption class="meta"><b>Siri / Apple Intelligence</b><small>Edge wave + floating glass orb</small></figcaption>
+      </figure>
+      <figure class="card" data-src="screenshots/shroud.jpg" data-cap="Cerberus — privacy shroud with biometric shimmer ring and profile picker">
+        <div class="shot"><img src="screenshots/shroud.jpg" alt="Cerberus privacy shroud"></div>
+        <figcaption class="meta"><b>Cerberus Shroud</b><small>Recognition ring & profile picker</small></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="shader">
+    <h2>Metal Shader Renders <span>Offscreen macOS Apple GPU harness · Tools/shader_preview.m</span></h2>
+    <div class="rule"></div>
+    <div class="grid">
+      <figure class="card" data-src="screenshots/shader_glass_liquid_home_tile.jpg" data-cap="hv_glass_background_sdf_all — squircle SDF, dome refraction, 7-tap chromatic aberration, Key+Fill rim">
+        <div class="shot"><img src="screenshots/shader_glass_liquid_home_tile.jpg" alt="Liquid Glass shader"></div>
+        <figcaption class="meta"><b>Liquid Glass Home Tile</b><small>hv_glass_background_sdf_all</small></figcaption>
+      </figure>
+      <figure class="card" data-src="screenshots/shader_glass_pressed_lens.jpg" data-cap="Pressed Liquid Glass lens — local refraction bulge, meniscus ring and touch glow">
+        <div class="shot"><img src="screenshots/shader_glass_pressed_lens.jpg" alt="Pressed glass lens"></div>
+        <figcaption class="meta"><b>Pressed Glass Lens</b><small>Interactive press refraction</small></figcaption>
+      </figure>
+      <figure class="card" data-src="screenshots/shader_fade_dial.jpg" data-cap="hv_fade_heightfield_fragment — debossed dial numerals, variance shadows and 3D hands">
+        <div class="shot"><img src="screenshots/shader_fade_dial.jpg" alt="Fade heightfield shader"></div>
+        <figcaption class="meta"><b>Fade Heightfield</b><small>hv_fade_heightfield_fragment</small></figcaption>
+      </figure>
+      <figure class="card" data-src="screenshots/shader_flow_ramp.jpg" data-cap="hv_flow_ramp_render — fluid dye mapped through a 5-stop Hermite color ramp">
+        <div class="shot"><img src="screenshots/shader_flow_ramp.jpg" alt="Flow ramp shader"></div>
+        <figcaption class="meta"><b>Flow Ramp</b><small>hv_flow_ramp_render</small></figcaption>
+      </figure>
+      <figure class="card" data-src="screenshots/shader_weather_0.jpg" data-cap="hv_weather_atmosphere_fragment — sunny sky atmosphere with fbm clouds">
+        <div class="shot"><img src="screenshots/shader_weather_0.jpg" alt="Weather atmosphere shader"></div>
+        <figcaption class="meta"><b>Weather Atmosphere</b><small>hv_weather_atmosphere_fragment</small></figcaption>
+      </figure>
+      <figure class="card" data-src="screenshots/shader_material_time_glass.jpg" data-cap="hv_material_time_glass — glass numerals with bevel, refraction and sheen sweep">
+        <div class="shot"><img src="screenshots/shader_material_time_glass.jpg" alt="MaterialTime glass numerals"></div>
+        <figcaption class="meta"><b>MaterialTime Glass</b><small>hv_material_time_glass</small></figcaption>
+      </figure>
+      <figure class="card" data-src="screenshots/shader_siri_orb.jpg" data-cap="hv_siri_effect_fragment — Liquid Glass Siri orb with spectral ribbons">
+        <div class="shot"><img src="screenshots/shader_siri_orb.jpg" alt="Siri orb shader"></div>
+        <figcaption class="meta"><b>Siri Orb</b><small>hv_siri_effect_fragment</small></figcaption>
+      </figure>
+    </div>
+  </section>
+</main>
+
+<footer>HomeViewOS17 · Clean-room Objective-C / Metal reimplementation of Apple HomeView OS 27.3 (24V669) · Screenshots from the built app running on iPad Pro 11-inch Simulator (iOS 26 runtime).</footer>
+
+<div id="lb" role="dialog" aria-modal="true" aria-label="Screenshot viewer">
+  <button class="close" aria-label="Close">×</button>
+  <button class="nav prev" aria-label="Previous">‹</button>
+  <div class="frame">
+    <img id="lb-img" alt="">
+    <div class="cap" id="lb-cap"></div>
+    <div class="hint">← → to browse · Esc to close</div>
+  </div>
+  <button class="nav next" aria-label="Next">›</button>
+</div>
+
+<script>
+  const cards = Array.from(document.querySelectorAll('.card'));
+  const lb = document.getElementById('lb');
+  const img = document.getElementById('lb-img');
+  const cap = document.getElementById('lb-cap');
+  let cur = 0;
+  function show(i) {
+    cur = (i + cards.length) % cards.length;
+    const c = cards[cur];
+    img.src = c.dataset.src;
+    img.alt = c.dataset.cap || '';
+    cap.textContent = c.dataset.cap || '';
+    lb.classList.add('on');
+  }
+  function hide() { lb.classList.remove('on'); }
+  cards.forEach((c, i) => c.addEventListener('click', () => show(i)));
+  lb.querySelector('.close').addEventListener('click', hide);
+  lb.querySelector('.prev').addEventListener('click', (e) => { e.stopPropagation(); show(cur - 1); });
+  lb.querySelector('.next').addEventListener('click', (e) => { e.stopPropagation(); show(cur + 1); });
+  lb.addEventListener('click', (e) => { if (e.target === lb) hide(); });
+  document.addEventListener('keydown', (e) => {
+    if (!lb.classList.contains('on')) return;
+    if (e.key === 'Escape') hide();
+    if (e.key === 'ArrowLeft') show(cur - 1);
+    if (e.key === 'ArrowRight') show(cur + 1);
+  });
+</script>
+</body>
+</html>

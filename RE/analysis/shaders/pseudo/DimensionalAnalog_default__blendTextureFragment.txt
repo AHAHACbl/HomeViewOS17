@@ -1,0 +1,10 @@
+
+// ===== FUNCTION blendTextureFragment =====
+// args: <4 x float> %0, <2 x float> %1, ptr addrspace(1) readonly captures(none) %2, ptr addrspace(2) noundef readonly align 4 captures(none) dereferenceable(4) "air-buffer-no-alias" %3
+  %5 = sample_texture_2d.v4f16(readonly captures(none) %2, readonly captures(none) @__air_sampler_state, %1, true, zeroinitializer, false, 0.000000e+00, 0.000000e+00, 0)
+  %6 = %5.f0
+  %8 = s_BlendData.blendAlpha  // float @0
+  %9 = fptrunc float %8 to half
+  %10 = ins(%6, [3]=%9)
+  %11 = insertvalue <{ <4 x half> }> undef, <4 x half> %10, 0
+  ret <{ <4 x half> }> %11

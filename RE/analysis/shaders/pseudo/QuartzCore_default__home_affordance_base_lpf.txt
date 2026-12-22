@@ -1,0 +1,68 @@
+
+// ===== FUNCTION home_affordance_base_lpf =====
+// args: <4 x float> %0, <4 x float> %1, <2 x float> %2, ptr addrspace(1) readonly captures(none) %3, ptr addrspace(1) %4, ptr addrspace(2) noundef readonly align 16 captures(none) dereferenceable(32) "air-buffer-no-alias" %5
+  %7 = sample_texture_2d.v4f32(readonly captures(none) %3, readonly captures(none) @__air_sampler_state.2, %2, true, zeroinitializer, false, 0.000000e+00, 0.000000e+00, 0)
+  %8 = %7.f0
+  %9 = shufflevector <4 x float> %8, <4 x float> undef, <3 x i32> <i32 0, i32 1, i32 2>
+  %10 = dot(%9, <float 0.2125, float 0.7154, float 0.0721>)
+  %11 = ins(<2 x float> <float undef, float 5.000000e-01>, [0]=%10)
+  %12 = sample_texture_2d.v4f32(readonly captures(none) %4, readonly captures(none) @__air_sampler_state.2, %11, true, zeroinitializer, false, 0.000000e+00, 0.000000e+00, 0)
+  %13 = %12.f0
+  %14 = shufflevector <4 x float> %13, <4 x float> undef, <4 x i32> <i32 0, i32 0, i32 0, i32 undef>
+  %15 = ins(%14, [3]=1.000000e+00)
+  %17 = u.add_color  // <4 x float> @0
+  %18 = %15 + %17
+  %19 = saturate(%18)
+  %21 = u.map_opacity  // float @16
+  %22 = ins(undef, [0]=%21)
+  %23 = shufflevector <4 x float> %22, <4 x float> undef, <4 x i32> zeroinitializer
+  %24 = %23 * %19
+  %25 = %24[3]
+  %26 = 1.000000e+00 - %25
+  %27 = ins(undef, [0]=%26)
+  %28 = shufflevector <4 x float> %27, <4 x float> undef, <4 x i32> zeroinitializer
+  %29 = %28 * %8
+  %30 = %29 + %24
+  %32 = u.overlay_backdrop_opacity  // float @20
+  %33 = ins(undef, [0]=%32)
+  %34 = shufflevector <4 x float> %33, <4 x float> undef, <4 x i32> zeroinitializer
+  %35 = %30 * %34
+  %36 = %30[3]
+  %37 = %35[3]
+  %38 = %37 * %36
+  %39 = 1.000000e+00 - %37
+  %40 = ins(undef, [0]=%39)
+  %41 = shufflevector <4 x float> %40, <4 x float> undef, <4 x i32> zeroinitializer
+  %42 = %41 * %30
+  %43 = 1.000000e+00 - %36
+  %44 = ins(undef, [0]=%43)
+  %45 = shufflevector <4 x float> %44, <4 x float> undef, <4 x i32> zeroinitializer
+  %46 = %45 * %35
+  %47 = %42 + %46
+  %48 = shufflevector <4 x float> %30, <4 x float> undef, <3 x i32> <i32 0, i32 1, i32 2>
+  %49 = %48 * splat (float 2.000000e+00)
+  %50 = shufflevector <4 x float> %35, <4 x float> undef, <3 x i32> <i32 0, i32 1, i32 2>
+  %51 = %49 * %50
+  %52 = shufflevector <4 x float> %30, <4 x float> undef, <3 x i32> <i32 3, i32 3, i32 3>
+  %53 = %50 * %52
+  %54 = shufflevector <4 x float> %35, <4 x float> undef, <3 x i32> <i32 3, i32 3, i32 3>
+  %55 = %54 - %50
+  %56 = %55 * %48
+  %57 = %56 + %53
+  %58 = %57 * splat (float 2.000000e+00)
+  %59 = ins(undef, [0]=%38)
+  %60 = shufflevector <3 x float> %59, <3 x float> undef, <3 x i32> zeroinitializer
+  %61 = %58 - %60
+  %62 = %36 * 5.000000e-01
+  %63 = ins(undef, [0]=%62)
+  %64 = shufflevector <3 x float> %63, <3 x float> undef, <3 x i32> zeroinitializer
+  %65 = %48 oge %64
+  %66 = cast<air.convert.f.v3f32.u.v3i1>(%65)
+  %67 = mix(%51, %61, %66)
+  %68 = shufflevector <4 x float> %47, <4 x float> undef, <3 x i32> <i32 0, i32 1, i32 2>
+  %69 = %68 + %67
+  %70 = shufflevector <3 x float> %69, <3 x float> undef, <4 x i32> <i32 0, i32 1, i32 2, i32 undef>
+  %71 = %47[3]
+  %72 = %71 + %38
+  %73 = ins(%70, [3]=%72)
+  ret <4 x float> %73

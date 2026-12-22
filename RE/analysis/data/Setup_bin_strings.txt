@@ -1,0 +1,2025 @@
+ (color) pipeline
+ (copy) pipeline
+ Awaiting Flow
+ OS Update
+ because it is outside the representable range
+ ih8
+ or swipe down from the top edge of the screen to start a conversation with Siri.
+ renderingMode 
+ to pair remote.
+ value cannot be converted to 
+ when required?
+!@9nd
+!@9tc
+"A9jB
+"Kp!
+### PBSMicrophoneButtonEventsAssertion unavailable.
+### Screen height is zero, cannot compute progress
+### failed to construct CAContentStream: %{public}@
+### failed to start CAContentStream for context %{public}u: %{public}@
+### getVolume failed: no AVSystemController
+### getVolume returned false
+### makeTexture(iosurface:) returned nil; keeping previous frame
+### timed out waiting for SetupBackground to stop its video
+#@9jF@
+$__lazy_storage_$_sceneInfoPublisher
+$__lazy_storage_$_sceneLifecycleModel
+$__lazy_storage_$_viewProvider
+$defaultActor
+%s AVSystemController failed to retrieve volume for category %s
+%s Failed to init AVSystemController
+%s Gesture: %s
+%s State %s
+%s failed to init controller
+%s failed to load texture: %@
+%s for phase %s
+%s volume %f
+%s volume: %f
+&Jih
+' in Mica document '
+'Gi(
+(AA9
+(AA9)
+(CA9
+(CA9i
+(SubPhaseSwap in _FA4338C739A4418542936420D3963AEE)
+(ih8
+(kh8
+(kx8(
+(vAq=
+)AA9
+)AA9*
+)AA9J
+)CA9
+)CA9J
+)ih8@yh
+)ih8Jyh
+)ij8
+)ik8
+)kh8
+**Learn more about Device Management**
+*ij8
+*kb"
+*kzh
++ih8
+.cxx_destruct
+/System/Library/CoreServices/SystemVersion.plist
+1 Infinite Loop
+3ih8!
+3ih8!`
+4hB@9
+4hj48&
+4wF@
+5NB`
+6hN@
+6wN@
+7ih8[yh
+8ub[
+8vN@
+9AA9(
+9AA9(C
+9AA9)
+9hB@
+9hB@9i
+9hC@9`
+9iz@
+9kB@
+9vN@
+9vf@
+9wb%
+9xJ@
+:AA9H
+:AA9HC
+;CA9h
+;CA9hC
+;ih8
+<AA9
+<Xq@
+<br@
+<hB@
+<no function name>
+<vf@
+<xJ@
+<xgC
+<{sC
+=(ha
+=anA
+=avA
+=hBE
+=hBF9h
+=hBW9h
+=hBc9h
+=hVD
+=hjy
+=uBA
+=xjy
+=yr@
+>ff&?
+>ffffff
+?ContinueOnDeviceView
+?DDDDD
+?HASetupNavigationStyleModifier
+?feedback dye
+@24@0:8@"UIScene"16
+@24@0:8^{_NSZone=}16
+@32@0:8@"UIApplication"16@"INIntent"24
+@40@0:8@16^{__IOSurface=}24Q32
+@48@0:8@16@24{CGPoint=dd}32
+@48@0:8{CGRect={CGPoint=dd}{CGSize=dd}}16
+@64@0:8Q16Q24{_NSRange=QQ}32{_NSRange=QQ}48
+@68@0:8Q16Q24{_NSRange=QQ}32{_NSRange=QQ}48{?=CCCC}64
+@9VJ
+@9cR
+@HPRendererProtocol
+@MBha
+@MsR@
+@SoftHighlightMaterialOverlayModifier
+@yHA
+@yIA
+@yhA
+@yiA
+@yin
+A notification was sent to 
+A previous setup attempt failed. Please collect logs and file a radar before restarting.
+A software update is available for your Apple TV. This update provides important bug fixes and security updates.
+A software update is required for your Apple TV. After the update, your Apple TV will be ready to set up.
+A software update is required to get started.
+AA9(
+AA9(A
+AA9(C
+AI on your iPhone. Personal content is shown only when you
+AVSystemController failed to set volume %f for category %s
+AVSystemController set volume to %f for category %s
+About Recognition & Privacy
+Accessibility VoiceOver announcement played for language code: %s
+AccessibilityOption-
+Account Repair Failed
+Acme, Inc.
+Acquired RunningBoard assertion: %s
+Acquired microphone button events assertion.
+Acquiring RunningBoard assertion...
+Activating Apple
+Activating {ProductName}
+Activation Error
+Add User failed with error: %@, exiting
+Add User finished with profile: %s
+Add User was canceled by the user, exiting
+Adding VoiceOver to Accessibility Shortcut
+Agree with Terms & Conditions to continue.
+Allow 5GHz Connection?
+Already Drawing Passcode
+Alright, you're signed in. Now, let's get started with face and voice recognition so you can get a customized experience.
+Alright, you're signed in. Now, let's get started with face recognition so you can get a customized experience.
+Alright, you're signed in. Now, let's get started with voice recognition so Siri can recognize your voice.
+Alright, you're signed in. Your face and voice profiles from another {ProductName} will be used on this one.
+An error occurred during setup.
+An error occurred during setup. Restart Apple
+An error occurred during setup. Restart {ProductName} and then you can try again.
+An error occurred while setting up this frame. Please wait a moment then try again.
+An error occurred while trying to set up face and voice recognition.
+An error occurred while trying to set up face recognition.
+An error occurred while trying to set up voice recognition.
+An error occurred while updating this frame. Please wait a moment then try again.
+Apple Media Services Terms
+Apple TV Remote Tour
+Apple TV Remote Tour (Apple Intelligence)
+Associated network stream returned no network
+At all times, information collected by Apple will be treated in accordance with Apple
+Audio Player (%@) finished playing on session (%@) with success: %{bool}d
+Authentication Present (PIN)
+Auto dismiss timer fired
+Awaiting final configuration from 
+B24@0:8@"Protocol"16
+B24@0:8@"UIApplication"16
+B24@0:8@"UIFocusUpdateContext"16
+B24@0:8@"UIGestureRecognizer"16
+B24@0:8@"UIScrollView"16
+B32@0:8@"UIApplication"16@"NSCoder"24
+B32@0:8@"UIApplication"16@"NSDictionary"24
+B32@0:8@"UIApplication"16@"NSString"24
+B32@0:8@"UIApplication"16@"NSURL"24
+B32@0:8@"UIGestureRecognizer"16@"UIEvent"24
+B32@0:8@"UIGestureRecognizer"16@"UIGestureRecognizer"24
+B32@0:8@"UIGestureRecognizer"16@"UIPress"24
+B32@0:8@"UIGestureRecognizer"16@"UITouch"24
+B32@0:8@"UITableView"16@"NSIndexPath"24
+B32@0:8@"UITableView"16@"UITableViewFocusUpdateContext"24
+B40@0:8@"UIApplication"16@"NSURL"24@"NSDictionary"32
+B40@0:8@"UIApplication"16@"NSUserActivity"24@?<v@?@"NSArray">32
+B40@0:8@"UITableView"16@"NSIndexPath"24@"<UISpringLoadedInteractionContext>"32
+B48@0:8@"UIApplication"16@"NSURL"24@"NSString"32@40
+B48@0:8@"UITableView"16:24@"NSIndexPath"32@40
+B@9bB
+BA9(
+BA9(C
+BA9(a
+BA9)
+BA9*
+BCA9&|
+Backgrounding...
+Bring iPhone near Apple
+Bring your remote closer to Apple
+CA9(A
+CA9(C
+CA9*
+CAMetalLayer must have a device defined before initializing renderer
+CAPScene stored successfully
+CRITICAL: Failed to acquire finish-task assertion after %ld attempts. Setup may be vulnerable to interruption. Last error: %@
+Calculated device image name %s for model: %s
+Cancel face and voice update?
+Cancel face update?
+Cancel voice update?
+Canceling auto dismiss timer
+Canceling existing Photo Setup server before continuing
+Cancelling existing Account Repair server before continuing
+Cancelling existing Add User server before continuing
+Capturing backdrop context %u for welcome refraction
+Check the network name and try again.
+Checking for Update
+Choose Your Wi
+Cloud Config: Awaiting Device
+Cloud Config: Consent (Mandatory)
+Cloud Config: Consent (Optional)
+Cloud Config: Consent (Provisional w/ Leave)
+Cloud Config: Error
+Cloud Config: Loading
+Cloud Config: Loading 
+Cloud Config: Login
+Collect Sysdiagnose
+Completes the tutorial and continues with setup
+Configuration Error
+Configuring Apple TV
+Connect to the same Wi
+Context id changed: %u 
+Continue on Mobile Device
+Continue on iPad
+Continue on iPhone
+Continue to tutorial
+Continue with setup
+Contradictory frame constraints specified.
+Couldn't Locate metal library.
+Couldn't create compute function
+Couldn't create default library.
+Country Americas
+Country Asia Oceania
+Country EU Africa
+Country India Asia
+Country or Region
+Created scene: %@
+Cupertino 95014
+Current network disconnected
+D@Focus
+Device Management
+Device is already Setup, Exiting
+Device management allows the administrator of %@ to manage this Apple TV remotely.
+DeviceTurnsGreen_1-J490.wav
+Did collapse control, volume=%f
+Did end adjusting control, volume=%f
+Did expand control
+Did start adjusting control
+Dismissing presented error
+Dismissing presented view
+Double-tap and slide with two fingers to adjust zoom level.
+Drag a finger around the Touch surface to move around the screen.
+Ended Account Repair server
+Ended Add User server
+Ended Photo Setup server
+Enter a name for your room.
+Enter the name of the Wi
+Enter the password for 
+Enter the password for %@
+Enter this code on your iPad.
+Enter this code on your iPhone.
+Enter this code on your mobile device.
+Error loading Mica file. See log for errors.
+Error playing sound %s: %@
+Ethernet connected, triggering software update check
+Expected CAPScene but received %{public}s
+F@9iF@9
+Face Recognition
+Face and Voice Recognition
+Face and voice recognition are now set up.
+Face enrollment told us to cancel setup, proceeding...
+Face enrollment told us to obliterate, proceeding...
+Face recognition is now set up.
+Failed to acquire RunningBoard assertion: %@
+Failed to acquire finish-task assertion (attempt %ld/%ld): %@
+Failed to check for software update: %@
+Failed to fetch persona identifier after creating user
+Failed to find primary profile for HACompanionDeviceFetcher
+Failed to get current volume
+Failed to get path for resource %s
+Failed to launch %s: %@
+Failed to play
+Failed to play boot tone: %@
+Failed to play script: %s; error=%@
+Failed to repair account: %@
+Failed to send account repair message to client: %s
+Failed to send photo setup message to client: %s
+Failed to set voice over category: %@
+Failed to skip tutorial: %@
+Failed to start Account Repair server: %{public}@
+Failed to start Add User server: %{public}@
+Failed to start Photo Setup server: %{public}@
+Failed to start monitoring for WiFi network changes: %@
+Failed to start server: %{public}@
+Failed to start software update: %@
+FarField Mic: Error
+FarField Mic: Intro
+FarField Mic: Prompt
+FarField Mic: Success
+Fatal error
+Fetched volume: %f
+Fi Address 
+Fi Network
+Fi Password
+Fi films.
+Fi network as your iPhone or iPad to check for software updates.
+Fi network as your iPhone or iPad.
+Fi network you want to join.
+Fi network. Check the password and try again.
+Fi, and other settings. Or set up manually with your remote.
+Finished script: %s
+For more information about your remote, go to support.apple.com/tv.
+For more information, visit support.apple.com/guide/tv
+Frame in screen %{public}s, screen height %{public}f, progress %{public}f
+Game Center Terms and Conditions
+Gathering usage data
+Going back will reset {ProductName} and lose your setup progress.
+Got event: %s
+HACompanionDeviceFetcher failed to find device: %@
+HACompanionDeviceFetcher fetched device information: %s
+HC@9
+HG@9
+HPSetup-finishTask
+Have a %@ subscription?
+Hello view remote paired. Going next.
+Help Apple improve Siri and Dictation by allowing Apple to store audio of your Siri and Dictation interactions from this Apple
+Help app developers improve their apps by choosing to share your app activity and crash data with them through Apple.
+Hey Siri
+Hk@9
+Hky8(
+Hold %@
+Hold iPhone Nearby
+HomePodReadyToSetUp.m4a
+Hs@9
+ICA9(A
+Ignoring frame with status: %{public}u
+Ii(8
+Improve Siri & Dictation
+In-App Purchases.
+Incorrect actor executor assumption; Expected same executor as 
+Increase Contrast
+Initializing HACompanionDeviceFetcher with profile: %s
+Initiating restart
+InputsType ParametersType OutputsType
+Installing configuration from 
+Instantly access the TV shows, movies, and channels included in your %@ subscription.
+Intelligence Overlay
+Invalidating background assertion: %s
+J@9iJ@9
+JA@9
+JC@9K
+John Appleseed
+Keep your apps and Home screen on this TV in sync with other Apple
+KernelInputs KernelParameters
+Language & Region
+Language Picker Placeholder
+Lastly, here are a few ways you can navigate around your {ProductName}.
+Launching %s
+Learn how to navigate Apple
+Leave Device Management
+Light 1
+Light 2
+Localizable-J265
+Localizable-Linwood
+Location Services
+Lock and unlock iPhone.
+Log in to 
+Logical buffer: 
+M@LP
+Main display bounds changed: w=%{public}f, h=%{public}f
+Make sure Apple TV is in a quiet location without anything blocking it so your voice can be heard clearly.
+Make sure iPhone Bluetooth is on.
+Make sure iPhone is running iOS 27.2.
+Make sure iPhone is running the latest version of iOS.
+Managed Device Restricted
+Managed Device Restricted (Alert)
+MbP?
+MbP?ffffff
+Mb`?
+Mbp?
+Menu pressed. Going back.
+MetalRenderer command queue
+Missing Account Repair configuration in NSUserActivity user info
+Missing Add User configuration in NSUserActivity user info
+Missing Photo Setup configuration in NSUserActivity user info
+Missing published object '
+More Countries and Regions
+N@9iN@9
+NearbyPhone_Large-J490
+NearbyPhone_Small-J490
+Network Not Found
+Network passwords are case-sensitive.
+No FBSOpenApplicationService available
+No display attached; deferring stream for context %{public}u
+No rootLayer in Mica file: 
+No voice available for language code: %{public}s
+Not a %@ Customer
+Open Control Center
+Opening follow up URL. url=%s
+Optional<AnyShapeStyle>
+Optional<Calendar>
+Optional<Locale>
+Optional<String>
+Optional<UInt32>
+PairSound_1-J490.wav
+PairSound_3-J490.wav
+Part1_IphonePortion_Complete.caf
+Partial Setup Detected
+PatchworkScenes.RenderHostMetalLayer
+PatchworkScenes.metallib
+PatchworkScenes/RenderHostView.swift
+Personalized responses from Siri require Siri
+Photos Setup Failed
+Physical buffer: 
+Physical start: 
+Playing setup tone (%@) at (%f) for (%f) seconds at volume %f on session %@
+Playing sound: %s
+Press Play/Pause to hide this panel.
+Press and hold the side button, then ask for the movies, shows, or apps you
+Press the Touch surface three times to zoom in and out.
+Press the center button to continue.
+Press the center button to get started.
+Pressed on Welcome screen.
+Progress: Activating
+Progress: Companion Flow
+Progress: Continue 
+Progress: OS Update
+Progress: Set Up With Companion
+Q24@0:8@"UIWindowScene"16
+Q32@0:8@"UIApplication"16@"UIWindow"24
+Q40@0:8{?=QQQ}16
+R(ih8
+R@9iR@9
+RIk(8*
+Rab@
+Rb2@
+Rb:@
+Rbv@
+Rc>@
+Read and agree to the terms and conditions before using your Apple
+Received error to present: %@
+Received isSysdiagnoseRunning value from Libsysdiagnose: %{bool}d
+Received updated associated network with name: %s, state: %s
+Received updated list of Wi-Fi networks with count: %ld
+Received view to present
+Recognition & Privacy
+Recognize My Voice
+Reduce Transparency
+Registered for scene frame changes
+Relinquished microphone button events assertion.
+Remote pair state changed: %s
+Remote pressed.
+Remote_Remote-Pairing_Loop
+Render Host Command Buffer
+Render Host Command Queue
+Render to Drawable
+Requested SiriSetupCoordinator skip %s
+Requested to skip page, but pageToSkip is nil!
+Reset face and voice recognition?
+Reset face recognition?
+Reset voice recognition?
+Restart (fresh mount)
+Restart {ProductName}
+Restarting animation
+Rij(8
+Rij(8!a
+Rik(8=[
+Rotor options will update based on the active navigation mode.
+Rt2@
+Rt6@
+RtB@
+RtJ@
+RtR@
+Rtr@
+Ru&@
+Rv*@
+RvR@
+RwF@
+Rxb@
+Sample error for debug preview.
+Say 
+Scene backgrounded, cancelling server
+Scene became active
+Scene connected with HPSetupApp initialized
+Scene connecting: session=%s
+Scene disconnected, but we still have work to do, extending lifetime of view
+Scene entered background
+Scene will enter foreground
+Scene will resign active
+Scheduling auto dismiss timer for %s
+Server activation cancelled
+Set Up Recognition
+Set Up with iPhone or iPad
+Set sounds disabled: %{bool}d
+Set up recognition later?
+Setting Finished
+Setting Up 1
+Setting Up 3
+Setting Up Apple Account
+Setting Up Apple Home
+Setting Up Wi
+Setting a per request volume override of %f
+Settings diff: frame %{public}s, old %{public}s
+Setup View Debug
+Setup done and scene backgrounded; terminating
+Setup.Coordinator
+Setup.CursiveHelloViewController
+Setup.CursiveWelcomeViewController
+Setup.Delegate
+Setup.HADismissProgressInteraction
+Setup.HASiriLightLayerUIView
+Setup.HAVoiceEnrollmentViewController
+Setup.HAWelcomeGlassSheetView
+Setup.HPSetupApp
+Setup.MicaPlayerCoordinator
+Setup.MicaPlayerUIView
+Setup.PSMicaPlayer
+Setup.SceneInfoSceneComponent
+Setup/AccessibilitySpeechService.swift
+Setup/AppDelegate.swift
+Setup/ContinueOnDeviceView.swift
+Setup/CursiveHelloViewController.swift
+Setup/EventDroppingWindow.swift
+Setup/HAAccountRepairView.swift
+Setup/HAAddUserView.swift
+Setup/HABackgroundView.swift
+Setup/HABlackOverlay.swift
+Setup/HACompanionDeviceImage.swift
+Setup/HADeviceInfoView.swift
+Setup/HAEnrollmentImportCompleteView.swift
+Setup/HAExtensions.swift
+Setup/HAFaceEnrollmentView.swift
+Setup/HAHelloManager.swift
+Setup/HAHelloNavigationView.swift
+Setup/HAHelloView.swift
+Setup/HAHoldDeviceNearbyView.swift
+Setup/HAInfoNavigationController.swift
+Setup/HALanguageListPicker.swift
+Setup/HALocaleController.swift
+Setup/HAMainSetupView.swift
+Setup/HAManualSetupController.swift
+Setup/HANavigationBarButtons.swift
+Setup/HAPINPairView.swift
+Setup/HAPhotoSetupView.swift
+Setup/HAProgressAnimationView.swift
+Setup/HARecognizeMeView.swift
+Setup/HASetupFailedView.swift
+Setup/HASetupInfoButton.swift
+Setup/HASetupViewFactory.swift
+Setup/HASetupViewState.swift
+Setup/HASiriLightLayer.swift
+Setup/HASoftwareUpdateDetailView.swift
+Setup/HASoftwareUpdateScanView.swift
+Setup/HASoftwareUpdateView.swift
+Setup/HASysdiagnoseNoticeView.swift
+Setup/HASysdiagnoseObserver.swift
+Setup/HATutorialView.swift
+Setup/HAUtilities.swift
+Setup/HAVisualConfirmParticleLayer.swift
+Setup/HAVoiceEnrollmentViewController.swift
+Setup/HAVolumeControl.swift
+Setup/HAVolumeControlSupport.swift
+Setup/HAWelcomeView.swift
+Setup/HAWiFiPickerView.swift
+Setup/HPInterfaceController.swift
+Setup/HPRenderer.swift
+Setup/HPSetupApp.swift
+Setup/HPSetupSceneDelegate.swift
+Setup/MetalRenderer.swift
+Setup/MicaPlayer.swift
+Setup/MicaPlayerView.swift
+Setup/ProgressAnimationView.swift
+Setup/SceneDelegate.swift
+Setup/SceneInfoPublisher.swift
+Setup/SceneLifecycleModel.swift
+Setup/SetupAlert.swift
+Setup/SwirlRenderer.swift
+Setup/SwirlVFXView.swift
+Setup/TVAccessibilityButton.swift
+Setup/TVAccessibilityMenuButton.swift
+Setup/TVBackgroundTextureSource.swift
+Setup/TVBasicChoiceView.swift
+Setup/TVBasicListView.swift
+Setup/TVCloudConfigLoginView.swift
+Setup/TVFarFieldMicViews.swift
+Setup/TVFooterButtonStyle.swift
+Setup/TVHeaderView.swift
+Setup/TVHelloView.swift
+Setup/TVMainSetupView.swift
+Setup/TVManualSignInView.swift
+Setup/TVModalContainer.swift
+Setup/TVPINPairView.swift
+Setup/TVProgressAnimationView.swift
+Setup/TVRemotePairingView.swift
+Setup/TVRemoteTutorialView.swift
+Setup/TVRoomPickerView.swift
+Setup/TVScrollbar.swift
+Setup/TVSetupButtonStyle.swift
+Setup/TVSetupDebugView.swift
+Setup/TVTermsView.swift
+Setup/TVTextEntryView.swift
+Setup/TVTextView.swift
+Setup/TVTimeZonePickerView.swift
+Setup/TVUtilities.swift
+Setup/TVWelcomeView.swift
+Setup/TVWiFiPickerView.swift
+Setup/Utilities.swift
+Setup/VideoPlayerView.swift
+Share Audio Recordings
+Sign in to access apps that may be included with your TV or cable subscription.
+Signing In
+Signing In Only
+Siri & Dictation
+Siri Can Recognize Your Voice
+Siri Recognize My Voice
+Siri button will not be used to test mic.
+Siri can recognize your voice to play your music, ask Siri questions, or complete Personal Requests.
+Siri didn
+Siri with Apple Intelligence
+Siri, find some popular Sci
+SiriPortionComplete-J490.wav
+Skip Configuration
+Skip requested from delegate for page: %s
+Skip voice setup?
+Skipping Boot Tone
+Skipping start update call because manual setup is currently disabled
+Skipping update check because manual setup is currently disabled
+Skips the tutorial and continues with setup
+So that you can start watching right away, the %@ app will be installed and you
+So that you can start watching right away, the %@ app will be installed.
+Some Apple TV features like AirPlay require a 5GHz connection. Allow Apple TV to join 
+Something went wrong activating {ProductName}.
+Sound quality is good.
+Speak Directly to Siri
+Start Watching With the %@ App
+Starting Account Repair server...
+Starting Add User server...
+Starting OS update
+Starting Photo Setup server...
+Starting Task to reset passcode animation after duration
+Starting server...
+Starting speech request for script: %s
+Starting stream for context: %{public}u, w=%{public}f, h=%{public}f, display=%{public}u
+Starting update check
+Starts the Siri Remote tutorial
+State 1
+State 2
+Stopping all sounds
+Stopping sound: %s
+Stream running for context %{public}u
+Successfully acquired finish-task assertion on attempt %ld
+Suppressing event (%s) because the progress spinner is showing
+Swift/Integers.swift
+Swipe down from the top right corner of the screen to adjust brightness, volume, and more.
+Swipe left and right to switch to a different face.
+Swipe left or right to navigate between tutorial steps
+Swipe left to go back to the previous step
+Swipe right to continue to the next step
+Swipe up from the bottom edge of the screen to see all apps.
+Switch between ambient faces
+Sysdiagnose started
+Sysdiagnose stopped
+System Diagnostics
+T!LA
+T,yh
+T@"<MTLBuffer>",R
+T@"<MTLCommandQueue>",R
+T@"<MTLDevice>",R
+T@"<MTLHeap>",R
+T@"<MTLLogContainer>",R
+T@"<MTLResource>",R
+T@"<MTLTexture>",R
+T@"<UIFocusEnvironment>",R,W,N
+T@"<UIFocusItemContainer>",R,N
+T@"<UIInteractionEffect>",?,&,N
+T@"MTLArchitecture",R
+T@"MTLComputePipelineReflection",R
+T@"MTLRenderPipelineReflection",R
+T@"NSArray",N,R
+T@"NSArray",R
+T@"NSArray",R,C,N
+T@"NSDictionary",R
+T@"NSError",R
+T@"NSString",?,R,C
+T@"NSString",?,R,C,N
+T@"NSString",C
+T@"NSString",R
+T@"NSString",R,C
+T@"UIScene",N,W,V_scene
+T@"UIScene",W,N,G_scene,S_setScene:
+T@"UIView",?,R,W,N
+T@"UIView",N,W,Vview
+T@"UIView",R,W,N
+T@"UIWindow",?,&,N
+T@"UIWindow",N,&,Vwindow
+TB(b
+TB,N,R
+TB,R
+TB,R,GareBarycentricCoordsSupported
+TB,R,GareProgrammableSamplePositionsSupported
+TB,R,GareRasterOrderGroupsSupported
+TB,R,GisDepth24Stencil8PixelFormatSupported
+TB,R,GisFramebufferOnly
+TB,R,GisHeadless
+TB,R,GisLowPower
+TB,R,GisRemovable
+TB,R,GisShareable
+TC@9
+TC@9nz
+TH{y
+TH{|
+TIS@
+TIk(
+TK)`
+TQ,N,R
+TQ,R
+TV and find something to watch, using Siri.
+TV and then you can try again.
+TV where it can detect your voice clearly.
+TV. Apple may review a sample of stored audio. You can change this later in the settings.
+TV. Sit at your usual viewing spot and place Apple
+TVs where %@ is the primary profile.
+TW{y
+T^{__IOSurface=},R
+Tap with two fingers to enable the drag mode.
+Td,R
+Terms & Conditions
+Tf,R
+Th `
+Th"@9
+Th@A9+
+ThB@9
+That's it. Now, {ProductName} will know when it's you and personalize your experience.
+The Apple Media Services Terms and Conditions describe the terms applicable to your use of Apple
+The configuration could not be downloaded. Sample error for debug preview.
+The configuration for your Apple TV could not be downloaded from 
+There was a problem joining the Wi
+There was a problem repairing your Apple Account. Please wait a moment then try again.
+These iCloud Terms and Conditions (the 
+This Apple TV is owned by:
+This Apple TV is remotely managed.
+This may take a moment.
+This may take some time. Stay connected to power and the internet until this is complete.
+This view is not shown for the notImported case
+This will reset your progress and you
+This will reset {ProductName} and lose your setup progress.
+This {ProductName} is remotely managed and unable to start setup.
+This {ProductName} will leave device management and will delete all media and data, and reset all settings.
+Th{w
+Th{y
+Th{z
+Ti"@
+Ti:@
+TiR@
+Time Zone Picker
+Tkh8+
+Tl~H
+Tm~I
+Tm~J
+Tnjl8.
+To learn more, go to the App Store.
+To move around the screen, click or swipe up, down, left or right.
+Tq,R
+Tq,R,N
+Training finished
+TsR@
+TsS@
+TtN@
+Turning on Location Services allows Apple to gather and share data based on the location of your Apple
+Tutorial progress
+Twj{8
+Ty&@
+Ty{z
+T{?=CCCC},R,N
+T{?=QQQ},R
+T{MTLResourceID=Q},R
+UC@9
+URLForResource:withExtension:
+Unable to Check for Update
+Unable to Connect
+Unable to Join {ProductName}
+Unable to Set Up
+Unable to Set Up Recognition
+Unable to create command buffer
+Unable to create fragment function
+Unable to create vertex function
+Unable to find Mica document: 
+Unable to load CAPackage: 
+Unhandled Face Enrollment event!
+Unhandled configuration type
+Unhandled enrollment step type
+Unhandled frame type
+Unhandled skip alert
+Unknown gravity: 
+Unknown scene requested from Setup: %s
+Unrecognized file extension for file: 
+Up 1
+Updated network configuration: %s
+Updating UI to %s, Controller %@
+Use two-finger triple tap to toggle between Navigation and Exploration modes.
+Use your iPhone or iPad to automatically add your Apple Account, Wi
+Use your voice to interact with Siri and Apple
+User acknowledged sysdiagnose alert
+User canceled setup, obliterating
+User requested to go back to recognize me
+User requested to go back to setup
+User requested to skip enrollment
+User requested to skip voice enrollment
+User skipping tutorial
+User tapped back button, ending flow
+User tapped back button, returning to recognize me
+User tapped back button, showing alert
+User tapped skip button on Voice Enrollment
+User tapped skip button, showing alert
+Using a circular gesture on the outer ring, you can move backward and forward through time to find the scene you
+V2Part1_Hello_Appear-J490.caf
+VC@9
+Verify that you are connected to the Internal Network; install a VPN profile manually if applicable.
+View disappeared
+View.task @ Setup/HAAccountRepairView.swift:
+View.task @ Setup/HAAddUserView.swift:
+View.task @ Setup/HADeviceInfoView.swift:
+View.task @ Setup/HAEnrollmentImportCompleteView.swift:
+View.task @ Setup/HAHoldDeviceNearbyView.swift:
+View.task @ Setup/HAMainSetupView.swift:
+View.task @ Setup/HAPhotoSetupView.swift:
+View.task @ Setup/HAProgressAnimationView.swift:
+View.task @ Setup/HASetupInfoButton.swift:
+View.task @ Setup/HASoftwareUpdateScanView.swift:
+View.task @ Setup/HATutorialView.swift:
+View.task @ Setup/HAWiFiPickerView.swift:
+View.task @ Setup/ProgressAnimationView.swift:
+View.task @ Setup/TVFarFieldMicViews.swift:
+View.task @ Setup/TVHeaderView.swift:
+View.task @ Setup/TVHelloView.swift:
+View.task @ Setup/TVMainSetupView.swift:
+View.task @ Setup/TVManualSignInView.swift:
+View.task @ Setup/TVProgressAnimationView.swift:
+View.task @ Setup/TVRemotePairingView.swift:
+View.task @ Setup/TVRemoteTutorialView.swift:
+View.task @ Setup/TVScrollbar.swift:
+View.task @ Setup/TVSetupDebugView.swift:
+Voice Recognition
+Voice recognition is now set up.
+VoiceOver provides spoken and braille descriptions of items on the screen and provides helpful hints.
+Vv16@0:8
+Welcome finished
+Welcome. Swipe Up to Begin
+Welcome_Flourish-J490.wav
+When zoomed, tap near the edges of the Touch surface to move selection.
+Where will you use this Apple
+WiFi Picker Placeholder: error=
+With Siri, you can use your voice to search for a TV show or movie, change settings, and even skip to key moments in a show.
+Wk(8gr
+You Have Control Over Recognition
+You can always skip this and set up Siri mic later.
+You can skip voice setup and use face recognition to get your personal content on {ProductName}.
+You must agree to the Terms & Conditions to continue setting up your {ProductName}.
+You won
+Your face and voice profiles from another {ProductName} will also be used on this one to recognize you.
+Your face profile from another {ProductName} will also be used on this one to recognize you.
+Your face will not be updated. {ProductName} will still be able to recognize you with the face you previously set up.
+Your voice profile from another {ProductName} will also be used on this one to recognize you.
+Your voice will not be updated. {ProductName} will still be able to recognize you with the voice you previously set up.
+[Internal Only]
+[audio passcode] LED passcode timer triggered
+^{_NSZone=}16@0:8
+^{__IOSurface=}16@0:8
+_$observationRegistrar
+_actionHandlersForScene:
+_actionRespondersForScene:
+_contextMenuInteraction:styleForMenuWithConfiguration:
+_createCheckedContinuation(_:)
+_createCheckedThrowingContinuation(_:)
+_didMoveFromWindow:toWindow:
+_handleDidEnterBackground(_:)
+_handleDidEnterBackground:
+_language:usesSameLocalizationAs:
+_performActionsForUIScene:withUpdatedFBSScene:settingsDiff:fromSettings:transitionContext:lifecycleActionType:
+_registerSceneComponent:forKey:
+_registerSettingsDiffActionArray:forKey:
+_scene:didTransitionFromActivationState:withReasonsMask:
+_scene:willTransitionToActivationState:withReasonsMask:
+_sceneWillInvalidate:
+_setBlurEnabled:
+_setDisallowsAutoPauseOnRouteRemovalIfNoAudio:
+_setParticipatesInAudioSession:
+_setScene:
+_settingsDiffActionsForScene:
+_unregisterSceneComponentForKey:
+_unregisterSettingsDiffActionArrayForKey:
+_vfxDeprecatedAddAnimation:forKey:
+`jh8
+accelerationStructureCommandEncoderWithDescriptor:
+accelerationStructureSizesWithDescriptor:
+acquireWithError:
+actionWithTitle:style:handler:
+activateConstraints:
+addAction:
+addAnimation:forKey:
+addChildNode:
+addChildViewController:
+addCompletedHandler:
+addDebugMarker:range:
+addGestureRecognizer:
+addObserver:selector:name:object:
+addResidencySet:
+addResidencySets:count:
+addScheduledHandler:
+addSublayer:
+addSubview:
+addTarget:action:forControlEvents:
+addToRunLoop:forMode:
+advect dye
+advect velocity coalesced
+alertControllerWithTitle:message:preferredStyle:
+animateWithDuration:delay:options:animations:completion:
+animationForKey:
+animationWithCAAnimation:
+animationWithKeyPath:
+append:
+application:configurationForConnectingSceneSession:options:
+application:continueUserActivity:restorationHandler:
+application:didChangeStatusBarFrame:
+application:didChangeStatusBarOrientation:
+application:didDecodeRestorableStateWithCoder:
+application:didDiscardSceneSessions:
+application:didFailToContinueUserActivityWithType:error:
+application:didFailToRegisterForRemoteNotificationsWithError:
+application:didFinishLaunchingWithOptions:
+application:didReceiveLocalNotification:
+application:didReceiveRemoteNotification:
+application:didReceiveRemoteNotification:fetchCompletionHandler:
+application:didRegisterForRemoteNotificationsWithDeviceToken:
+application:didRegisterUserNotificationSettings:
+application:didUpdateUserActivity:
+application:handleActionWithIdentifier:forLocalNotification:completionHandler:
+application:handleActionWithIdentifier:forLocalNotification:withResponseInfo:completionHandler:
+application:handleActionWithIdentifier:forRemoteNotification:completionHandler:
+application:handleActionWithIdentifier:forRemoteNotification:withResponseInfo:completionHandler:
+application:handleEventsForBackgroundURLSession:completionHandler:
+application:handleIntent:completionHandler:
+application:handleOpenURL:
+application:handleWatchKitExtensionRequest:reply:
+application:handlerForIntent:
+application:openURL:options:
+application:openURL:sourceApplication:annotation:
+application:performActionForShortcutItem:completionHandler:
+application:performFetchWithCompletionHandler:
+application:shouldAllowExtensionPointIdentifier:
+application:shouldRestoreApplicationState:
+application:shouldRestoreSecureApplicationState:
+application:shouldSaveApplicationState:
+application:shouldSaveSecureApplicationState:
+application:supportedInterfaceOrientationsForWindow:
+application:userDidAcceptCloudKitShareWithMetadata:
+application:viewControllerWithRestorationIdentifierPath:coder:
+application:willChangeStatusBarFrame:
+application:willChangeStatusBarOrientation:duration:
+application:willContinueUserActivityWithType:
+application:willEncodeRestorableStateWithCoder:
+application:willFinishLaunchingWithOptions:
+applicationDidBecomeActive:
+applicationDidEnterBackground:
+applicationDidFinishLaunching:
+applicationDidReceiveMemoryWarning:
+applicationProtectedDataDidBecomeAvailable:
+applicationProtectedDataWillBecomeUnavailable:
+applicationShouldAutomaticallyLocalizeKeyCommands:
+applicationShouldRequestHealthAuthorization:
+applicationSignificantTimeChange:
+applicationWillEnterForeground:
+applicationWillResignActive:
+applicationWillTerminate:
+applyForce:atPosition:impulse:
+applyForce:impulse:
+applyTorque:impulse:
+attributeWithDomain:name:
+audioPlayerBeginInterruption:
+audioPlayerDecodeErrorDidOccur:error:
+audioPlayerDidFinishPlaying:successfully:
+audioPlayerEndInterruption:
+audioPlayerEndInterruption:withFlags:
+audioPlayerEndInterruption:withOptions:
+bB@9
+bB@9+
+bB@9-
+bB@9r
+bC@9#%
+bC@9_
+bezierPathWithOvalInRect:
+blitCommandEncoderWithDescriptor:
+blitToUnmanagedTexture unmanagedOutputTexture
+boundary generator
+bundleForClass:
+bundleWithIdentifier:
+cancelAndEndSetup()
+capSceneDidBecomeVisible:
+capSceneWillBecomeHidden:
+capSceneWillBecomeVisible:
+captureContextWithID:layerBound:contentsScale:
+checkmark.circle
+chevron.backward
+chevron.backward.circle.fill
+chevron.compact.backward
+chevron.compact.forward
+childNodeWithName:
+citiesMatchingName:
+color composite
+com.apple.BreadBoardSupportService
+com.apple.CompanionSetupKit
+com.apple.CupBoard
+com.apple.Home
+com.apple.MobileSMS
+com.apple.Music
+com.apple.PebbleSettingsApp
+com.apple.SoundBoard.FinishedBootTone
+com.apple.TVPhotos
+com.apple.application-icon.icloud
+com.apple.common
+com.apple.facetime
+com.apple.hpsetup.assertions.disable_assistant
+com.apple.hpsetup.assertions.ignore_voicetrigger
+com.apple.mobilesafari
+com.apple.onboarding.analyticsapp
+com.apple.onboarding.analyticsdevice
+com.apple.onboarding.improvesiridictation
+com.apple.onboarding.locationservices
+com.apple.onboarding.privacypane
+com.apple.onboarding.siri
+com.apple.onboarding.tvprovider
+com.apple.patchwork
+com.apple.podcasts
+com.apple.sysdiagnose.sysdiagnoseStarted
+com.apple.sysdiagnose.sysdiagnoseStopped
+commandBufferWithDescriptor:
+commitTransaction:
+computeCommandEncoderWithDescriptor:
+computeCommandEncoderWithDispatchType:
+configurationWithFont:scale:
+configurationWithPointSize:
+conformsToProtocol:
+constraintEqualToAnchor:
+constraintEqualToAnchor:constant:
+constraintEqualToConstant:
+contentStreamWithOptions:queue:handler:error:
+contextWithMTLDevice:
+convertPoint:fromLayer:
+convertPosition:fromNode:
+convertPosition:toNode:
+convertRect:toCoordinateSpace:
+convertSparsePixelRegions:toTileRegions:withTileSize:alignmentMode:numRegions:
+convertSparseTileRegions:toPixelRegions:withTileSize:numRegions:
+convertTransform:fromNode:
+convertTransform:toNode:
+convertVector:fromNode:
+convertVector:toNode:
+copyFromTexture:toTexture:
+copyWithZone:
+createCGImage:fromRect:format:colorSpace:
+createConcentricGainAnimationOnBanks:withMaxResponse:expanding:
+createFinishTaskAssertion()
+d32@0:8@"UITableView"16@"NSIndexPath"24
+d32@0:8@"UITableView"16q24
+dequeueReusableCellWithIdentifier:forIndexPath:
+didModifyRange:
+didMoveToParentViewController:
+didMoveToView:
+didUpdateFocusInContext:withAnimationCoordinator:
+didUpdateSetting:forKeyPath:
+diffuse dye
+dispatchThreadgroups:threadsPerThreadgroup:
+dispatchThreads:threadsPerThreadgroup:
+displayNameIncludingCountry:
+drawAtPoint:
+drawInMTKView:
+drawInRect:
+drawIndexedPrimitives:indexCount:indexType:indexBuffer:indexBufferOffset:
+drawPrimitives:vertexStart:vertexCount:
+eB@9
+ear.trianglebadge.exclamationmark
+effect intensity
+effectWithStyle:
+encodeSignalEvent:value:
+encodeToCommandBuffer:inPlaceTexture:fallbackCopyAllocator:
+encodeWaitForEvent:value:
+enumerateSubstringsInRange:options:usingBlock:
+exclamationmark.circle.fill
+exclamationmark.triangle.fill
+exemplarRegionForLanguage:
+fillRect:
+functionHandleWithBinaryFunction:
+functionHandleWithBinaryFunction:stage:
+functionHandleWithFunction:
+functionHandleWithFunction:stage:
+functionHandleWithName:
+functionHandleWithName:stage:
+functionWithControlPoints::::
+functionWithName:
+gestureRecognizer:shouldBeRequiredToFailByGestureRecognizer:
+gestureRecognizer:shouldReceiveEvent:
+gestureRecognizer:shouldReceivePress:
+gestureRecognizer:shouldReceiveTouch:
+gestureRecognizer:shouldRecognizeSimultaneouslyWithGestureRecognizer:
+gestureRecognizer:shouldRequireFailureOfGestureRecognizer:
+gestureRecognizerShouldBegin:
+getBytes:bytesPerRow:bytesPerImage:fromRegion:mipmapLevel:slice:
+getBytes:bytesPerRow:fromRegion:mipmapLevel:
+getCGImageForImageDescriptor:completion:
+getDefaultSamplePositions:count:
+getVolume(volume:)
+getVolume:forCategory:
+globe-africa-J490
+globe-americas-J490
+globe-australia-J490
+gradient coalesced
+h@yEk
+h@yJ
+h@yM
+h@yNu
+h@yW
+h@ye6
+h@yt
+h@yv
+hB@9
+hC@9
+hC@9(
+hC@9i
+hF@9
+hF@9h
+hN@9
+hO@9
+hR@9H
+hR@9h
+hV@9
+hV@9)
+handle:
+handleGesture(gesture:)
+handleTapWithSender:
+handleTwoTapWithSender:
+hb@9
+hb@9H
+hc@9h
+heapAccelerationStructureSizeAndAlignWithDescriptor:
+heapAccelerationStructureSizeAndAlignWithSize:
+heapBufferSizeAndAlignWithLength:options:
+heapTextureSizeAndAlignWithDescriptor:
+hello-global-ambience-J490.wav
+hf@9
+hh8*
+hitTestWithSegmentFromPoint:toPoint:options:
+hj8/
+hk8,
+i#@yjS@y
+iB@9
+iB@99
+iB@9?
+iCloud Terms and Conditions
+iOS Enterprise QA Apple Internal
+iPhone14,2
+iPhone14,3
+iPhone14,4
+iPhone14,5
+iPhone14,7
+iPhone14,8
+ii(8
+ijh8?
+imageByApplyingCGOrientation:
+imageNamed:
+imageWithActions:
+imageWithTintColor:renderingMode:
+imageblockMemoryLengthForDimensions:
+indexPathForPreferredFocusedViewInTableView:
+init()
+init(coder:) has not been implemented
+init(frame:)
+init(layer:)
+init(nibName:bundle:)
+initOnAnimationWillBegin:onAnimationDidFinish:
+initWithArrangedSubviews:
+initWithAsset:
+initWithBookendType:
+initWithBookendType:onlyShowLanguages:
+initWithBookendType:onlyShowLanguages:callbacks:
+initWithBundleIdentifier:
+initWithCGImage:
+initWithCoder:
+initWithContentsOfURL:error:
+initWithControlPoints::::
+initWithData:
+initWithDate:calendar:format:
+initWithDelegate:
+initWithDevice:
+initWithDevice:sigma:
+initWithDomain:code:userInfo:
+initWithEffect:
+initWithExplanation:target:attributes:
+initWithFrame:
+initWithFrame:device:
+initWithFrame:style:
+initWithIdentifier:
+initWithInfo:responder:
+initWithInteger:
+initWithItems:
+initWithLanguageIdentifier:data:
+initWithLayer:
+initWithLocaleIdentifier:
+initWithMTLTexture:options:
+initWithMetalLayer:
+initWithMinTaps:maxTaps:
+initWithName:
+initWithNibName:bundle:
+initWithPlayerItem:
+initWithRootViewController:
+initWithScene:
+initWithSize:
+initWithSize:format:
+initWithSize:scale:
+initWithString:
+initWithString:attributes:
+initWithTarget:action:
+initWithTransaction:
+initWithType:
+initWithURL:
+initWithURL:options:
+initWithUnsignedInt:
+initWithWindowScene:
+insertChildNode:atIndex:
+insertSublayer:above:
+intro state binding
+ipad-home-button
+ipad-no-home-button
+iphone-13-notch
+iphone-duo
+iphone-dynamic-island
+iphone-home-button
+iphone-notch
+isEqual:
+isKindOfClass:
+isMemberOfClass:
+isSysdiagnoseInProgressWithError:
+j(8Cy
+j(8Yn
+jB@9
+jh8(
+jh8?
+jji8hj)8_
+kern.bootsessionuuid
+kw8(
+layer doesn't exist
+li`8
+ll be signed in as %@.
+ll need to start face and voice recognition again.
+ll need to start face recognition again.
+ll need to start voice recognition again.
+ll still be able to play music and podcasts, check the weather, and ask Siri to set timers.
+localRotateBy:
+localTranslateBy:
+localizedName:locale:
+localizedStringForLanguage:context:
+localizedStringForRegion:context:short:
+metalDisplayLink:needsUpdate:
+micaPlayerDidChangePlaybackTime:
+micaPlayerDidStartPlaying:
+micaPlayerDidStopPlaying:
+minimumLinearTextureAlignmentForPixelFormat:
+minimumTextureBufferAlignmentForPixelFormat:
+mtkView:drawableSizeWillChange:
+newAccelerationStructureWithDescriptor:
+newAccelerationStructureWithSize:
+newArchiveWithURL:error:
+newArgumentEncoderWithArguments:
+newArgumentEncoderWithBufferBinding:
+newArgumentEncoderWithBufferIndex:
+newArgumentEncoderWithBufferIndex:reflection:
+newArgumentTableWithDescriptor:error:
+newBinaryArchiveWithDescriptor:error:
+newBufferWithBytes:length:options:
+newBufferWithBytesNoCopy:length:options:deallocator:
+newBufferWithLength:options:
+newBufferWithLength:options:placementSparsePageSize:
+newCommandAllocatorWithDescriptor:error:
+newCommandQueueWithDescriptor:
+newCommandQueueWithMaxCommandBufferCount:
+newCompilerWithDescriptor:error:
+newComputePipelineStateWithAdditionalBinaryFunctions:error:
+newComputePipelineStateWithBinaryFunctions:error:
+newComputePipelineStateWithDescriptor:options:completionHandler:
+newComputePipelineStateWithDescriptor:options:reflection:error:
+newComputePipelineStateWithFunction:completionHandler:
+newComputePipelineStateWithFunction:error:
+newComputePipelineStateWithFunction:options:completionHandler:
+newComputePipelineStateWithFunction:options:reflection:error:
+newCounterHeapWithDescriptor:error:
+newCounterSampleBufferWithDescriptor:error:
+newDefaultLibraryWithBundle:error:
+newDepthStencilStateWithDescriptor:
+newDynamicLibrary:error:
+newDynamicLibraryWithURL:error:
+newFunctionWithDescriptor:completionHandler:
+newFunctionWithDescriptor:error:
+newFunctionWithName:
+newFunctionWithName:constantValues:completionHandler:
+newFunctionWithName:constantValues:error:
+newHeapWithDescriptor:
+newIOCommandQueueWithDescriptor:error:
+newIOFileHandleWithURL:compressionMethod:error:
+newIOFileHandleWithURL:error:
+newIOHandleWithURL:compressionMethod:error:
+newIOHandleWithURL:error:
+newIndirectCommandBufferWithDescriptor:maxCommandCount:options:
+newIntersectionFunctionTableWithDescriptor:
+newIntersectionFunctionTableWithDescriptor:stage:
+newIntersectionFunctionWithDescriptor:completionHandler:
+newIntersectionFunctionWithDescriptor:error:
+newLibraryWithData:error:
+newLibraryWithFile:error:
+newLibraryWithSource:options:completionHandler:
+newLibraryWithSource:options:error:
+newLibraryWithStitchedDescriptor:completionHandler:
+newLibraryWithStitchedDescriptor:error:
+newLibraryWithURL:error:
+newLogStateWithDescriptor:error:
+newMTL4CommandQueueWithDescriptor:error:
+newPipelineDataSetSerializerWithDescriptor:
+newRasterizationRateMapWithDescriptor:
+newRenderPipelineStateWithAdditionalBinaryFunctions:error:
+newRenderPipelineStateWithBinaryFunctions:error:
+newRenderPipelineStateWithDescriptor:completionHandler:
+newRenderPipelineStateWithDescriptor:error:
+newRenderPipelineStateWithDescriptor:options:completionHandler:
+newRenderPipelineStateWithDescriptor:options:reflection:error:
+newRenderPipelineStateWithMeshDescriptor:options:completionHandler:
+newRenderPipelineStateWithMeshDescriptor:options:reflection:error:
+newRenderPipelineStateWithTileDescriptor:options:completionHandler:
+newRenderPipelineStateWithTileDescriptor:options:reflection:error:
+newResidencySetWithDescriptor:error:
+newSamplerStateWithDescriptor:
+newSharedEventWithHandle:
+newSharedTextureWithDescriptor:
+newSharedTextureWithHandle:
+newTensorWithDescriptor:attachments:error:
+newTensorWithDescriptor:error:
+newTensorWithDescriptor:offset:error:
+newTextureViewPoolWithDescriptor:error:
+newTextureViewWithDescriptor:
+newTextureViewWithPixelFormat:
+newTextureViewWithPixelFormat:textureType:levels:slices:
+newTextureViewWithPixelFormat:textureType:levels:slices:swizzle:
+newTextureWithCGImage:options:error:
+newTextureWithContentsOfURL:options:error:
+newTextureWithDescriptor:
+newTextureWithDescriptor:iosurface:plane:
+newTextureWithDescriptor:offset:bytesPerRow:
+newVisibleFunctionTableWithDescriptor:
+newVisibleFunctionTableWithDescriptor:stage:
+nil user activity
+numberOfSectionsInTableView:
+numberWithBool:
+numberWithFloat:
+numberWithUnsignedInteger:
+oH `
+objectAtIndex:
+objectAtIndexedSubscript:
+ohZ@
+openApplication:withOptions:completion:
+openSensitiveURL:withOptions:
+packageWithContentsOfURL:type:options:error:
+pageChanged:
+parallelRenderCommandEncoderWithDescriptor:
+passthrough.backdrop
+pathForResource:ofType:
+perform command failed: %{public}@
+performSelector:
+performSelector:withObject:
+performSelector:withObject:withObject:
+playerLayerWithPlayer:
+playerLooperWithPlayer:templateItem:
+plus.circle.fill
+popToRootViewControllerAnimated:
+preferredFontForTextStyle:
+preferredWindowingControlStyleForScene:
+prerollAtRate:completionHandler:
+presentDrawable:
+presentDrawable:afterMinimumDuration:
+presentDrawable:atTime:
+presentViewController:animated:completion:
+pressure coalesced
+pressure feedback
+projectPoint:
+publishedObjectWithName:
+pushDebugGroup:
+q24@0:8@"UITableView"16
+q32@0:8@"UITableView"16@"NSIndexPath"24
+q32@0:8@"UITableView"16q24
+q40@0:8@"UITableView"16@"NSString"24q32
+qxF@
+qxJ@
+qxZ@
+ramp lookup
+rangeOfComposedCharacterSequenceAtIndex:
+re looking for.
+re recognized. Anyone can open and play media from Music and Podcasts.
+recommendedPersistentThreadgroupsPerGridForThreadsPerThreadgroup:
+reflectionForFunctionWithName:
+registerClass:forCellReuseIdentifier:
+releaseSurface:error:
+removeAnimationForKey:
+removeFromRunLoop:forMode:
+removeObserver:
+removeResidencySet:
+removeResidencySets:count:
+renderCommandEncoderWithDescriptor:
+renderToTexture:options:
+renderer(renderer:completedPhase:)
+rendererRequestsRedraw(renderer:)
+rendererWithDevice:options:
+replaceCurrentItemWithPlayerItem:
+replaceRegion:mipmapLevel:slice:withBytes:bytesPerRow:bytesPerImage:
+replaceRegion:mipmapLevel:withBytes:bytesPerRow:
+resizing window to 
+resourceStateCommandEncoderWithDescriptor:
+respondsToSelector:
+responsive art composite
+rotateBy:aroundTarget:
+s Privacy Policy, which can be found at www.apple.com/privacy.
+s iPad to change the memories for this face.
+s iPad to change the photos for this face.
+s iPad to change the shared albums for this face.
+s iPad to select memories for a new face.
+s iPad to select photos for a new face.
+s iPad to select shared albums for a new face.
+s iPhone Nearby
+s iPhone to change the memories for this face.
+s iPhone to change the photos for this face.
+s iPhone to change the shared albums for this face.
+s iPhone to select memories for a new face.
+s iPhone to select photos for a new face.
+s iPhone to select shared albums for a new face.
+sQ8@
+sampleTimestamps:gpuTimestamp:
+scene:continueUserActivity:
+scene:didFailToContinueUserActivityWithType:error:
+scene:didUpdateUserActivity:
+scene:openURLContexts:
+scene:restoreInteractionStateWithUserActivity:
+scene:willConnectToSession:options:
+scene:willContinueUserActivityWithType:
+sceneDidBecomeActive:
+sceneDidDisconnect(_:)
+sceneDidDisconnect:
+sceneDidEnterBackground(_:)
+sceneDidEnterBackground:
+scenePhase change: %s
+sceneWillEnterForeground:
+sceneWillResignActive:
+scheduledTimerWithTimeInterval:repeats:block:
+script_addAnimation:forKey:blendDuration:
+script_hitTest:options:
+script_instantiate:
+script_setPointOfView:duration:
+scrollViewDidChangeAdjustedContentInset:
+scrollViewDidEndDecelerating:
+scrollViewDidEndDragging:willDecelerate:
+scrollViewDidEndScrollingAnimation:
+scrollViewDidEndZooming:withView:atScale:
+scrollViewDidScroll:
+scrollViewDidScrollToTop:
+scrollViewDidZoom:
+scrollViewShouldScrollToTop:
+scrollViewWillBeginDecelerating:
+scrollViewWillBeginDragging:
+scrollViewWillBeginZooming:withView:
+scrollViewWillEndDragging:withVelocity:targetContentOffset:
+sectionIndexTitlesForTableView:
+seekToTime:
+seekToTime:completionHandler:
+seekToTime:toleranceBefore:toleranceAfter:completionHandler:
+sendActions:
+sendEvent presses dropsEvents=%{bool}d dropped=%ld deliver=%{bool}d phases=[%s]
+sendEvent:
+setAMSymbol:
+setAccessibilityElementsHidden:
+setAccessibilityIdentifier:
+setActive:
+setActive:error:
+setActiveForegroundGestureDetectors:
+setAdditive:
+setAlignment:
+setAlignmentMode:
+setAllowGPUOptimizedContents:
+setAllowedPressTypes:
+setAllowedTouchTypes:
+setAllowsEdgeAntialiasing:
+setAllowsHitTesting:
+setAllowsInPlaceFiltering:
+setAlpha:
+setAlwaysScaleToFit:
+setAnimationDidStop:
+setAnimationDurationAsFloat:
+setAntialiasingMode:
+setArrayLength:
+setAudioSession:
+setAutoResizeDrawable:
+setAutocorrectionType:
+setAutomaticallyWaitsToMinimizeStalling:
+setAutoresizingMask:
+setAxis:
+setBackgroundColor:
+setBackgroundData:
+setBackgroundStyle:
+setBackgroundTextureDataSource:
+setBeginTime:
+setBottomAccessoryView:
+setBounds:
+setBufferIndex:
+setBytes:length:atIndex:
+setCallbackConfiguration:
+setCaptureObject:
+setCategory:error:
+setCategory:withOptions:error:
+setClearColor:
+setColorForBankFlags:scope:toColor:
+setColorPalette:
+setColorPixelFormat:
+setCompositingFilter:
+setCompressionType:
+setComputeFunction:
+setComputePipelineState:
+setContentInset:
+setContentMode:
+setContents:
+setContentsGravity:
+setContentsScale:
+setCornerCurve:
+setCornerRadii:
+setCpuCacheMode:
+setCurrentPage:
+setCurvature:
+setDCInputSourceForBanks:scope:gain:
+setDataSource:
+setDateStyle:
+setDelegate:
+setDepth:
+setDevice:
+setDiffuseAmountScale:
+setDiffuseHeightScale:
+setDiffuseSpreadScale:
+setDisableActions:
+setDrawableSize:
+setDuration:
+setEdgeMode:
+setEffect:
+setEffectOffset:
+setEnableForBanks:scope:boxes:toValue:disableOtherBoxes:
+setEnableSetNeedsDisplay:
+setEnabled:
+setEventHandler:
+setFillAngle:
+setFillColor:
+setFillHeight:
+setFillMode:
+setFillSpread:
+setFilters:
+setFont:
+setFontSize:
+setForceSpellingDictation:
+setFormat:
+setFragmentBytes:length:atIndex:
+setFragmentFunction:
+setFragmentTexture:atIndex:
+setFrame:
+setFrameSize:
+setFramebufferOnly:
+setFromValue:
+setGain:
+setGeometryFlipped:
+setGroupName:
+setHazardTrackingMode:
+setHeight:
+setHidden:
+setHighlightStateUpdateHandler:
+setIncludedContexts:error:
+setInteractionEffect:
+setIsQuicktationPill:
+setKeyAngle:
+setKeyColor:
+setKeyHeight:
+setKeyInterfaceController:
+setKeySpread:
+setKeyboardType:
+setLabel:
+setLineBreakMode:
+setLoadAction:
+setLocale:
+setMarginWidth:
+setMarqueeEnabled:
+setMarqueeRunning:
+setMask:
+setMasksToBounds:
+setMatchesPosition:
+setMatchesTransform:
+setMaximum:
+setMaximumDrawableCount:
+setMenu:
+setMergeDuplicates:
+setMessage:
+setMinimumFrameTime:
+setMinimumPowerLevel:
+setMipmapLevelCount:
+setMuted:
+setName:
+setNavigationBarHidden:
+setNullTransaction:
+setNumberOfLines:
+setNumberOfLoops:
+setNumberOfPages:
+setNumberOfTapsRequired:
+setNumberOfTouchesRequired:
+setObject:forKey:
+setOffset:
+setOnAnimationUIUpdateSignal:
+setOpacity:
+setOpaque:
+setOutputGainForBanks:scope:toValue:inTime:disableOtherBanks:
+setOwnerWithIdentity:
+setPMSymbol:
+setPaused:
+setPixelFormat:
+setPlaceholder:
+setPlayer:
+setPosition:
+setPreferredBackgroundColor:
+setPreferredFrameLatency:
+setPreferredFrameRateRange:
+setPreferredFramesPerSecond:
+setPreferredImageVisibility:
+setPreferredRange:
+setPrefersHorizontalMenuAttachment:
+setPresentsWithTransaction:
+setPreventsDisplaySleepDuringVideoPlayback:
+setPurgeableState:
+setQueueDepth:
+setRasterSampleCount:
+setRemovedOnCompletion:
+setRenderPipelineState:
+setRepeatCount:
+setResolveTexture:
+setResourceOptions:
+setRootViewController:
+setSampleCount:
+setSecureTextEntry:
+setShape:
+setShouldRasterize:
+setShowsMenuAsPrimaryAction:
+setSmoothness:
+setSourceLayer:
+setSpacing:
+setSpeed:
+setState:
+setState:ofLayer:transitionSpeed:
+setStateNamed:
+setStorageMode:
+setStoreAction:
+setStride:
+setString:
+setSubmitButton:
+setSwizzle:
+setTargetDisplayId:
+setText:
+setTextAlignment:
+setTextColor:
+setTexture:
+setTexture:atIndex:
+setTextureType:
+setTimeOffset:
+setTimeStyle:
+setTimeZone:
+setTimingFunction:
+setTitle:
+setToValue:
+setTopAccessoryView:
+setTransform:
+setTranslatesAutoresizingMaskIntoConstraints:
+setUnlockProgress:
+setUsage:
+setUserInteractionEnabled:
+setValue:forKey:
+setValue:forKeyPath:
+setVerificationCode:
+setVertexBuffer:offset:atIndex:
+setVertexDescriptor:
+setVertexFunction:
+setVideoGravity:
+setView:
+setVolume(volume:)
+setVolume:
+setVolume:fadeDuration:
+setVolumeTo:forCategory:
+setWaitUntilCompleted:
+setWidth:
+setWindow:
+setWorld:
+setWrapped:
+setbanks:scope:box:param:toValue:
+setupEnginePlayBootTone()
+setupEngineStartTopCapPulse()
+sg@94
+shouldArchiveValueForKey:
+shouldRenderBackgroundTexture:
+shouldRequireFailureOfGestureRecognizer:
+shouldUpdateFocusInContext:
+sizeOfCounterHeapEntry:
+sizeThatFits:
+something went wrong
+soundIdentifierForFocusUpdateInContext:
+sparseTileSizeInBytesForSparsePageSize:
+sparseTileSizeWithTextureType:pixelFormat:sampleCount:
+sparseTileSizeWithTextureType:pixelFormat:sampleCount:sparsePageSize:
+speakText:flags:languageCode:volume:completionHandler:
+springWithDuration:bounce:
+start:
+startCaptureWithDescriptor:error:
+startMonitoringEventType:error:
+stateRestorationActivityForScene:
+stateWithName:
+stop:
+stringFromDate:
+stringWithUTF8String:
+substringFromIndex:
+substringWithRange:
+supportedInterfaceOrientationsForWindowScene:
+supportsCounterSampling:
+supportsFamily:
+supportsFeatureSet:
+supportsRasterizationRateMapWithLayerCount:
+supportsTextureSampleCount:
+supportsVertexAmplificationCount:
+symbolForTypeIdentifier:withResolutionStrategy:variantOptions:error:
+sysdiagnose-heartbeat-J490
+systemFontOfSize:weight:
+systemImageNamed:withConfiguration:
+systemInputViewControllerForResponder:editorView:containingResponder:
+t Use Dictation
+t Use Siri
+t be able to get messages, calendar events, or other personal content from your iPad until recognition is set up. You
+t be able to get messages, calendar events, or other personal content from your iPhone until recognition is set up. You
+t be added to this {ProductName}, and you
+t quite get that.
+tB@9
+tB@9I}
+tableView:accessoryButtonTappedForRowWithIndexPath:
+tableView:accessoryTypeForRowWithIndexPath:
+tableView:canEditRowAtIndexPath:
+tableView:canFocusRowAtIndexPath:
+tableView:canMoveRowAtIndexPath:
+tableView:canPerformAction:forRowAtIndexPath:withSender:
+tableView:canPerformPrimaryActionForRowAtIndexPath:
+tableView:cellForRowAtIndexPath:
+tableView:commitEditingStyle:forRowAtIndexPath:
+tableView:contextMenuConfigurationForRowAtIndexPath:point:
+tableView:didBeginMultipleSelectionInteractionAtIndexPath:
+tableView:didDeselectRowAtIndexPath:
+tableView:didEndDisplayingCell:forRowAtIndexPath:
+tableView:didEndDisplayingFooterView:forSection:
+tableView:didEndDisplayingHeaderView:forSection:
+tableView:didEndEditingRowAtIndexPath:
+tableView:didHighlightRowAtIndexPath:
+tableView:didSelectRowAtIndexPath:
+tableView:didUnhighlightRowAtIndexPath:
+tableView:didUpdateFocusInContext:withAnimationCoordinator:
+tableView:editActionsForRowAtIndexPath:
+tableView:editingStyleForRowAtIndexPath:
+tableView:estimatedHeightForFooterInSection:
+tableView:estimatedHeightForHeaderInSection:
+tableView:estimatedHeightForRowAtIndexPath:
+tableView:heightForFooterInSection:
+tableView:heightForHeaderInSection:
+tableView:heightForRowAtIndexPath:
+tableView:indentationLevelForRowAtIndexPath:
+tableView:leadingSwipeActionsConfigurationForRowAtIndexPath:
+tableView:moveRowAtIndexPath:toIndexPath:
+tableView:numberOfRowsInSection:
+tableView:performAction:forRowAtIndexPath:withSender:
+tableView:performPrimaryActionForRowAtIndexPath:
+tableView:previewForDismissingContextMenuWithConfiguration:
+tableView:previewForHighlightingContextMenuWithConfiguration:
+tableView:sectionForSectionIndexTitle:atIndex:
+tableView:selectionFollowsFocusForRowAtIndexPath:
+tableView:shouldBeginMultipleSelectionInteractionAtIndexPath:
+tableView:shouldHighlightRowAtIndexPath:
+tableView:shouldIndentWhileEditingRowAtIndexPath:
+tableView:shouldShowMenuForRowAtIndexPath:
+tableView:shouldSpringLoadRowAtIndexPath:withContext:
+tableView:shouldUpdateFocusInContext:
+tableView:targetIndexPathForMoveFromRowAtIndexPath:toProposedIndexPath:
+tableView:titleForDeleteConfirmationButtonForRowAtIndexPath:
+tableView:titleForFooterInSection:
+tableView:titleForHeaderInSection:
+tableView:trailingSwipeActionsConfigurationForRowAtIndexPath:
+tableView:viewForFooterInSection:
+tableView:viewForHeaderInSection:
+tableView:willBeginEditingRowAtIndexPath:
+tableView:willDeselectRowAtIndexPath:
+tableView:willDisplayCell:forRowAtIndexPath:
+tableView:willDisplayContextMenuWithConfiguration:animator:
+tableView:willDisplayFooterView:forSection:
+tableView:willDisplayHeaderView:forSection:
+tableView:willEndContextMenuInteractionWithConfiguration:animator:
+tableView:willPerformPreviewActionForMenuWithConfiguration:animator:
+tableView:willSelectRowAtIndexPath:
+tableViewDidEndMultipleSelectionInteraction:
+takeHPSAssertions()
+targetWithPid:
+tensorSizeAndAlignWithDescriptor:
+textEntryController:didReceiveAutofillSuggestion:
+textEntryControllerDidFinish:
+textFieldDidChange:
+texture transform
+texture2DDescriptorWithPixelFormat:width:height:mipmapped:
+this initializer should not be used
+tkh8^
+tr@9.
+transactionWithColor:
+transform.scale.x
+transform.scale.xy
+translationInView:
+u9hB 9
+u9hB(9h
+uj(8
+unable to create command queue
+unhandled UISceneActivationState: 
+unprojectPoint:
+update(update:preferredFrameRate:)
+updateAtTime:
+useResidencySet:
+useResidencySets:count:
+v104@0:8^v16Q24Q32{?={?=QQQ}{?=QQQ}}40Q88Q96
+v104@0:8{?={?=QQQ}{?=QQQ}}16Q64Q72r^v80Q88Q96
+v16@?0@"CWFEvent"8
+v16@?0@"NSError"8
+v16@?0@"NSTimer"8
+v16@?0@"SASBookendAnimationFinishedData"8
+v16@?0@"SASBookendAnimationUpdateUIData"8
+v16@?0@"SASBookendCurrentAnimationData"8
+v16@?0@"UIAlertAction"8
+v16@?0@"UIGraphicsImageRendererContext"8
+v16@?0^{CGImage=}8
+v20@?0@"UIMenuElement"8B16
+v24@0:8@"<MTLDrawable>"16
+v24@0:8@"<MTLResidencySet>"16
+v24@0:8@"<UIInteractionEffect>"16
+v24@0:8@"AVAudioPlayer"16
+v24@0:8@"CAPGesture"16
+v24@0:8@"CAPScene"16
+v24@0:8@"MTKView"16
+v24@0:8@"NSString"16
+v24@0:8@"TVSUITextEntryController"16
+v24@0:8@"UIApplication"16
+v24@0:8@"UIScene"16
+v24@0:8@"UIScrollView"16
+v24@0:8@"UITableView"16
+v24@0:8@"UIView"16
+v24@0:8@"UIWindow"16
+v24@0:8@"_TtC5Setup12PSMicaPlayer"16
+v24@0:8@?<v@?@"<MTLCommandBuffer>">16
+v24@?0@"BSProcessHandle"8@"NSError"16
+v24@?0@"CAContentStream"8@"CAContentStreamFrame"16
+v28@0:8@"AVAudioPlayer"16B24
+v28@0:8@"UIScrollView"16B24
+v28@?0@"VFXAnimation"8@"<VFXAnimatable>"16B24
+v32@0:8@"<MTLDrawable>"16d24
+v32@0:8@"<MTLEvent>"16Q24
+v32@0:8@"<MTLFunction>"16@?<v@?@"<MTLComputePipelineState>"@"NSError">24
+v32@0:8@"AVAudioPlayer"16@"NSError"24
+v32@0:8@"AVAudioPlayer"16Q24
+v32@0:8@"CAMetalDisplayLink"16@"CAMetalDisplayLinkUpdate"24
+v32@0:8@"HPSSetting"16@"NSString"24
+v32@0:8@"MTLFunctionDescriptor"16@?<v@?@"<MTLFunction>"@"NSError">24
+v32@0:8@"MTLIntersectionFunctionDescriptor"16@?<v@?@"<MTLFunction>"@"NSError">24
+v32@0:8@"MTLRenderPipelineDescriptor"16@?<v@?@"<MTLRenderPipelineState>"@"NSError">24
+v32@0:8@"MTLStitchedLibraryDescriptor"16@?<v@?@"<MTLLibrary>"@"NSError">24
+v32@0:8@"TVSUITextEntryController"16@"UITextAutofillSuggestion"24
+v32@0:8@"UIApplication"16@"CKShareMetadata"24
+v32@0:8@"UIApplication"16@"NSCoder"24
+v32@0:8@"UIApplication"16@"NSData"24
+v32@0:8@"UIApplication"16@"NSDictionary"24
+v32@0:8@"UIApplication"16@"NSError"24
+v32@0:8@"UIApplication"16@"NSSet"24
+v32@0:8@"UIApplication"16@"NSUserActivity"24
+v32@0:8@"UIApplication"16@"UILocalNotification"24
+v32@0:8@"UIApplication"16@"UIUserNotificationSettings"24
+v32@0:8@"UIApplication"16@?<v@?Q>24
+v32@0:8@"UIApplication"16q24
+v32@0:8@"UIFocusUpdateContext"16@"UIFocusAnimationCoordinator"24
+v32@0:8@"UIScene"16@"NSSet"24
+v32@0:8@"UIScene"16@"NSString"24
+v32@0:8@"UIScene"16@"NSUserActivity"24
+v32@0:8@"UIScrollView"16@"UIView"24
+v32@0:8@"UITableView"16@"NSIndexPath"24
+v32@0:8@"UIWindow"16@"UIWindow"24
+v32@0:8@"UIWindowScene"16@"CKShareMetadata"24
+v32@0:8@"UIWindowScene"16@"UIWindowSceneGeometry"24
+v32@0:8^{?=ff}16Q24
+v32@0:8{_NSRange=QQ}16
+v40@0:8@"<MTLFunction>"16Q24@?<v@?@"<MTLComputePipelineState>"@"MTLComputePipelineReflection"@"NSError">32
+v40@0:8@"MTKView"16{CGSize=dd}24
+v40@0:8@"MTLComputePipelineDescriptor"16Q24@?<v@?@"<MTLComputePipelineState>"@"MTLComputePipelineReflection"@"NSError">32
+v40@0:8@"MTLMeshRenderPipelineDescriptor"16Q24@?<v@?@"<MTLRenderPipelineState>"@"MTLRenderPipelineReflection"@"NSError">32
+v40@0:8@"MTLRenderPipelineDescriptor"16Q24@?<v@?@"<MTLRenderPipelineState>"@"MTLRenderPipelineReflection"@"NSError">32
+v40@0:8@"MTLTileRenderPipelineDescriptor"16Q24@?<v@?@"<MTLRenderPipelineState>"@"MTLRenderPipelineReflection"@"NSError">32
+v40@0:8@"NSString"16@"MTLCompileOptions"24@?<v@?@"<MTLLibrary>"@"NSError">32
+v40@0:8@"NSString"16@"MTLFunctionConstantValues"24@?<v@?@"<MTLFunction>"@"NSError">32
+v40@0:8@"NSString"16{_NSRange=QQ}24
+v40@0:8@"UIApplication"16@"INIntent"24@?<v@?@"INIntentResponse">32
+v40@0:8@"UIApplication"16@"NSDictionary"24@?<v@?@"NSDictionary">32
+v40@0:8@"UIApplication"16@"NSDictionary"24@?<v@?Q>32
+v40@0:8@"UIApplication"16@"NSString"24@"NSError"32
+v40@0:8@"UIApplication"16@"NSString"24@?<v@?>32
+v40@0:8@"UIApplication"16@"UIApplicationShortcutItem"24@?<v@?B>32
+v40@0:8@"UIApplication"16q24d32
+v40@0:8@"UIScene"16@"NSString"24@"NSError"32
+v40@0:8@"UIScene"16@"UISceneSession"24@"UISceneConnectionOptions"32
+v40@0:8@"UIScene"16q24Q32
+v40@0:8@"UIScrollView"16@"UIView"24d32
+v40@0:8@"UITableView"16@"NSIndexPath"24@"NSIndexPath"32
+v40@0:8@"UITableView"16@"UIContextMenuConfiguration"24@"<UIContextMenuInteractionAnimating>"32
+v40@0:8@"UITableView"16@"UIContextMenuConfiguration"24@"<UIContextMenuInteractionCommitAnimating>"32
+v40@0:8@"UITableView"16@"UITableViewCell"24@"NSIndexPath"32
+v40@0:8@"UITableView"16@"UITableViewFocusUpdateContext"24@"UIFocusAnimationCoordinator"32
+v40@0:8@"UITableView"16@"UIView"24q32
+v40@0:8@"UITableView"16q24@"NSIndexPath"32
+v40@0:8@"UIWindowScene"16@"UIApplicationShortcutItem"24@?<v@?B>32
+v40@0:8@16{CGSize=dd}24
+v40@0:8@16{_NSRange=QQ}24
+v48@0:8@"UIApplication"16@"NSString"24@"NSDictionary"32@?<v@?>40
+v48@0:8@"UIApplication"16@"NSString"24@"UILocalNotification"32@?<v@?>40
+v48@0:8@"UIScrollView"16{CGPoint=dd}24N^{CGPoint=dd}40
+v48@0:8@"UITableView"16:24@"NSIndexPath"32@40
+v48@0:8@"UIWindowScene"16@"<UICoordinateSpace>"24q32@"UITraitCollection"40
+v48@0:8@16{CGPoint=dd}24N^{CGPoint=dd}40
+v56@0:8@"UIApplication"16@"NSString"24@"NSDictionary"32@"NSDictionary"40@?<v@?>48
+v56@0:8@"UIApplication"16@"NSString"24@"UILocalNotification"32@"NSDictionary"40@?<v@?>48
+v56@0:8@"UIApplication"16{CGRect={CGPoint=dd}{CGSize=dd}}24
+v56@0:8@16{CGRect={CGPoint=dd}{CGSize=dd}}24
+v56@?0@"NSString"8{_NSRange=QQ}16{_NSRange=QQ}32^B48
+v60@0:8@"UIScene"16@"FBSScene"24@"FBSSceneSettingsDiff"32@"FBSSceneSettings"40@"FBSSceneTransitionContext"48I56
+v64@0:8r^{?={?=QQQ}{?=QQQ}}16^{?={?=QQQ}{?=QQQ}}24{?=QQQ}32Q56
+v72@0:8r^{?={?=QQQ}{?=QQQ}}16^{?={?=QQQ}{?=QQQ}}24{?=QQQ}32Q56Q64
+v88@0:8^v16Q24{?={?=QQQ}{?=QQQ}}32Q80
+v88@0:8{?={?=QQQ}{?=QQQ}}16Q64r^v72Q80
+valueForKey:
+valueForKeyPath:
+valueWithCAColorMatrix:
+vc@9
+velocity feedback
+velocity stage 0 coalesced
+viewDidAppear:
+viewForZoomingInScrollView:
+viewWillAppear:
+vj(8
+wB@9
+waitUntilReady()
+willMoveToView:
+windowScene:didUpdateCoordinateSpace:interfaceOrientation:traitCollection:
+windowScene:didUpdateEffectiveGeometry:
+windowScene:performActionForShortcutItem:completionHandler:
+windowScene:userDidAcceptCloudKitShareWithMetadata:
+worldWithURL:options:error:
+wrench.and.screwdriver
+write-on-1-J490.wav
+write-on-2-J490.wav
+write-on-3-J490.wav
+xB@9
+xj(8
+yB@9
+{?=CCCC}16@0:8
+{?=QQQ}16@0:8
+{?=QQQ}24@0:8@"MTLAccelerationStructureDescriptor"16
+{?=QQQ}24@0:8@16
+{?=QQQ}40@0:8Q16Q24Q32
+{?=QQQ}48@0:8Q16Q24Q32q40
+{?=QQ}24@0:8@"MTLAccelerationStructureDescriptor"16
+{?=QQ}24@0:8@"MTLTensorDescriptor"16
+{?=QQ}24@0:8@"MTLTextureDescriptor"16
+{?=QQ}24@0:8@16
+{?=QQ}24@0:8Q16
+{?=QQ}32@0:8Q16Q24
+{BA9h
+{BA9hC
+{MTLResourceID=Q}16@0:8
+{ProductName} uses face and voice recognition to customize your experience.
+|BA9
+|CA9

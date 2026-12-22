@@ -1,0 +1,184 @@
+source_filename = "downsample_8_frag_lpf"
+target datalayout = "e-p:64:64:64-i1:8:8-i8:8:8-i16:16:16-i32:32:32-i64:64:64-f32:32:32-f64:64:64-v16:16:16-v24:32:32-v32:32:32-v48:64:64-v64:64:64-v96:128:128-v128:128:128-v192:256:256-v256:256:256-v512:512:512-v1024:1024:1024-n8:16:32"
+target triple = "air64_v29-apple-tvos27.3.0"
+
+%struct.DownsampleBlurUniforms.10.68 = type { [8 x <2 x float>], [2 x <4 x float>] }
+
+@llvm.global_ctors = appending global [0 x { i32, ptr, ptr }] zeroinitializer
+
+; Function Attrs: convergent mustprogress nofree nounwind willreturn memory(read)
+define <4 x float> @downsample_8_frag_lpf(<4 x float> %0, <2 x float> %1, ptr addrspace(1) %2, ptr addrspace(2) readonly captures(none) %3, ptr addrspace(2) noundef readonly align 16 captures(none) dereferenceable(96) "air-buffer-no-alias" %4, ptr addrspace(2) noundef readonly align 4 captures(none) dereferenceable(4) "air-buffer-no-alias" %5) local_unnamed_addr #0 {
+  %7 = getelementptr inbounds %struct.DownsampleBlurUniforms.10.68, ptr addrspace(2) %4, i64 0, i32 0, i64 0
+  %8 = load <2 x float>, ptr addrspace(2) %7, align 16, !alias.scope !26, !noalias !29
+  %9 = fadd fast <2 x float> %8, %1
+  %10 = tail call { <4 x float>, i8 } @air.sample_texture_2d.v4f32(ptr addrspace(1) readonly captures(none) %2, ptr addrspace(2) readonly captures(none) %3, <2 x float> %9, i1 true, <2 x i32> zeroinitializer, i1 true, float 0.000000e+00, float 0.000000e+00, i32 0) #3, !alias.scope !33, !noalias !34
+  %11 = extractvalue { <4 x float>, i8 } %10, 0
+  %12 = tail call fast <4 x float> @air.fma.v4f32(<4 x float> %11, <4 x float> splat (float 6.250000e-02), <4 x float> zeroinitializer) #4
+  %13 = getelementptr inbounds %struct.DownsampleBlurUniforms.10.68, ptr addrspace(2) %4, i64 0, i32 0, i64 1
+  %14 = load <2 x float>, ptr addrspace(2) %13, align 8, !alias.scope !26, !noalias !29
+  %15 = fadd fast <2 x float> %14, %1
+  %16 = tail call { <4 x float>, i8 } @air.sample_texture_2d.v4f32(ptr addrspace(1) readonly captures(none) %2, ptr addrspace(2) readonly captures(none) %3, <2 x float> %15, i1 true, <2 x i32> zeroinitializer, i1 true, float 0.000000e+00, float 0.000000e+00, i32 0) #3, !alias.scope !33, !noalias !34
+  %17 = extractvalue { <4 x float>, i8 } %16, 0
+  %18 = tail call fast <4 x float> @air.fma.v4f32(<4 x float> %17, <4 x float> splat (float 6.250000e-02), <4 x float> %12) #4
+  %19 = getelementptr inbounds %struct.DownsampleBlurUniforms.10.68, ptr addrspace(2) %4, i64 0, i32 0, i64 2
+  %20 = load <2 x float>, ptr addrspace(2) %19, align 16, !alias.scope !26, !noalias !29
+  %21 = fadd fast <2 x float> %20, %1
+  %22 = tail call { <4 x float>, i8 } @air.sample_texture_2d.v4f32(ptr addrspace(1) readonly captures(none) %2, ptr addrspace(2) readonly captures(none) %3, <2 x float> %21, i1 true, <2 x i32> zeroinitializer, i1 true, float 0.000000e+00, float 0.000000e+00, i32 0) #3, !alias.scope !33, !noalias !34
+  %23 = extractvalue { <4 x float>, i8 } %22, 0
+  %24 = tail call fast <4 x float> @air.fma.v4f32(<4 x float> %23, <4 x float> splat (float 6.250000e-02), <4 x float> %18) #4
+  %25 = getelementptr inbounds %struct.DownsampleBlurUniforms.10.68, ptr addrspace(2) %4, i64 0, i32 0, i64 3
+  %26 = load <2 x float>, ptr addrspace(2) %25, align 8, !alias.scope !26, !noalias !29
+  %27 = fadd fast <2 x float> %26, %1
+  %28 = tail call { <4 x float>, i8 } @air.sample_texture_2d.v4f32(ptr addrspace(1) readonly captures(none) %2, ptr addrspace(2) readonly captures(none) %3, <2 x float> %27, i1 true, <2 x i32> zeroinitializer, i1 true, float 0.000000e+00, float 0.000000e+00, i32 0) #3, !alias.scope !33, !noalias !34
+  %29 = extractvalue { <4 x float>, i8 } %28, 0
+  %30 = tail call fast <4 x float> @air.fma.v4f32(<4 x float> %29, <4 x float> splat (float 6.250000e-02), <4 x float> %24) #4
+  %31 = extractelement <2 x float> %8, i64 1
+  %32 = fneg fast float %31
+  %33 = insertelement <2 x float> %8, float %32, i64 1
+  %34 = fadd fast <2 x float> %33, %1
+  %35 = tail call { <4 x float>, i8 } @air.sample_texture_2d.v4f32(ptr addrspace(1) readonly captures(none) %2, ptr addrspace(2) readonly captures(none) %3, <2 x float> %34, i1 true, <2 x i32> zeroinitializer, i1 true, float 0.000000e+00, float 0.000000e+00, i32 0) #3, !alias.scope !33, !noalias !34
+  %36 = extractvalue { <4 x float>, i8 } %35, 0
+  %37 = tail call fast <4 x float> @air.fma.v4f32(<4 x float> %36, <4 x float> splat (float 6.250000e-02), <4 x float> %30) #4
+  %38 = extractelement <2 x float> %14, i64 1
+  %39 = fneg fast float %38
+  %40 = insertelement <2 x float> %14, float %39, i64 1
+  %41 = fadd fast <2 x float> %40, %1
+  %42 = tail call { <4 x float>, i8 } @air.sample_texture_2d.v4f32(ptr addrspace(1) readonly captures(none) %2, ptr addrspace(2) readonly captures(none) %3, <2 x float> %41, i1 true, <2 x i32> zeroinitializer, i1 true, float 0.000000e+00, float 0.000000e+00, i32 0) #3, !alias.scope !33, !noalias !34
+  %43 = extractvalue { <4 x float>, i8 } %42, 0
+  %44 = tail call fast <4 x float> @air.fma.v4f32(<4 x float> %43, <4 x float> splat (float 6.250000e-02), <4 x float> %37) #4
+  %45 = extractelement <2 x float> %20, i64 1
+  %46 = fneg fast float %45
+  %47 = insertelement <2 x float> %20, float %46, i64 1
+  %48 = fadd fast <2 x float> %47, %1
+  %49 = tail call { <4 x float>, i8 } @air.sample_texture_2d.v4f32(ptr addrspace(1) readonly captures(none) %2, ptr addrspace(2) readonly captures(none) %3, <2 x float> %48, i1 true, <2 x i32> zeroinitializer, i1 true, float 0.000000e+00, float 0.000000e+00, i32 0) #3, !alias.scope !33, !noalias !34
+  %50 = extractvalue { <4 x float>, i8 } %49, 0
+  %51 = tail call fast <4 x float> @air.fma.v4f32(<4 x float> %50, <4 x float> splat (float 6.250000e-02), <4 x float> %44) #4
+  %52 = extractelement <2 x float> %26, i64 1
+  %53 = fneg fast float %52
+  %54 = insertelement <2 x float> %26, float %53, i64 1
+  %55 = fadd fast <2 x float> %54, %1
+  %56 = tail call { <4 x float>, i8 } @air.sample_texture_2d.v4f32(ptr addrspace(1) readonly captures(none) %2, ptr addrspace(2) readonly captures(none) %3, <2 x float> %55, i1 true, <2 x i32> zeroinitializer, i1 true, float 0.000000e+00, float 0.000000e+00, i32 0) #3, !alias.scope !33, !noalias !34
+  %57 = extractvalue { <4 x float>, i8 } %56, 0
+  %58 = tail call fast <4 x float> @air.fma.v4f32(<4 x float> %57, <4 x float> splat (float 6.250000e-02), <4 x float> %51) #4
+  %59 = extractelement <2 x float> %8, i64 0
+  %60 = fneg fast float %59
+  %61 = insertelement <2 x float> %8, float %60, i64 0
+  %62 = fadd fast <2 x float> %61, %1
+  %63 = tail call { <4 x float>, i8 } @air.sample_texture_2d.v4f32(ptr addrspace(1) readonly captures(none) %2, ptr addrspace(2) readonly captures(none) %3, <2 x float> %62, i1 true, <2 x i32> zeroinitializer, i1 true, float 0.000000e+00, float 0.000000e+00, i32 0) #3, !alias.scope !33, !noalias !34
+  %64 = extractvalue { <4 x float>, i8 } %63, 0
+  %65 = tail call fast <4 x float> @air.fma.v4f32(<4 x float> %64, <4 x float> splat (float 6.250000e-02), <4 x float> %58) #4
+  %66 = extractelement <2 x float> %14, i64 0
+  %67 = fneg fast float %66
+  %68 = insertelement <2 x float> %14, float %67, i64 0
+  %69 = fadd fast <2 x float> %68, %1
+  %70 = tail call { <4 x float>, i8 } @air.sample_texture_2d.v4f32(ptr addrspace(1) readonly captures(none) %2, ptr addrspace(2) readonly captures(none) %3, <2 x float> %69, i1 true, <2 x i32> zeroinitializer, i1 true, float 0.000000e+00, float 0.000000e+00, i32 0) #3, !alias.scope !33, !noalias !34
+  %71 = extractvalue { <4 x float>, i8 } %70, 0
+  %72 = tail call fast <4 x float> @air.fma.v4f32(<4 x float> %71, <4 x float> splat (float 6.250000e-02), <4 x float> %65) #4
+  %73 = extractelement <2 x float> %20, i64 0
+  %74 = fneg fast float %73
+  %75 = insertelement <2 x float> %20, float %74, i64 0
+  %76 = fadd fast <2 x float> %75, %1
+  %77 = tail call { <4 x float>, i8 } @air.sample_texture_2d.v4f32(ptr addrspace(1) readonly captures(none) %2, ptr addrspace(2) readonly captures(none) %3, <2 x float> %76, i1 true, <2 x i32> zeroinitializer, i1 true, float 0.000000e+00, float 0.000000e+00, i32 0) #3, !alias.scope !33, !noalias !34
+  %78 = extractvalue { <4 x float>, i8 } %77, 0
+  %79 = tail call fast <4 x float> @air.fma.v4f32(<4 x float> %78, <4 x float> splat (float 6.250000e-02), <4 x float> %72) #4
+  %80 = extractelement <2 x float> %26, i64 0
+  %81 = fneg fast float %80
+  %82 = insertelement <2 x float> %26, float %81, i64 0
+  %83 = fadd fast <2 x float> %82, %1
+  %84 = tail call { <4 x float>, i8 } @air.sample_texture_2d.v4f32(ptr addrspace(1) readonly captures(none) %2, ptr addrspace(2) readonly captures(none) %3, <2 x float> %83, i1 true, <2 x i32> zeroinitializer, i1 true, float 0.000000e+00, float 0.000000e+00, i32 0) #3, !alias.scope !33, !noalias !34
+  %85 = extractvalue { <4 x float>, i8 } %84, 0
+  %86 = tail call fast <4 x float> @air.fma.v4f32(<4 x float> %85, <4 x float> splat (float 6.250000e-02), <4 x float> %79) #4
+  %87 = insertelement <2 x float> undef, float %60, i64 0
+  %88 = insertelement <2 x float> %87, float %32, i64 1
+  %89 = fadd fast <2 x float> %88, %1
+  %90 = tail call { <4 x float>, i8 } @air.sample_texture_2d.v4f32(ptr addrspace(1) readonly captures(none) %2, ptr addrspace(2) readonly captures(none) %3, <2 x float> %89, i1 true, <2 x i32> zeroinitializer, i1 true, float 0.000000e+00, float 0.000000e+00, i32 0) #3, !alias.scope !33, !noalias !34
+  %91 = extractvalue { <4 x float>, i8 } %90, 0
+  %92 = tail call fast <4 x float> @air.fma.v4f32(<4 x float> %91, <4 x float> splat (float 6.250000e-02), <4 x float> %86) #4
+  %93 = insertelement <2 x float> undef, float %67, i64 0
+  %94 = insertelement <2 x float> %93, float %39, i64 1
+  %95 = fadd fast <2 x float> %94, %1
+  %96 = tail call { <4 x float>, i8 } @air.sample_texture_2d.v4f32(ptr addrspace(1) readonly captures(none) %2, ptr addrspace(2) readonly captures(none) %3, <2 x float> %95, i1 true, <2 x i32> zeroinitializer, i1 true, float 0.000000e+00, float 0.000000e+00, i32 0) #3, !alias.scope !33, !noalias !34
+  %97 = extractvalue { <4 x float>, i8 } %96, 0
+  %98 = tail call fast <4 x float> @air.fma.v4f32(<4 x float> %97, <4 x float> splat (float 6.250000e-02), <4 x float> %92) #4
+  %99 = insertelement <2 x float> undef, float %74, i64 0
+  %100 = insertelement <2 x float> %99, float %46, i64 1
+  %101 = fadd fast <2 x float> %100, %1
+  %102 = tail call { <4 x float>, i8 } @air.sample_texture_2d.v4f32(ptr addrspace(1) readonly captures(none) %2, ptr addrspace(2) readonly captures(none) %3, <2 x float> %101, i1 true, <2 x i32> zeroinitializer, i1 true, float 0.000000e+00, float 0.000000e+00, i32 0) #3, !alias.scope !33, !noalias !34
+  %103 = extractvalue { <4 x float>, i8 } %102, 0
+  %104 = tail call fast <4 x float> @air.fma.v4f32(<4 x float> %103, <4 x float> splat (float 6.250000e-02), <4 x float> %98) #4
+  %105 = insertelement <2 x float> undef, float %81, i64 0
+  %106 = insertelement <2 x float> %105, float %53, i64 1
+  %107 = fadd fast <2 x float> %106, %1
+  %108 = tail call { <4 x float>, i8 } @air.sample_texture_2d.v4f32(ptr addrspace(1) readonly captures(none) %2, ptr addrspace(2) readonly captures(none) %3, <2 x float> %107, i1 true, <2 x i32> zeroinitializer, i1 true, float 0.000000e+00, float 0.000000e+00, i32 0) #3, !alias.scope !33, !noalias !34
+  %109 = extractvalue { <4 x float>, i8 } %108, 0
+  %110 = tail call fast <4 x float> @air.fma.v4f32(<4 x float> %109, <4 x float> splat (float 6.250000e-02), <4 x float> %104) #4
+  %111 = load float, ptr addrspace(2) %5, align 4, !tbaa !35, !alias.scope !39, !noalias !40
+  %112 = insertelement <3 x float> poison, float %111, i64 0
+  %113 = shufflevector <3 x float> %112, <3 x float> poison, <3 x i32> zeroinitializer
+  %114 = shufflevector <4 x float> %110, <4 x float> poison, <3 x i32> <i32 0, i32 1, i32 2>
+  %115 = fmul fast <3 x float> %113, %114
+  %116 = shufflevector <3 x float> %115, <3 x float> poison, <4 x i32> <i32 0, i32 1, i32 2, i32 poison>
+  %117 = shufflevector <4 x float> %116, <4 x float> %110, <4 x i32> <i32 0, i32 1, i32 2, i32 7>
+  ret <4 x float> %117
+}
+
+; Function Attrs: mustprogress nofree nosync nounwind willreturn memory(none)
+declare <4 x float> @air.fma.v4f32(<4 x float>, <4 x float>, <4 x float>) local_unnamed_addr #1
+
+; Function Attrs: convergent mustprogress nofree nounwind willreturn memory(argmem: read)
+declare { <4 x float>, i8 } @air.sample_texture_2d.v4f32(ptr addrspace(1) readonly captures(none), ptr addrspace(2) readonly captures(none), <2 x float>, i1, <2 x i32>, i1, float, float, i32) local_unnamed_addr #2
+
+attributes #0 = { convergent mustprogress nofree nounwind willreturn memory(read) "approx-func-fp-math"="true" "frame-pointer"="all" "min-legal-vector-width"="128" "no-builtins" "no-infs-fp-math"="true" "no-nans-fp-math"="true" "no-signed-zeros-fp-math"="true" "no-trapping-math"="true" "stack-protector-buffer-size"="8" "unsafe-fp-math"="true" }
+attributes #1 = { mustprogress nofree nosync nounwind willreturn memory(none) }
+attributes #2 = { convergent mustprogress nofree nounwind willreturn memory(argmem: read) }
+attributes #3 = { convergent nounwind willreturn memory(argmem: read) }
+attributes #4 = { nounwind willreturn memory(none) }
+
+!llvm.module.flags = !{!0, !1, !2, !3, !4, !5, !6, !7, !8}
+!llvm.ident = !{!9}
+!air.version = !{!10}
+!air.language_version = !{!11}
+!air.compile_options = !{!12, !13, !14}
+!air.fragment = !{!15}
+
+!0 = !{i32 2, !"SDK Version", [2 x i32] [i32 27, i32 3]}
+!1 = !{i32 1, !"wchar_size", i32 4}
+!2 = !{i32 7, !"frame-pointer", i32 2}
+!3 = !{i32 7, !"air.max_device_buffers", i32 31}
+!4 = !{i32 7, !"air.max_constant_buffers", i32 31}
+!5 = !{i32 7, !"air.max_threadgroup_buffers", i32 31}
+!6 = !{i32 7, !"air.max_textures", i32 128}
+!7 = !{i32 7, !"air.max_read_write_textures", i32 8}
+!8 = !{i32 7, !"air.max_samplers", i32 16}
+!9 = !{!"Apple metal version 32023.925 (metalfe-32023.925.12)"}
+!10 = !{i32 2, i32 9, i32 0}
+!11 = !{!"Metal", i32 4, i32 1, i32 0}
+!12 = !{!"air.compile.denorms_disable"}
+!13 = !{!"air.compile.fast_math_enable"}
+!14 = !{!"air.compile.framebuffer_fetch_enable"}
+!15 = !{ptr @downsample_8_frag_lpf, !16, !18}
+!16 = !{!17}
+!17 = !{!"air.render_target", i32 0, i32 0, !"air.arg_type_name", !"float4"}
+!18 = !{!19, !20, !21, !22, !23, !25}
+!19 = !{i32 0, !"air.position", !"air.center", !"air.no_perspective", !"air.arg_type_name", !"float4", !"air.arg_name", !"position", !"air.arg_unused"}
+!20 = !{i32 1, !"air.fragment_input", !"generated(9texcoord0Dv2_f)", !"air.center", !"air.perspective", !"air.arg_type_name", !"float2", !"air.arg_name", !"texcoord0"}
+!21 = !{i32 2, !"air.texture", !"air.location_index", i32 3, i32 1, !"air.sample", !"air.arg_type_name", !"texture2d<float, sample>", !"air.arg_name", !"texture0"}
+!22 = !{i32 3, !"air.sampler", !"air.location_index", i32 0, i32 1, !"air.arg_type_name", !"sampler", !"air.arg_name", !"sampler0"}
+!23 = !{i32 4, !"air.buffer", !"air.buffer_size", i32 96, !"air.location_index", i32 1, i32 1, !"air.read", !"air.address_space", i32 2, !"air.struct_type_info", !24, !"air.arg_type_size", i32 96, !"air.arg_type_align_size", i32 16, !"air.arg_type_name", !"DownsampleBlurUniforms", !"air.arg_name", !"u"}
+!24 = !{i32 0, i32 8, i32 8, !"float2", !"offset", i32 64, i32 16, i32 2, !"float4", !"weight"}
+!25 = !{i32 5, !"air.buffer", !"air.buffer_size", i32 4, !"air.location_index", i32 6, i32 1, !"air.read", !"air.address_space", i32 2, !"air.arg_type_size", i32 4, !"air.arg_type_align_size", i32 4, !"air.arg_type_name", !"float", !"air.arg_name", !"edr_scale"}
+!26 = !{!27}
+!27 = distinct !{!27, !28, !"air-alias-scope-arg(4)"}
+!28 = distinct !{!28, !"air-alias-scopes(downsample_8_frag_lpf)"}
+!29 = !{!30, !31, !32}
+!30 = distinct !{!30, !28, !"air-alias-scope-textures"}
+!31 = distinct !{!31, !28, !"air-alias-scope-samplers"}
+!32 = distinct !{!32, !28, !"air-alias-scope-arg(5)"}
+!33 = !{!30, !31}
+!34 = !{!27, !32}
+!35 = !{!36, !36, i64 0}
+!36 = !{!"float", !37, i64 0}
+!37 = !{!"omnipotent char", !38, i64 0}
+!38 = !{!"Simple C++ TBAA"}
+!39 = !{!32}
+!40 = !{!30, !31, !27}

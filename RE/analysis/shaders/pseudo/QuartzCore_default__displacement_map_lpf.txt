@@ -1,0 +1,39 @@
+
+// ===== FUNCTION displacement_map_lpf =====
+// args: <4 x float> %0, <2 x float> %1, <2 x float> %2, ptr addrspace(1) %3, ptr addrspace(1) readonly captures(none) %4, ptr addrspace(2) noundef readonly align 16 captures(none) dereferenceable(32) "air-buffer-no-alias" %5, ptr addrspace(2) noundef readonly align 4 captures(none) dereferenceable(4) "air-buffer-no-alias" %6
+  %8 = sample_texture_2d.v4f32(readonly captures(none) %4, readonly captures(none) @__air_sampler_state.1, %2, true, zeroinitializer, false, 0.000000e+00, 0.000000e+00, 0)
+  %9 = %8.f0
+  %10 = %9[2]
+  %11 = %10 olt 0.003921569
+  br i1 %11, label %40, label %12
+
+12:
+  %13 = shufflevector <4 x float> %9, <4 x float> undef, <2 x i32> <i32 0, i32 1>
+  %15 = u.offset  // <2 x float> @24
+  %16 = %13 - %15
+  %18 = u.mat  // <4 x float> @0
+  %19 = shufflevector <4 x float> %18, <4 x float> undef, <2 x i32> <i32 0, i32 1>
+  %20 = dot(%16, %19)
+  %21 = ins(undef, [0]=%20)
+  %22 = shufflevector <4 x float> %18, <4 x float> undef, <2 x i32> <i32 2, i32 3>
+  %23 = dot(%16, %22)
+  %24 = ins(%21, [1]=%23)
+  %25 = %24 + %1
+  %27 = u.clamp  // <2 x float> @16
+  %28 = fmin(%27, %25)
+  %29 = sample_texture_2d.v4f32(readonly captures(none) %3, readonly captures(none) @__air_sampler_state.1, %28, true, zeroinitializer, false, 0.000000e+00, 0.000000e+00, 0)
+  %30 = %29.f0
+  %31 = shufflevector <4 x float> %9, <4 x float> undef, <4 x i32> <i32 2, i32 2, i32 2, i32 2>
+  %32 = %30 * %31
+  %33 = load float, ptr addrspace(2) %6, align 4
+  %34 = ins(undef, [0]=%33)
+  %35 = shufflevector <3 x float> %34, <3 x float> undef, <3 x i32> zeroinitializer
+  %36 = shufflevector <4 x float> %32, <4 x float> undef, <3 x i32> <i32 0, i32 1, i32 2>
+  %37 = %36 * %35
+  %38 = shufflevector <3 x float> %37, <3 x float> undef, <4 x i32> <i32 0, i32 1, i32 2, i32 undef>
+  %39 = shufflevector <4 x float> %38, <4 x float> %32, <4 x i32> <i32 0, i32 1, i32 2, i32 7>
+  br label %40
+
+40:
+  %41 = phi(<4 x float> [ %39, %12 ], [ zeroinitializer, %7 ])
+  ret <4 x float> %41

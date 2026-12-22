@@ -1,0 +1,92 @@
+
+// ===== FUNCTION chromatic_aberration_lpf =====
+// args: <4 x float> %0, <4 x float> %1, <2 x float> %2, ptr addrspace(1) %3, ptr addrspace(2) noundef readonly align 8 captures(none) dereferenceable(40) "air-buffer-no-alias" %4
+  %7 = u.r_offset  // <2 x float> @0
+  %8 = %7 + %2
+  %10 = u.g_offset  // <2 x float> @8
+  %11 = %10 + %2
+  %13 = u.b_offset  // <2 x float> @16
+  %14 = %13 + %2
+  %15 = sample_texture_2d.v4f32(readonly captures(none) %3, readonly captures(none) @__air_sampler_state.2, %8, true, zeroinitializer, false, 0.000000e+00, 0.000000e+00, 0)
+  %16 = %15.f0
+  %17 = sample_texture_2d.v4f32(readonly captures(none) %3, readonly captures(none) @__air_sampler_state.2, %11, true, zeroinitializer, false, 0.000000e+00, 0.000000e+00, 0)
+  %18 = %17.f0
+  %19 = sample_texture_2d.v4f32(readonly captures(none) %3, readonly captures(none) @__air_sampler_state.2, %14, true, zeroinitializer, false, 0.000000e+00, 0.000000e+00, 0)
+  %20 = %19.f0
+  %22 = u.uv_min  // <2 x float> @24
+  %23 = %8 oge %22
+  %24 = all.v2i1(%23)
+  br i1 %24, label %25, label %37
+
+25:
+  %27 = u.uv_max  // <2 x float> @32
+  %28 = %8 ole %27
+  %29 = all.v2i1(%28)
+  br i1 %29, label %30, label %37
+
+30:
+  %31 = %16[3]
+  %32 = %16[0]
+  %33 = fmax(%31, 1.000000e-06)
+  %34 = %32 / %33
+  %35 = ins(<4 x float> <float undef, float 0.000000e+00, float 0.000000e+00, float undef>, [0]=%34)
+  %36 = shufflevector <4 x float> %35, <4 x float> %16, <4 x i32> <i32 0, i32 1, i32 2, i32 7>
+  br label %37
+
+37:
+  %38 = phi(<4 x float> [ %36, %30 ], [ zeroinitializer, %25 ], [ zeroinitializer, %5 ])
+  %39 = %11 oge %22
+  %40 = all.v2i1(%39)
+  br i1 %40, label %41, label %55
+
+41:
+  %43 = u.uv_max  // <2 x float> @32
+  %44 = %11 ole %43
+  %45 = all.v2i1(%44)
+  br i1 %45, label %46, label %55
+
+46:
+  %47 = %38[3]
+  %48 = %18[3]
+  %49 = %47 + %48
+  %50 = %18[1]
+  %51 = fmax(%48, 1.000000e-06)
+  %52 = %50 / %51
+  %53 = ins(%38, [1]=%52)
+  %54 = ins(%53, [3]=%49)
+  br label %55
+
+55:
+  %56 = phi(<4 x float> [ %54, %46 ], [ %38, %41 ], [ %38, %37 ])
+  %57 = %14 oge %22
+  %58 = all.v2i1(%57)
+  br i1 %58, label %59, label %73
+
+59:
+  %61 = u.uv_max  // <2 x float> @32
+  %62 = %14 ole %61
+  %63 = all.v2i1(%62)
+  br i1 %63, label %64, label %73
+
+64:
+  %65 = %56[3]
+  %66 = %20[3]
+  %67 = %65 + %66
+  %68 = %20[2]
+  %69 = fmax(%66, 1.000000e-06)
+  %70 = %68 / %69
+  %71 = ins(%56, [2]=%70)
+  %72 = ins(%71, [3]=%67)
+  br label %73
+
+73:
+  %74 = phi(<4 x float> [ %72, %64 ], [ %56, %59 ], [ %56, %55 ])
+  %75 = %74[3]
+  %76 = %75 * 0.3333333
+  %77 = ins(undef, [0]=%76)
+  %78 = shufflevector <3 x float> %77, <3 x float> undef, <3 x i32> zeroinitializer
+  %79 = shufflevector <4 x float> %74, <4 x float> undef, <3 x i32> <i32 0, i32 1, i32 2>
+  %80 = %78 * %79
+  %81 = shufflevector <3 x float> %80, <3 x float> undef, <4 x i32> <i32 0, i32 1, i32 2, i32 undef>
+  %82 = ins(%81, [3]=%76)
+  ret <4 x float> %82

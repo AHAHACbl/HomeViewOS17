@@ -1,0 +1,44 @@
+# Bundle: Applications/Weather.app/PlugIns/WeatherFace.appex
+# Files: Localizable.strings
+# Keys: 41
+-- = --
+68° = 68°
+>%lld days = >%lld days
+AQI = AQI
+Air Quality = Air Quality
+Close = Close
+Complication = Complication
+Conditions for the next 12 hours = Conditions for the next 12 hours
+Conditions for the next four days = Conditions for the next four days
+Daily Details = Daily Details
+Daily Forecast = Daily Forecast
+Feels Like = Feels Like
+For %@ = For %@
+Good = Good
+H:%@ L:%@ = H:%1$@ L:%2$@
+Hail = Hail
+High and low temperatures are unavailable = High and low temperatures are unavailable
+High, %@, Low, %@ = High, %1$@, Low, %2$@
+Hourly Forecast = Hourly Forecast
+Humidity = Humidity
+In %@ = In %@
+Info = Info
+Info customization not available for this style. = Info customization not available for this style.
+Location Access Needed = Location Access Needed
+Mix = Mix
+No Internet Connection = No Internet Connection
+Now = Now
+Rain = Rain
+Relevant details update throughout the day = Relevant details update throughout the day
+Sleet = Sleet
+Snow = Snow
+Style = Style
+Suggested Details = Suggested Details
+Sunrise = Sunrise
+Sunset = Sunset
+UVI = UVI
+WEATHER_FACE_DESCRIPTOR = Weather
+Weather Unavailable = Weather Unavailable
+Wind = Wind
+Wind, chance of precipitation, and more = Wind, chance of precipitation, and more
+↑%@ ↓%@ = ↑%1$@ ↓%2$@

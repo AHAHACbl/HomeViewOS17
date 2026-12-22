@@ -1,0 +1,279 @@
+{
+ "J490_CL-1_sv_01-HEVC.mov": {
+  "dims": [
+   1088.0,
+   1088.0
+  ],
+  "size": 4022281
+ },
+ "J490_CL-1_sv_02-HEVC.mov": {
+  "dims": [
+   1088.0,
+   1088.0
+  ],
+  "size": 1088041
+ },
+ "J490_CL-1_sv_03-HEVC.mov": {
+  "dims": [
+   1088.0,
+   1088.0
+  ],
+  "size": 1581336
+ },
+ "J490_CL-1_sv_04-HEVC.mov": {
+  "dims": [
+   1088.0,
+   1088.0
+  ],
+  "size": 2078006
+ },
+ "J490_CL-2_sg_01-HEVC.mov": {
+  "dims": [
+   1088.0,
+   1088.0
+  ],
+  "size": 4728359
+ },
+ "J490_CL-2_sg_02-HEVC.mov": {
+  "dims": [
+   1088.0,
+   1088.0
+  ],
+  "size": 1068766
+ },
+ "J490_CL-2_sg_03-HEVC.mov": {
+  "dims": [
+   1088.0,
+   1088.0
+  ],
+  "size": 1701233
+ },
+ "J490_CL-2_sg_04-HEVC.mov": {
+  "dims": [
+   1088.0,
+   1088.0
+  ],
+  "size": 3037394
+ },
+ "J490_CL-3_sl_01-HEVC.mov": {
+  "dims": [
+   1088.0,
+   1088.0
+  ],
+  "size": 3940779
+ },
+ "J490_CL-3_sl_02-HEVC.mov": {
+  "dims": [
+   1088.0,
+   1088.0
+  ],
+  "size": 1035178
+ },
+ "J490_CL-3_sl_03-HEVC.mov": {
+  "dims": [
+   1088.0,
+   1088.0
+  ],
+  "size": 1481314
+ },
+ "J490_CL-3_sl_04-HEVC.mov": {
+  "dims": [
+   1088.0,
+   1088.0
+  ],
+  "size": 1818574
+ },
+ "J490_CL-4_rg_01-HEVC.mov": {
+  "dims": [
+   1088.0,
+   1088.0
+  ],
+  "size": 4101118
+ },
+ "J490_CL-4_rg_02-HEVC.mov": {
+  "dims": [
+   1088.0,
+   1088.0
+  ],
+  "size": 672715
+ },
+ "J490_CL-4_rg_03-HEVC.mov": {
+  "dims": [
+   1088.0,
+   1088.0
+  ],
+  "size": 1532078
+ },
+ "J490_CL-4_rg_04-HEVC.mov": {
+  "dims": [
+   1088.0,
+   1088.0
+  ],
+  "size": 2082472
+ },
+ "J491_CL-1_sv_01-HEVC.mov": {
+  "dims": [
+   1088.0,
+   1088.0
+  ],
+  "size": 5270410
+ },
+ "J491_CL-1_sv_02-HEVC.mov": {
+  "dims": [
+   1088.0,
+   1088.0
+  ],
+  "size": 870488
+ },
+ "J491_CL-1_sv_03-HEVC.mov": {
+  "dims": [
+   1088.0,
+   1088.0
+  ],
+  "size": 1119165
+ },
+ "J491_CL-1_sv_04-HEVC.mov": {
+  "dims": [
+   1088.0,
+   1088.0
+  ],
+  "size": 2126324
+ },
+ "J491_CL-2_sg_01-HEVC.mov": {
+  "dims": [
+   1088.0,
+   1088.0
+  ],
+  "size": 6433633
+ },
+ "J491_CL-2_sg_02-HEVC.mov": {
+  "dims": [
+   1088.0,
+   1088.0
+  ],
+  "size": 1368025
+ },
+ "J491_CL-2_sg_03-HEVC.mov": {
+  "dims": [
+   1088.0,
+   1088.0
+  ],
+  "size": 1508430
+ },
+ "J491_CL-2_sg_04-HEVC.mov": {
+  "dims": [
+   1088.0,
+   1088.0
+  ],
+  "size": 2967973
+ },
+ "Remote_Remote-Pairing_Loop.mov": {
+  "dims": [
+   200.0,
+   760.0
+  ],
+  "size": 295182
+ },
+ "VideoScreen_ClickWheel.mp4": {
+  "dims": [
+   2250.0,
+   1266.0
+  ],
+  "size": 303248
+ },
+ "VideoScreen_ClickWheel_HD.mp4": {
+  "dims": [
+   1126.0,
+   634.0
+  ],
+  "size": 126447
+ },
+ "VideoScreen_ControlCenter.mp4": {
+  "dims": [
+   2250.0,
+   1266.0
+  ],
+  "size": 403925
+ },
+ "VideoScreen_ControlCenter_HD.mp4": {
+  "dims": [
+   1126.0,
+   634.0
+  ],
+  "size": 172684
+ },
+ "VideoScreen_ControlCenter_RTL.mp4": {
+  "dims": [
+   2250.0,
+   1266.0
+  ],
+  "size": 401243
+ },
+ "VideoScreen_ControlCenter_RTL_HD.mp4": {
+  "dims": [
+   1126.0,
+   634.0
+  ],
+  "size": 165865
+ },
+ "VideoScreen_Siri.mp4": {
+  "dims": [
+   2250.0,
+   1266.0
+  ],
+  "size": 372159
+ },
+ "VideoScreen_SiriLinwood.mp4": {
+  "dims": [
+   2250.0,
+   1266.0
+  ],
+  "size": 333536
+ },
+ "VideoScreen_SiriLinwood_HD.mp4": {
+  "dims": [
+   1126.0,
+   634.0
+  ],
+  "size": 127052
+ },
+ "VideoScreen_SiriLinwood_RTL.mp4": {
+  "dims": [
+   2250.0,
+   1266.0
+  ],
+  "size": 334637
+ },
+ "VideoScreen_SiriLinwood_RTL_HD.mp4": {
+  "dims": [
+   1126.0,
+   634.0
+  ],
+  "size": 127412
+ },
+ "VideoScreen_Siri_HD.mp4": {
+  "dims": [
+   1126.0,
+   634.0
+  ],
+  "size": 142410
+ },
+ "VideoScreen_Siri_RTL.mp4": {
+  "dims": [
+   2250.0,
+   1266.0
+  ],
+  "size": 372964
+ },
+ "VideoScreen_Siri_RTL_HD.mp4": {
+  "dims": [
+   1126.0,
+   634.0
+  ],
+  "size": 144002
+ },
+ "particles-J490.mov": {
+  "dims": null,
+  "size": 44123915
+ }
+}

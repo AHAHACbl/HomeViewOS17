@@ -1,0 +1,768 @@
+{
+  "colorDefinitions": {
+    "faceHardwareSilverLight": {
+      "grayscalePostProcess": 1,
+      "interpolationMode": "hermite",
+      "colorRamp": [
+        { "position": 0, "color": [0.7058824, 0.7137255, 0.73333, 1] },
+        { "position": 0.2, "color": [0.7058824, 0.7137255, 0.73333335, 1] },
+        { "position": 0.8, "color": [0.50980395, 0.5254902, 0.54509807, 1] },
+        { "position": 1, "color": [0.7058824, 0.7137255, 0.73333335, 1] },
+      ]
+    },
+    "faceHardwareSpaceGreyLight": {
+      "grayscalePostProcess": 1,
+      "interpolationMode": "hermite",
+      "colorRamp": [
+        { "position": 0, "color": [0.49411765, 0.486275, 0.521569, 1] },
+        { "position": 0.2, "color": [0.49411765, 0.486275, 0.521569, 1] },
+        { "position": 0.8, "color": [0.24313726, 0.23921569, 0.27058825, 1] },
+        { "position": 1, "color": [0.49411765, 0.486275, 0.521569, 1] },
+      ]
+    },
+    "faceHardwareRoseLight": {
+      "grayscalePostProcess": 1,
+      "interpolationMode": "hermite",
+      "colorRamp": [
+        { "position": 0, "color": [0.8117647, 0.69803923, 0.6862745, 1] },
+        { "position": 0.2, "color": [0.8117647, 0.69803923, 0.6862745, 1] },
+        { "position": 0.8, "color": [0.5921569, 0.4117647, 0.39607844, 1] },
+        { "position": 1, "color": [0.8117647, 0.69803923, 0.6862745, 1] },
+      ]
+    },
+    "faceHardwareStarlightLight": {
+      "grayscalePostProcess": 1,
+      "interpolationMode": "hermite",
+      "colorRamp": [
+        { "position": 0, "color": [0.811765, 0.764706, 0.717647, 1] },
+        { "position": 0.2, "color": [0.811765, 0.764706, 0.717647, 1] },
+        { "position": 0.8, "color": [0.5921569, 0.50980395, 0.4392157, 1] },
+        { "position": 1, "color": [0.811765, 0.764706, 0.717647, 1] },
+      ]
+    },
+    "faceHardwareSilverDark": {
+      "grayscalePostProcess": 1,
+      "interpolationMode": "hermite",
+      "colorRamp": [
+        { "position": 0, "color": [0, 0, 0, 1] },
+        { "position": 0.2, "color": [0, 0, 0, 1] },
+        { "position": 0.8, "color": [0.7058824, 0.7137255, 0.73333335, 1] },
+        { "position": 1, "color": [0, 0, 0, 1] },
+      ]
+    },
+    "faceHardwareSpaceGreyDark": {
+      "grayscalePostProcess": 1,
+      "interpolationMode": "hermite",
+      "colorRamp": [
+        { "position": 0, "color": [0, 0, 0, 1] },
+        { "position": 0.2, "color": [0, 0, 0, 1] },
+        { "position": 0.8, "color": [0.49411765, 0.486275, 0.521569, 1] },
+        { "position": 1, "color": [0, 0, 0, 1] },
+      ]
+    },
+    "faceHardwareRoseDark": {
+      "grayscalePostProcess": 1,
+      "interpolationMode": "hermite",
+      "colorRamp": [
+        { "position": 0, "color": [0, 0, 0, 1] },
+        { "position": 0.2, "color": [0, 0, 0, 1] },
+        { "position": 0.9068011, "color": [0.8117647, 0.69803923, 0.6862745, 1] },
+        { "position": 1, "color": [0, 0, 0, 1] },
+      ]
+    },
+    "faceHardwareStarlightDark": {
+      "grayscalePostProcess": 1,
+      "interpolationMode": "hermite",
+      "colorRamp": [
+        { "position": 0, "color": [0, 0, 0, 1] },
+        { "position": 0.2, "color": [0, 0, 0, 1] },
+        { "position": 0.8, "color": [0.811765, 0.764706, 0.717647, 1] },
+        { "position": 1, "color": [0, 0, 0, 1] },
+      ]
+    },
+    "faceHardwareSilverSwatch": {
+      "grayscalePostProcess": 1,
+      "interpolationMode": "hermite",
+      "colorRamp": [
+        { "position": 0, "color": [0.7058824, 0.7137255, 0.73333335, 1] },
+        { "position": 0.5, "color": [0.50980395, 0.5254902, 0.54509807, 1] },
+        { "position": 1, "color": [0.7058824, 0.7137255, 0.73333335, 1] },
+      ]
+    },
+    "faceHardwareSpaceGreySwatch": {
+      "grayscalePostProcess": 1,
+      "interpolationMode": "hermite",
+      "colorRamp": [
+        { "position": 0, "color": [0.7058824, 0.7137255, 0.73333335, 1] },
+        { "position": 0.5, "color": [0.24313726, 0.23921569, 0.27058825, 1] },
+        { "position": 1, "color": [0.7058824, 0.7137255, 0.73333335, 1] },
+      ]
+    },
+    "faceHardwareRoseSwatch": {
+      "grayscalePostProcess": 1,
+      "interpolationMode": "hermite",
+      "colorRamp": [
+        { "position": 0, "color": [0.8117647, 0.69803923, 0.6862745, 1] },
+        { "position": 0.5, "color": [0.5921569, 0.4117647, 0.39607844, 1] },
+        { "position": 1, "color": [0.8117647, 0.69803923, 0.6862745, 1] },
+      ]
+    },
+    "faceHardwareStarlightSwatch": {
+      "grayscalePostProcess": 1,
+      "interpolationMode": "hermite",
+      "colorRamp": [
+        { "position": 0, "color": [0.811765, 0.764706, 0.717647, 1] },
+        { "position": 0.5, "color": [0.5921569, 0.50980395, 0.4392157, 1] },
+        { "position": 1, "color": [0.811765, 0.764706, 0.717647, 1] },
+      ]
+    },
+    "faceHardwareCycleSwatch": {
+      "grayscalePostProcess": 1,
+      "interpolationMode": "hermite",
+      "colorRamp": [
+        { "position": 0, "color": [0.7058823529411765, 0.7137254901960784, 0.7333333333333333, 1.0] },
+        { "position": 0.3333, "color": [0.49411764705882355, 0.48627450980392156, 0.5215686274509804, 1.0] },
+        { "position": 0.6666, "color": [0.8117647058823529, 0.6980392156862745, 0.6862745098039216, 1.0] },
+        { "position": 1, "color": [0.8117647058823529, 0.7647058823529411, 0.7176470588235294, 1.0] },
+      ]
+    },
+    "faceRainbowUniquePinkBlueLight": {
+      "grayscalePostProcess": 1,
+      "interpolationMode": "hermite",
+      "colorRamp": [
+        { "position": 0, "color": [0.78039217, 0.7607843, 0.89411765, 1] },
+        { "position": 0.25, "color": [0.9019608, 0.5019608, 0.77254903, 1] },
+        { "position": 0.5, "color": [0.9843137, 0.38039216, 0.7019608, 1] },
+        { "position": 0.75, "color": [0.2901961, 0.63529414, 0.8980392, 1] },
+        { "position": 1, "color": [0.28627452, 0.3764706, 0.89411765, 1] },
+      ]
+    },
+    "faceRainbowUniquePurpleAquaLight": {
+      "grayscalePostProcess": 1,
+      "interpolationMode": "hermite",
+      "colorRamp": [
+        { "position": 0, "color": [0.7176471, 0.7372549, 0.8862745, 1] },
+        { "position": 0.25, "color": [0.70980394, 0.69411767, 0.88235295, 1] },
+        { "position": 0.5, "color": [0.6784314, 0.5568628, 0.8745098, 1] },
+        { "position": 0.75, "color": [0.57254905, 0.8509804, 0.7137255, 1] },
+        { "position": 1, "color": [0.16862746, 0.5686275, 0.6862745, 1] },
+      ]
+    },
+    "faceRainbowUniqueBlueGreenLight": {
+      "grayscalePostProcess": 1,
+      "interpolationMode": "hermite",
+      "colorRamp": [
+        { "position": 0, "color": [0.6509804, 0.7176471, 0.8784314, 1] },
+        { "position": 0.25, "color": [0.4745098, 0.59607846, 0.9882353, 1] },
+        { "position": 0.5, "color": [0.2509804, 0.91764706, 0.94509804, 1] },
+        { "position": 0.75, "color": [0.7137255, 0.99215686, 0.39215687, 1] },
+        { "position": 1, "color": [0.03529412, 0.7607843, 0.4862745, 1] },
+      ]
+    },
+    "faceRainbowUniqueSkyLimeLight": {
+      "grayscalePostProcess": 1,
+      "interpolationMode": "hermite",
+      "colorRamp": [
+        { "position": 0, "color": [0.67058825, 0.827451, 0.8862745, 1] },
+        { "position": 0.25, "color": [0.4862745, 0.8039216, 0.8039216, 1] },
+        { "position": 0.5, "color": [0.3019608, 0.8509804, 0.7137255, 1] },
+        { "position": 0.75, "color": [0.83137256, 0.9843137, 0.48235294, 1] },
+        { "position": 1, "color": [0.5176471, 0.78431374, 0.29803923, 1] },
+      ]
+    },
+    "faceRainbowUniqueGreenYellowLight": {
+      "grayscalePostProcess": 1,
+      "interpolationMode": "hermite",
+      "colorRamp": [
+        { "position": 0, "color": [0.70980394, 0.9372549, 0.9019608, 1] },
+        { "position": 0.25, "color": [0.72141176, 0.9882353, 0.7732941, 1] },
+        { "position": 0.5, "color": [0.25882354, 0.8117647, 0.43529412, 1] },
+        { "position": 0.75, "color": [0.9882353, 0.99607843, 0.58431375, 1] },
+        { "position": 1, "color": [0.99215686, 0.8039216, 0.09803922, 1] },
+      ]
+    },
+    "faceRainbowUniqueGreenOrangeLight": {
+      "grayscalePostProcess": 1,
+      "interpolationMode": "hermite",
+      "colorRamp": [
+        { "position": 0, "color": [0.8509804, 0.84313726, 0.61960787, 1] },
+        { "position": 0.25, "color": [0.8392157, 0.81960785, 0.4431376, 1] },
+        { "position": 0.5, "color": [0.6431373, 0.8156863, 0.31764707, 1] },
+        { "position": 0.75, "color": [0.99215686, 0.8627451, 0.6666667, 1] },
+        { "position": 1, "color": [0.99215686, 0.59607846, 0.3137255, 1] },
+      ]
+    },
+    "faceRainbowUniqueOrangePinkLight": {
+      "grayscalePostProcess": 1,
+      "interpolationMode": "hermite",
+      "colorRamp": [
+        { "position": 0, "color": [0.99215686, 0.7529412, 0.34901962, 1] },
+        { "position": 0.25, "color": [0.99607843, 0.654902, 0.13333334, 1] },
+        { "position": 0.5, "color": [1, 0.81960785, 0.1764706, 1] },
+        { "position": 0.75, "color": [1, 0.7411765, 0.78039217, 1] },
+        { "position": 1, "color": [0.99215686, 0.38039216, 0.5137255, 1] },
+      ]
+    },
+    "faceRainbowUniquePinkBlueDark": {
+      "grayscalePostProcess": 1,
+      "interpolationMode": "hermite",
+      "colorRamp": [
+        { "position": 0, "color": [0.07855263, 0.076578945, 0.09, 1] },
+        { "position": 0.25, "color": [0.313, 0.17419131, 0.2680912, 1] },
+        { "position": 0.5, "color": [0.9843137, 0.44589412, 0.7325852, 1] },
+        { "position": 0.75, "color": [0.34843922, 0.6604701, 0.8980392, 1] },
+        { "position": 1, "color": [0.12903072, 0.16968425, 0.403, 1] },
+      ]
+    },
+    "faceRainbowUniquePurpleAquaDark": {
+      "grayscalePostProcess": 1,
+      "interpolationMode": "hermite",
+      "colorRamp": [
+        { "position": 0, "color": [0.08627451, 0.09019608, 0.105882354, 1] },
+        { "position": 0.25, "color": [0.23137255, 0.2, 0.3137255, 1] },
+        { "position": 0.5, "color": [0.6431373, 0.6784314, 0.8352941, 1] },
+        { "position": 0.75, "color": [0.6313726, 0.9137255, 0.77254903, 1] },
+        { "position": 1, "color": [0.08235294, 0.2627451, 0.3137255, 1] },
+      ]
+    },
+    "faceRainbowUniqueBlueGreenDark": {
+      "grayscalePostProcess": 1,
+      "interpolationMode": "hermite",
+      "colorRamp": [
+        { "position": 0, "color": [0.08818751, 0.09721875, 0.119, 1] },
+        { "position": 0.25, "color": [0.22615476, 0.28409523, 0.471, 1] },
+        { "position": 0.5, "color": [0.31282744, 0.92009306, 0.94509804, 1] },
+        { "position": 0.75, "color": [0.75366306, 0.99215686, 0.4782196, 1] },
+        { "position": 1, "color": [0.015680403, 0.338, 0.21604122, 1] },
+      ]
+    },
+    "faceRainbowUniqueSkyLimeDark": {
+      "grayscalePostProcess": 1,
+      "interpolationMode": "hermite",
+      "colorRamp": [
+        { "position": 0, "color": [0.12156863, 0.15294118, 0.16078432, 1] },
+        { "position": 0.25, "color": [0.20784314, 0.27058825, 0.3019608, 1] },
+        { "position": 0.5, "color": [0.34509805, 0.8627451, 0.7137255, 1] },
+        { "position": 0.75, "color": [0.83137256, 0.9843137, 0.5647059, 1] },
+        { "position": 1, "color": [0.19607843, 0.32156864, 0.13333334, 1] },
+      ]
+    },
+    "faceRainbowUniqueGreenYellowDark": {
+      "grayscalePostProcess": 1,
+      "interpolationMode": "hermite",
+      "colorRamp": [
+        { "position": 0, "color": [0.1537364, 0.203, 0.19535564, 1] },
+        { "position": 0.25, "color": [0.30952, 0.424, 0.33177996, 1] },
+        { "position": 0.5, "color": [0.3531178, 0.811765, 0.49949417, 1] },
+        { "position": 0.75, "color": [0.98924786, 0.996078, 0.6374899, 1] },
+        { "position": 1, "color": [0.349, 0.28278658, 0.34486175, 1] },
+      ]
+    },
+    "faceRainbowUniqueGreenOrangeDark": {
+      "grayscalePostProcess": 1,
+      "interpolationMode": "hermite",
+      "colorRamp": [
+        { "position": 0, "color": [0.12156863, 0.13333334, 0.11372549, 1] },
+        { "position": 0.25, "color": [0.35686275, 0.3372549, 0.1882353, 1] },
+        { "position": 0.5, "color": [0.68235296, 0.8392157, 0.44313726, 1] },
+        { "position": 0.75, "color": [0.99215686, 0.8627451, 0.6666667, 1] },
+        { "position": 1, "color": [0.561, 0.337043, 0.177391, 1] },
+      ]
+    },
+    "faceRainbowUniqueOrangePinkDark": {
+      "grayscalePostProcess": 1,
+      "interpolationMode": "hermite",
+      "colorRamp": [
+        { "position": 0, "color": [0.082, 0.06222925, 0.028845852, 1] },
+        { "position": 0.25, "color": [0.457, 0.3004685, 0.061173223, 1] },
+        { "position": 0.5, "color": [1, 0.8628762, 0.374, 1] },
+        { "position": 0.75, "color": [1, 0.755, 0.7921212, 1] },
+        { "position": 1, "color": [0.486, 0.186332, 0.2516443, 1] },
+      ]
+   },
+    "faceRainbowUniquePinkBlueSwatch": {
+      "grayscalePostProcess": 1,
+      "interpolationMode": "hermite",
+      "colorRamp": [
+        { "position": 0, "color": [0.78039217, 0.7607843, 0.89411765, 1] },
+        { "position": 0.4, "color": [0.9019608, 0.5019608, 0.77254903, 1] },
+        { "position": 0.6, "color": [0.9843137, 0.38039216, 0.7019608, 1] },
+        { "position": 0.8, "color": [0.2901961, 0.63529414, 0.8980392, 1] },
+        { "position": 1, "color": [0.28627452, 0.3764706, 0.89411765, 1] },
+      ]
+    },
+    "faceRainbowUniquePurpleAquaSwatch": {
+      "grayscalePostProcess": 1,
+      "interpolationMode": "hermite",
+      "colorRamp": [
+        { "position": 0, "color": [0.7176471, 0.7372549, 0.8862745, 1] },
+        { "position": 0.4, "color": [0.70980394, 0.69411767, 0.88235295, 1] },
+        { "position": 0.6, "color": [0.6784314, 0.5568628, 0.8745098, 1] },
+        { "position": 0.8, "color": [0.57254905, 0.8509804, 0.7137255, 1] },
+        { "position": 1, "color": [0.16862746, 0.5686275, 0.6862745, 1] },
+      ]
+    },
+    "faceRainbowUniqueSkyLimeSwatch": {
+      "grayscalePostProcess": 1,
+      "interpolationMode": "hermite",
+      "colorRamp": [
+        { "position": 0, "color": [0.67058825, 0.827451, 0.8862745, 1] },
+        { "position": 0.4, "color": [0.4862745, 0.8039216, 0.8039216, 1] },
+        { "position": 0.6, "color": [0.3019608, 0.8509804, 0.7137255, 1] },
+        { "position": 0.8, "color": [0.83137256, 0.9843137, 0.48235294, 1] },
+        { "position": 1, "color": [0.5176471, 0.78431374, 0.29803923, 1] },
+      ]
+    },
+    "faceRainbowUniqueGreenOrangeSwatch": {
+      "grayscalePostProcess": 1,
+      "interpolationMode": "hermite",
+      "colorRamp": [
+        { "position": 0, "color": [0.8509804, 0.84313726, 0.61960787, 1] },
+        { "position": 0.4, "color": [0.8392157, 0.81960785, 0.4431376, 1] },
+        { "position": 0.6, "color": [0.6431373, 0.8156863, 0.31764707, 1] },
+        { "position": 0.8, "color": [0.99215686, 0.8627451, 0.6666667, 1] },
+        { "position": 1, "color": [0.99215686, 0.59607846, 0.3137255, 1] },
+      ]
+    },
+    "faceRainbowUniqueCycleSwatch": {
+      "grayscalePostProcess": 1,
+      "interpolationMode": "hermite",
+      "colorRamp": [
+        { "position": 0, "color": [1.0, 0.5607843137254902, 0.6549019607843137, 1.0] },
+        { "position": 0.3333, "color": [0.2980392156862745, 0.6313725490196078, 0.9019607843137255, 1.0] },
+        { "position": 0.6666, "color": [0.6823529411764706, 0.9921568627450981, 0.4196078431372549, 1.0] },
+        { "position": 1, "color": [0.984313725490196, 0.9058823529411765, 0.3411764705882353, 1.0] },
+      ]
+    },
+    "faceRainbowMonoGreenLight": {
+      "grayscalePostProcess": 1,
+      "interpolationMode": "hermite",
+      "colorRamp": [
+        { "position": 0, "color": [0.20861602, 0.586, 0.34181032, 1] },
+        { "position": 0.2, "color": [0.238716, 0.698, 0.40081617, 1] },
+        { "position": 0.8, "color": [0.58599997, 1, 0.746258, 1] },
+        { "position": 1, "color": [0.238716, 0.698, 0.40081617, 1] },
+      ]
+    },
+    "faceRainbowMonoYellowLight": {
+      "grayscalePostProcess": 1,
+      "interpolationMode": "hermite",
+      "colorRamp": [
+        { "position": 0, "color": [1, 0.7603268, 0.2431373, 1] },
+        { "position": 0.2, "color": [1, 0.7603268, 0.24313724, 1] },
+        { "position": 0.8, "color": [1, 0.9277681, 0.644, 1] },
+        { "position": 1, "color": [1, 0.7603268, 0.24313724, 1] },
+      ]
+    },
+    "faceRainbowMonoOrangeLight": {
+      "grayscalePostProcess": 1,
+      "interpolationMode": "hermite",
+      "colorRamp": [
+        { "position": 0, "color": [0.903, 0.3892405, 0.22394402, 1] },
+        { "position": 0.2, "color": [1, 0.47720397, 0.30900002, 1] },
+        { "position": 0.8, "color": [1, 0.75382274, 0.626, 1] },
+        { "position": 1, "color": [1, 0.47720397, 0.30900002, 1] },
+      ]
+    },
+    "faceRainbowMonoPinkLight": {
+      "grayscalePostProcess": 1,
+      "interpolationMode": "hermite",
+      "colorRamp": [
+        { "position": 0, "color": [0.835, 0.29141498, 0.42084, 1] },
+        { "position": 0.2, "color": [0.917, 0.365883, 0.49710134, 1] },
+        { "position": 0.8, "color": [1, 0.763, 0.8210408, 1] },
+        { "position": 1, "color": [0.917, 0.365883, 0.49710134, 1] },
+      ]
+    },
+    "faceRainbowMonoPurpleLight": {
+      "grayscalePostProcess": 1,
+      "interpolationMode": "hermite",
+      "colorRamp": [
+        { "position": 0, "color": [0.31952763, 0.295488, 0.608, 1] },
+        { "position": 0.2, "color": [0.43825738, 0.41327998,0.738, 1] },
+        { "position": 0.8, "color": [0.79787874, 0.77, 1, 1] },
+        { "position": 1, "color": [0.43825738, 0.41327998,0.738, 1] },
+      ]
+    },
+    "faceRainbowMonoBlueLight": {
+      "grayscalePostProcess": 1,
+      "interpolationMode": "hermite",
+      "colorRamp": [
+        { "position": 0, "color": [0.27703503, 0.5224852, 0.803, 1] },
+        { "position": 0.2, "color": [0.28483003, 0.5765759, 0.91, 1] },
+        { "position": 0.8, "color": [0.644, 0.79878265, 1, 1] },
+        { "position": 1, "color": [0.28483003, 0.5765759, 0.91, 1] },
+      ]
+    },
+    "faceRainbowMonoGreenDark": {
+      "grayscalePostProcess": 1,
+      "interpolationMode": "hermite",
+      "colorRamp": [
+        { "position": 0, "color": [0, 0, 0, 1] },
+        { "position": 0.2, "color": [0.09803922, 0.2313726, 0.145098, 1] },
+        { "position": 0.8, "color": [0.238716, 0.698, 0.40081617, 1] },
+        { "position": 1, "color": [0.09803922, 0.2311376, 0.145098, 1] },
+      ]
+    },
+    "faceRainbowMonoYellowDark": {
+      "grayscalePostProcess": 1,
+      "interpolationMode": "hermite",
+      "colorRamp": [
+        { "position": 0, "color": [0, 0, 0, 1] },
+        { "position": 0.2, "color": [0.427451, 0.2431373, 0.02745098, 1] },
+        { "position": 0.8, "color": [1, 0.7603268, 0.24313724, 1] },
+        { "position": 1, "color": [0.427451, 0.2431373, 0.02745098, 1] },
+      ]
+    },
+    "faceRainbowMonoOrangeDark": {
+      "grayscalePostProcess": 1,
+      "interpolationMode": "hermite",
+      "colorRamp": [
+        { "position": 0, "color": [0, 0, 0, 1] },
+        { "position": 0.2, "color": [0.356863, 0.176471, 0.117647, 1] },
+        { "position": 0.8, "color": [1, 0.47720397, 0.30900002, 1] },
+        { "position": 1, "color": [0.356863, 0.176471, 0.117647, 1] },
+      ]
+    },
+    "faceRainbowMonoPinkDark": {
+      "grayscalePostProcess": 1,
+      "interpolationMode": "hermite",
+      "colorRamp": [
+        { "position": 0, "color": [0, 0, 0, 1] },
+        { "position": 0.2, "color": [0.3490196, 0.1490196, 0.1960784, 1] },
+        { "position": 0.8, "color": [0.917, 0.365883, 0.49710134, 1] },
+        { "position": 1, "color": [0.3490196, 0.1490196, 0.1960784, 1] },
+      ]
+    },
+    "faceRainbowMonoPurpleDark": {
+      "grayscalePostProcess": 1,
+      "interpolationMode": "hermite",
+      "colorRamp": [
+        { "position": 0, "color": [0, 0, 0, 1] },
+        { "position": 0.2, "color": [0.2039216, 0.1960784, 0.2784314, 1] },
+        { "position": 0.8, "color": [0.43825738, 0.41327998,0.738, 1] },
+        { "position": 1, "color": [0.2039216, 0.1960784, 0.2784314, 1] },
+      ]
+    },
+    "faceRainbowMonoBlueDark": {
+      "grayscalePostProcess": 1,
+      "interpolationMode": "hermite",
+      "colorRamp": [
+        { "position": 0, "color": [0, 0, 0, 1] },
+        { "position": 0.2, "color": [0.1333333, 0.19607843, 0.27450982, 1] },
+        { "position": 0.8, "color": [0.28483003, 0.5765759, 0.91, 1] },
+        { "position": 1, "color": [0.1333333, 0.19607843, 0.27450982, 1] },
+      ]
+    },
+    "faceRainbowMonoGreenSwatch": {
+      "grayscalePostProcess": 1,
+      "interpolationMode": "hermite",
+      "colorRamp": [
+        { "position": 0, "color": [0.20861602, 0.586, 0.34181032, 1] },
+        { "position": 0.5, "color": [0.58599997, 1, 0.746258, 1] },
+        { "position": 1, "color": [0.238716, 0.698, 0.40081617, 1] },
+      ]
+    },
+    "faceRainbowMonoYellowSwatch": {
+      "grayscalePostProcess": 1,
+      "interpolationMode": "hermite",
+      "colorRamp": [
+        { "position": 0, "color": [1, 0.7603268, 0.2431373, 1] },
+        { "position": 0.5, "color": [1, 0.9277681, 0.644, 1] },
+        { "position": 1, "color": [1, 0.7603268, 0.24313724, 1] },
+      ]
+    },
+    "faceRainbowMonoOrangeSwatch": {
+      "grayscalePostProcess": 1,
+      "interpolationMode": "hermite",
+      "colorRamp": [
+        { "position": 0, "color": [0.903, 0.3892405, 0.22394402, 1] },
+        { "position": 0.5, "color": [1, 0.75382274, 0.626, 1] },
+        { "position": 1, "color": [1, 0.47720397, 0.30900002, 1] },
+      ]
+    },
+    "faceRainbowMonoPinkSwatch": {
+      "grayscalePostProcess": 1,
+      "interpolationMode": "hermite",
+      "colorRamp": [
+        { "position": 0, "color": [0.835, 0.29141498, 0.42084, 1] },
+        { "position": 0.5, "color": [1, 0.763, 0.8210408, 1] },
+        { "position": 1, "color": [0.917, 0.365883, 0.49710134, 1] },
+      ]
+    },
+    "faceRainbowMonoPurpleSwatch": {
+      "grayscalePostProcess": 1,
+      "interpolationMode": "hermite",
+      "colorRamp": [
+        { "position": 0, "color": [0.31952763, 0.295488, 0.608, 1] },
+        { "position": 0.5, "color": [0.79787874, 0.77, 1, 1] },
+        { "position": 1, "color": [0.43825738, 0.41327998,0.738, 1] },
+      ]
+    },
+    "faceRainbowMonoBlueSwatch": {
+      "grayscalePostProcess": 1,
+      "interpolationMode": "hermite",
+      "colorRamp": [
+        { "position": 0, "color": [0.27703503, 0.5224852, 0.803, 1] },
+        { "position": 0.5, "color": [0.644, 0.79878265, 1, 1] },
+        { "position": 1, "color": [0.28483003, 0.5765759, 0.91, 1] },
+      ]
+    },
+    "faceRainbowMonoCycleSwatch": {
+      "grayscalePostProcess": 1,
+      "interpolationMode": "hermite",
+      "colorRamp": [
+        { "position": 0, "color": [0.26666666666666666, 0.7568627450980392, 0.4549019607843137, 1.0] },
+        { "position": 0.3333, "color": [1.0, 0.7372549019607844, 0.6078431372549019, 1.0] },
+        { "position": 0.6666, "color": [0.996078431372549, 0.7607843137254902, 0.8156862745098039, 1.0] },
+        { "position": 1, "color": [0.6235294117647059, 0.8, 0.9921568627450981, 1.0] },
+      ]
+    },
+  },
+  "colorDefinitionCycles": {
+    "responsiveArtHardwareSilverLight": {
+      "keyframes": [
+        { "colorDefinition": "faceHardwareSilverLight", "relativeTime": 0 }
+      ]
+    },
+   "responsiveArtHardwareRoseLight": {
+      "keyframes": [
+        { "colorDefinition": "faceHardwareRoseLight", "relativeTime": 0 }
+      ]
+    },
+    "responsiveArtHardwareSpaceGreyLight": {
+      "keyframes": [
+        { "colorDefinition": "faceHardwareSpaceGreyLight", "relativeTime": 0 }
+      ]
+    },
+    "responsiveArtHardwareStarlightLight": {
+      "keyframes": [
+        { "colorDefinition": "faceHardwareStarlightLight", "relativeTime": 0 }
+      ]
+    },
+    "responsiveArtHardwareCycleLight": {
+      "keyframes": [
+        { "colorDefinition": "faceHardwareSilverLight", "relativeTime": 20 },
+        { "colorDefinition": "faceHardwareRoseLight", "relativeTime": 20 },
+        { "colorDefinition": "faceHardwareSpaceGreyLight", "relativeTime": 20 },
+        { "colorDefinition": "faceHardwareStarlightLight", "relativeTime": 20 },
+      ]
+    },
+    "responsiveArtHardwareCycleLightEditor": {
+      "keyframes": [
+          { "colorDefinition": "faceHardwareSilverLight", "relativeTime": 5 },
+          { "colorDefinition": "faceHardwareRoseLight", "relativeTime": 5 },
+          { "colorDefinition": "faceHardwareSpaceGreyLight", "relativeTime": 5 },
+          { "colorDefinition": "faceHardwareStarlightLight", "relativeTime": 5 },
+      ]
+    },
+    "responsiveArtHardwareSilverDark": {
+      "keyframes": [
+        { "colorDefinition": "faceHardwareSilverDark", "relativeTime": 0 }
+      ]
+    },
+    "responsiveArtHardwareRoseDark": {
+      "keyframes": [
+        { "colorDefinition": "faceHardwareRoseDark", "relativeTime": 0 }
+      ]
+    },
+    "responsiveArtHardwareSpaceGreyDark": {
+      "keyframes": [
+        { "colorDefinition": "faceHardwareSpaceGreyDark", "relativeTime": 0 }
+      ]
+    },
+    "responsiveArtHardwareStarlightDark": {
+      "keyframes": [
+        { "colorDefinition": "faceHardwareStarlightDark", "relativeTime": 0 }
+      ]
+    },
+    "responsiveArtHardwareCycleDark": {
+      "keyframes": [
+        { "colorDefinition": "faceHardwareSilverDark", "relativeTime": 20 },
+        { "colorDefinition": "faceHardwareRoseDark", "relativeTime": 20 },
+        { "colorDefinition": "faceHardwareSpaceGreyDark", "relativeTime": 20 },
+        { "colorDefinition": "faceHardwareStarlightDark", "relativeTime": 20 },
+      ]
+    },
+    "responsiveArtHardwareCycleDarkEditor": {
+      "keyframes": [
+          { "colorDefinition": "faceHardwareSilverDark", "relativeTime": 5 },
+          { "colorDefinition": "faceHardwareRoseDark", "relativeTime": 5 },
+          { "colorDefinition": "faceHardwareSpaceGreyDark", "relativeTime": 5 },
+          { "colorDefinition": "faceHardwareStarlightDark", "relativeTime": 5 },
+      ]
+    },
+    "responsiveArtRainbowUniquePinkBlueLight": {
+      "keyframes": [
+        { "colorDefinition": "faceRainbowUniquePinkBlueLight", "relativeTime": 0 }
+      ]
+    },
+    "responsiveArtRainbowUniquePurpleAquaLight": {
+      "keyframes": [
+        { "colorDefinition": "faceRainbowUniquePurpleAquaLight", "relativeTime": 0 }
+      ]
+    },
+    "responsiveArtRainbowUniqueSkyLimeLight": {
+      "keyframes": [
+        { "colorDefinition": "faceRainbowUniqueSkyLimeLight", "relativeTime": 0 }
+      ]
+    },
+    "responsiveArtRainbowUniqueGreenOrangeLight": {
+      "keyframes": [
+        { "colorDefinition": "faceRainbowUniqueGreenOrangeLight", "relativeTime": 0 }
+      ]
+   },
+    "responsiveArtRainbowUniqueCycleLight": {
+      "keyframes": [
+        { "colorDefinition": "faceRainbowUniquePinkBlueLight", "relativeTime": 20 },
+        { "colorDefinition": "faceRainbowUniqueBlueGreenLight", "relativeTime": 20 },
+        { "colorDefinition": "faceRainbowUniqueGreenYellowLight", "relativeTime": 20 },
+        { "colorDefinition": "faceRainbowUniqueOrangePinkLight", "relativeTime": 20 },
+      ]
+    },
+    "responsiveArtRainbowUniqueCycleLightEditor": {
+      "keyframes": [
+          { "colorDefinition": "faceRainbowUniquePinkBlueLight", "relativeTime": 5 },
+          { "colorDefinition": "faceRainbowUniqueBlueGreenLight", "relativeTime": 5 },
+          { "colorDefinition": "faceRainbowUniqueGreenYellowLight", "relativeTime": 5 },
+          { "colorDefinition": "faceRainbowUniqueOrangePinkLight", "relativeTime": 5 },
+      ]
+    },
+    "responsiveArtRainbowUniquePinkBlueDark": {
+      "keyframes": [
+        { "colorDefinition": "faceRainbowUniquePinkBlueDark", "relativeTime": 0 }
+      ]
+    },
+    "responsiveArtRainbowUniquePurpleAquaDark": {
+      "keyframes": [
+        { "colorDefinition": "faceRainbowUniquePurpleAquaDark", "relativeTime": 0 }
+      ]
+    },
+    "responsiveArtRainbowUniqueSkyLimeDark": {
+      "keyframes": [
+        { "colorDefinition": "faceRainbowUniqueSkyLimeDark", "relativeTime": 0 }
+      ]
+    },
+    "responsiveArtRainbowUniqueGreenOrangeDark": {
+      "keyframes": [
+        { "colorDefinition": "faceRainbowUniqueGreenOrangeDark", "relativeTime": 0 }
+      ]
+    },
+    "responsiveArtRainbowUniqueCycleDark": {
+      "keyframes": [
+        { "colorDefinition": "faceRainbowUniquePinkBlueDark", "relativeTime": 20 },
+        { "colorDefinition": "faceRainbowUniqueBlueGreenDark", "relativeTime": 20 },
+        { "colorDefinition": "faceRainbowUniqueGreenYellowDark", "relativeTime": 20 },
+        { "colorDefinition": "faceRainbowUniqueOrangePinkDark", "relativeTime": 20 },
+      ]
+    },
+    "responsiveArtRainbowUniqueCycleDarkEditor": {
+      "keyframes": [
+          { "colorDefinition": "faceRainbowUniquePinkBlueDark", "relativeTime": 5 },
+          { "colorDefinition": "faceRainbowUniqueBlueGreenDark", "relativeTime": 5 },
+          { "colorDefinition": "faceRainbowUniqueGreenYellowDark", "relativeTime": 5 },
+          { "colorDefinition": "faceRainbowUniqueOrangePinkDark", "relativeTime": 5 },
+      ]
+    },
+    "responsiveArtRainbowMonoGreenLight": {
+      "keyframes": [
+        { "colorDefinition": "faceRainbowMonoGreenLight", "relativeTime": 0 }
+      ]
+    },
+    "responsiveArtRainbowMonoYellowLight": {
+      "keyframes": [
+        { "colorDefinition": "faceRainbowMonoYellowLight", "relativeTime": 0 }
+      ]
+    },
+    "responsiveArtRainbowMonoOrangeLight": {
+      "keyframes": [
+        { "colorDefinition": "faceRainbowMonoOrangeLight", "relativeTime": 0 }
+      ]
+    },
+    "responsiveArtRainbowMonoPinkLight": {
+      "keyframes": [
+        { "colorDefinition": "faceRainbowMonoPinkLight", "relativeTime": 0 }
+      ]
+    },
+    "responsiveArtRainbowMonoPurpleLight": {
+      "keyframes": [
+        { "colorDefinition": "faceRainbowMonoPurpleLight", "relativeTime": 0 }
+      ]
+    },
+    "responsiveArtRainbowMonoBlueLight": {
+      "keyframes": [
+        { "colorDefinition": "faceRainbowMonoBlueLight", "relativeTime": 0 }
+      ]
+    },
+    "responsiveArtRainbowMonoCycleLight": {
+      "keyframes": [
+        { "colorDefinition": "faceRainbowMonoGreenLight", "relativeTime": 20 },
+        { "colorDefinition": "faceRainbowMonoYellowLight", "relativeTime": 20 },
+        { "colorDefinition": "faceRainbowMonoOrangeLight", "relativeTime": 20 },
+        { "colorDefinition": "faceRainbowMonoPinkLight", "relativeTime": 20 },
+        { "colorDefinition": "faceRainbowMonoPurpleLight", "relativeTime": 20 },
+        { "colorDefinition": "faceRainbowMonoBlueLight", "relativeTime": 20 },
+      ]
+    },
+    "responsiveArtRainbowMonoCycleLightEditor": {
+      "keyframes": [
+          { "colorDefinition": "faceRainbowMonoGreenLight", "relativeTime": 5 },
+          { "colorDefinition": "faceRainbowMonoYellowLight", "relativeTime": 5 },
+          { "colorDefinition": "faceRainbowMonoOrangeLight", "relativeTime": 5 },
+          { "colorDefinition": "faceRainbowMonoPinkLight", "relativeTime": 5 },
+          { "colorDefinition": "faceRainbowMonoPurpleLight", "relativeTime": 5 },
+          { "colorDefinition": "faceRainbowMonoBlueLight", "relativeTime": 5 },
+      ]
+    },
+    "responsiveArtRainbowMonoGreenDark": {
+      "keyframes": [
+        { "colorDefinition": "faceRainbowMonoGreenDark", "relativeTime": 0 }
+      ]
+    },
+    "responsiveArtRainbowMonoYellowDark": {
+      "keyframes": [
+        { "colorDefinition": "faceRainbowMonoYellowDark", "relativeTime": 0 }
+      ]
+    },
+    "responsiveArtRainbowMonoOrangeDark": {
+      "keyframes": [
+        { "colorDefinition": "faceRainbowMonoOrangeDark", "relativeTime": 0 }
+      ]
+    },
+    "responsiveArtRainbowMonoPinkDark": {
+      "keyframes": [
+        { "colorDefinition": "faceRainbowMonoPinkDark", "relativeTime": 0 }
+      ]
+    },
+    "responsiveArtRainbowMonoPurpleDark": {
+      "keyframes": [
+        { "colorDefinition": "faceRainbowMonoPurpleDark", "relativeTime": 0 }
+      ]
+    },
+    "responsiveArtRainbowMonoBlueDark": {
+      "keyframes": [
+        { "colorDefinition": "faceRainbowMonoBlueDark", "relativeTime": 0 }
+      ]
+    },
+    "responsiveArtRainbowMonoCycleDark": {
+      "keyframes": [
+        { "colorDefinition": "faceRainbowMonoGreenDark", "relativeTime": 20 },
+        { "colorDefinition": "faceRainbowMonoYellowDark", "relativeTime": 20 },
+        { "colorDefinition": "faceRainbowMonoOrangeDark", "relativeTime": 20 },
+        { "colorDefinition": "faceRainbowMonoPinkDark", "relativeTime": 20 },
+        { "colorDefinition": "faceRainbowMonoPurpleDark", "relativeTime": 20 },
+        { "colorDefinition": "faceRainbowMonoBlueDark", "relativeTime": 20 },
+      ]
+    },
+    "responsiveArtRainbowMonoCycleDarkEditor": {
+      "keyframes": [
+          { "colorDefinition": "faceRainbowMonoGreenDark", "relativeTime": 5 },
+          { "colorDefinition": "faceRainbowMonoYellowDark", "relativeTime": 5 },
+          { "colorDefinition": "faceRainbowMonoOrangeDark", "relativeTime": 5 },
+          { "colorDefinition": "faceRainbowMonoPinkDark", "relativeTime": 5 },
+          { "colorDefinition": "faceRainbowMonoPurpleDark", "relativeTime": 5 },
+          { "colorDefinition": "faceRainbowMonoBlueDark", "relativeTime": 5 },
+      ]
+    },
+  }
+}

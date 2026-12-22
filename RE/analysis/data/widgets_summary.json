@@ -1,0 +1,236 @@
+[
+ {
+  "path": "Applications/Alarms.app/PlugIns/AlarmWidget.appex",
+  "bundleID": "com.apple.mobiletimer.Alarms.AlarmWidget",
+  "displayName": "Alarm Widget",
+  "name": "AlarmWidget",
+  "version": "1.0",
+  "build": "1",
+  "originalAppBundleIdentifier": null,
+  "UIDeviceFamily": [
+   3,
+   8
+  ],
+  "NSExtension": {
+   "NSExtensionPointIdentifier": "com.apple.widgetkit-extension"
+  },
+  "files": [
+   "AlarmWidget",
+   "Assets.car"
+  ],
+  "en_strings": 36
+ },
+ {
+  "path": "Applications/PodcastsPebbleNonPersonal.app/PlugIns/PebblePodcastsWidgetExtension.appex",
+  "bundleID": "com.apple.podcasts.nonPersonal.widget",
+  "displayName": "PebblePodcastsWidgetExtension",
+  "name": "PebblePodcastsWidgetExtension",
+  "version": "3.9",
+  "build": "4027.320.2",
+  "originalAppBundleIdentifier": "com.apple.podcasts",
+  "UIDeviceFamily": [
+   8
+  ],
+  "NSExtension": {
+   "NSExtensionPointIdentifier": "com.apple.widgetkit-extension"
+  },
+  "files": [
+   "PebblePodcastsWidgetExtension",
+   "Assets.car",
+   "Metadata.appintents/version.json",
+   "Metadata.appintents/extract.actionsdata",
+   "Metadata.appintents/extract.packagedata"
+  ],
+  "en_strings": 2079
+ },
+ {
+  "path": "Applications/Home.app/PlugIns/HomeWidgetTV.appex",
+  "bundleID": "com.apple.Home.HomeWidgetTV",
+  "displayName": "HomeWidgetTV",
+  "name": "HomeWidgetTV",
+  "version": "11.0",
+  "build": "1284.3.8.6.101",
+  "originalAppBundleIdentifier": null,
+  "UIDeviceFamily": [
+   8
+  ],
+  "NSExtension": {
+   "NSExtensionPointIdentifier": "com.apple.widgetkit-extension"
+  },
+  "files": [
+   "HomeWidgetTV",
+   "Assets.car",
+   "Metadata.appintents/version.json",
+   "Metadata.appintents/extract.actionsdata"
+  ],
+  "en_strings": 16
+ },
+ {
+  "path": "Applications/World Clock.app/PlugIns/WorldClockWidget.appex",
+  "bundleID": "com.apple.mobiletimer.WorldClocks.WorldClockWidget",
+  "displayName": "World Clock",
+  "name": "WorldClockWidget",
+  "version": "1.1",
+  "build": "1.4",
+  "originalAppBundleIdentifier": null,
+  "UIDeviceFamily": [
+   3
+  ],
+  "NSExtension": {
+   "NSExtensionAttributes": {
+    "NSExtensionJavaScriptPreprocessingFile": "Action",
+    "NSExtensionServiceTouchBarBezelColorName": "TouchBarBezel",
+    "NSExtensionServiceTouchBarIconName": "NSActionTemplate",
+    "NSExtensionServiceAllowsFinderPreviewItem": true,
+    "NSExtensionActivationRule": {
+     "NSExtensionActivationSupportsMovieWithMaxCount": 0,
+     "NSExtensionActivationSupportsFileWithMaxCount": 0,
+     "NSExtensionActivationSupportsWebURLWithMaxCount": 1,
+     "NSExtensionActivationSupportsImageWithMaxCount": 0,
+     "NSExtensionActivationSupportsText": false
+    },
+    "NSExtensionServiceAllowsTouchBarItem": true,
+    "NSExtensionServiceFinderPreviewIconName": "NSActionTemplate"
+   },
+   "NSExtensionPointIdentifier": "com.apple.widgetkit-extension"
+  },
+  "files": [
+   "Assets.car",
+   "WorldClockWidget"
+  ],
+  "en_strings": 36
+ },
+ {
+  "path": "Applications/SymbolProxy.app/PlugIns/StocksWidget.appex",
+  "bundleID": "com.apple.stocks.widget",
+  "displayName": "StocksWidget",
+  "name": "StocksWidget",
+  "version": "8.0",
+  "build": "2111",
+  "originalAppBundleIdentifier": "com.apple.stocks",
+  "UIDeviceFamily": [
+   3,
+   5,
+   8
+  ],
+  "NSExtension": {
+   "NSExtensionPointIdentifier": "com.apple.widgetkit-extension"
+  },
+  "files": [
+   "StocksWidget",
+   "Assets.car"
+  ],
+  "en_strings": 348
+ },
+ {
+  "path": "Applications/Timers.app/PlugIns/TimersWidgetExtension.appex",
+  "bundleID": "com.apple.mobiletimer.TimersWidget",
+  "displayName": "TimersWidget",
+  "name": "TimersWidgetExtension",
+  "version": "1.0",
+  "build": "1",
+  "originalAppBundleIdentifier": null,
+  "UIDeviceFamily": [
+   3,
+   8
+  ],
+  "NSExtension": {
+   "NSExtensionPointIdentifier": "com.apple.widgetkit-extension"
+  },
+  "files": [
+   "TimersWidgetExtension",
+   "Metadata.appintents/version.json",
+   "Metadata.appintents/extract.actionsdata"
+  ],
+  "en_strings": null
+ },
+ {
+  "path": "Applications/ClimateProxy.app/PlugIns/WeatherWidget.appex",
+  "bundleID": "com.apple.weather.nonPersonal.widget",
+  "displayName": "WeatherWidget",
+  "name": "WeatherWidget",
+  "version": "6.0",
+  "build": "1600.516.3",
+  "originalAppBundleIdentifier": "com.apple.weather",
+  "UIDeviceFamily": [
+   3,
+   5,
+   8
+  ],
+  "NSExtension": {
+   "NSExtensionPointIdentifier": "com.apple.widgetkit-extension"
+  },
+  "files": [
+   "WeatherWidget",
+   "Assets.car",
+   "Metadata.appintents/version.json",
+   "Metadata.appintents/extract.actionsdata"
+  ],
+  "en_strings": 141
+ },
+ {
+  "path": "Applications/SoundScapesApp.app/PlugIns/SoundScapesWidget.appex",
+  "bundleID": "com.apple.SoundScapesApp.SoundScapesWidget",
+  "displayName": "SoundScapesWidget",
+  "name": "SoundScapesWidget",
+  "version": "1.0",
+  "build": "1",
+  "originalAppBundleIdentifier": "com.apple.SoundScapesApp",
+  "UIDeviceFamily": [
+   8
+  ],
+  "NSExtension": {
+   "NSExtensionPointIdentifier": "com.apple.widgetkit-extension"
+  },
+  "files": [
+   "SoundScapesWidget",
+   "Assets.car",
+   "Metadata.appintents/version.json",
+   "Metadata.appintents/extract.actionsdata"
+  ],
+  "en_strings": 19
+ },
+ {
+  "path": "Applications/CalendarPebbleNonPersonal.app/PlugIns/CalendarWidgetExtension.appex",
+  "bundleID": "com.apple.CalendarPebble.nonPersonal.CalendarWidgetExtension",
+  "displayName": "CalendarWidgetExtension",
+  "name": "CalendarWidgetExtension",
+  "version": "1.0",
+  "build": "1",
+  "originalAppBundleIdentifier": "com.apple.CalendarPebble",
+  "UIDeviceFamily": [
+   3,
+   8
+  ],
+  "NSExtension": {
+   "NSExtensionPointIdentifier": "com.apple.widgetkit-extension"
+  },
+  "files": [
+   "CalendarWidgetExtension",
+   "Assets.car"
+  ],
+  "en_strings": 4
+ },
+ {
+  "path": "Applications/MusicNonPersonal.app/PlugIns/MusicWidgets.appex",
+  "bundleID": "com.apple.Music.nonPersonal.MusicWidgets",
+  "displayName": "MusicWidgets",
+  "name": "MusicWidgets",
+  "version": "1.0",
+  "build": "1",
+  "originalAppBundleIdentifier": "com.apple.Music",
+  "UIDeviceFamily": [
+   3
+  ],
+  "NSExtension": {
+   "NSExtensionPointIdentifier": "com.apple.widgetkit-extension"
+  },
+  "files": [
+   "MusicWidgets",
+   "Assets.car",
+   "Metadata.appintents/version.json",
+   "Metadata.appintents/extract.actionsdata"
+  ],
+  "en_strings": 21
+ }
+]

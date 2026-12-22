@@ -1,0 +1,7 @@
+# Bundle: Applications/CalendarPebbleNonPersonal.app/PlugIns/CalendarWidgetExtension.appex
+# Files: Localizable.strings
+# Keys: 4
+Date = Date
+Month = Month
+Track the current date. = Track the current date.
+Track the day of the month. = Track the day of the month.

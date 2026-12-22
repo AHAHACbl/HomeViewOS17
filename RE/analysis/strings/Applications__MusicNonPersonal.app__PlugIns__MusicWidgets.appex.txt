@@ -1,0 +1,24 @@
+# Bundle: Applications/MusicNonPersonal.app/PlugIns/MusicWidgets.appex
+# Files: Localizable.strings
+# Keys: 21
+%@ = %@
+Apple Music is Offline = Apple Music is Offline
+Chart = Chart
+City Charts = City Charts
+Country and Region Charts = Country and Region Charts
+Favorite (Badge) = Favorite (Badge)
+Find all your recently played music, and see what’s currently playing. = Find all your recently played music, and see what’s currently playing.
+Global Charts = Global Charts
+No Recently Played Music = No Recently Played Music
+Open Music App to Enable Widget = Open Music App to Enable Widget
+Pause = Pause
+Play = Play
+Play Top Charts based on a location or city of your choice. = Play Top Charts based on a location or city of your choice.
+Recently Played = Recently Played
+Top Charts = Top Charts
+Widget Not Enabled = Widget Not Enabled
+do not localize: unused string: PausePlaybackWidgetIntent Title = do not localize: unused string: PausePlaybackWidgetIntent Title
+do not localize: unused string: ResumePlaybackWidgetIntent Title = do not localize: unused string: ResumePlaybackWidgetIntent Title
+do not localize: unused string: StartPlaybackWidgetIntent Title = do not localize: unused string: StartPlaybackWidgetIntent Title
+do not localize: unused string: TopChartsWidgetDataProvider.ChartDescriptor = do not localize: unused string: TopChartsWidgetDataProvider.ChartDescriptor
+do not localize: unused string: TopChartsWidgetTimelineProvider.ConfigurationIntent Title = do not localize: unused string: TopChartsWidgetTimelineProvider.ConfigurationIntent Title

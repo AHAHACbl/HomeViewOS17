@@ -1,0 +1,3635 @@
+{
+ "file": "System/Library/PrivateFrameworks/MediaCoreUI.framework/BouncyBars.caar",
+ "archiver": "NSKeyedArchiver",
+ "version": 100000,
+ "rootLayer": {
+  "uid": 38,
+  "class": "CALayer",
+  "allowsEdgeAntialiasing": true,
+  "allowsGroupOpacity": true,
+  "bounds": {
+   "type": "CGRect",
+   "x": 0.0,
+   "y": 0.0,
+   "width": 100.0,
+   "height": 100.0
+  },
+  "contentsFormat": "RGBA8",
+  "inheritsTiming": true,
+  "name": "Root Layer",
+  "position": {
+   "type": "CGPoint",
+   "x": 50.0,
+   "y": 50.0
+  },
+  "_frame": {
+   "x": 0.0,
+   "y": 0.0,
+   "width": 100.0,
+   "height": 100.0
+  },
+  "_name": "Root Layer",
+  "sublayers": [
+   {
+    "uid": 46,
+    "class": "CALayer",
+    "allowsEdgeAntialiasing": true,
+    "allowsGroupOpacity": true,
+    "bounds": {
+     "type": "CGRect",
+     "x": 0.0,
+     "y": 0.0,
+     "width": 100.0,
+     "height": 100.0
+    },
+    "contentsFormat": "RGBA8",
+    "hidden": false,
+    "inheritsTiming": true,
+    "name": "VariantA",
+    "position": {
+     "type": "CGPoint",
+     "x": 50.0,
+     "y": 50.0
+    },
+    "_frame": {
+     "x": 0.0,
+     "y": 0.0,
+     "width": 100.0,
+     "height": 100.0
+    },
+    "_name": "VariantA",
+    "sublayers": [
+     {
+      "uid": 52,
+      "class": "CALayer",
+      "CALayerAnimationKeys": [
+       "animation"
+      ],
+      "CALayerAnimations": [
+       {
+        "type": "CAKeyframeAnimation",
+        "uid": 72,
+        "beginTime": 1e-100,
+        "calculationMode": "cubic",
+        "continuityValues": [],
+        "duration": 2.66,
+        "fillMode": "both",
+        "keyPath": "bounds.size.height",
+        "keyTimes": [
+         0.0,
+         0.091,
+         0.1818,
+         0.273,
+         0.3636,
+         0.4545,
+         0.5454,
+         0.6363,
+         0.7272,
+         0.8181,
+         0.909,
+         1.0
+        ],
+        "removedOnCompletion": false,
+        "repeatCount": "inf",
+        "values": [
+         49.0,
+         51.0,
+         42.9,
+         78.9,
+         65.5,
+         31.0,
+         47.3,
+         51.0,
+         53.2,
+         68.8,
+         70.9,
+         49.0
+        ]
+       }
+      ],
+      "allowsEdgeAntialiasing": true,
+      "allowsGroupOpacity": true,
+      "backgroundColor": {
+       "r": 1.07024,
+       "g": -0.163,
+       "b": 0.18263,
+       "a": 1.0,
+       "hex": "#FF002F",
+       "rgba255": [
+        255,
+        0,
+        47,
+        255
+       ]
+      },
+      "bounds": {
+       "type": "CGRect",
+       "x": 0.0,
+       "y": 0.0,
+       "width": 12.5,
+       "height": 100.0
+      },
+      "contentsFormat": "RGBA8",
+      "cornerCurve": "circular",
+      "cornerRadius": 6.5,
+      "inheritsTiming": true,
+      "name": "Layer 1",
+      "position": {
+       "type": "CGPoint",
+       "x": 6.199999809265137,
+       "y": 50.0
+      },
+      "_frame": {
+       "x": -0.05,
+       "y": 0.0,
+       "width": 12.5,
+       "height": 100.0
+      },
+      "_name": "Layer 1",
+      "_path": "Root Layer/VariantA/Layer 1"
+     },
+     {
+      "uid": 123,
+      "class": "CALayer",
+      "CALayerAnimationKeys": [
+       "animation"
+      ],
+      "CALayerAnimations": [
+       {
+        "type": "CAKeyframeAnimation",
+        "uid": 131,
+        "beginTime": 1.0000000000000001e-100,
+        "calculationMode": "cubic",
+        "duration": 2.66,
+        "fillMode": "both",
+        "keyPath": "bounds.size.height",
+        "keyTimes": [
+         0,
+         0.091,
+         0.1818,
+         0.2727,
+         0.3636,
+         0.4545,
+         0.5454,
+         0.6363,
+         0.7272,
+         0.8181,
+         0.909,
+         1.0
+        ],
+        "removedOnCompletion": false,
+        "repeatCount": "inf",
+        "values": [
+         77.0,
+         48.0,
+         77.0,
+         55.2,
+         45.1,
+         46.1,
+         88.1,
+         70.0,
+         90.7,
+         53.4,
+         51.9,
+         77.0
+        ]
+       }
+      ],
+      "allowsEdgeAntialiasing": true,
+      "allowsGroupOpacity": true,
+      "backgroundColor": {
+       "r": 1.07024,
+       "g": -0.163,
+       "b": 0.18263,
+       "a": 1.0,
+       "hex": "#FF002F",
+       "rgba255": [
+        255,
+        0,
+        47,
+        255
+       ]
+      },
+      "bounds": {
+       "type": "CGRect",
+       "x": 0.0,
+       "y": 0.0,
+       "width": 12.5,
+       "height": 100.0
+      },
+      "contentsFormat": "RGBA8",
+      "cornerRadius": 6.5,
+      "hidden": false,
+      "inheritsTiming": true,
+      "name": "Layer 2",
+      "position": {
+       "type": "CGPoint",
+       "x": 28.100000381469727,
+       "y": 50.0
+      },
+      "_frame": {
+       "x": 21.85,
+       "y": 0.0,
+       "width": 12.5,
+       "height": 100.0
+      },
+      "_name": "Layer 2",
+      "_path": "Root Layer/VariantA/Layer 2"
+     },
+     {
+      "uid": 162,
+      "class": "CALayer",
+      "CALayerAnimationKeys": [
+       "animation"
+      ],
+      "CALayerAnimations": [
+       {
+        "type": "CAKeyframeAnimation",
+        "uid": 169,
+        "beginTime": 1.0000000000000001e-100,
+        "calculationMode": "cubic",
+        "duration": 2.66,
+        "fillMode": "both",
+        "keyPath": "bounds.size.height",
+        "keyTimes": [
+         0,
+         0.091,
+         0.1818,
+         0.2727,
+         0.3636,
+         0.4545,
+         0.5454,
+         0.6363,
+         0.7272,
+         0.8181,
+         0.909,
+         1.0
+        ],
+        "removedOnCompletion": false,
+        "repeatCount": "inf",
+        "values": [
+         60.0,
+         68.0,
+         58.0,
+         82.9,
+         68.0,
+         79.0,
+         61.4,
+         88.0,
+         57.1,
+         82.9,
+         62.0,
+         60.0
+        ]
+       }
+      ],
+      "allowsEdgeAntialiasing": true,
+      "allowsGroupOpacity": true,
+      "backgroundColor": {
+       "r": 1.07024,
+       "g": -0.163,
+       "b": 0.18263,
+       "a": 1.0,
+       "hex": "#FF002F",
+       "rgba255": [
+        255,
+        0,
+        47,
+        255
+       ]
+      },
+      "bounds": {
+       "type": "CGRect",
+       "x": 0.0,
+       "y": 0.0,
+       "width": 12.5,
+       "height": 100.0
+      },
+      "contentsFormat": "RGBA8",
+      "cornerRadius": 6.5,
+      "inheritsTiming": true,
+      "name": "Layer 3",
+      "position": {
+       "type": "CGPoint",
+       "x": 50.0,
+       "y": 50.0
+      },
+      "_frame": {
+       "x": 43.75,
+       "y": 0.0,
+       "width": 12.5,
+       "height": 100.0
+      },
+      "_name": "Layer 3",
+      "_path": "Root Layer/VariantA/Layer 3"
+     },
+     {
+      "uid": 199,
+      "class": "CALayer",
+      "CALayerAnimationKeys": [
+       "animation"
+      ],
+      "CALayerAnimations": [
+       {
+        "type": "CAKeyframeAnimation",
+        "uid": 206,
+        "beginTime": 1.0000000000000001e-100,
+        "calculationMode": "cubic",
+        "duration": 2.66,
+        "fillMode": "both",
+        "keyPath": "bounds.size.height",
+        "keyTimes": [
+         0,
+         0.091,
+         0.1818,
+         0.2727,
+         0.3636,
+         0.4545,
+         0.5454,
+         0.6363,
+         0.7272,
+         0.8181,
+         0.909,
+         1.0
+        ],
+        "removedOnCompletion": false,
+        "repeatCount": "inf",
+        "values": [
+         33.0,
+         58.9,
+         68.0,
+         46.9,
+         93.7,
+         59.9,
+         71.7,
+         52.0,
+         68.8,
+         44.0,
+         73.0,
+         33.0
+        ]
+       }
+      ],
+      "allowsEdgeAntialiasing": true,
+      "allowsGroupOpacity": true,
+      "backgroundColor": {
+       "r": 1.07024,
+       "g": -0.163,
+       "b": 0.18263,
+       "a": 1.0,
+       "hex": "#FF002F",
+       "rgba255": [
+        255,
+        0,
+        47,
+        255
+       ]
+      },
+      "bounds": {
+       "type": "CGRect",
+       "x": 0.0,
+       "y": 0.0,
+       "width": 12.5,
+       "height": 100.0
+      },
+      "contentsFormat": "RGBA8",
+      "cornerRadius": 6.5,
+      "hidden": false,
+      "inheritsTiming": true,
+      "name": "Layer 4",
+      "position": {
+       "type": "CGPoint",
+       "x": 71.9000015258789,
+       "y": 50.0
+      },
+      "_frame": {
+       "x": 65.65,
+       "y": 0.0,
+       "width": 12.5,
+       "height": 100.0
+      },
+      "_name": "Layer 4",
+      "_path": "Root Layer/VariantA/Layer 4"
+     },
+     {
+      "uid": 236,
+      "class": "CALayer",
+      "CALayerAnimationKeys": [
+       "animation"
+      ],
+      "CALayerAnimations": [
+       {
+        "type": "CAKeyframeAnimation",
+        "uid": 244,
+        "beginTime": 1.0000000000000001e-100,
+        "calculationMode": "cubic",
+        "duration": 2.66,
+        "fillMode": "both",
+        "keyPath": "bounds.size.height",
+        "keyTimes": [
+         0,
+         0.091,
+         0.1818,
+         0.2727,
+         0.3636,
+         0.4545,
+         0.5454,
+         0.6363,
+         0.7272,
+         0.8181,
+         0.909,
+         1.0
+        ],
+        "removedOnCompletion": false,
+        "repeatCount": "inf",
+        "values": [
+         40.0,
+         24.0,
+         48.9,
+         57.0,
+         42.1,
+         33.9,
+         25.0,
+         72.0,
+         29.0,
+         58.8,
+         50.1,
+         40.0
+        ]
+       }
+      ],
+      "allowsEdgeAntialiasing": true,
+      "allowsGroupOpacity": true,
+      "backgroundColor": {
+       "r": 1.07024,
+       "g": -0.163,
+       "b": 0.18263,
+       "a": 1.0,
+       "hex": "#FF002F",
+       "rgba255": [
+        255,
+        0,
+        47,
+        255
+       ]
+      },
+      "bounds": {
+       "type": "CGRect",
+       "x": 0.0,
+       "y": 0.0,
+       "width": 12.5,
+       "height": 100.0
+      },
+      "contentsFormat": "RGBA8",
+      "cornerRadius": 6.5,
+      "inheritsTiming": true,
+      "name": "Layer 5",
+      "position": {
+       "type": "CGPoint",
+       "x": 93.80000305175781,
+       "y": 50.0
+      },
+      "_frame": {
+       "x": 87.55,
+       "y": 0.0,
+       "width": 12.5,
+       "height": 100.0
+      },
+      "_name": "Layer 5",
+      "_path": "Root Layer/VariantA/Layer 5"
+     }
+    ],
+    "_path": "Root Layer/VariantA"
+   },
+   {
+    "uid": 277,
+    "class": "CALayer",
+    "allowsEdgeAntialiasing": true,
+    "allowsGroupOpacity": true,
+    "bounds": {
+     "type": "CGRect",
+     "x": 0.0,
+     "y": 0.0,
+     "width": 100.0,
+     "height": 100.0
+    },
+    "contentsFormat": "RGBA8",
+    "hidden": true,
+    "inheritsTiming": true,
+    "name": "VariantB",
+    "position": {
+     "type": "CGPoint",
+     "x": 50.0,
+     "y": 50.0
+    },
+    "_frame": {
+     "x": 0.0,
+     "y": 0.0,
+     "width": 100.0,
+     "height": 100.0
+    },
+    "_name": "VariantB",
+    "sublayers": [
+     {
+      "uid": 283,
+      "class": "CALayer",
+      "CALayerAnimationKeys": [
+       "animation"
+      ],
+      "CALayerAnimations": [
+       {
+        "type": "CAKeyframeAnimation",
+        "uid": 290,
+        "beginTime": 1.0000000000000001e-100,
+        "calculationMode": "cubic",
+        "duration": 2.66,
+        "fillMode": "both",
+        "keyPath": "bounds.size.height",
+        "keyTimes": [
+         0,
+         0.09100000000000001,
+         0.18180000000000002,
+         0.2727,
+         0.36360000000000003,
+         0.4545,
+         0.5454,
+         0.6363,
+         0.7272000000000001,
+         0.8180999999999999,
+         0.909,
+         1
+        ],
+        "removedOnCompletion": false,
+        "repeatCount": "inf",
+        "values": [
+         40,
+         24,
+         48.9,
+         57,
+         42.1,
+         33.9,
+         25,
+         72,
+         29,
+         58.8,
+         50.1,
+         40
+        ]
+       }
+      ],
+      "allowsEdgeAntialiasing": true,
+      "allowsGroupOpacity": true,
+      "backgroundColor": {
+       "r": 1.07,
+       "g": -0.163,
+       "b": 0.1826,
+       "a": 1.0,
+       "hex": "#FF002F",
+       "rgba255": [
+        255,
+        0,
+        47,
+        255
+       ]
+      },
+      "bounds": {
+       "type": "CGRect",
+       "x": 0.0,
+       "y": 0.0,
+       "width": 12.5,
+       "height": 100.0
+      },
+      "contentsFormat": "RGBA8",
+      "cornerRadius": 6.5,
+      "inheritsTiming": true,
+      "name": "Layer 1",
+      "position": {
+       "type": "CGPoint",
+       "x": 6.199999809265137,
+       "y": 50.0
+      },
+      "_frame": {
+       "x": -0.05,
+       "y": 0.0,
+       "width": 12.5,
+       "height": 100.0
+      },
+      "_name": "Layer 1",
+      "_path": "Root Layer/VariantB/Layer 1"
+     },
+     {
+      "uid": 322,
+      "class": "CALayer",
+      "CALayerAnimationKeys": [
+       "animation"
+      ],
+      "CALayerAnimations": [
+       {
+        "type": "CAKeyframeAnimation",
+        "uid": 329,
+        "beginTime": 1.0000000000000001e-100,
+        "calculationMode": "cubic",
+        "duration": 2.66,
+        "fillMode": "both",
+        "keyPath": "bounds.size.height",
+        "keyTimes": [
+         0,
+         0.09100000000000001,
+         0.18180000000000002,
+         0.2727,
+         0.36360000000000003,
+         0.4545,
+         0.5454,
+         0.6363,
+         0.7272000000000001,
+         0.8180999999999999,
+         0.909,
+         1
+        ],
+        "removedOnCompletion": false,
+        "repeatCount": "inf",
+        "values": [
+         60,
+         68,
+         58,
+         82.9,
+         68,
+         79,
+         61.4,
+         88,
+         57.1,
+         82.9,
+         62,
+         60
+        ]
+       }
+      ],
+      "allowsEdgeAntialiasing": true,
+      "allowsGroupOpacity": true,
+      "backgroundColor": {
+       "r": 1.07,
+       "g": -0.163,
+       "b": 0.1826,
+       "a": 1.0,
+       "hex": "#FF002F",
+       "rgba255": [
+        255,
+        0,
+        47,
+        255
+       ]
+      },
+      "bounds": {
+       "type": "CGRect",
+       "x": 0.0,
+       "y": 0.0,
+       "width": 12.5,
+       "height": 100.0
+      },
+      "contentsFormat": "RGBA8",
+      "cornerRadius": 6.5,
+      "inheritsTiming": true,
+      "name": "Layer 2",
+      "position": {
+       "type": "CGPoint",
+       "x": 28.100000381469727,
+       "y": 50.0
+      },
+      "_frame": {
+       "x": 21.85,
+       "y": 0.0,
+       "width": 12.5,
+       "height": 100.0
+      },
+      "_name": "Layer 2",
+      "_path": "Root Layer/VariantB/Layer 2"
+     },
+     {
+      "uid": 359,
+      "class": "CALayer",
+      "CALayerAnimationKeys": [
+       "animation"
+      ],
+      "CALayerAnimations": [
+       {
+        "type": "CAKeyframeAnimation",
+        "uid": 366,
+        "beginTime": 1.0000000000000001e-100,
+        "calculationMode": "cubic",
+        "continuityValues": [],
+        "duration": 2.66,
+        "fillMode": "both",
+        "keyPath": "bounds.size.height",
+        "keyTimes": [
+         0,
+         0.09100000000000001,
+         0.18180000000000002,
+         0.273,
+         0.36360000000000003,
+         0.4545,
+         0.5454,
+         0.6363,
+         0.7272000000000001,
+         0.8180999999999999,
+         0.909,
+         1
+        ],
+        "removedOnCompletion": false,
+        "repeatCount": "inf",
+        "values": [
+         49,
+         51,
+         42.9,
+         78.9,
+         65.5,
+         31,
+         47.3,
+         51,
+         53.2,
+         68.8,
+         70.9,
+         49
+        ]
+       }
+      ],
+      "allowsEdgeAntialiasing": true,
+      "allowsGroupOpacity": true,
+      "backgroundColor": {
+       "r": 1.07,
+       "g": -0.163,
+       "b": 0.1826,
+       "a": 1.0,
+       "hex": "#FF002F",
+       "rgba255": [
+        255,
+        0,
+        47,
+        255
+       ]
+      },
+      "bounds": {
+       "type": "CGRect",
+       "x": 0.0,
+       "y": 0.0,
+       "width": 12.5,
+       "height": 100.0
+      },
+      "contentsFormat": "RGBA8",
+      "cornerCurve": "circular",
+      "cornerRadius": 6.5,
+      "inheritsTiming": true,
+      "name": "Layer 3",
+      "position": {
+       "type": "CGPoint",
+       "x": 50.0,
+       "y": 50.0
+      },
+      "_frame": {
+       "x": 43.75,
+       "y": 0.0,
+       "width": 12.5,
+       "height": 100.0
+      },
+      "_name": "Layer 3",
+      "_path": "Root Layer/VariantB/Layer 3"
+     },
+     {
+      "uid": 396,
+      "class": "CALayer",
+      "CALayerAnimationKeys": [
+       "animation"
+      ],
+      "CALayerAnimations": [
+       {
+        "type": "CAKeyframeAnimation",
+        "uid": 403,
+        "beginTime": 1.0000000000000001e-100,
+        "calculationMode": "cubic",
+        "duration": 2.66,
+        "fillMode": "both",
+        "keyPath": "bounds.size.height",
+        "keyTimes": [
+         0,
+         0.09100000000000001,
+         0.18180000000000002,
+         0.2727,
+         0.36360000000000003,
+         0.4545,
+         0.5454,
+         0.6363,
+         0.7272000000000001,
+         0.8180999999999999,
+         0.909,
+         1
+        ],
+        "removedOnCompletion": false,
+        "repeatCount": "inf",
+        "values": [
+         77,
+         48,
+         77,
+         55.2,
+         45.1,
+         46.1,
+         88.1,
+         70,
+         90.7,
+         53.4,
+         51.9,
+         77
+        ]
+       }
+      ],
+      "allowsEdgeAntialiasing": true,
+      "allowsGroupOpacity": true,
+      "backgroundColor": {
+       "r": 1.07,
+       "g": -0.163,
+       "b": 0.1826,
+       "a": 1.0,
+       "hex": "#FF002F",
+       "rgba255": [
+        255,
+        0,
+        47,
+        255
+       ]
+      },
+      "bounds": {
+       "type": "CGRect",
+       "x": 0.0,
+       "y": 0.0,
+       "width": 12.5,
+       "height": 100.0
+      },
+      "contentsFormat": "RGBA8",
+      "cornerRadius": 6.5,
+      "hidden": false,
+      "inheritsTiming": true,
+      "name": "Layer 4",
+      "position": {
+       "type": "CGPoint",
+       "x": 71.9000015258789,
+       "y": 50.0
+      },
+      "_frame": {
+       "x": 65.65,
+       "y": 0.0,
+       "width": 12.5,
+       "height": 100.0
+      },
+      "_name": "Layer 4",
+      "_path": "Root Layer/VariantB/Layer 4"
+     },
+     {
+      "uid": 433,
+      "class": "CALayer",
+      "CALayerAnimationKeys": [
+       "animation"
+      ],
+      "CALayerAnimations": [
+       {
+        "type": "CAKeyframeAnimation",
+        "uid": 440,
+        "beginTime": 1.0000000000000001e-100,
+        "calculationMode": "cubic",
+        "duration": 2.66,
+        "fillMode": "both",
+        "keyPath": "bounds.size.height",
+        "keyTimes": [
+         0,
+         0.09100000000000001,
+         0.18180000000000002,
+         0.2727,
+         0.36360000000000003,
+         0.4545,
+         0.5454,
+         0.6363,
+         0.7272000000000001,
+         0.8180999999999999,
+         0.909,
+         1
+        ],
+        "removedOnCompletion": false,
+        "repeatCount": "inf",
+        "values": [
+         33,
+         58.9,
+         68,
+         46.9,
+         93.7,
+         59.9,
+         71.7,
+         52,
+         68.8,
+         44,
+         73,
+         33
+        ]
+       }
+      ],
+      "allowsEdgeAntialiasing": true,
+      "allowsGroupOpacity": true,
+      "backgroundColor": {
+       "r": 1.07,
+       "g": -0.163,
+       "b": 0.1826,
+       "a": 1.0,
+       "hex": "#FF002F",
+       "rgba255": [
+        255,
+        0,
+        47,
+        255
+       ]
+      },
+      "bounds": {
+       "type": "CGRect",
+       "x": 0.0,
+       "y": 0.0,
+       "width": 12.5,
+       "height": 100.0
+      },
+      "contentsFormat": "RGBA8",
+      "cornerRadius": 6.5,
+      "hidden": false,
+      "inheritsTiming": true,
+      "name": "Layer 5",
+      "position": {
+       "type": "CGPoint",
+       "x": 93.80000305175781,
+       "y": 50.0
+      },
+      "_frame": {
+       "x": 87.55,
+       "y": 0.0,
+       "width": 12.5,
+       "height": 100.0
+      },
+      "_name": "Layer 5",
+      "_path": "Root Layer/VariantB/Layer 5"
+     }
+    ],
+    "_path": "Root Layer/VariantB"
+   },
+   {
+    "uid": 471,
+    "class": "CALayer",
+    "allowsEdgeAntialiasing": true,
+    "allowsGroupOpacity": true,
+    "bounds": {
+     "type": "CGRect",
+     "x": 0.0,
+     "y": 0.0,
+     "width": 100.0,
+     "height": 100.0
+    },
+    "contentsFormat": "RGBA8",
+    "hidden": true,
+    "inheritsTiming": true,
+    "name": "VariantC",
+    "position": {
+     "type": "CGPoint",
+     "x": 50.0,
+     "y": 50.0
+    },
+    "_frame": {
+     "x": 0.0,
+     "y": 0.0,
+     "width": 100.0,
+     "height": 100.0
+    },
+    "_name": "VariantC",
+    "sublayers": [
+     {
+      "uid": 477,
+      "class": "CALayer",
+      "CALayerAnimationKeys": [
+       "animation"
+      ],
+      "CALayerAnimations": [
+       {
+        "type": "CAKeyframeAnimation",
+        "uid": 484,
+        "beginTime": 1.0000000000000001e-100,
+        "calculationMode": "cubic",
+        "duration": 2.66,
+        "fillMode": "both",
+        "keyPath": "bounds.size.height",
+        "keyTimes": [
+         0,
+         0.09100000000000001,
+         0.18180000000000002,
+         0.2727,
+         0.36360000000000003,
+         0.4545,
+         0.5454,
+         0.6363,
+         0.7272000000000001,
+         0.8180999999999999,
+         0.909,
+         1
+        ],
+        "removedOnCompletion": false,
+        "repeatCount": "inf",
+        "values": [
+         33,
+         58.9,
+         68,
+         46.9,
+         93.7,
+         59.9,
+         71.7,
+         52,
+         68.8,
+         44,
+         73,
+         33
+        ]
+       }
+      ],
+      "allowsEdgeAntialiasing": true,
+      "allowsGroupOpacity": true,
+      "backgroundColor": {
+       "r": 1.07,
+       "g": -0.163,
+       "b": 0.1826,
+       "a": 1.0,
+       "hex": "#FF002F",
+       "rgba255": [
+        255,
+        0,
+        47,
+        255
+       ]
+      },
+      "bounds": {
+       "type": "CGRect",
+       "x": 0.0,
+       "y": 0.0,
+       "width": 12.5,
+       "height": 100.0
+      },
+      "contentsFormat": "RGBA8",
+      "cornerRadius": 6.5,
+      "hidden": false,
+      "inheritsTiming": true,
+      "name": "Layer 1",
+      "position": {
+       "type": "CGPoint",
+       "x": 6.199999809265137,
+       "y": 50.0
+      },
+      "_frame": {
+       "x": -0.05,
+       "y": 0.0,
+       "width": 12.5,
+       "height": 100.0
+      },
+      "_name": "Layer 1",
+      "_path": "Root Layer/VariantC/Layer 1"
+     },
+     {
+      "uid": 510,
+      "class": "CALayer",
+      "CALayerAnimationKeys": [
+       "animation"
+      ],
+      "CALayerAnimations": [
+       {
+        "type": "CAKeyframeAnimation",
+        "uid": 517,
+        "beginTime": 1.0000000000000001e-100,
+        "calculationMode": "cubic",
+        "continuityValues": [],
+        "duration": 2.66,
+        "fillMode": "both",
+        "keyPath": "bounds.size.height",
+        "keyTimes": [
+         0,
+         0.09100000000000001,
+         0.18180000000000002,
+         0.273,
+         0.36360000000000003,
+         0.4545,
+         0.5454,
+         0.6363,
+         0.7272000000000001,
+         0.8180999999999999,
+         0.909,
+         1
+        ],
+        "removedOnCompletion": false,
+        "repeatCount": "inf",
+        "values": [
+         49,
+         51,
+         42.9,
+         78.9,
+         65.5,
+         31,
+         47.3,
+         51,
+         53.2,
+         68.8,
+         70.9,
+         49
+        ]
+       }
+      ],
+      "allowsEdgeAntialiasing": true,
+      "allowsGroupOpacity": true,
+      "backgroundColor": {
+       "r": 1.07,
+       "g": -0.163,
+       "b": 0.1826,
+       "a": 1.0,
+       "hex": "#FF002F",
+       "rgba255": [
+        255,
+        0,
+        47,
+        255
+       ]
+      },
+      "bounds": {
+       "type": "CGRect",
+       "x": 0.0,
+       "y": 0.0,
+       "width": 12.5,
+       "height": 100.0
+      },
+      "contentsFormat": "RGBA8",
+      "cornerCurve": "circular",
+      "cornerRadius": 6.5,
+      "inheritsTiming": true,
+      "name": "Layer 2",
+      "position": {
+       "type": "CGPoint",
+       "x": 28.100000381469727,
+       "y": 50.0
+      },
+      "_frame": {
+       "x": 21.85,
+       "y": 0.0,
+       "width": 12.5,
+       "height": 100.0
+      },
+      "_name": "Layer 2",
+      "_path": "Root Layer/VariantC/Layer 2"
+     },
+     {
+      "uid": 544,
+      "class": "CALayer",
+      "CALayerAnimationKeys": [
+       "animation"
+      ],
+      "CALayerAnimations": [
+       {
+        "type": "CAKeyframeAnimation",
+        "uid": 551,
+        "beginTime": 1.0000000000000001e-100,
+        "calculationMode": "cubic",
+        "duration": 2.66,
+        "fillMode": "both",
+        "keyPath": "bounds.size.height",
+        "keyTimes": [
+         0,
+         0.09100000000000001,
+         0.18180000000000002,
+         0.2727,
+         0.36360000000000003,
+         0.4545,
+         0.5454,
+         0.6363,
+         0.7272000000000001,
+         0.8180999999999999,
+         0.909,
+         1
+        ],
+        "removedOnCompletion": false,
+        "repeatCount": "inf",
+        "values": [
+         77,
+         48,
+         77,
+         55.2,
+         45.1,
+         46.1,
+         88.1,
+         70,
+         90.7,
+         53.4,
+         51.9,
+         77
+        ]
+       }
+      ],
+      "allowsEdgeAntialiasing": true,
+      "allowsGroupOpacity": true,
+      "backgroundColor": {
+       "r": 1.07,
+       "g": -0.163,
+       "b": 0.1826,
+       "a": 1.0,
+       "hex": "#FF002F",
+       "rgba255": [
+        255,
+        0,
+        47,
+        255
+       ]
+      },
+      "bounds": {
+       "type": "CGRect",
+       "x": 0.0,
+       "y": 0.0,
+       "width": 12.5,
+       "height": 100.0
+      },
+      "contentsFormat": "RGBA8",
+      "cornerRadius": 6.5,
+      "hidden": false,
+      "inheritsTiming": true,
+      "name": "Layer 3",
+      "position": {
+       "type": "CGPoint",
+       "x": 50.0,
+       "y": 50.0
+      },
+      "_frame": {
+       "x": 43.75,
+       "y": 0.0,
+       "width": 12.5,
+       "height": 100.0
+      },
+      "_name": "Layer 3",
+      "_path": "Root Layer/VariantC/Layer 3"
+     },
+     {
+      "uid": 578,
+      "class": "CALayer",
+      "CALayerAnimationKeys": [
+       "animation"
+      ],
+      "CALayerAnimations": [
+       {
+        "type": "CAKeyframeAnimation",
+        "uid": 585,
+        "beginTime": 1.0000000000000001e-100,
+        "calculationMode": "cubic",
+        "duration": 2.66,
+        "fillMode": "both",
+        "keyPath": "bounds.size.height",
+        "keyTimes": [
+         0,
+         0.09100000000000001,
+         0.18180000000000002,
+         0.2727,
+         0.36360000000000003,
+         0.4545,
+         0.5454,
+         0.6363,
+         0.7272000000000001,
+         0.8180999999999999,
+         0.909,
+         1
+        ],
+        "removedOnCompletion": false,
+        "repeatCount": "inf",
+        "values": [
+         60,
+         68,
+         58,
+         82.9,
+         68,
+         79,
+         61.4,
+         88,
+         57.1,
+         82.9,
+         62,
+         60
+        ]
+       }
+      ],
+      "allowsEdgeAntialiasing": true,
+      "allowsGroupOpacity": true,
+      "backgroundColor": {
+       "r": 1.07,
+       "g": -0.163,
+       "b": 0.1826,
+       "a": 1.0,
+       "hex": "#FF002F",
+       "rgba255": [
+        255,
+        0,
+        47,
+        255
+       ]
+      },
+      "bounds": {
+       "type": "CGRect",
+       "x": 0.0,
+       "y": 0.0,
+       "width": 12.5,
+       "height": 100.0
+      },
+      "contentsFormat": "RGBA8",
+      "cornerRadius": 6.5,
+      "inheritsTiming": true,
+      "name": "Layer 4",
+      "position": {
+       "type": "CGPoint",
+       "x": 71.9000015258789,
+       "y": 50.0
+      },
+      "_frame": {
+       "x": 65.65,
+       "y": 0.0,
+       "width": 12.5,
+       "height": 100.0
+      },
+      "_name": "Layer 4",
+      "_path": "Root Layer/VariantC/Layer 4"
+     },
+     {
+      "uid": 609,
+      "class": "CALayer",
+      "CALayerAnimationKeys": [
+       "animation"
+      ],
+      "CALayerAnimations": [
+       {
+        "type": "CAKeyframeAnimation",
+        "uid": 616,
+        "beginTime": 1.0000000000000001e-100,
+        "calculationMode": "cubic",
+        "duration": 2.66,
+        "fillMode": "both",
+        "keyPath": "bounds.size.height",
+        "keyTimes": [
+         0,
+         0.09100000000000001,
+         0.18180000000000002,
+         0.2727,
+         0.36360000000000003,
+         0.4545,
+         0.5454,
+         0.6363,
+         0.7272000000000001,
+         0.8180999999999999,
+         0.909,
+         1
+        ],
+        "removedOnCompletion": false,
+        "repeatCount": "inf",
+        "values": [
+         40,
+         24,
+         48.9,
+         57,
+         42.1,
+         33.9,
+         25,
+         72,
+         29,
+         58.8,
+         50.1,
+         40
+        ]
+       }
+      ],
+      "allowsEdgeAntialiasing": true,
+      "allowsGroupOpacity": true,
+      "backgroundColor": {
+       "r": 1.07,
+       "g": -0.163,
+       "b": 0.1826,
+       "a": 1.0,
+       "hex": "#FF002F",
+       "rgba255": [
+        255,
+        0,
+        47,
+        255
+       ]
+      },
+      "bounds": {
+       "type": "CGRect",
+       "x": 0.0,
+       "y": 0.0,
+       "width": 12.5,
+       "height": 100.0
+      },
+      "contentsFormat": "RGBA8",
+      "cornerRadius": 6.5,
+      "inheritsTiming": true,
+      "name": "Layer 5",
+      "position": {
+       "type": "CGPoint",
+       "x": 93.80000305175781,
+       "y": 50.0
+      },
+      "_frame": {
+       "x": 87.55,
+       "y": 0.0,
+       "width": 12.5,
+       "height": 100.0
+      },
+      "_name": "Layer 5",
+      "_path": "Root Layer/VariantC/Layer 5"
+     }
+    ],
+    "_path": "Root Layer/VariantC"
+   }
+  ],
+  "_path": "Root Layer"
+ },
+ "document": {
+  "dynamicGuidesEnabled": true,
+  "multitouchEnabled": false,
+  "showsTouches": true,
+  "plugins": [],
+  "loopStart": 0.0,
+  "presentationMouseEventsEnabled": true,
+  "presentationTouchEventsEnabled": false,
+  "interactiveShowsCursor": true,
+  "interactiveMouseEventsEnabled": true,
+  "unitsInPixelsInPlayer": true,
+  "geometryFlipped": false,
+  "touchesColor": "1 1 0 0.8",
+  "assetManifest": "assetManifest.caml",
+  "guidesEnabled": true,
+  "presentationShowsCursor": true,
+  "documentWidth": 100.0,
+  "multitouchDisablesMouse": false,
+  "loopingEnabled": true,
+  "rootDocument": "main.caml",
+  "documentHeight": 100.0,
+  "interactiveTouchEventsEnabled": false,
+  "savesWindowFrame": false,
+  "publishedObjects": {
+   "VariantB": {
+    "uid": 277,
+    "class": "CALayer",
+    "allowsEdgeAntialiasing": true,
+    "allowsGroupOpacity": true,
+    "bounds": {
+     "type": "CGRect",
+     "x": 0.0,
+     "y": 0.0,
+     "width": 100.0,
+     "height": 100.0
+    },
+    "contentsFormat": "RGBA8",
+    "hidden": true,
+    "inheritsTiming": true,
+    "name": "VariantB",
+    "position": {
+     "type": "CGPoint",
+     "x": 50.0,
+     "y": 50.0
+    },
+    "_frame": {
+     "x": 0.0,
+     "y": 0.0,
+     "width": 100.0,
+     "height": 100.0
+    },
+    "_name": "VariantB",
+    "sublayers": [
+     {
+      "uid": 283,
+      "class": "CALayer",
+      "CALayerAnimationKeys": [
+       "animation"
+      ],
+      "CALayerAnimations": [
+       {
+        "type": "CAKeyframeAnimation",
+        "uid": 290,
+        "beginTime": 1.0000000000000001e-100,
+        "calculationMode": "cubic",
+        "duration": 2.66,
+        "fillMode": "both",
+        "keyPath": "bounds.size.height",
+        "keyTimes": [
+         0,
+         0.09100000000000001,
+         0.18180000000000002,
+         0.2727,
+         0.36360000000000003,
+         0.4545,
+         0.5454,
+         0.6363,
+         0.7272000000000001,
+         0.8180999999999999,
+         0.909,
+         1
+        ],
+        "removedOnCompletion": false,
+        "repeatCount": "inf",
+        "values": [
+         40,
+         24,
+         48.9,
+         57,
+         42.1,
+         33.9,
+         25,
+         72,
+         29,
+         58.8,
+         50.1,
+         40
+        ]
+       }
+      ],
+      "allowsEdgeAntialiasing": true,
+      "allowsGroupOpacity": true,
+      "backgroundColor": {
+       "r": 1.07,
+       "g": -0.163,
+       "b": 0.1826,
+       "a": 1.0,
+       "hex": "#FF002F",
+       "rgba255": [
+        255,
+        0,
+        47,
+        255
+       ]
+      },
+      "bounds": {
+       "type": "CGRect",
+       "x": 0.0,
+       "y": 0.0,
+       "width": 12.5,
+       "height": 100.0
+      },
+      "contentsFormat": "RGBA8",
+      "cornerRadius": 6.5,
+      "inheritsTiming": true,
+      "name": "Layer 1",
+      "position": {
+       "type": "CGPoint",
+       "x": 6.199999809265137,
+       "y": 50.0
+      },
+      "_frame": {
+       "x": -0.05,
+       "y": 0.0,
+       "width": 12.5,
+       "height": 100.0
+      },
+      "_name": "Layer 1",
+      "_path": "VariantB/Layer 1"
+     },
+     {
+      "uid": 322,
+      "class": "CALayer",
+      "CALayerAnimationKeys": [
+       "animation"
+      ],
+      "CALayerAnimations": [
+       {
+        "type": "CAKeyframeAnimation",
+        "uid": 329,
+        "beginTime": 1.0000000000000001e-100,
+        "calculationMode": "cubic",
+        "duration": 2.66,
+        "fillMode": "both",
+        "keyPath": "bounds.size.height",
+        "keyTimes": [
+         0,
+         0.09100000000000001,
+         0.18180000000000002,
+         0.2727,
+         0.36360000000000003,
+         0.4545,
+         0.5454,
+         0.6363,
+         0.7272000000000001,
+         0.8180999999999999,
+         0.909,
+         1
+        ],
+        "removedOnCompletion": false,
+        "repeatCount": "inf",
+        "values": [
+         60,
+         68,
+         58,
+         82.9,
+         68,
+         79,
+         61.4,
+         88,
+         57.1,
+         82.9,
+         62,
+         60
+        ]
+       }
+      ],
+      "allowsEdgeAntialiasing": true,
+      "allowsGroupOpacity": true,
+      "backgroundColor": {
+       "r": 1.07,
+       "g": -0.163,
+       "b": 0.1826,
+       "a": 1.0,
+       "hex": "#FF002F",
+       "rgba255": [
+        255,
+        0,
+        47,
+        255
+       ]
+      },
+      "bounds": {
+       "type": "CGRect",
+       "x": 0.0,
+       "y": 0.0,
+       "width": 12.5,
+       "height": 100.0
+      },
+      "contentsFormat": "RGBA8",
+      "cornerRadius": 6.5,
+      "inheritsTiming": true,
+      "name": "Layer 2",
+      "position": {
+       "type": "CGPoint",
+       "x": 28.100000381469727,
+       "y": 50.0
+      },
+      "_frame": {
+       "x": 21.85,
+       "y": 0.0,
+       "width": 12.5,
+       "height": 100.0
+      },
+      "_name": "Layer 2",
+      "_path": "VariantB/Layer 2"
+     },
+     {
+      "uid": 359,
+      "class": "CALayer",
+      "CALayerAnimationKeys": [
+       "animation"
+      ],
+      "CALayerAnimations": [
+       {
+        "type": "CAKeyframeAnimation",
+        "uid": 366,
+        "beginTime": 1.0000000000000001e-100,
+        "calculationMode": "cubic",
+        "continuityValues": [],
+        "duration": 2.66,
+        "fillMode": "both",
+        "keyPath": "bounds.size.height",
+        "keyTimes": [
+         0,
+         0.09100000000000001,
+         0.18180000000000002,
+         0.273,
+         0.36360000000000003,
+         0.4545,
+         0.5454,
+         0.6363,
+         0.7272000000000001,
+         0.8180999999999999,
+         0.909,
+         1
+        ],
+        "removedOnCompletion": false,
+        "repeatCount": "inf",
+        "values": [
+         49,
+         51,
+         42.9,
+         78.9,
+         65.5,
+         31,
+         47.3,
+         51,
+         53.2,
+         68.8,
+         70.9,
+         49
+        ]
+       }
+      ],
+      "allowsEdgeAntialiasing": true,
+      "allowsGroupOpacity": true,
+      "backgroundColor": {
+       "r": 1.07,
+       "g": -0.163,
+       "b": 0.1826,
+       "a": 1.0,
+       "hex": "#FF002F",
+       "rgba255": [
+        255,
+        0,
+        47,
+        255
+       ]
+      },
+      "bounds": {
+       "type": "CGRect",
+       "x": 0.0,
+       "y": 0.0,
+       "width": 12.5,
+       "height": 100.0
+      },
+      "contentsFormat": "RGBA8",
+      "cornerCurve": "circular",
+      "cornerRadius": 6.5,
+      "inheritsTiming": true,
+      "name": "Layer 3",
+      "position": {
+       "type": "CGPoint",
+       "x": 50.0,
+       "y": 50.0
+      },
+      "_frame": {
+       "x": 43.75,
+       "y": 0.0,
+       "width": 12.5,
+       "height": 100.0
+      },
+      "_name": "Layer 3",
+      "_path": "VariantB/Layer 3"
+     },
+     {
+      "uid": 396,
+      "class": "CALayer",
+      "CALayerAnimationKeys": [
+       "animation"
+      ],
+      "CALayerAnimations": [
+       {
+        "type": "CAKeyframeAnimation",
+        "uid": 403,
+        "beginTime": 1.0000000000000001e-100,
+        "calculationMode": "cubic",
+        "duration": 2.66,
+        "fillMode": "both",
+        "keyPath": "bounds.size.height",
+        "keyTimes": [
+         0,
+         0.09100000000000001,
+         0.18180000000000002,
+         0.2727,
+         0.36360000000000003,
+         0.4545,
+         0.5454,
+         0.6363,
+         0.7272000000000001,
+         0.8180999999999999,
+         0.909,
+         1
+        ],
+        "removedOnCompletion": false,
+        "repeatCount": "inf",
+        "values": [
+         77,
+         48,
+         77,
+         55.2,
+         45.1,
+         46.1,
+         88.1,
+         70,
+         90.7,
+         53.4,
+         51.9,
+         77
+        ]
+       }
+      ],
+      "allowsEdgeAntialiasing": true,
+      "allowsGroupOpacity": true,
+      "backgroundColor": {
+       "r": 1.07,
+       "g": -0.163,
+       "b": 0.1826,
+       "a": 1.0,
+       "hex": "#FF002F",
+       "rgba255": [
+        255,
+        0,
+        47,
+        255
+       ]
+      },
+      "bounds": {
+       "type": "CGRect",
+       "x": 0.0,
+       "y": 0.0,
+       "width": 12.5,
+       "height": 100.0
+      },
+      "contentsFormat": "RGBA8",
+      "cornerRadius": 6.5,
+      "hidden": false,
+      "inheritsTiming": true,
+      "name": "Layer 4",
+      "position": {
+       "type": "CGPoint",
+       "x": 71.9000015258789,
+       "y": 50.0
+      },
+      "_frame": {
+       "x": 65.65,
+       "y": 0.0,
+       "width": 12.5,
+       "height": 100.0
+      },
+      "_name": "Layer 4",
+      "_path": "VariantB/Layer 4"
+     },
+     {
+      "uid": 433,
+      "class": "CALayer",
+      "CALayerAnimationKeys": [
+       "animation"
+      ],
+      "CALayerAnimations": [
+       {
+        "type": "CAKeyframeAnimation",
+        "uid": 440,
+        "beginTime": 1.0000000000000001e-100,
+        "calculationMode": "cubic",
+        "duration": 2.66,
+        "fillMode": "both",
+        "keyPath": "bounds.size.height",
+        "keyTimes": [
+         0,
+         0.09100000000000001,
+         0.18180000000000002,
+         0.2727,
+         0.36360000000000003,
+         0.4545,
+         0.5454,
+         0.6363,
+         0.7272000000000001,
+         0.8180999999999999,
+         0.909,
+         1
+        ],
+        "removedOnCompletion": false,
+        "repeatCount": "inf",
+        "values": [
+         33,
+         58.9,
+         68,
+         46.9,
+         93.7,
+         59.9,
+         71.7,
+         52,
+         68.8,
+         44,
+         73,
+         33
+        ]
+       }
+      ],
+      "allowsEdgeAntialiasing": true,
+      "allowsGroupOpacity": true,
+      "backgroundColor": {
+       "r": 1.07,
+       "g": -0.163,
+       "b": 0.1826,
+       "a": 1.0,
+       "hex": "#FF002F",
+       "rgba255": [
+        255,
+        0,
+        47,
+        255
+       ]
+      },
+      "bounds": {
+       "type": "CGRect",
+       "x": 0.0,
+       "y": 0.0,
+       "width": 12.5,
+       "height": 100.0
+      },
+      "contentsFormat": "RGBA8",
+      "cornerRadius": 6.5,
+      "hidden": false,
+      "inheritsTiming": true,
+      "name": "Layer 5",
+      "position": {
+       "type": "CGPoint",
+       "x": 93.80000305175781,
+       "y": 50.0
+      },
+      "_frame": {
+       "x": 87.55,
+       "y": 0.0,
+       "width": 12.5,
+       "height": 100.0
+      },
+      "_name": "Layer 5",
+      "_path": "VariantB/Layer 5"
+     }
+    ]
+   },
+   "VariantA": {
+    "uid": 46,
+    "class": "CALayer",
+    "allowsEdgeAntialiasing": true,
+    "allowsGroupOpacity": true,
+    "bounds": {
+     "type": "CGRect",
+     "x": 0.0,
+     "y": 0.0,
+     "width": 100.0,
+     "height": 100.0
+    },
+    "contentsFormat": "RGBA8",
+    "hidden": false,
+    "inheritsTiming": true,
+    "name": "VariantA",
+    "position": {
+     "type": "CGPoint",
+     "x": 50.0,
+     "y": 50.0
+    },
+    "_frame": {
+     "x": 0.0,
+     "y": 0.0,
+     "width": 100.0,
+     "height": 100.0
+    },
+    "_name": "VariantA",
+    "sublayers": [
+     {
+      "uid": 52,
+      "class": "CALayer",
+      "CALayerAnimationKeys": [
+       "animation"
+      ],
+      "CALayerAnimations": [
+       {
+        "type": "CAKeyframeAnimation",
+        "uid": 72,
+        "beginTime": 1e-100,
+        "calculationMode": "cubic",
+        "continuityValues": [],
+        "duration": 2.66,
+        "fillMode": "both",
+        "keyPath": "bounds.size.height",
+        "keyTimes": [
+         0.0,
+         0.091,
+         0.1818,
+         0.273,
+         0.3636,
+         0.4545,
+         0.5454,
+         0.6363,
+         0.7272,
+         0.8181,
+         0.909,
+         1.0
+        ],
+        "removedOnCompletion": false,
+        "repeatCount": "inf",
+        "values": [
+         49.0,
+         51.0,
+         42.9,
+         78.9,
+         65.5,
+         31.0,
+         47.3,
+         51.0,
+         53.2,
+         68.8,
+         70.9,
+         49.0
+        ]
+       }
+      ],
+      "allowsEdgeAntialiasing": true,
+      "allowsGroupOpacity": true,
+      "backgroundColor": {
+       "r": 1.07024,
+       "g": -0.163,
+       "b": 0.18263,
+       "a": 1.0,
+       "hex": "#FF002F",
+       "rgba255": [
+        255,
+        0,
+        47,
+        255
+       ]
+      },
+      "bounds": {
+       "type": "CGRect",
+       "x": 0.0,
+       "y": 0.0,
+       "width": 12.5,
+       "height": 100.0
+      },
+      "contentsFormat": "RGBA8",
+      "cornerCurve": "circular",
+      "cornerRadius": 6.5,
+      "inheritsTiming": true,
+      "name": "Layer 1",
+      "position": {
+       "type": "CGPoint",
+       "x": 6.199999809265137,
+       "y": 50.0
+      },
+      "_frame": {
+       "x": -0.05,
+       "y": 0.0,
+       "width": 12.5,
+       "height": 100.0
+      },
+      "_name": "Layer 1",
+      "_path": "VariantA/Layer 1"
+     },
+     {
+      "uid": 123,
+      "class": "CALayer",
+      "CALayerAnimationKeys": [
+       "animation"
+      ],
+      "CALayerAnimations": [
+       {
+        "type": "CAKeyframeAnimation",
+        "uid": 131,
+        "beginTime": 1.0000000000000001e-100,
+        "calculationMode": "cubic",
+        "duration": 2.66,
+        "fillMode": "both",
+        "keyPath": "bounds.size.height",
+        "keyTimes": [
+         0,
+         0.091,
+         0.1818,
+         0.2727,
+         0.3636,
+         0.4545,
+         0.5454,
+         0.6363,
+         0.7272,
+         0.8181,
+         0.909,
+         1.0
+        ],
+        "removedOnCompletion": false,
+        "repeatCount": "inf",
+        "values": [
+         77.0,
+         48.0,
+         77.0,
+         55.2,
+         45.1,
+         46.1,
+         88.1,
+         70.0,
+         90.7,
+         53.4,
+         51.9,
+         77.0
+        ]
+       }
+      ],
+      "allowsEdgeAntialiasing": true,
+      "allowsGroupOpacity": true,
+      "backgroundColor": {
+       "r": 1.07024,
+       "g": -0.163,
+       "b": 0.18263,
+       "a": 1.0,
+       "hex": "#FF002F",
+       "rgba255": [
+        255,
+        0,
+        47,
+        255
+       ]
+      },
+      "bounds": {
+       "type": "CGRect",
+       "x": 0.0,
+       "y": 0.0,
+       "width": 12.5,
+       "height": 100.0
+      },
+      "contentsFormat": "RGBA8",
+      "cornerRadius": 6.5,
+      "hidden": false,
+      "inheritsTiming": true,
+      "name": "Layer 2",
+      "position": {
+       "type": "CGPoint",
+       "x": 28.100000381469727,
+       "y": 50.0
+      },
+      "_frame": {
+       "x": 21.85,
+       "y": 0.0,
+       "width": 12.5,
+       "height": 100.0
+      },
+      "_name": "Layer 2",
+      "_path": "VariantA/Layer 2"
+     },
+     {
+      "uid": 162,
+      "class": "CALayer",
+      "CALayerAnimationKeys": [
+       "animation"
+      ],
+      "CALayerAnimations": [
+       {
+        "type": "CAKeyframeAnimation",
+        "uid": 169,
+        "beginTime": 1.0000000000000001e-100,
+        "calculationMode": "cubic",
+        "duration": 2.66,
+        "fillMode": "both",
+        "keyPath": "bounds.size.height",
+        "keyTimes": [
+         0,
+         0.091,
+         0.1818,
+         0.2727,
+         0.3636,
+         0.4545,
+         0.5454,
+         0.6363,
+         0.7272,
+         0.8181,
+         0.909,
+         1.0
+        ],
+        "removedOnCompletion": false,
+        "repeatCount": "inf",
+        "values": [
+         60.0,
+         68.0,
+         58.0,
+         82.9,
+         68.0,
+         79.0,
+         61.4,
+         88.0,
+         57.1,
+         82.9,
+         62.0,
+         60.0
+        ]
+       }
+      ],
+      "allowsEdgeAntialiasing": true,
+      "allowsGroupOpacity": true,
+      "backgroundColor": {
+       "r": 1.07024,
+       "g": -0.163,
+       "b": 0.18263,
+       "a": 1.0,
+       "hex": "#FF002F",
+       "rgba255": [
+        255,
+        0,
+        47,
+        255
+       ]
+      },
+      "bounds": {
+       "type": "CGRect",
+       "x": 0.0,
+       "y": 0.0,
+       "width": 12.5,
+       "height": 100.0
+      },
+      "contentsFormat": "RGBA8",
+      "cornerRadius": 6.5,
+      "inheritsTiming": true,
+      "name": "Layer 3",
+      "position": {
+       "type": "CGPoint",
+       "x": 50.0,
+       "y": 50.0
+      },
+      "_frame": {
+       "x": 43.75,
+       "y": 0.0,
+       "width": 12.5,
+       "height": 100.0
+      },
+      "_name": "Layer 3",
+      "_path": "VariantA/Layer 3"
+     },
+     {
+      "uid": 199,
+      "class": "CALayer",
+      "CALayerAnimationKeys": [
+       "animation"
+      ],
+      "CALayerAnimations": [
+       {
+        "type": "CAKeyframeAnimation",
+        "uid": 206,
+        "beginTime": 1.0000000000000001e-100,
+        "calculationMode": "cubic",
+        "duration": 2.66,
+        "fillMode": "both",
+        "keyPath": "bounds.size.height",
+        "keyTimes": [
+         0,
+         0.091,
+         0.1818,
+         0.2727,
+         0.3636,
+         0.4545,
+         0.5454,
+         0.6363,
+         0.7272,
+         0.8181,
+         0.909,
+         1.0
+        ],
+        "removedOnCompletion": false,
+        "repeatCount": "inf",
+        "values": [
+         33.0,
+         58.9,
+         68.0,
+         46.9,
+         93.7,
+         59.9,
+         71.7,
+         52.0,
+         68.8,
+         44.0,
+         73.0,
+         33.0
+        ]
+       }
+      ],
+      "allowsEdgeAntialiasing": true,
+      "allowsGroupOpacity": true,
+      "backgroundColor": {
+       "r": 1.07024,
+       "g": -0.163,
+       "b": 0.18263,
+       "a": 1.0,
+       "hex": "#FF002F",
+       "rgba255": [
+        255,
+        0,
+        47,
+        255
+       ]
+      },
+      "bounds": {
+       "type": "CGRect",
+       "x": 0.0,
+       "y": 0.0,
+       "width": 12.5,
+       "height": 100.0
+      },
+      "contentsFormat": "RGBA8",
+      "cornerRadius": 6.5,
+      "hidden": false,
+      "inheritsTiming": true,
+      "name": "Layer 4",
+      "position": {
+       "type": "CGPoint",
+       "x": 71.9000015258789,
+       "y": 50.0
+      },
+      "_frame": {
+       "x": 65.65,
+       "y": 0.0,
+       "width": 12.5,
+       "height": 100.0
+      },
+      "_name": "Layer 4",
+      "_path": "VariantA/Layer 4"
+     },
+     {
+      "uid": 236,
+      "class": "CALayer",
+      "CALayerAnimationKeys": [
+       "animation"
+      ],
+      "CALayerAnimations": [
+       {
+        "type": "CAKeyframeAnimation",
+        "uid": 244,
+        "beginTime": 1.0000000000000001e-100,
+        "calculationMode": "cubic",
+        "duration": 2.66,
+        "fillMode": "both",
+        "keyPath": "bounds.size.height",
+        "keyTimes": [
+         0,
+         0.091,
+         0.1818,
+         0.2727,
+         0.3636,
+         0.4545,
+         0.5454,
+         0.6363,
+         0.7272,
+         0.8181,
+         0.909,
+         1.0
+        ],
+        "removedOnCompletion": false,
+        "repeatCount": "inf",
+        "values": [
+         40.0,
+         24.0,
+         48.9,
+         57.0,
+         42.1,
+         33.9,
+         25.0,
+         72.0,
+         29.0,
+         58.8,
+         50.1,
+         40.0
+        ]
+       }
+      ],
+      "allowsEdgeAntialiasing": true,
+      "allowsGroupOpacity": true,
+      "backgroundColor": {
+       "r": 1.07024,
+       "g": -0.163,
+       "b": 0.18263,
+       "a": 1.0,
+       "hex": "#FF002F",
+       "rgba255": [
+        255,
+        0,
+        47,
+        255
+       ]
+      },
+      "bounds": {
+       "type": "CGRect",
+       "x": 0.0,
+       "y": 0.0,
+       "width": 12.5,
+       "height": 100.0
+      },
+      "contentsFormat": "RGBA8",
+      "cornerRadius": 6.5,
+      "inheritsTiming": true,
+      "name": "Layer 5",
+      "position": {
+       "type": "CGPoint",
+       "x": 93.80000305175781,
+       "y": 50.0
+      },
+      "_frame": {
+       "x": 87.55,
+       "y": 0.0,
+       "width": 12.5,
+       "height": 100.0
+      },
+      "_name": "Layer 5",
+      "_path": "VariantA/Layer 5"
+     }
+    ]
+   },
+   "VariantC": {
+    "uid": 471,
+    "class": "CALayer",
+    "allowsEdgeAntialiasing": true,
+    "allowsGroupOpacity": true,
+    "bounds": {
+     "type": "CGRect",
+     "x": 0.0,
+     "y": 0.0,
+     "width": 100.0,
+     "height": 100.0
+    },
+    "contentsFormat": "RGBA8",
+    "hidden": true,
+    "inheritsTiming": true,
+    "name": "VariantC",
+    "position": {
+     "type": "CGPoint",
+     "x": 50.0,
+     "y": 50.0
+    },
+    "_frame": {
+     "x": 0.0,
+     "y": 0.0,
+     "width": 100.0,
+     "height": 100.0
+    },
+    "_name": "VariantC",
+    "sublayers": [
+     {
+      "uid": 477,
+      "class": "CALayer",
+      "CALayerAnimationKeys": [
+       "animation"
+      ],
+      "CALayerAnimations": [
+       {
+        "type": "CAKeyframeAnimation",
+        "uid": 484,
+        "beginTime": 1.0000000000000001e-100,
+        "calculationMode": "cubic",
+        "duration": 2.66,
+        "fillMode": "both",
+        "keyPath": "bounds.size.height",
+        "keyTimes": [
+         0,
+         0.09100000000000001,
+         0.18180000000000002,
+         0.2727,
+         0.36360000000000003,
+         0.4545,
+         0.5454,
+         0.6363,
+         0.7272000000000001,
+         0.8180999999999999,
+         0.909,
+         1
+        ],
+        "removedOnCompletion": false,
+        "repeatCount": "inf",
+        "values": [
+         33,
+         58.9,
+         68,
+         46.9,
+         93.7,
+         59.9,
+         71.7,
+         52,
+         68.8,
+         44,
+         73,
+         33
+        ]
+       }
+      ],
+      "allowsEdgeAntialiasing": true,
+      "allowsGroupOpacity": true,
+      "backgroundColor": {
+       "r": 1.07,
+       "g": -0.163,
+       "b": 0.1826,
+       "a": 1.0,
+       "hex": "#FF002F",
+       "rgba255": [
+        255,
+        0,
+        47,
+        255
+       ]
+      },
+      "bounds": {
+       "type": "CGRect",
+       "x": 0.0,
+       "y": 0.0,
+       "width": 12.5,
+       "height": 100.0
+      },
+      "contentsFormat": "RGBA8",
+      "cornerRadius": 6.5,
+      "hidden": false,
+      "inheritsTiming": true,
+      "name": "Layer 1",
+      "position": {
+       "type": "CGPoint",
+       "x": 6.199999809265137,
+       "y": 50.0
+      },
+      "_frame": {
+       "x": -0.05,
+       "y": 0.0,
+       "width": 12.5,
+       "height": 100.0
+      },
+      "_name": "Layer 1",
+      "_path": "VariantC/Layer 1"
+     },
+     {
+      "uid": 510,
+      "class": "CALayer",
+      "CALayerAnimationKeys": [
+       "animation"
+      ],
+      "CALayerAnimations": [
+       {
+        "type": "CAKeyframeAnimation",
+        "uid": 517,
+        "beginTime": 1.0000000000000001e-100,
+        "calculationMode": "cubic",
+        "continuityValues": [],
+        "duration": 2.66,
+        "fillMode": "both",
+        "keyPath": "bounds.size.height",
+        "keyTimes": [
+         0,
+         0.09100000000000001,
+         0.18180000000000002,
+         0.273,
+         0.36360000000000003,
+         0.4545,
+         0.5454,
+         0.6363,
+         0.7272000000000001,
+         0.8180999999999999,
+         0.909,
+         1
+        ],
+        "removedOnCompletion": false,
+        "repeatCount": "inf",
+        "values": [
+         49,
+         51,
+         42.9,
+         78.9,
+         65.5,
+         31,
+         47.3,
+         51,
+         53.2,
+         68.8,
+         70.9,
+         49
+        ]
+       }
+      ],
+      "allowsEdgeAntialiasing": true,
+      "allowsGroupOpacity": true,
+      "backgroundColor": {
+       "r": 1.07,
+       "g": -0.163,
+       "b": 0.1826,
+       "a": 1.0,
+       "hex": "#FF002F",
+       "rgba255": [
+        255,
+        0,
+        47,
+        255
+       ]
+      },
+      "bounds": {
+       "type": "CGRect",
+       "x": 0.0,
+       "y": 0.0,
+       "width": 12.5,
+       "height": 100.0
+      },
+      "contentsFormat": "RGBA8",
+      "cornerCurve": "circular",
+      "cornerRadius": 6.5,
+      "inheritsTiming": true,
+      "name": "Layer 2",
+      "position": {
+       "type": "CGPoint",
+       "x": 28.100000381469727,
+       "y": 50.0
+      },
+      "_frame": {
+       "x": 21.85,
+       "y": 0.0,
+       "width": 12.5,
+       "height": 100.0
+      },
+      "_name": "Layer 2",
+      "_path": "VariantC/Layer 2"
+     },
+     {
+      "uid": 544,
+      "class": "CALayer",
+      "CALayerAnimationKeys": [
+       "animation"
+      ],
+      "CALayerAnimations": [
+       {
+        "type": "CAKeyframeAnimation",
+        "uid": 551,
+        "beginTime": 1.0000000000000001e-100,
+        "calculationMode": "cubic",
+        "duration": 2.66,
+        "fillMode": "both",
+        "keyPath": "bounds.size.height",
+        "keyTimes": [
+         0,
+         0.09100000000000001,
+         0.18180000000000002,
+         0.2727,
+         0.36360000000000003,
+         0.4545,
+         0.5454,
+         0.6363,
+         0.7272000000000001,
+         0.8180999999999999,
+         0.909,
+         1
+        ],
+        "removedOnCompletion": false,
+        "repeatCount": "inf",
+        "values": [
+         77,
+         48,
+         77,
+         55.2,
+         45.1,
+         46.1,
+         88.1,
+         70,
+         90.7,
+         53.4,
+         51.9,
+         77
+        ]
+       }
+      ],
+      "allowsEdgeAntialiasing": true,
+      "allowsGroupOpacity": true,
+      "backgroundColor": {
+       "r": 1.07,
+       "g": -0.163,
+       "b": 0.1826,
+       "a": 1.0,
+       "hex": "#FF002F",
+       "rgba255": [
+        255,
+        0,
+        47,
+        255
+       ]
+      },
+      "bounds": {
+       "type": "CGRect",
+       "x": 0.0,
+       "y": 0.0,
+       "width": 12.5,
+       "height": 100.0
+      },
+      "contentsFormat": "RGBA8",
+      "cornerRadius": 6.5,
+      "hidden": false,
+      "inheritsTiming": true,
+      "name": "Layer 3",
+      "position": {
+       "type": "CGPoint",
+       "x": 50.0,
+       "y": 50.0
+      },
+      "_frame": {
+       "x": 43.75,
+       "y": 0.0,
+       "width": 12.5,
+       "height": 100.0
+      },
+      "_name": "Layer 3",
+      "_path": "VariantC/Layer 3"
+     },
+     {
+      "uid": 578,
+      "class": "CALayer",
+      "CALayerAnimationKeys": [
+       "animation"
+      ],
+      "CALayerAnimations": [
+       {
+        "type": "CAKeyframeAnimation",
+        "uid": 585,
+        "beginTime": 1.0000000000000001e-100,
+        "calculationMode": "cubic",
+        "duration": 2.66,
+        "fillMode": "both",
+        "keyPath": "bounds.size.height",
+        "keyTimes": [
+         0,
+         0.09100000000000001,
+         0.18180000000000002,
+         0.2727,
+         0.36360000000000003,
+         0.4545,
+         0.5454,
+         0.6363,
+         0.7272000000000001,
+         0.8180999999999999,
+         0.909,
+         1
+        ],
+        "removedOnCompletion": false,
+        "repeatCount": "inf",
+        "values": [
+         60,
+         68,
+         58,
+         82.9,
+         68,
+         79,
+         61.4,
+         88,
+         57.1,
+         82.9,
+         62,
+         60
+        ]
+       }
+      ],
+      "allowsEdgeAntialiasing": true,
+      "allowsGroupOpacity": true,
+      "backgroundColor": {
+       "r": 1.07,
+       "g": -0.163,
+       "b": 0.1826,
+       "a": 1.0,
+       "hex": "#FF002F",
+       "rgba255": [
+        255,
+        0,
+        47,
+        255
+       ]
+      },
+      "bounds": {
+       "type": "CGRect",
+       "x": 0.0,
+       "y": 0.0,
+       "width": 12.5,
+       "height": 100.0
+      },
+      "contentsFormat": "RGBA8",
+      "cornerRadius": 6.5,
+      "inheritsTiming": true,
+      "name": "Layer 4",
+      "position": {
+       "type": "CGPoint",
+       "x": 71.9000015258789,
+       "y": 50.0
+      },
+      "_frame": {
+       "x": 65.65,
+       "y": 0.0,
+       "width": 12.5,
+       "height": 100.0
+      },
+      "_name": "Layer 4",
+      "_path": "VariantC/Layer 4"
+     },
+     {
+      "uid": 609,
+      "class": "CALayer",
+      "CALayerAnimationKeys": [
+       "animation"
+      ],
+      "CALayerAnimations": [
+       {
+        "type": "CAKeyframeAnimation",
+        "uid": 616,
+        "beginTime": 1.0000000000000001e-100,
+        "calculationMode": "cubic",
+        "duration": 2.66,
+        "fillMode": "both",
+        "keyPath": "bounds.size.height",
+        "keyTimes": [
+         0,
+         0.09100000000000001,
+         0.18180000000000002,
+         0.2727,
+         0.36360000000000003,
+         0.4545,
+         0.5454,
+         0.6363,
+         0.7272000000000001,
+         0.8180999999999999,
+         0.909,
+         1
+        ],
+        "removedOnCompletion": false,
+        "repeatCount": "inf",
+        "values": [
+         40,
+         24,
+         48.9,
+         57,
+         42.1,
+         33.9,
+         25,
+         72,
+         29,
+         58.8,
+         50.1,
+         40
+        ]
+       }
+      ],
+      "allowsEdgeAntialiasing": true,
+      "allowsGroupOpacity": true,
+      "backgroundColor": {
+       "r": 1.07,
+       "g": -0.163,
+       "b": 0.1826,
+       "a": 1.0,
+       "hex": "#FF002F",
+       "rgba255": [
+        255,
+        0,
+        47,
+        255
+       ]
+      },
+      "bounds": {
+       "type": "CGRect",
+       "x": 0.0,
+       "y": 0.0,
+       "width": 12.5,
+       "height": 100.0
+      },
+      "contentsFormat": "RGBA8",
+      "cornerRadius": 6.5,
+      "inheritsTiming": true,
+      "name": "Layer 5",
+      "position": {
+       "type": "CGPoint",
+       "x": 93.80000305175781,
+       "y": 50.0
+      },
+      "_frame": {
+       "x": 87.55,
+       "y": 0.0,
+       "width": 12.5,
+       "height": 100.0
+      },
+      "_name": "Layer 5",
+      "_path": "VariantC/Layer 5"
+     }
+    ]
+   }
+  },
+  "scalesToFitInPlayer": false,
+  "documentResizesToView": false,
+  "snappingEnabled": true,
+  "loopEnd": "inf",
+  "timelineMarkers": "[(null)]"
+ },
+ "states": [],
+ "stateTransitions": [],
+ "summary": {
+  "documentWidth": 100.0,
+  "documentHeight": 100.0,
+  "layers": [
+   {
+    "depth": 0,
+    "path": "Root Layer",
+    "uid": 38,
+    "class": "CALayer",
+    "name": "Root Layer",
+    "bounds": {
+     "type": "CGRect",
+     "x": 0.0,
+     "y": 0.0,
+     "width": 100.0,
+     "height": 100.0
+    },
+    "position": {
+     "type": "CGPoint",
+     "x": 50.0,
+     "y": 50.0
+    },
+    "_frame": {
+     "x": 0.0,
+     "y": 0.0,
+     "width": 100.0,
+     "height": 100.0
+    },
+    "allowsGroupOpacity": true,
+    "contentsFormat": "RGBA8"
+   },
+   {
+    "depth": 1,
+    "path": "Root Layer/VariantA",
+    "uid": 46,
+    "class": "CALayer",
+    "name": "VariantA",
+    "bounds": {
+     "type": "CGRect",
+     "x": 0.0,
+     "y": 0.0,
+     "width": 100.0,
+     "height": 100.0
+    },
+    "position": {
+     "type": "CGPoint",
+     "x": 50.0,
+     "y": 50.0
+    },
+    "_frame": {
+     "x": 0.0,
+     "y": 0.0,
+     "width": 100.0,
+     "height": 100.0
+    },
+    "hidden": false,
+    "allowsGroupOpacity": true,
+    "contentsFormat": "RGBA8"
+   },
+   {
+    "depth": 2,
+    "path": "Root Layer/VariantA/Layer 1",
+    "uid": 52,
+    "class": "CALayer",
+    "name": "Layer 1",
+    "bounds": {
+     "type": "CGRect",
+     "x": 0.0,
+     "y": 0.0,
+     "width": 12.5,
+     "height": 100.0
+    },
+    "position": {
+     "type": "CGPoint",
+     "x": 6.199999809265137,
+     "y": 50.0
+    },
+    "_frame": {
+     "x": -0.05,
+     "y": 0.0,
+     "width": 12.5,
+     "height": 100.0
+    },
+    "cornerRadius": 6.5,
+    "cornerCurve": "circular",
+    "backgroundColor": {
+     "r": 1.07024,
+     "g": -0.163,
+     "b": 0.18263,
+     "a": 1.0,
+     "hex": "#FF002F",
+     "rgba255": [
+      255,
+      0,
+      47,
+      255
+     ]
+    },
+    "allowsGroupOpacity": true,
+    "contentsFormat": "RGBA8"
+   },
+   {
+    "depth": 2,
+    "path": "Root Layer/VariantA/Layer 2",
+    "uid": 123,
+    "class": "CALayer",
+    "name": "Layer 2",
+    "bounds": {
+     "type": "CGRect",
+     "x": 0.0,
+     "y": 0.0,
+     "width": 12.5,
+     "height": 100.0
+    },
+    "position": {
+     "type": "CGPoint",
+     "x": 28.100000381469727,
+     "y": 50.0
+    },
+    "_frame": {
+     "x": 21.85,
+     "y": 0.0,
+     "width": 12.5,
+     "height": 100.0
+    },
+    "cornerRadius": 6.5,
+    "backgroundColor": {
+     "r": 1.07024,
+     "g": -0.163,
+     "b": 0.18263,
+     "a": 1.0,
+     "hex": "#FF002F",
+     "rgba255": [
+      255,
+      0,
+      47,
+      255
+     ]
+    },
+    "hidden": false,
+    "allowsGroupOpacity": true,
+    "contentsFormat": "RGBA8"
+   },
+   {
+    "depth": 2,
+    "path": "Root Layer/VariantA/Layer 3",
+    "uid": 162,
+    "class": "CALayer",
+    "name": "Layer 3",
+    "bounds": {
+     "type": "CGRect",
+     "x": 0.0,
+     "y": 0.0,
+     "width": 12.5,
+     "height": 100.0
+    },
+    "position": {
+     "type": "CGPoint",
+     "x": 50.0,
+     "y": 50.0
+    },
+    "_frame": {
+     "x": 43.75,
+     "y": 0.0,
+     "width": 12.5,
+     "height": 100.0
+    },
+    "cornerRadius": 6.5,
+    "backgroundColor": {
+     "r": 1.07024,
+     "g": -0.163,
+     "b": 0.18263,
+     "a": 1.0,
+     "hex": "#FF002F",
+     "rgba255": [
+      255,
+      0,
+      47,
+      255
+     ]
+    },
+    "allowsGroupOpacity": true,
+    "contentsFormat": "RGBA8"
+   },
+   {
+    "depth": 2,
+    "path": "Root Layer/VariantA/Layer 4",
+    "uid": 199,
+    "class": "CALayer",
+    "name": "Layer 4",
+    "bounds": {
+     "type": "CGRect",
+     "x": 0.0,
+     "y": 0.0,
+     "width": 12.5,
+     "height": 100.0
+    },
+    "position": {
+     "type": "CGPoint",
+     "x": 71.9000015258789,
+     "y": 50.0
+    },
+    "_frame": {
+     "x": 65.65,
+     "y": 0.0,
+     "width": 12.5,
+     "height": 100.0
+    },
+    "cornerRadius": 6.5,
+    "backgroundColor": {
+     "r": 1.07024,
+     "g": -0.163,
+     "b": 0.18263,
+     "a": 1.0,
+     "hex": "#FF002F",
+     "rgba255": [
+      255,
+      0,
+      47,
+      255
+     ]
+    },
+    "hidden": false,
+    "allowsGroupOpacity": true,
+    "contentsFormat": "RGBA8"
+   },
+   {
+    "depth": 2,
+    "path": "Root Layer/VariantA/Layer 5",
+    "uid": 236,
+    "class": "CALayer",
+    "name": "Layer 5",
+    "bounds": {
+     "type": "CGRect",
+     "x": 0.0,
+     "y": 0.0,
+     "width": 12.5,
+     "height": 100.0
+    },
+    "position": {
+     "type": "CGPoint",
+     "x": 93.80000305175781,
+     "y": 50.0
+    },
+    "_frame": {
+     "x": 87.55,
+     "y": 0.0,
+     "width": 12.5,
+     "height": 100.0
+    },
+    "cornerRadius": 6.5,
+    "backgroundColor": {
+     "r": 1.07024,
+     "g": -0.163,
+     "b": 0.18263,
+     "a": 1.0,
+     "hex": "#FF002F",
+     "rgba255": [
+      255,
+      0,
+      47,
+      255
+     ]
+    },
+    "allowsGroupOpacity": true,
+    "contentsFormat": "RGBA8"
+   },
+   {
+    "depth": 1,
+    "path": "Root Layer/VariantB",
+    "uid": 277,
+    "class": "CALayer",
+    "name": "VariantB",
+    "bounds": {
+     "type": "CGRect",
+     "x": 0.0,
+     "y": 0.0,
+     "width": 100.0,
+     "height": 100.0
+    },
+    "position": {
+     "type": "CGPoint",
+     "x": 50.0,
+     "y": 50.0
+    },
+    "_frame": {
+     "x": 0.0,
+     "y": 0.0,
+     "width": 100.0,
+     "height": 100.0
+    },
+    "hidden": true,
+    "allowsGroupOpacity": true,
+    "contentsFormat": "RGBA8"
+   },
+   {
+    "depth": 2,
+    "path": "Root Layer/VariantB/Layer 1",
+    "uid": 283,
+    "class": "CALayer",
+    "name": "Layer 1",
+    "bounds": {
+     "type": "CGRect",
+     "x": 0.0,
+     "y": 0.0,
+     "width": 12.5,
+     "height": 100.0
+    },
+    "position": {
+     "type": "CGPoint",
+     "x": 6.199999809265137,
+     "y": 50.0
+    },
+    "_frame": {
+     "x": -0.05,
+     "y": 0.0,
+     "width": 12.5,
+     "height": 100.0
+    },
+    "cornerRadius": 6.5,
+    "backgroundColor": {
+     "r": 1.07,
+     "g": -0.163,
+     "b": 0.1826,
+     "a": 1.0,
+     "hex": "#FF002F",
+     "rgba255": [
+      255,
+      0,
+      47,
+      255
+     ]
+    },
+    "allowsGroupOpacity": true,
+    "contentsFormat": "RGBA8"
+   },
+   {
+    "depth": 2,
+    "path": "Root Layer/VariantB/Layer 2",
+    "uid": 322,
+    "class": "CALayer",
+    "name": "Layer 2",
+    "bounds": {
+     "type": "CGRect",
+     "x": 0.0,
+     "y": 0.0,
+     "width": 12.5,
+     "height": 100.0
+    },
+    "position": {
+     "type": "CGPoint",
+     "x": 28.100000381469727,
+     "y": 50.0
+    },
+    "_frame": {
+     "x": 21.85,
+     "y": 0.0,
+     "width": 12.5,
+     "height": 100.0
+    },
+    "cornerRadius": 6.5,
+    "backgroundColor": {
+     "r": 1.07,
+     "g": -0.163,
+     "b": 0.1826,
+     "a": 1.0,
+     "hex": "#FF002F",
+     "rgba255": [
+      255,
+      0,
+      47,
+      255
+     ]
+    },
+    "allowsGroupOpacity": true,
+    "contentsFormat": "RGBA8"
+   },
+   {
+    "depth": 2,
+    "path": "Root Layer/VariantB/Layer 3",
+    "uid": 359,
+    "class": "CALayer",
+    "name": "Layer 3",
+    "bounds": {
+     "type": "CGRect",
+     "x": 0.0,
+     "y": 0.0,
+     "width": 12.5,
+     "height": 100.0
+    },
+    "position": {
+     "type": "CGPoint",
+     "x": 50.0,
+     "y": 50.0
+    },
+    "_frame": {
+     "x": 43.75,
+     "y": 0.0,
+     "width": 12.5,
+     "height": 100.0
+    },
+    "cornerRadius": 6.5,
+    "cornerCurve": "circular",
+    "backgroundColor": {
+     "r": 1.07,
+     "g": -0.163,
+     "b": 0.1826,
+     "a": 1.0,
+     "hex": "#FF002F",
+     "rgba255": [
+      255,
+      0,
+      47,
+      255
+     ]
+    },
+    "allowsGroupOpacity": true,
+    "contentsFormat": "RGBA8"
+   },
+   {
+    "depth": 2,
+    "path": "Root Layer/VariantB/Layer 4",
+    "uid": 396,
+    "class": "CALayer",
+    "name": "Layer 4",
+    "bounds": {
+     "type": "CGRect",
+     "x": 0.0,
+     "y": 0.0,
+     "width": 12.5,
+     "height": 100.0
+    },
+    "position": {
+     "type": "CGPoint",
+     "x": 71.9000015258789,
+     "y": 50.0
+    },
+    "_frame": {
+     "x": 65.65,
+     "y": 0.0,
+     "width": 12.5,
+     "height": 100.0
+    },
+    "cornerRadius": 6.5,
+    "backgroundColor": {
+     "r": 1.07,
+     "g": -0.163,
+     "b": 0.1826,
+     "a": 1.0,
+     "hex": "#FF002F",
+     "rgba255": [
+      255,
+      0,
+      47,
+      255
+     ]
+    },
+    "hidden": false,
+    "allowsGroupOpacity": true,
+    "contentsFormat": "RGBA8"
+   },
+   {
+    "depth": 2,
+    "path": "Root Layer/VariantB/Layer 5",
+    "uid": 433,
+    "class": "CALayer",
+    "name": "Layer 5",
+    "bounds": {
+     "type": "CGRect",
+     "x": 0.0,
+     "y": 0.0,
+     "width": 12.5,
+     "height": 100.0
+    },
+    "position": {
+     "type": "CGPoint",
+     "x": 93.80000305175781,
+     "y": 50.0
+    },
+    "_frame": {
+     "x": 87.55,
+     "y": 0.0,
+     "width": 12.5,
+     "height": 100.0
+    },
+    "cornerRadius": 6.5,
+    "backgroundColor": {
+     "r": 1.07,
+     "g": -0.163,
+     "b": 0.1826,
+     "a": 1.0,
+     "hex": "#FF002F",
+     "rgba255": [
+      255,
+      0,
+      47,
+      255
+     ]
+    },
+    "hidden": false,
+    "allowsGroupOpacity": true,
+    "contentsFormat": "RGBA8"
+   },
+   {
+    "depth": 1,
+    "path": "Root Layer/VariantC",
+    "uid": 471,
+    "class": "CALayer",
+    "name": "VariantC",
+    "bounds": {
+     "type": "CGRect",
+     "x": 0.0,
+     "y": 0.0,
+     "width": 100.0,
+     "height": 100.0
+    },
+    "position": {
+     "type": "CGPoint",
+     "x": 50.0,
+     "y": 50.0
+    },
+    "_frame": {
+     "x": 0.0,
+     "y": 0.0,
+     "width": 100.0,
+     "height": 100.0
+    },
+    "hidden": true,
+    "allowsGroupOpacity": true,
+    "contentsFormat": "RGBA8"
+   },
+   {
+    "depth": 2,
+    "path": "Root Layer/VariantC/Layer 1",
+    "uid": 477,
+    "class": "CALayer",
+    "name": "Layer 1",
+    "bounds": {
+     "type": "CGRect",
+     "x": 0.0,
+     "y": 0.0,
+     "width": 12.5,
+     "height": 100.0
+    },
+    "position": {
+     "type": "CGPoint",
+     "x": 6.199999809265137,
+     "y": 50.0
+    },
+    "_frame": {
+     "x": -0.05,
+     "y": 0.0,
+     "width": 12.5,
+     "height": 100.0
+    },
+    "cornerRadius": 6.5,
+    "backgroundColor": {
+     "r": 1.07,
+     "g": -0.163,
+     "b": 0.1826,
+     "a": 1.0,
+     "hex": "#FF002F",
+     "rgba255": [
+      255,
+      0,
+      47,
+      255
+     ]
+    },
+    "hidden": false,
+    "allowsGroupOpacity": true,
+    "contentsFormat": "RGBA8"
+   },
+   {
+    "depth": 2,
+    "path": "Root Layer/VariantC/Layer 2",
+    "uid": 510,
+    "class": "CALayer",
+    "name": "Layer 2",
+    "bounds": {
+     "type": "CGRect",
+     "x": 0.0,
+     "y": 0.0,
+     "width": 12.5,
+     "height": 100.0
+    },
+    "position": {
+     "type": "CGPoint",
+     "x": 28.100000381469727,
+     "y": 50.0
+    },
+    "_frame": {
+     "x": 21.85,
+     "y": 0.0,
+     "width": 12.5,
+     "height": 100.0
+    },
+    "cornerRadius": 6.5,
+    "cornerCurve": "circular",
+    "backgroundColor": {
+     "r": 1.07,
+     "g": -0.163,
+     "b": 0.1826,
+     "a": 1.0,
+     "hex": "#FF002F",
+     "rgba255": [
+      255,
+      0,
+      47,
+      255
+     ]
+    },
+    "allowsGroupOpacity": true,
+    "contentsFormat": "RGBA8"
+   },
+   {
+    "depth": 2,
+    "path": "Root Layer/VariantC/Layer 3",
+    "uid": 544,
+    "class": "CALayer",
+    "name": "Layer 3",
+    "bounds": {
+     "type": "CGRect",
+     "x": 0.0,
+     "y": 0.0,
+     "width": 12.5,
+     "height": 100.0
+    },
+    "position": {
+     "type": "CGPoint",
+     "x": 50.0,
+     "y": 50.0
+    },
+    "_frame": {
+     "x": 43.75,
+     "y": 0.0,
+     "width": 12.5,
+     "height": 100.0
+    },
+    "cornerRadius": 6.5,
+    "backgroundColor": {
+     "r": 1.07,
+     "g": -0.163,
+     "b": 0.1826,
+     "a": 1.0,
+     "hex": "#FF002F",
+     "rgba255": [
+      255,
+      0,
+      47,
+      255
+     ]
+    },
+    "hidden": false,
+    "allowsGroupOpacity": true,
+    "contentsFormat": "RGBA8"
+   },
+   {
+    "depth": 2,
+    "path": "Root Layer/VariantC/Layer 4",
+    "uid": 578,
+    "class": "CALayer",
+    "name": "Layer 4",
+    "bounds": {
+     "type": "CGRect",
+     "x": 0.0,
+     "y": 0.0,
+     "width": 12.5,
+     "height": 100.0
+    },
+    "position": {
+     "type": "CGPoint",
+     "x": 71.9000015258789,
+     "y": 50.0
+    },
+    "_frame": {
+     "x": 65.65,
+     "y": 0.0,
+     "width": 12.5,
+     "height": 100.0
+    },
+    "cornerRadius": 6.5,
+    "backgroundColor": {
+     "r": 1.07,
+     "g": -0.163,
+     "b": 0.1826,
+     "a": 1.0,
+     "hex": "#FF002F",
+     "rgba255": [
+      255,
+      0,
+      47,
+      255
+     ]
+    },
+    "allowsGroupOpacity": true,
+    "contentsFormat": "RGBA8"
+   },
+   {
+    "depth": 2,
+    "path": "Root Layer/VariantC/Layer 5",
+    "uid": 609,
+    "class": "CALayer",
+    "name": "Layer 5",
+    "bounds": {
+     "type": "CGRect",
+     "x": 0.0,
+     "y": 0.0,
+     "width": 12.5,
+     "height": 100.0
+    },
+    "position": {
+     "type": "CGPoint",
+     "x": 93.80000305175781,
+     "y": 50.0
+    },
+    "_frame": {
+     "x": 87.55,
+     "y": 0.0,
+     "width": 12.5,
+     "height": 100.0
+    },
+    "cornerRadius": 6.5,
+    "backgroundColor": {
+     "r": 1.07,
+     "g": -0.163,
+     "b": 0.1826,
+     "a": 1.0,
+     "hex": "#FF002F",
+     "rgba255": [
+      255,
+      0,
+      47,
+      255
+     ]
+    },
+    "allowsGroupOpacity": true,
+    "contentsFormat": "RGBA8"
+   }
+  ],
+  "stateNames": [],
+  "transitionCount": 0
+ }
+}

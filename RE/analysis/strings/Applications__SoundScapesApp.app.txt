@@ -1,0 +1,6 @@
+# Bundle: Applications/SoundScapesApp.app
+# Files: Localizable.strings
+# Keys: 3
+Process Playback Update = Process Playback Update
+Soundscapes = Soundscapes
+Soundscapes Subtitle = Soundscapes

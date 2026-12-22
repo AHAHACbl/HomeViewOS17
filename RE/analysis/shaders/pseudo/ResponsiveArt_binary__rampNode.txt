@@ -1,0 +1,93 @@
+
+// ===== FUNCTION rampNode =====
+// args: ptr addrspace(1) %0, ptr addrspace(2) noundef readonly align 4 captures(none) dereferenceable(12) "air-buffer-no-alias" %1, ptr addrspace(2) noundef readonly captures(none) "air-buffer-no-alias" %2, <2 x i32> noundef %3
+  %5 = cast<air.convert.f.v2f32.u.v2i32>(%3)
+  %6 = %5 + splat (float 5.000000e-01)
+  %7 = get_width_texture_2d(readonly captures(none) %0, 0)
+  %8 = cast<air.convert.f.f32.u.i32>(%7)
+  %9 = ins(undef, [0]=%8)
+  %10 = get_height_texture_2d(readonly captures(none) %0, 0)
+  %11 = cast<air.convert.f.f32.u.i32>(%10)
+  %12 = ins(%9, [1]=%11)
+  %13 = %6 / %12
+  %15 = s_RampArguments.type  // i32 @0
+  switch i32 %15, label %20 [
+  i32 0, label %16
+  i32 1, label %18
+  ]
+
+16:
+  %17 = %13[0]
+  br label %20
+
+18:
+  %19 = %13[1]
+  br label %20
+
+20:
+  %21 = phi(float [ 0.000000e+00, %4 ], [ %19, %18 ], [ %17, %16 ])
+  %22 = ins(undef, [0]=%21)
+  %23 = shufflevector <4 x float> %22, <4 x float> undef, <4 x i32> zeroinitializer
+  %25 = s_RampArguments.rampKeysLength  // i32 @8
+  %26 = %25 eq 0
+  br i1 %26, label %70, label %27
+
+27:
+  %29 = s_RampKey.color  // <4 x float> @16
+  %30 = %25 sgt 1
+  br i1 %30, label %31, label %70
+
+31:
+  %33 = s_RampArguments.interpolationMode  // i32 @4
+  %35 = s_RampKey.position  // float @0
+  %36 = %25 + -2
+  br label %37
+
+37:
+  %38 = phi(float [ %35, %31 ], [ %44, %67 ])
+  %39 = phi(<4 x float> [ %29, %31 ], [ %68, %67 ])
+  %40 = phi(i32 [ 0, %31 ], [ %41, %67 ])
+  %41 = %40 + 1
+  %42 = zext i32 %41 to i64
+  %43 = getelementptr inbounds %struct.RampKey.36, ptr addrspace(2) %2, i64 %42, i32 0
+  %44 = load float, ptr addrspace(2) %43, align 16, !tbaa.struct !44
+  %45 = getelementptr inbounds %struct.RampKey.36, ptr addrspace(2) %2, i64 %42, i32 1
+  %46 = load <4 x float>, ptr addrspace(2) %45, align 16, !tbaa.struct !47
+  switch i32 %33, label %67 [
+  i32 0, label %47
+  i32 1, label %54
+  ]
+
+47:
+  %48 = ins(undef, [0]=%38)
+  %49 = shufflevector <4 x float> %48, <4 x float> undef, <4 x i32> zeroinitializer
+  %50 = ins(undef, [0]=%44)
+  %51 = shufflevector <4 x float> %50, <4 x float> undef, <4 x i32> zeroinitializer
+  %52 = mix(%49, %51, %23)
+  %53 = mix(%39, %46, %52)
+  br label %67
+
+54:
+  %55 = ins(undef, [0]=%38)
+  %56 = ins(undef, [0]=%44)
+  %57 = %22 - %55
+  %58 = %56 - %55
+  %59 = %57 / %58
+  %60 = shufflevector <4 x float> %59, <4 x float> undef, <4 x i32> zeroinitializer
+  %61 = clamp(%60, zeroinitializer, splat (float 1.000000e+00))
+  %62 = %61 * %61
+  %63 = %61 * splat (float 2.000000e+00)
+  %64 = splat (float 3.000000e+00) - %63
+  %65 = %62 * %64
+  %66 = mix(%39, %46, %65)
+  br label %67
+
+67:
+  %68 = phi(<4 x float> [ %39, %37 ], [ %66, %54 ], [ %53, %47 ])
+  %69 = %40 eq %36
+  br i1 %69, label %70, label %37, !llvm.loop !48
+
+70:
+  %71 = phi(<4 x float> [ zeroinitializer, %20 ], [ %29, %27 ], [ %68, %67 ])
+  tail call void @air.write_texture_2d.v4f32(ptr addrspace(1) captures(none) %0, <2 x i32> %3, <4 x float> %71, i32 0, i32 2) #6, !alias.scope !24, !noalias !27
+  ret void

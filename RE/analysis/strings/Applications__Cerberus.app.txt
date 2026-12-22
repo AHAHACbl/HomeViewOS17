@@ -1,0 +1,28 @@
+# Bundle: Applications/Cerberus.app
+# Files: Localizable.strings
+# Keys: 25
+%@ = %@
+BACK_ACTION = Back
+CB_NO_PROFILES_ERROR = No profiles found
+CB_PICKER_FOOTER_[DEVICE-%@] = %@ was unable to recognize you automatically. Select your profile and then confirm it’s you with a nearby personal device.
+CB_PICKER_TITLE_[DEVICE-%@] = Who is using %@?
+CLOSE_ACTION = Close
+GUEST_NAME = Guest
+ILLUMINATION_CANCEL = Cancel
+ILLUMINATION_CONTINUE = Continue
+ILLUMINATION_RECOGNIZING_TITLE = Recognizing…
+ILLUMINATION_SUBTITLE_[DEVICE-%@] = %@ will temporarily increase the brightness of the screen to help illuminate your face.
+ILLUMINATION_TITLE = Too Dark
+ILLUMINATION_USE_PERSONAL_DEVICE = Use Personal Device
+LANDING_CANCEL = Cancel
+LANDING_CONTINUE = Continue
+LANDING_FOOTER = The private camera sensor can be used to recognize you. Your settings won’t be changed.
+LANDING_FOOTER_RECOGNIZING = Keep looking at the screen until you’re recognized.
+LANDING_LOCKED_OUT_BODY_[DEVICE-%@] = %1$@ needs to confirm it’s you before continuing. If this issue continues, try moving your %1$@ so nothing else is in view.
+LANDING_LOCKED_OUT_SUPPORT_LINK = support.apple.com/apple-homeview/identification
+LANDING_LOCKED_OUT_TITLE_APP_[APP-%@] = Confirm Your Identity to Open %@
+LANDING_LOCKED_OUT_TITLE_SHORT = Confirm Your Identity
+LANDING_RECOGNIZING = Recognizing…
+LANDING_TITLE_APP_[APP-%@] = Recognition Required to Open %@
+LANDING_TITLE_SHORT = Recognition Required
+LANDING_USE_PERSONAL_DEVICE = Use Personal Device

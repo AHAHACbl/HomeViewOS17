@@ -1,0 +1,50 @@
+{
+ "HomeFace": {
+  "path": "Applications/Home.app/Extensions/HomeFace.appex/HomeFace",
+  "count": 1475
+ },
+ "CameraFace": {
+  "path": "Applications/Home.app/Extensions/CameraFace.appex/CameraFace",
+  "count": 505
+ },
+ "CalendarPosterExtension": {
+  "path": "Applications/CalendarPebble.app/Extensions/CalendarPosterExtension.appex/CalendarPosterExtension",
+  "count": 4
+ },
+ "WeatherFace": {
+  "path": "Applications/Weather.app/PlugIns/WeatherFace.appex/WeatherFace",
+  "count": 747
+ },
+ "WidgetFaceExtension": {
+  "path": "System/Library/ExtensionKit/Extensions/WidgetFaceExtension.appex/WidgetFaceExtension",
+  "count": 457
+ },
+ "PhotosClockPoster": {
+  "path": "System/Library/ExtensionKit/Extensions/PhotosClockPoster.appex/PhotosClockPoster",
+  "count": 63
+ },
+ "PhotosMemoriesPoster": {
+  "path": "System/Library/ExtensionKit/Extensions/PhotosMemoriesPoster.appex/PhotosMemoriesPoster",
+  "count": 68
+ },
+ "SnoopyPoster": {
+  "path": "System/Library/PrivateFrameworks/WatchFacesWallpaperSupport.framework/PlugIns/SnoopyPoster.appex/SnoopyPoster",
+  "count": 2337
+ },
+ "DimensionalAnalog": {
+  "path": "System/Library/PrivateFrameworks/ClockFacePosters.framework/PlugIns/DimensionalAnalogPosterExtension.appex/DimensionalAnalogPosterExtension",
+  "count": 1029
+ },
+ "SimpleClock": {
+  "path": "System/Library/PrivateFrameworks/ClockFacePosters.framework/PlugIns/SimpleClockPosterExtension.appex/SimpleClockPosterExtension",
+  "count": 270
+ },
+ "SimpleDigital": {
+  "path": "System/Library/PrivateFrameworks/ClockFacePosters.framework/PlugIns/SimpleDigitalPosterExtension.appex/SimpleDigitalPosterExtension",
+  "count": 535
+ },
+ "ResponsiveArt": {
+  "path": "System/Library/PrivateFrameworks/ClockFacePosters.framework/PlugIns/ResponsiveArtPosterExtension.appex/ResponsiveArtPosterExtension",
+  "count": 1854
+ }
+}

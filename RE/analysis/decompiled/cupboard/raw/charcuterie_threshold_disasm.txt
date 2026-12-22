@@ -1,0 +1,128 @@
+
+/Users/arseny/Projects/stuff/HomeViewOS17/RE/dsc/Charcuterie:	file format mach-o arm64
+
+Disassembly of section __TEXT,__text:
+
+0000000254238040 <___swift_closure_destructor>:
+25424651c:     	pacibsp
+254246520:     	stp	x24, x23, [sp, #-0x40]!
+254246524:     	stp	x22, x21, [sp, #0x10]
+254246528:     	stp	x20, x19, [sp, #0x20]
+25424652c:     	stp	x29, x30, [sp, #0x30]
+254246530:     	add	x29, sp, #0x30
+254246534:     	sub	sp, sp, #0x10
+254246538:     	adrp	x0, 0x26c1fa000 <__OBJC_PROTOCOL_$_OS_dispatch_source_mach_send+0x610>
+25424653c:     	add	x0, x0, #0xec8
+254246540:     	adrp	x1, 0x254606000 <_type_layout_string 11Charcuterie14AnyDismissibleV+0x5d0>
+254246544:     	add	x1, x1, #0x2c8
+254246548:     	bl	0x2541a6904 <___swift_instantiateConcreteTypeFromMangledNameV2>
+25424654c:     	ldr	x16, [x0, #-0x8]!
+254246550:     	mov	x17, x0
+254246554:     	movk	x17, #0x2e3f, lsl #48
+254246558:     	autda	x16, x17
+25424655c:     	ldr	x9, [x16, #0x40]
+254246560:     	add	x8, x9, #0xf
+254246564:     	and	x8, x8, #0xfffffffffffffff0
+254246568:     	adrp	x17, 0x26272b000 <_voucher_mach_msg_revert+0x26272b000>
+25424656c:     	add	x17, x17, #0xf38
+254246570:     	ldr	x16, [x17]
+254246574:     	blraa	x16, x17
+254246578:     	mov	x9, sp
+25424657c:     	sub	x19, x9, x8
+254246580:     	mov	sp, x19
+254246584:     	adrp	x0, 0x26c1fa000 <__OBJC_PROTOCOL_$_OS_dispatch_source_mach_send+0x610>
+254246588:     	add	x0, x0, #0xed0
+25424658c:     	adrp	x1, 0x254606000 <_type_layout_string 11Charcuterie14AnyDismissibleV+0x5d0>
+254246590:     	add	x1, x1, #0x2d0
+254246594:     	bl	0x2541a6904 <___swift_instantiateConcreteTypeFromMangledNameV2>
+254246598:     	ldr	x16, [x0, #-0x8]!
+25424659c:     	mov	x17, x0
+2542465a0:     	movk	x17, #0x2e3f, lsl #48
+2542465a4:     	autda	x16, x17
+2542465a8:     	ldr	x9, [x16, #0x40]
+2542465ac:     	add	x8, x9, #0xf
+2542465b0:     	and	x8, x8, #0xfffffffffffffff0
+2542465b4:     	adrp	x17, 0x26272b000 <_voucher_mach_msg_revert+0x26272b000>
+2542465b8:     	add	x17, x17, #0xf38
+2542465bc:     	ldr	x16, [x17]
+2542465c0:     	blraa	x16, x17
+2542465c4:     	mov	x9, sp
+2542465c8:     	sub	x20, x9, x8
+2542465cc:     	mov	sp, x20
+2542465d0:     	mov	x0, #0x0                ; =0
+2542465d4:     	bl	0x25424a13c <___swift_closure_destructor+0x120fc>
+2542465d8:     	mov	x21, x0
+2542465dc:     	adrp	x22, 0x26c1fa000 <__OBJC_PROTOCOL_$_OS_dispatch_source_mach_send+0x610>
+2542465e0:     	add	x22, x22, #0xce8
+2542465e4:     	mov	x1, x22
+2542465e8:     	bl	0x2541ace70 <___swift_allocate_value_buffer>
+2542465ec:     	mov	x0, x21
+2542465f0:     	mov	x1, x22
+2542465f4:     	bl	0x2541ac530 <___swift_project_value_buffer>
+2542465f8:     	mov	x21, x0
+2542465fc:     	adrp	x0, 0x26c1fa000 <__OBJC_PROTOCOL_$_OS_dispatch_source_mach_send+0x610>
+254246600:     	add	x0, x0, #0xed8
+254246604:     	adrp	x1, 0x254625000 <___unnamed_9+0xe0>
+254246608:     	add	x1, x1, #0x1d0
+25424660c:     	bl	0x2541a6904 <___swift_instantiateConcreteTypeFromMangledNameV2>
+254246610:     	mov	x3, x0
+254246614:     	mov	x8, x0
+254246618:     	ldr	x16, [x8, #-0x8]!
+25424661c:     	mov	x17, x8
+254246620:     	movk	x17, #0x2e3f, lsl #48
+254246624:     	autda	x16, x17
+254246628:     	ldr	x8, [x16, #0x38]!
+25424662c:     	mov	x0, x20
+254246630:     	mov	w1, #0x1                ; =1
+254246634:     	mov	w2, #0x1                ; =1
+254246638:     	movk	x16, #0xa0d1, lsl #48
+25424663c:     	blraa	x8, x16
+254246640:     	adrp	x8, 0x254695000 <_voucher_mach_msg_revert+0x254695000>
+254246644:     	add	x8, x8, #0x820
+254246648:     	sub	x24, x8, #0x20
+25424664c:     	mov	x8, #-0x6666666666666667 ; =-7378697629483820647
+254246650:     	movk	x8, #0x999a
+254246654:     	movk	x8, #0x3fb9, lsl #48
+254246658:     	stur	x8, [x29, #-0x38]
+25424665c:     	adrp	x22, 0x260142000 <_voucher_mach_msg_revert+0x260142000>
+254246660:     	ldr	x22, [x22, #0x1e8]
+254246664:     	adrp	x23, 0x260142000 <_voucher_mach_msg_revert+0x260142000>
+254246668:     	ldr	x23, [x23, #0x218]
+25424666c:     	mov	x8, x19
+254246670:     	mov	x0, x22
+254246674:     	mov	x1, x23
+254246678:     	bl	0x25805b120 <_voucher_mach_msg_revert+0x25805b120>
+25424667c:     	mov	x0, x22
+254246680:     	mov	x1, x23
+254246684:     	bl	0x25805b130 <_voucher_mach_msg_revert+0x25805b130>
+254246688:     	orr	x2, x24, #0x8000000000000000
+25424668c:     	sub	x3, x29, #0x38
+254246690:     	and	w5, w0, #0x1
+254246694:     	mov	x8, x21
+254246698:     	mov	x0, x20
+25424669c:     	mov	x1, #0x29               ; =41
+2542466a0:     	movk	x1, #0xd000, lsl #48
+2542466a4:     	mov	x4, x19
+2542466a8:     	mov	x6, x22
+2542466ac:     	mov	x7, x23
+2542466b0:     	bl	0x25805b110 <_voucher_mach_msg_revert+0x25805b110>
+2542466b4:     	sub	sp, x29, #0x30
+2542466b8:     	ldp	x29, x30, [sp, #0x30]
+2542466bc:     	ldp	x20, x19, [sp, #0x20]
+2542466c0:     	ldp	x22, x21, [sp, #0x10]
+2542466c4:     	ldp	x24, x23, [sp], #0x40
+2542466c8:     	retab
+2542466cc:     	pacibsp
+2542466d0:     	stp	x29, x30, [sp, #-0x10]!
+2542466d4:     	mov	x29, sp
+2542466d8:     	mov	x8, #0x6666666666666666 ; =7378697629483820646
+2542466dc:     	movk	x8, #0x3fe6, lsl #48
+2542466e0:     	fmov	d0, x8
+2542466e4:     	adrp	x8, 0x254601000 <_type_layout_string 11Charcuterie12AppSceneViewV+0x158>
+2542466e8:     	ldr	d1, [x8, #0x6d0]
+2542466ec:     	movi.2d	v2, #0000000000000000
+2542466f0:     	bl	0x25805c570 <_voucher_mach_msg_revert+0x25805c570>
+2542466f4:     	adrp	x8, 0x26c239000 <_voucher_mach_msg_revert+0x26c239000>
+2542466f8:     	str	x0, [x8, #0x90]
+2542466fc:     	ldp	x29, x30, [sp], #0x10
+254246700:     	retab

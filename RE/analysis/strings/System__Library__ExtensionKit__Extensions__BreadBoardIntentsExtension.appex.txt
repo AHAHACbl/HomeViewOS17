@@ -1,0 +1,7 @@
+# Bundle: System/Library/ExtensionKit/Extensions/BreadBoardIntentsExtension.appex
+# Files: Localizable.strings
+# Keys: 4
+OPEN_APP_DRAWER = Open Home Screen
+OPEN_APP_DRAWER_DESCRIPTION = Opens Home Screen
+OPEN_CONTROL_CENTER = Open Control Center
+OPEN_CONTROL_CENTER_DESCRIPTION = Opens Control Center

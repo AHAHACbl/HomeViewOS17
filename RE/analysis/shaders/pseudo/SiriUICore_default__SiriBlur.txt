@@ -1,0 +1,55 @@
+
+// ===== FUNCTION SiriBlur =====
+// args: ptr addrspace(1) %0, ptr addrspace(1) %1, ptr addrspace(2) noundef readonly align 4 captures(none) dereferenceable(4) "air-buffer-no-alias" %2, ptr addrspace(2) noundef readonly align 1 captures(none) dereferenceable(1) "air-buffer-no-alias" %3, <2 x i32> noundef %4, <2 x i32> noundef %5
+  %7 = load float, ptr addrspace(2) %2, align 4
+  %8 = floor(%7)
+  %9 = cast<air.convert.u.i16.f.f32>(%8)
+  %10 = load i8, ptr addrspace(2) %3, align 1
+  %11 = %10 eq 0
+  %12 = %11 ? <float 0.000000e+00, float 1.000000e+00> : <float 1.000000e+00, float 0.000000e+00>
+  %13 = zext i16 %9 to i32
+  %14 = get_width_texture_2d(readonly captures(none) %0, %13)
+  %15 = cast<air.convert.f.f32.u.i32>(%14)
+  %16 = ins(undef, [0]=%15)
+  %17 = get_height_texture_2d(readonly captures(none) %0, %13)
+  %18 = cast<air.convert.f.f32.u.i32>(%17)
+  %19 = ins(%16, [1]=%18)
+  %20 = cast<air.convert.f.v2f32.u.v2i32>(%4)
+  %21 = %20 + splat (float 5.000000e-01)
+  %22 = %21 / %19
+  %23 = sample_texture_2d.v4f16(readonly captures(none) %0, readonly captures(none) @__air_sampler_state.4, %22, true, zeroinitializer, true, %7, 0.000000e+00, 0)
+  %24 = %23.f0
+  %25 = %24 * splat (half 0.2270508)
+  br label %27
+
+26:
+  tail call void @air.write_texture_2d.v4f16(ptr addrspace(1) captures(none) %1, <2 x i32> %4, <4 x half> %50, i32 %13, i32 2) #8, !alias.scope !40, !noalias !41
+  ret void
+
+27:
+  %28 = phi(<4 x half> [ %25, %6 ], [ %50, %27 ])
+  %29 = phi(i32 [ 1, %6 ], [ %51, %27 ])
+  %30 = zext i32 %29 to i64
+  %31 = getelementptr inbounds [3 x float], ptr addrspace(2) @_ZL6offset, i64 0, i64 %30
+  %32 = load float, ptr addrspace(2) %31, align 4
+  %33 = ins(undef, [0]=%32)
+  %34 = shufflevector <2 x float> %33, <2 x float> undef, <2 x i32> zeroinitializer
+  %35 = %34 * %12
+  %36 = %35 / %19
+  %37 = %36 + %22
+  %38 = sample_texture_2d.v4f16(readonly captures(none) %0, readonly captures(none) @__air_sampler_state.4, %37, true, zeroinitializer, true, %7, 0.000000e+00, 0)
+  %39 = %38.f0
+  %40 = getelementptr inbounds [3 x float], ptr addrspace(2) @_ZL6weight, i64 0, i64 %30
+  %41 = load float, ptr addrspace(2) %40, align 4
+  %42 = fptrunc float %41 to half
+  %43 = ins(undef, [0]=%42)
+  %44 = shufflevector <4 x half> %43, <4 x half> undef, <4 x i32> zeroinitializer
+  %45 = %22 - %36
+  %46 = sample_texture_2d.v4f16(readonly captures(none) %0, readonly captures(none) @__air_sampler_state.4, %45, true, zeroinitializer, true, %7, 0.000000e+00, 0)
+  %47 = %46.f0
+  %48 = %47 + %39
+  %49 = %48 * %44
+  %50 = %49 + %28
+  %51 = %29 + 1
+  %52 = %51 eq 3
+  br i1 %52, label %26, label %27, !llvm.loop !42

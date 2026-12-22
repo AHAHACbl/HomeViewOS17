@@ -1,0 +1,315 @@
+
+// ===== FUNCTION rampLookupNode =====
+// args: ptr addrspace(1) %0, ptr addrspace(1) %1, ptr addrspace(2) noundef readonly align 16 captures(none) dereferenceable(48) "air-buffer-no-alias" %2, ptr addrspace(2) noundef readonly align 4 captures(none) dereferenceable(4) "air-buffer-no-alias" %3, ptr addrspace(2) noundef readnone align 16 captures(none) dereferenceable(80) "air-buffer-no-alias" %4, ptr addrspace(2) noundef readnone align 4 captures(none) dereferenceable(12) "air-buffer-no-alias" %5, ptr addrspace(2) noundef readnone align 4 captures(none) dereferenceable(12) "air-buffer-no-alias" %6, ptr addrspace(2) noundef readnone align 8 captures(none) dereferenceable(24) "air-buffer-no-alias" %7, ptr addrspace(2) noundef readnone align 4 captures(none) dereferenceable(4) "air-buffer-no-alias" %8, ptr addrspace(2) noundef readnone align 16 captures(none) dereferenceable(80) "air-buffer-no-alias" %9, ptr addrspace(2) noundef readnone align 4 captures(none) dereferenceable(12) "air-buffer-no-alias" %10, ptr addrspace(2) noundef readnone align 4 captures(none) dereferenceable(12) "air-buffer-no-alias" %11, ptr addrspace(2) noundef readnone align 8 captures(none) dereferenceable(24) "air-buffer-no-alias" %12, ptr addrspace(2) noundef readnone align 4 captures(none) dereferenceable(4) "air-buffer-no-alias" %13, ptr addrspace(2) noundef readnone captures(none) "air-buffer-no-alias" %14, ptr addrspace(2) noundef readnone captures(none) "air-buffer-no-alias" %15, ptr addrspace(2) noundef readnone captures(none) "air-buffer-no-alias" %16, ptr addrspace(2) noundef readnone captures(none) "air-buffer-no-alias" %17, <2 x i32> noundef %18
+  %20 = cast<air.convert.f.v2f32.u.v2i32>(%18)
+  %21 = %20 + splat (float 5.000000e-01)
+  %22 = get_width_texture_2d(readonly captures(none) %0, 0)
+  %23 = cast<air.convert.f.f32.u.i32>(%22)
+  %24 = ins(undef, [0]=%23)
+  %25 = get_height_texture_2d(readonly captures(none) %0, 0)
+  %26 = cast<air.convert.f.f32.u.i32>(%25)
+  %27 = ins(%24, [1]=%26)
+  %28 = %21 / %27
+  %29 = getelementptr inbounds %"struct.metal::matrix", ptr addrspace(2) %2, i64 0, i32 0, i64 0
+  %30 = load <3 x float>, ptr addrspace(2) %29, align 16, !tbaa.struct !62
+  %31 = getelementptr inbounds %"struct.metal::matrix", ptr addrspace(2) %2, i64 0, i32 0, i64 1
+  %32 = load <3 x float>, ptr addrspace(2) %31, align 16, !tbaa.struct !68
+  %33 = %28 + splat (float -5.000000e-01)
+  %34 = shufflevector <2 x float> %33, <2 x float> undef, <3 x i32> <i32 0, i32 1, i32 undef>
+  %35 = ins(%34, [2]=1.000000e+00)
+  %36 = dot(%35, %30)
+  %37 = ins(undef, [0]=%36)
+  %38 = dot(%35, %32)
+  %39 = ins(%37, [1]=%38)
+  %40 = %39 + splat (float 5.000000e-01)
+  %41 = get_width_texture_2d(readonly captures(none) %1, 0)
+  %42 = cast<air.convert.f.f32.u.i32>(%41)
+  %43 = ins(undef, [0]=%42)
+  %44 = get_height_texture_2d(readonly captures(none) %1, 0)
+  %45 = cast<air.convert.f.f32.u.i32>(%44)
+  %46 = ins(%43, [1]=%45)
+  %47 = %46 * %40
+  %48 = trunc(%47)
+  %49 = %47 - %48
+  %50 = bitcast <2 x float> %47 to <2 x i32>
+  %51 = %50 & splat (i32 2147483647)
+  %52 = %51 eq splat (i32 2139095040)
+  %53 = %50 & splat (i32 -2147483648)
+  %54 = bitcast <2 x float> %49 to <2 x i32>
+  %55 = %54 & splat (i32 2147483647)
+  %56 = select <2 x i1> %52, <2 x i32> zeroinitializer, <2 x i32> %55
+  %57 = %56 | %53
+  %58 = bitcast <2 x i32> %57 to <2 x float>
+  %59 = %48 + splat (float 5.000000e-01)
+  %60 = cast<air.convert.f.v2f16.f.v2f32>(%58)
+  %61 = %60 * %60
+  %62 = %61 * %60
+  %63 = %60 * splat (half 3)
+  %64 = %61 * splat (half 3)
+  %65 = %63 + %62
+  %66 = splat (half 1) - %65
+  %67 = %66 + %64
+  %68 = %67 * splat (half 0.166626)
+  %69 = %62 * splat (half -3)
+  %70 = %63 + splat (half 1)
+  %71 = %70 + %64
+  %72 = %71 + %69
+  %73 = %72 * splat (half 0.166626)
+  %74 = %62 * splat (half 0.166626)
+  %75 = %74 + %73
+  %76 = %75 + %68
+  %77 = splat (half 1) - %76
+  %78 = %77 + %68
+  %79 = cast<air.convert.f.v2f16.f.v2f32>(%59)
+  %80 = %79 + splat (half -1)
+  %81 = %77 / %78
+  %82 = %80 + %81
+  %83 = %73 + %74
+  %84 = %79 + splat (half 1)
+  %85 = %74 / %83
+  %86 = %84 + %85
+  %87 = %78[0]
+  %88 = %78[1]
+  %89 = %87 * %88
+  %90 = ins(undef, [0]=%89)
+  %91 = shufflevector <4 x half> %90, <4 x half> undef, <4 x i32> zeroinitializer
+  %92 = cast<air.convert.f.v2f32.f.v2f16>(%82)
+  %93 = sample_texture_2d.v4f16(readonly captures(none) %1, readonly captures(none) @__air_sampler_state, %92, true, zeroinitializer, false, 0.000000e+00, 0.000000e+00, 0)
+  %94 = %93.f0
+  %95 = %91 * %94
+  %96 = %83[0]
+  %97 = %88 * %96
+  %98 = ins(undef, [0]=%97)
+  %99 = shufflevector <4 x half> %98, <4 x half> undef, <4 x i32> zeroinitializer
+  %100 = %86[0]
+  %101 = fpext half %100 to float
+  %102 = ins(undef, [0]=%101)
+  %103 = %82[1]
+  %104 = fpext half %103 to float
+  %105 = ins(%102, [1]=%104)
+  %106 = sample_texture_2d.v4f16(readonly captures(none) %1, readonly captures(none) @__air_sampler_state, %105, true, zeroinitializer, false, 0.000000e+00, 0.000000e+00, 0)
+  %107 = %106.f0
+  %108 = fma(%99, %107, %95)
+  %109 = %83[1]
+  %110 = %87 * %109
+  %111 = ins(undef, [0]=%110)
+  %112 = shufflevector <4 x half> %111, <4 x half> undef, <4 x i32> zeroinitializer
+  %113 = %82[0]
+  %114 = fpext half %113 to float
+  %115 = ins(undef, [0]=%114)
+  %116 = %86[1]
+  %117 = fpext half %116 to float
+  %118 = ins(%115, [1]=%117)
+  %119 = sample_texture_2d.v4f16(readonly captures(none) %1, readonly captures(none) @__air_sampler_state, %118, true, zeroinitializer, false, 0.000000e+00, 0.000000e+00, 0)
+  %120 = %119.f0
+  %121 = fma(%112, %120, %108)
+  %122 = %96 * %109
+  %123 = ins(undef, [0]=%122)
+  %124 = shufflevector <4 x half> %123, <4 x half> undef, <4 x i32> zeroinitializer
+  %125 = cast<air.convert.f.v2f32.f.v2f16>(%86)
+  %126 = sample_texture_2d.v4f16(readonly captures(none) %1, readonly captures(none) @__air_sampler_state, %125, true, zeroinitializer, false, 0.000000e+00, 0.000000e+00, 0)
+  %127 = %126.f0
+  %128 = fma(%124, %127, %121)
+  %129 = _ZN10rampLookupL20applyABInterpolationIDv4_DhDhEET_Dv2_fS2_RU11MTLcons...(noundef %128, noundef align 16 dereferenceable(80) %4, noundef align 4 dereferenceable(12) %5, noundef align 4 dereferenceable(12) %6, noundef align 8 dereferenceable(24) %7, noundef align 4 dereferenceable(4) %8, noundef %14, noundef %15)
+  %130 = _ZN10rampLookupL20applyABInterpolationIDv4_DhDhEET_Dv2_fS2_RU11MTLcons...(noundef %128, noundef align 16 dereferenceable(80) %9, noundef align 4 dereferenceable(12) %10, noundef align 4 dereferenceable(12) %11, noundef align 8 dereferenceable(24) %12, noundef align 4 dereferenceable(4) %13, noundef %16, noundef %17)
+  %131 = load float, ptr addrspace(2) %3, align 4
+  %132 = fptrunc float %131 to half
+  %133 = ins(undef, [0]=%132)
+  %134 = shufflevector <4 x half> %133, <4 x half> undef, <4 x i32> zeroinitializer
+  %135 = mix(%129, %130, %134)
+  tail call void @air.write_texture_2d.v4f16(ptr addrspace(1) captures(none) %0, <2 x i32> %18, <4 x half> %135, i32 0, i32 2) #10, !alias.scope !42, !noalias !45
+  ret void
+
+// ===== FUNCTION _ZN10rampLookupL20applyABInterpolationIDv4_DhDhEET_Dv2_fS2_RU11MTLconstantK29ColorMatrixNodeShaderArgumentRU11MTLconstantK13RampArgumentsS9_RU11MTLconstantK15LookupArgumentsRU11MTLconstantKfPU11MTLconstantK7RampKeySH_ =====
+// args: <4 x half> noundef %0, ptr addrspace(2) noundef readonly align 16 captures(none) dereferenceable(80) %1, ptr addrspace(2) noundef readonly align 4 captures(none) dereferenceable(12) %2, ptr addrspace(2) noundef readonly align 4 captures(none) dereferenceable(12) %3, ptr addrspace(2) noundef readonly align 8 captures(none) dereferenceable(24) %4, ptr addrspace(2) noundef readonly align 4 captures(none) dereferenceable(4) %5, ptr addrspace(2) noundef readonly captures(none) %6, ptr addrspace(2) noundef readonly captures(none) %7
+  %10 = s_ColorMatrixNodeShaderArgument.col1To4  // <4 x float> @0
+  %12 = s_ColorMatrixNodeShaderArgument.col1To4  // <4 x float> @0
+  %14 = s_ColorMatrixNodeShaderArgument.col1To4  // <4 x float> @0
+  %16 = s_ColorMatrixNodeShaderArgument.col1To4  // <4 x float> @0
+  %18 = s_ColorMatrixNodeShaderArgument.col5  // <4 x float> @64
+  %19 = cast<air.convert.f.v4f16.f.v4f32>(%10)
+  %20 = cast<air.convert.f.v4f16.f.v4f32>(%12)
+  %21 = cast<air.convert.f.v4f16.f.v4f32>(%14)
+  %22 = cast<air.convert.f.v4f16.f.v4f32>(%16)
+  %23 = dot(%0, %19)
+  %24 = ins(undef, [0]=%23)
+  %25 = dot(%0, %20)
+  %26 = ins(%24, [1]=%25)
+  %27 = dot(%0, %21)
+  %28 = ins(%26, [2]=%27)
+  %29 = dot(%0, %22)
+  %30 = ins(%28, [3]=%29)
+  %31 = cast<air.convert.f.v4f16.f.v4f32>(%18)
+  %32 = %30 + %31
+  %34 = s_LookupArguments.indexRange  // <2 x float> @0
+  %35 = %34[0]
+  %36 = fptrunc float %35 to half
+  %37 = ins(undef, [0]=%36)
+  %38 = shufflevector <4 x half> %37, <4 x half> undef, <4 x i32> zeroinitializer
+  %39 = %34[1]
+  %40 = fptrunc float %39 to half
+  %41 = ins(undef, [0]=%40)
+  %42 = shufflevector <4 x half> %41, <4 x half> undef, <4 x i32> zeroinitializer
+  %43 = clamp(%32, %38, %42)
+  %44 = %43 - %38
+  %45 = %44 / %42
+  %47 = s_LookupArguments.darkUV  // <2 x float> @8
+  %48 = %47[0]
+  %49 = fptrunc float %48 to half
+  %50 = ins(undef, [0]=%49)
+  %51 = shufflevector <4 x half> %50, <4 x half> undef, <4 x i32> zeroinitializer
+  %53 = s_LookupArguments.lightUV  // <2 x float> @16
+  %54 = %53[0]
+  %55 = fptrunc float %54 to half
+  %56 = ins(undef, [0]=%55)
+  %57 = shufflevector <4 x half> %56, <4 x half> undef, <4 x i32> zeroinitializer
+  %58 = mix(%51, %57, %45)
+  %60 = s_RampArguments.rampKeysLength  // i32 @8
+  %61 = %60 eq 0
+  br i1 %61, label %113, label %62
+
+62:
+  %64 = s_RampKey.color  // <4 x float> @16
+  %65 = cast<air.convert.f.v4f16.f.v4f32>(%64)
+  %66 = %60 sgt 1
+  br i1 %66, label %67, label %113
+
+67:
+  %69 = s_RampArguments.interpolationMode  // i32 @4
+  %71 = s_RampKey.position  // float @0
+  %72 = %60 + -2
+  br label %73
+
+73:
+  %74 = phi(float [ %71, %67 ], [ %80, %110 ])
+  %75 = phi(<4 x half> [ %65, %67 ], [ %111, %110 ])
+  %76 = phi(i32 [ 0, %67 ], [ %77, %110 ])
+  %77 = %76 + 1
+  %78 = zext i32 %77 to i64
+  %79 = getelementptr inbounds %struct.RampKey, ptr addrspace(2) %6, i64 %78, i32 0
+  %80 = load float, ptr addrspace(2) %79, align 16, !tbaa.struct !84
+  %81 = getelementptr inbounds %struct.RampKey, ptr addrspace(2) %6, i64 %78, i32 1
+  %82 = load <4 x float>, ptr addrspace(2) %81, align 16, !tbaa.struct !77
+  switch i32 %69, label %110 [
+  i32 0, label %83
+  i32 1, label %93
+  ]
+
+83:
+  %84 = fptrunc float %74 to half
+  %85 = ins(undef, [0]=%84)
+  %86 = shufflevector <4 x half> %85, <4 x half> undef, <4 x i32> zeroinitializer
+  %87 = fptrunc float %80 to half
+  %88 = ins(undef, [0]=%87)
+  %89 = shufflevector <4 x half> %88, <4 x half> undef, <4 x i32> zeroinitializer
+  %90 = mix(%86, %89, %58)
+  %91 = cast<air.convert.f.v4f16.f.v4f32>(%82)
+  %92 = mix(%75, %91, %90)
+  br label %110
+
+93:
+  %94 = fptrunc float %74 to half
+  %95 = ins(undef, [0]=%94)
+  %96 = shufflevector <4 x half> %95, <4 x half> undef, <4 x i32> zeroinitializer
+  %97 = fptrunc float %80 to half
+  %98 = ins(undef, [0]=%97)
+  %99 = %58 - %96
+  %100 = %98 - %95
+  %101 = shufflevector <4 x half> %100, <4 x half> undef, <4 x i32> zeroinitializer
+  %102 = %99 / %101
+  %103 = clamp(%102, zeroinitializer, splat (half 1))
+  %104 = %103 * %103
+  %105 = %103 * splat (half 2)
+  %106 = splat (half 3) - %105
+  %107 = %104 * %106
+  %108 = cast<air.convert.f.v4f16.f.v4f32>(%82)
+  %109 = mix(%75, %108, %107)
+  br label %110
+
+110:
+  %111 = phi(<4 x half> [ %75, %73 ], [ %109, %93 ], [ %92, %83 ])
+  %112 = %76 eq %72
+  br i1 %112, label %113, label %73, !llvm.loop !85
+
+113:
+  %114 = phi(<4 x half> [ zeroinitializer, %8 ], [ %65, %62 ], [ %111, %110 ])
+  %116 = s_RampArguments.rampKeysLength  // i32 @8
+  %117 = %116 eq 0
+  br i1 %117, label %169, label %118
+
+118:
+  %120 = s_RampKey.color  // <4 x float> @16
+  %121 = cast<air.convert.f.v4f16.f.v4f32>(%120)
+  %122 = %116 sgt 1
+  br i1 %122, label %123, label %169
+
+123:
+  %125 = s_RampArguments.interpolationMode  // i32 @4
+  %127 = s_RampKey.position  // float @0
+  %128 = %116 + -2
+  br label %129
+
+129:
+  %130 = phi(float [ %127, %123 ], [ %136, %166 ])
+  %131 = phi(<4 x half> [ %121, %123 ], [ %167, %166 ])
+  %132 = phi(i32 [ 0, %123 ], [ %133, %166 ])
+  %133 = %132 + 1
+  %134 = zext i32 %133 to i64
+  %135 = getelementptr inbounds %struct.RampKey, ptr addrspace(2) %7, i64 %134, i32 0
+  %136 = load float, ptr addrspace(2) %135, align 16, !tbaa.struct !84
+  %137 = getelementptr inbounds %struct.RampKey, ptr addrspace(2) %7, i64 %134, i32 1
+  %138 = load <4 x float>, ptr addrspace(2) %137, align 16, !tbaa.struct !77
+  switch i32 %125, label %166 [
+  i32 0, label %139
+  i32 1, label %149
+  ]
+
+139:
+  %140 = fptrunc float %130 to half
+  %141 = ins(undef, [0]=%140)
+  %142 = shufflevector <4 x half> %141, <4 x half> undef, <4 x i32> zeroinitializer
+  %143 = fptrunc float %136 to half
+  %144 = ins(undef, [0]=%143)
+  %145 = shufflevector <4 x half> %144, <4 x half> undef, <4 x i32> zeroinitializer
+  %146 = mix(%142, %145, %58)
+  %147 = cast<air.convert.f.v4f16.f.v4f32>(%138)
+  %148 = mix(%131, %147, %146)
+  br label %166
+
+149:
+  %150 = fptrunc float %130 to half
+  %151 = ins(undef, [0]=%150)
+  %152 = shufflevector <4 x half> %151, <4 x half> undef, <4 x i32> zeroinitializer
+  %153 = fptrunc float %136 to half
+  %154 = ins(undef, [0]=%153)
+  %155 = %58 - %152
+  %156 = %154 - %151
+  %157 = shufflevector <4 x half> %156, <4 x half> undef, <4 x i32> zeroinitializer
+  %158 = %155 / %157
+  %159 = clamp(%158, zeroinitializer, splat (half 1))
+  %160 = %159 * %159
+  %161 = %159 * splat (half 2)
+  %162 = splat (half 3) - %161
+  %163 = %160 * %162
+  %164 = cast<air.convert.f.v4f16.f.v4f32>(%138)
+  %165 = mix(%131, %164, %163)
+  br label %166
+
+166:
+  %167 = phi(<4 x half> [ %131, %129 ], [ %165, %149 ], [ %148, %139 ])
+  %168 = %132 eq %128
+  br i1 %168, label %169, label %129, !llvm.loop !85
+
+169:
+  %170 = phi(<4 x half> [ zeroinitializer, %113 ], [ %121, %118 ], [ %167, %166 ])
+  %171 = load float, ptr addrspace(2) %5, align 4
+  %172 = clamp(%171, 0.000000e+00, 1.000000e+00)
+  %173 = %172 * %172
+  %174 = %172 * 2.000000e+00
+  %175 = 3.000000e+00 - %174
+  %176 = %173 * %175
+  %177 = fptrunc float %176 to half
+  %178 = ins(undef, [0]=%177)
+  %179 = shufflevector <4 x half> %178, <4 x half> undef, <4 x i32> zeroinitializer
+  %180 = mix(%114, %170, %179)
+  ret <4 x half> %180

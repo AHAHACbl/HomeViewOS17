@@ -1,0 +1,4 @@
+# Bundle: Applications/CalendarPebble.app/Extensions/CalendarPosterExtension.appex
+# Files: Localizable.strings
+# Keys: 1
+CALENDAR_TITLE = Calendar

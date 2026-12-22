@@ -1,0 +1,251 @@
+{
+ "dir": "System/Library/PrivateFrameworks/PosterBoard.framework/WeatherOrb.ca",
+ "index": {
+  "assetManifest": "assetManifest.caml",
+  "documentHeight": 60.0,
+  "documentResizesToView": false,
+  "documentWidth": 60.0,
+  "dynamicGuidesEnabled": true,
+  "geometryFlipped": false,
+  "guidesEnabled": true,
+  "interactiveMouseEventsEnabled": true,
+  "interactiveTouchEventsEnabled": true,
+  "loopEnd": Infinity,
+  "loopStart": 0.0,
+  "loopingEnabled": true,
+  "multitouchDisablesMouse": false,
+  "multitouchEnabled": true,
+  "plugins": [],
+  "presentationMouseEventsEnabled": true,
+  "presentationTouchEventsEnabled": true,
+  "publishedObjectNames": [
+   "Root Layer"
+  ],
+  "rootDocument": "main.caml",
+  "savesWindowFrame": false,
+  "scalesToFitInPlayer": true,
+  "showsTouches": false,
+  "snappingEnabled": true,
+  "timelineMarkers": "[(null)]",
+  "touchesColor": "1 1 0 0.8",
+  "unitsInPixelsInPlayer": true
+ },
+ "root": {
+  "_tag": "CALayer",
+  "attrs": {
+   "id": "Root Layer",
+   "allowsEdgeAntialiasing": "1",
+   "allowsGroupOpacity": "1",
+   "bounds": "0 0 60 60",
+   "clearsContext": "1",
+   "contentsFormat": "RGBA8",
+   "contentsRect": "0.5 0.4736842105263 1 1",
+   "cornerCurve": "circular",
+   "hidden": "0",
+   "masksToBounds": "0",
+   "name": "Root Layer",
+   "opaque": "0",
+   "position": "30 30"
+  },
+  "props": {
+   "backgroundColor": {
+    "opacity": "0",
+    "value": "0 0 0"
+   },
+   "remoteEffects": {},
+   "scriptComponents": {}
+  },
+  "sublayers": [
+   {
+    "_tag": "CALayer",
+    "attrs": {
+     "allowsEdgeAntialiasing": "1",
+     "allowsGroupOpacity": "1",
+     "bounds": "0 0 0 0",
+     "contentsFormat": "RGBA8",
+     "cornerCurve": "circular",
+     "hidden": "0",
+     "name": "origin",
+     "position": "30 30",
+     "transform": "scale(0.33333, 0.33333, 1)"
+    },
+    "props": {},
+    "sublayers": [
+     {
+      "_tag": "CATransformLayer",
+      "attrs": {
+       "allowsEdgeAntialiasing": "1",
+       "allowsGroupOpacity": "1",
+       "bounds": "0 0 0 0",
+       "contentsFormat": "RGBA8",
+       "cornerCurve": "circular",
+       "hidden": "0",
+       "name": "app9",
+       "position": "0 0",
+       "transform": "scale(0.9, 0.9, 1)",
+       "zPosition": "20"
+      },
+      "props": {},
+      "sublayers": [
+       {
+        "_tag": "CALayer",
+        "attrs": {
+         "allowsEdgeAntialiasing": "1",
+         "allowsGroupOpacity": "1",
+         "bounds": "0 0 0 0",
+         "contentsFormat": "RGBA8",
+         "cornerCurve": "circular",
+         "hidden": "0",
+         "name": "weather",
+         "position": "0 0"
+        },
+        "props": {},
+        "sublayers": [
+         {
+          "_tag": "CAEmitterLayer",
+          "attrs": {
+           "cullRect": "-8.988465674312e307 -90 1.797693134862e308 1.797693134862e308",
+           "emitterShape": "line",
+           "emitterSize": "100 0",
+           "allowsEdgeAntialiasing": "1",
+           "allowsGroupOpacity": "1",
+           "bounds": "0 0 0 0",
+           "contentsFormat": "RGBA8",
+           "cornerCurve": "circular",
+           "name": "Emitter Layer 1",
+           "position": "-11 -25"
+          },
+          "props": {
+           "emitterBehaviors": [
+            [
+             "CAEmitterBehavior",
+             {
+              "behavior": "valueOverDistance",
+              "name": "valueOverDistance",
+              "keyPath": "color.alpha",
+              "zPosition": "0",
+              "orientationLatitude": "1.5708",
+              "attractorType": "axial",
+              "falloffDistance": "0",
+              "falloff": "200",
+              "orientationLongitude": "-1.5708",
+              "position": "0 120",
+              "additive": "0"
+             }
+            ]
+           ],
+           "emitterCells": [
+            [
+             "CAEmitterCell",
+             {
+              "birthRate": "4",
+              "contentsScale": "0.57",
+              "lifetime": "0.4",
+              "name": "Cell 1",
+              "velocity": "300",
+              "velocityRange": "80"
+             }
+            ]
+           ]
+          }
+         },
+         {
+          "_tag": "CALayer",
+          "attrs": {
+           "allowsEdgeAntialiasing": "1",
+           "allowsGroupOpacity": "1",
+           "bounds": "0 0 186.329010009766 186.329010009766",
+           "contentsFormat": "RGBA8",
+           "cornerCurve": "circular",
+           "name": "Artboard 2.png",
+           "position": "0 0"
+          },
+          "props": {
+           "contents": {
+            "type": "CGImage",
+            "src": "assets/Artboard%202.png"
+           }
+          }
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "states": [],
+  "stateTransitions": []
+ },
+ "summary": {
+  "documentWidth": 60.0,
+  "documentHeight": 60.0,
+  "layers": [
+   {
+    "depth": 0,
+    "path": "Root Layer",
+    "tag": "CALayer",
+    "id": "Root Layer",
+    "name": "Root Layer",
+    "bounds": "0 0 60 60",
+    "position": "30 30",
+    "cornerCurve": "circular",
+    "backgroundColor": {
+     "opacity": "0",
+     "value": "0 0 0"
+    },
+    "hidden": "0"
+   },
+   {
+    "depth": 1,
+    "path": "Root Layer/origin",
+    "tag": "CALayer",
+    "name": "origin",
+    "bounds": "0 0 0 0",
+    "position": "30 30",
+    "cornerCurve": "circular",
+    "hidden": "0",
+    "transform": "scale(0.33333, 0.33333, 1)"
+   },
+   {
+    "depth": 2,
+    "path": "Root Layer/origin/app9",
+    "tag": "CATransformLayer",
+    "name": "app9",
+    "bounds": "0 0 0 0",
+    "position": "0 0",
+    "cornerCurve": "circular",
+    "hidden": "0",
+    "transform": "scale(0.9, 0.9, 1)"
+   },
+   {
+    "depth": 3,
+    "path": "Root Layer/origin/app9/weather",
+    "tag": "CALayer",
+    "name": "weather",
+    "bounds": "0 0 0 0",
+    "position": "0 0",
+    "cornerCurve": "circular",
+    "hidden": "0"
+   },
+   {
+    "depth": 4,
+    "path": "Root Layer/origin/app9/weather/Emitter Layer 1",
+    "tag": "CAEmitterLayer",
+    "name": "Emitter Layer 1",
+    "bounds": "0 0 0 0",
+    "position": "-11 -25",
+    "cornerCurve": "circular"
+   },
+   {
+    "depth": 4,
+    "path": "Root Layer/origin/app9/weather/Artboard 2.png",
+    "tag": "CALayer",
+    "name": "Artboard 2.png",
+    "bounds": "0 0 186.329010009766 186.329010009766",
+    "position": "0 0",
+    "cornerCurve": "circular"
+   }
+  ]
+ }
+}

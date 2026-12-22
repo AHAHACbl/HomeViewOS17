@@ -1,0 +1,939 @@
+{
+ "Applications/Alarms.app": {
+  "files": [
+   "Localizable.strings",
+   "Localizable.stringsdict"
+  ],
+  "keys": 59,
+  "out": "strings/Applications__Alarms.app.txt"
+ },
+ "Applications/Alarms.app/PlugIns/AlarmWidget.appex": {
+  "files": [
+   "Localizable.strings"
+  ],
+  "keys": 36,
+  "out": "strings/Applications__Alarms.app__PlugIns__AlarmWidget.appex.txt"
+ },
+ "Applications/CalendarPebble.app": {
+  "files": [
+   "Localizable.strings",
+   "Localizable.stringsdict"
+  ],
+  "keys": 146,
+  "out": "strings/Applications__CalendarPebble.app.txt"
+ },
+ "Applications/CalendarPebble.app/Extensions/CalendarPosterExtension.appex": {
+  "files": [
+   "Localizable.strings"
+  ],
+  "keys": 1,
+  "out": "strings/Applications__CalendarPebble.app__Extensions__CalendarPosterExtension.appex.txt"
+ },
+ "Applications/CalendarPebbleNonPersonal.app/PlugIns/CalendarWidgetExtension.appex": {
+  "files": [
+   "Localizable.strings"
+  ],
+  "keys": 4,
+  "out": "strings/Applications__CalendarPebbleNonPersonal.app__PlugIns__CalendarWidgetExtension.appex.txt"
+ },
+ "Applications/Cerberus.app": {
+  "files": [
+   "Localizable.strings"
+  ],
+  "keys": 25,
+  "out": "strings/Applications__Cerberus.app.txt"
+ },
+ "Applications/Check In.app": {
+  "files": [
+   "Localizable.strings"
+  ],
+  "keys": 5,
+  "out": "strings/Applications__Check In.app.txt"
+ },
+ "Applications/ClimateProxy.app/PlugIns/WeatherWidget.appex": {
+  "files": [
+   "Localizable.strings"
+  ],
+  "keys": 141,
+  "out": "strings/Applications__ClimateProxy.app__PlugIns__WeatherWidget.appex.txt"
+ },
+ "Applications/CupBoard.app": {
+  "files": [
+   "Localizable.strings"
+  ],
+  "keys": 32,
+  "out": "strings/Applications__CupBoard.app.txt"
+ },
+ "Applications/FaceTime.app": {
+  "files": [
+   "FaceTime.stringsdict",
+   "General.strings",
+   "InfoPlist.strings",
+   "Localizable.strings",
+   "Pebble.strings",
+   "Recents.strings"
+  ],
+  "keys": 432,
+  "out": "strings/Applications__FaceTime.app.txt"
+ },
+ "Applications/FindMy.app": {
+  "files": [
+   "InfoPlist.strings",
+   "Localizable.strings"
+  ],
+  "keys": 71,
+  "out": "strings/Applications__FindMy.app.txt"
+ },
+ "Applications/Home.app": {
+  "files": [
+   "HAILocalizable.strings",
+   "HFLocalizable.strings",
+   "HFLocalizable.stringsdict",
+   "HFUserFriendlyNameLocalizable.strings",
+   "HO2Localizable.strings",
+   "HO2Localizable.stringsdict",
+   "HO2SensitiveStrings-J490.strings",
+   "HOLocalizable.strings",
+   "HOLocalizable.stringsdict",
+   "HULocalizable.strings",
+   "HULocalizable.stringsdict"
+  ],
+  "keys": 5793,
+  "out": "strings/Applications__Home.app.txt"
+ },
+ "Applications/Home.app/Extensions/CameraFace.appex": {
+  "files": [
+   "InfoPlist.strings",
+   "Localizable.strings",
+   "Localizable.stringsdict"
+  ],
+  "keys": 14,
+  "out": "strings/Applications__Home.app__Extensions__CameraFace.appex.txt"
+ },
+ "Applications/Home.app/Extensions/HomeFace.appex": {
+  "files": [
+   "InfoPlist.strings",
+   "Localizable-Argentium.strings",
+   "Localizable.strings"
+  ],
+  "keys": 94,
+  "out": "strings/Applications__Home.app__Extensions__HomeFace.appex.txt"
+ },
+ "Applications/Home.app/PlugIns/HomeWidgetTV.appex": {
+  "files": [
+   "HomeWidgetTV.strings"
+  ],
+  "keys": 16,
+  "out": "strings/Applications__Home.app__PlugIns__HomeWidgetTV.appex.txt"
+ },
+ "Applications/Intercom.app": {
+  "files": [
+   "Localizable.strings"
+  ],
+  "keys": 116,
+  "out": "strings/Applications__Intercom.app.txt"
+ },
+ "Applications/MediaRemoteUI.app": {
+  "files": [
+   "Localizable.strings"
+  ],
+  "keys": 8,
+  "out": "strings/Applications__MediaRemoteUI.app.txt"
+ },
+ "Applications/Messages.app": {
+  "files": [
+   "InfoPlist.strings",
+   "Localizable.strings"
+  ],
+  "keys": 4,
+  "out": "strings/Applications__Messages.app.txt"
+ },
+ "Applications/MobileSafari.app": {
+  "files": [
+   "InfoPlist.strings",
+   "Localizable.strings",
+   "Localizable.stringsdict"
+  ],
+  "keys": 12,
+  "out": "strings/Applications__MobileSafari.app.txt"
+ },
+ "Applications/Music.app": {
+  "files": [
+   "InfoPlist.strings",
+   "Localizable.strings",
+   "Localizable.stringsdict"
+  ],
+  "keys": 380,
+  "out": "strings/Applications__Music.app.txt"
+ },
+ "Applications/Music.app/LyricsX_LyricsX.bundle": {
+  "files": [
+   "Localizable.strings"
+  ],
+  "keys": 7,
+  "out": "strings/Applications__Music.app__LyricsX_LyricsX.bundle.txt"
+ },
+ "Applications/MusicNonPersonal.app/PlugIns/MusicWidgets.appex": {
+  "files": [
+   "Localizable.strings"
+  ],
+  "keys": 21,
+  "out": "strings/Applications__MusicNonPersonal.app__PlugIns__MusicWidgets.appex.txt"
+ },
+ "Applications/NowCooking.app": {
+  "files": [
+   "Localizable.strings"
+  ],
+  "keys": 6,
+  "out": "strings/Applications__NowCooking.app.txt"
+ },
+ "Applications/PebbleSettingsApp.app": {
+  "files": [
+   "HomekitFeatures-Localizable.strings",
+   "Localizable.strings"
+  ],
+  "keys": 451,
+  "out": "strings/Applications__PebbleSettingsApp.app.txt"
+ },
+ "Applications/PodcastsPebble.app": {
+  "files": [
+   "Localizable.strings",
+   "Localizable.stringsdict"
+  ],
+  "keys": 2079,
+  "out": "strings/Applications__PodcastsPebble.app.txt"
+ },
+ "Applications/PodcastsPebbleNonPersonal.app/PlugIns/PebblePodcastsWidgetExtension.appex": {
+  "files": [
+   "Localizable.strings",
+   "Localizable.stringsdict"
+  ],
+  "keys": 2079,
+  "out": "strings/Applications__PodcastsPebbleNonPersonal.app__PlugIns__PebblePodcastsWidgetExtension.appex.txt"
+ },
+ "Applications/PosterBoard.app": {
+  "files": [
+   "Localizable.strings"
+  ],
+  "keys": 1,
+  "out": "strings/Applications__PosterBoard.app.txt"
+ },
+ "Applications/PumpkinSiriSystemUI.app": {
+  "files": [
+   "Localizable.strings"
+  ],
+  "keys": 7,
+  "out": "strings/Applications__PumpkinSiriSystemUI.app.txt"
+ },
+ "Applications/Reminders.app": {
+  "files": [
+   "Localizable.strings",
+   "Localizable.stringsdict"
+  ],
+  "keys": 409,
+  "out": "strings/Applications__Reminders.app.txt"
+ },
+ "Applications/Setup.app": {
+  "files": [
+   "InfoPlist.strings",
+   "Localizable-J265.strings",
+   "Localizable-Linwood.strings",
+   "Localizable.strings"
+  ],
+  "keys": 327,
+  "out": "strings/Applications__Setup.app.txt"
+ },
+ "Applications/Siri AI.app": {
+  "files": [
+   "InfoPlist.strings",
+   "Localizable.strings"
+  ],
+  "keys": 11,
+  "out": "strings/Applications__Siri AI.app.txt"
+ },
+ "Applications/Siri.app": {
+  "files": [
+   "Localizable.strings"
+  ],
+  "keys": 87,
+  "out": "strings/Applications__Siri.app.txt"
+ },
+ "Applications/SoundScapesApp.app": {
+  "files": [
+   "Localizable.strings"
+  ],
+  "keys": 3,
+  "out": "strings/Applications__SoundScapesApp.app.txt"
+ },
+ "Applications/SoundScapesApp.app/PlugIns/SoundScapesWidget.appex": {
+  "files": [
+   "Localizable.strings"
+  ],
+  "keys": 19,
+  "out": "strings/Applications__SoundScapesApp.app__PlugIns__SoundScapesWidget.appex.txt"
+ },
+ "Applications/SpeakerGroupSetup.app": {
+  "files": [
+   "Localizable.strings"
+  ],
+  "keys": 85,
+  "out": "strings/Applications__SpeakerGroupSetup.app.txt"
+ },
+ "Applications/SymbolProxy.app/PlugIns/StocksWidget.appex": {
+  "files": [
+   "Localizable.strings",
+   "Localizable.stringsdict"
+  ],
+  "keys": 348,
+  "out": "strings/Applications__SymbolProxy.app__PlugIns__StocksWidget.appex.txt"
+ },
+ "Applications/TVDiagnostics.app": {
+  "files": [
+   "InfoPlist.strings",
+   "Localizable-J490.strings",
+   "Localizable.strings"
+  ],
+  "keys": 450,
+  "out": "strings/Applications__TVDiagnostics.app.txt"
+ },
+ "Applications/TVMirror.app": {
+  "files": [
+   "InfoPlist.strings",
+   "Localizable.strings"
+  ],
+  "keys": 4,
+  "out": "strings/Applications__TVMirror.app.txt"
+ },
+ "Applications/TVSystemHomeUIService.app": {
+  "files": [
+   "Localizable.strings"
+  ],
+  "keys": 1,
+  "out": "strings/Applications__TVSystemHomeUIService.app.txt"
+ },
+ "Applications/TVUserProfileService.app": {
+  "files": [
+   "Localizable.strings"
+  ],
+  "keys": 7,
+  "out": "strings/Applications__TVUserProfileService.app.txt"
+ },
+ "Applications/Timers.app": {
+  "files": [
+   "Localizable.strings",
+   "Localizable.stringsdict"
+  ],
+  "keys": 46,
+  "out": "strings/Applications__Timers.app.txt"
+ },
+ "Applications/Timers.app/Frameworks/TimerAppIntents.framework": {
+  "files": [
+   "AppIntents.strings"
+  ],
+  "keys": 18,
+  "out": "strings/Applications__Timers.app__Frameworks__TimerAppIntents.framework.txt"
+ },
+ "Applications/Weather.app": {
+  "files": [
+   "Localizable.strings",
+   "Localizable.stringsdict"
+  ],
+  "keys": 229,
+  "out": "strings/Applications__Weather.app.txt"
+ },
+ "Applications/Weather.app/PlugIns/WeatherFace.appex": {
+  "files": [
+   "Localizable.strings"
+  ],
+  "keys": 41,
+  "out": "strings/Applications__Weather.app__PlugIns__WeatherFace.appex.txt"
+ },
+ "Applications/World Clock.app": {
+  "files": [
+   "Localizable.strings"
+  ],
+  "keys": 34,
+  "out": "strings/Applications__World Clock.app.txt"
+ },
+ "Applications/World Clock.app/PlugIns/WorldClockWidget.appex": {
+  "files": [
+   "Localizable.strings"
+  ],
+  "keys": 36,
+  "out": "strings/Applications__World Clock.app__PlugIns__WorldClockWidget.appex.txt"
+ },
+ "System/Library/AccessibilityBundles/BreadBoard.axbundle": {
+  "files": [
+   "Accessibility.strings",
+   "Accessibility.stringsdict"
+  ],
+  "keys": 0,
+  "out": "strings/System__Library__AccessibilityBundles__BreadBoard.axbundle.txt"
+ },
+ "System/Library/AccessibilityBundles/Home Module.axbundle": {
+  "files": [
+   "Accessibility.strings"
+  ],
+  "keys": 8,
+  "out": "strings/System__Library__AccessibilityBundles__Home Module.axbundle.txt"
+ },
+ "System/Library/AccessibilityBundles/Setup.axbundle": {
+  "files": [
+   "Accessibility.strings"
+  ],
+  "keys": 2,
+  "out": "strings/System__Library__AccessibilityBundles__Setup.axbundle.txt"
+ },
+ "System/Library/CoreServices/BreadBoard.app": {
+  "files": [
+   "Localizable.strings"
+  ],
+  "keys": 43,
+  "out": "strings/System__Library__CoreServices__BreadBoard.app.txt"
+ },
+ "System/Library/ExtensionKit/Extensions/AvatarPosterExtension.appex": {
+  "files": [
+   "Localizable.strings"
+  ],
+  "keys": 5,
+  "out": "strings/System__Library__ExtensionKit__Extensions__AvatarPosterExtension.appex.txt"
+ },
+ "System/Library/ExtensionKit/Extensions/BreadBoardIntentsExtension.appex": {
+  "files": [
+   "Localizable.strings"
+  ],
+  "keys": 4,
+  "out": "strings/System__Library__ExtensionKit__Extensions__BreadBoardIntentsExtension.appex.txt"
+ },
+ "System/Library/ExtensionKit/Extensions/PhotosClockPoster.appex": {
+  "files": [
+   "Localizable.strings"
+  ],
+  "keys": 7,
+  "out": "strings/System__Library__ExtensionKit__Extensions__PhotosClockPoster.appex.txt"
+ },
+ "System/Library/ExtensionKit/Extensions/PhotosMemoriesPoster.appex": {
+  "files": [
+   "Localizable.strings"
+  ],
+  "keys": 17,
+  "out": "strings/System__Library__ExtensionKit__Extensions__PhotosMemoriesPoster.appex.txt"
+ },
+ "System/Library/ExtensionKit/Extensions/PhotosPosterProvider.appex": {
+  "files": [
+   "Localizable.strings"
+  ],
+  "keys": 16,
+  "out": "strings/System__Library__ExtensionKit__Extensions__PhotosPosterProvider.appex.txt"
+ },
+ "System/Library/ExtensionKit/Extensions/WidgetFaceExtension.appex": {
+  "files": [
+   "InfoPlist.strings",
+   "Localizable.strings"
+  ],
+  "keys": 106,
+  "out": "strings/System__Library__ExtensionKit__Extensions__WidgetFaceExtension.appex.txt"
+ },
+ "System/Library/Frameworks/ContactsUI.framework": {
+  "files": [
+   "Localizable.strings",
+   "Localized-GEMINI.strings",
+   "Localized-NARWHAL.strings",
+   "Localized.strings",
+   "Localized.stringsdict"
+  ],
+  "keys": 868,
+  "out": "strings/System__Library__Frameworks__ContactsUI.framework.txt"
+ },
+ "System/Library/Frameworks/ContactsUI.framework/PlugIns/MonogramPosterExtension.appex": {
+  "files": [
+   "InfoPlist.strings",
+   "Localizable.strings"
+  ],
+  "keys": 6,
+  "out": "strings/System__Library__Frameworks__ContactsUI.framework__PlugIns__MonogramPosterExtension.appex.txt"
+ },
+ "System/Library/PreferenceBundles/PebbleSettingsAccessibility.bundle": {
+  "files": [
+   "Accessibility.strings",
+   "Localizable.strings",
+   "Localizable.stringsdict",
+   "VoiceOverBluetoothDevices.strings",
+   "VoiceOverBrailleOptions.strings",
+   "VoiceOverSettings.strings",
+   "VoiceOverSettings.stringsdict",
+   "VoiceOverTypingFeedback.strings"
+  ],
+  "keys": 1724,
+  "out": "strings/System__Library__PreferenceBundles__PebbleSettingsAccessibility.bundle.txt"
+ },
+ "System/Library/PreferenceBundles/PebbleSettingsHomeKitFeatures.bundle": {
+  "files": [
+   "Localizable.strings",
+   "Localizable.stringsdict"
+  ],
+  "keys": 53,
+  "out": "strings/System__Library__PreferenceBundles__PebbleSettingsHomeKitFeatures.bundle.txt"
+ },
+ "System/Library/PreferenceBundles/TVPhotosSettings.bundle": {
+  "files": [
+   "Configuration.strings",
+   "Configuration.stringsdict",
+   "InfoPlist.strings"
+  ],
+  "keys": 20,
+  "out": "strings/System__Library__PreferenceBundles__TVPhotosSettings.bundle.txt"
+ },
+ "System/Library/PrivateFrameworks/BreadBoardFramework.framework": {
+  "files": [
+   "Localizable.strings"
+  ],
+  "keys": 15,
+  "out": "strings/System__Library__PrivateFrameworks__BreadBoardFramework.framework.txt"
+ },
+ "System/Library/PrivateFrameworks/CalendarPoster.framework": {
+  "files": [
+   "Localizable.strings"
+  ],
+  "keys": 18,
+  "out": "strings/System__Library__PrivateFrameworks__CalendarPoster.framework.txt"
+ },
+ "System/Library/PrivateFrameworks/CalendarWidget.framework": {
+  "files": [
+   "Localizable.strings",
+   "Localizable.stringsdict"
+  ],
+  "keys": 74,
+  "out": "strings/System__Library__PrivateFrameworks__CalendarWidget.framework.txt"
+ },
+ "System/Library/PrivateFrameworks/Charcuterie.framework": {
+  "files": [
+   "Localizable.strings"
+  ],
+  "keys": 43,
+  "out": "strings/System__Library__PrivateFrameworks__Charcuterie.framework.txt"
+ },
+ "System/Library/PrivateFrameworks/ClockFacePosters.framework/PlugIns/DimensionalAnalogPosterExtension.appex": {
+  "files": [
+   "Localizable.strings"
+  ],
+  "keys": 69,
+  "out": "strings/System__Library__PrivateFrameworks__ClockFacePosters.framework__PlugIns__DimensionalAnalogPosterExtension.appex.txt"
+ },
+ "System/Library/PrivateFrameworks/ClockFacePosters.framework/PlugIns/ResponsiveArtPosterExtension.appex": {
+  "files": [
+   "InfoPlist.strings",
+   "Localizable.strings"
+  ],
+  "keys": 56,
+  "out": "strings/System__Library__PrivateFrameworks__ClockFacePosters.framework__PlugIns__ResponsiveArtPosterExtension.appex.txt"
+ },
+ "System/Library/PrivateFrameworks/ClockFacePosters.framework/PlugIns/SimpleClockPosterExtension.appex": {
+  "files": [
+   "InfoPlist.strings",
+   "Localizable.strings"
+  ],
+  "keys": 81,
+  "out": "strings/System__Library__PrivateFrameworks__ClockFacePosters.framework__PlugIns__SimpleClockPosterExtension.appex.txt"
+ },
+ "System/Library/PrivateFrameworks/ClockFacePosters.framework/PlugIns/SimpleDigitalPosterExtension.appex": {
+  "files": [
+   "InfoPlist.strings",
+   "Localizable.strings"
+  ],
+  "keys": 35,
+  "out": "strings/System__Library__PrivateFrameworks__ClockFacePosters.framework__PlugIns__SimpleDigitalPosterExtension.appex.txt"
+ },
+ "System/Library/PrivateFrameworks/ClockFacePostersUI.framework": {
+  "files": [
+   "Localizable.strings"
+  ],
+  "keys": 3,
+  "out": "strings/System__Library__PrivateFrameworks__ClockFacePostersUI.framework.txt"
+ },
+ "System/Library/PrivateFrameworks/ContinuitySing.framework": {
+  "files": [
+   "ContinuitySing.stringsdict",
+   "Localizable.strings"
+  ],
+  "keys": 80,
+  "out": "strings/System__Library__PrivateFrameworks__ContinuitySing.framework.txt"
+ },
+ "System/Library/PrivateFrameworks/Home.framework": {
+  "files": [
+   "HFLocalizable.strings",
+   "HFLocalizable.stringsdict",
+   "HFSensitiveStrings-Alchemy.strings",
+   "HFSensitiveStrings-AppleIntelligenceReport.strings",
+   "HFSensitiveStrings-AudioGrouping.strings",
+   "HFSensitiveStrings-ChinaDataErase.strings",
+   "HFSensitiveStrings-EVChargingActivityLog.strings",
+   "HFSensitiveStrings-J490.strings",
+   "HFSensitiveStrings-J490.stringsdict",
+   "HFSensitiveStrings-LadyBug.strings",
+   "HFSensitiveStrings-Linwood.strings",
+   "HFSensitiveStrings-LinwoodHomePod.strings",
+   "HFSensitiveStrings-LockDPS.strings",
+   "HFSensitiveStrings-LockDPS.stringsdict",
+   "HFSensitiveStrings-NetworkDiagnostics.strings",
+   "HFSensitiveStrings-PebbleSoundscapes.strings",
+   "HFSensitiveStrings-ResidentSelection.strings",
+   "HFSensitiveStrings-SiriEndpoints-UserFriendlyNameDerived.strings",
+   "HFSensitiveStrings-TopCapNight.strings",
+   "HFSensitiveStrings-WalletKeyUWB.strings",
+   "HFUserFriendlyNameDerivedLocalizable.strings",
+   "HFUserFriendlyNameDerivedLocalizable.stringsdict",
+   "HFUserFriendlyNameLocalizable.strings"
+  ],
+  "keys": 4653,
+  "out": "strings/System__Library__PrivateFrameworks__Home.framework.txt"
+ },
+ "System/Library/PrivateFrameworks/HomeAppIntents.framework": {
+  "files": [
+   "HAILocalizable.strings"
+  ],
+  "keys": 28,
+  "out": "strings/System__Library__PrivateFrameworks__HomeAppIntents.framework.txt"
+ },
+ "System/Library/PrivateFrameworks/HomeDataModel.framework": {
+  "files": [
+   "HDMLocalizable.strings",
+   "HFLocalizable.strings",
+   "HFLocalizable.stringsdict",
+   "HFSensitiveStrings-AppleIntelligenceReport.strings",
+   "HFSensitiveStrings-AudioGrouping.strings",
+   "HFSensitiveStrings-CameraRefresh.strings",
+   "HFSensitiveStrings-Home2.strings",
+   "HFSensitiveStrings-J490.strings",
+   "HFSensitiveStrings-J490.stringsdict",
+   "HFSensitiveStrings-LockDPS.strings",
+   "HFSensitiveStrings-LockDPS.stringsdict",
+   "HFSensitiveStrings-MarqueeThermostat.strings",
+   "HFSensitiveStrings-MarqueeThermostat.stringsdict",
+   "HFSensitiveStrings-NetworkDiagnostics.strings",
+   "HFSensitiveStrings-WalletKeyUWB.strings",
+   "HFUserFriendlyNameLocalizable.strings"
+  ],
+  "keys": 3683,
+  "out": "strings/System__Library__PrivateFrameworks__HomeDataModel.framework.txt"
+ },
+ "System/Library/PrivateFrameworks/HomeKitClips.framework": {
+  "files": [
+   "Localizable.strings"
+  ],
+  "keys": 12,
+  "out": "strings/System__Library__PrivateFrameworks__HomeKitClips.framework.txt"
+ },
+ "System/Library/PrivateFrameworks/HomeKitDaemon.framework": {
+  "files": [
+   "HomeKitDaemon-IntelligentNotifications.strings",
+   "HomeKitDaemon-IntelligentNotifications.stringsdict",
+   "HomeKitDaemon-ProxPairing.strings",
+   "HomeKitDaemon-Thermostat.strings",
+   "HomeKitDaemon.strings",
+   "HomeKitDaemon.stringsdict",
+   "InfoPlist.strings"
+  ],
+  "keys": 492,
+  "out": "strings/System__Library__PrivateFrameworks__HomeKitDaemon.framework.txt"
+ },
+ "System/Library/PrivateFrameworks/HomePodSensoryKit.framework": {
+  "files": [
+   "Localizable.strings"
+  ],
+  "keys": 3,
+  "out": "strings/System__Library__PrivateFrameworks__HomePodSensoryKit.framework.txt"
+ },
+ "System/Library/PrivateFrameworks/HomeUI2.framework": {
+  "files": [
+   "HU2SensitiveStrings-CameraRefresh.strings",
+   "HU2SensitiveStrings-HomeIntelligence.strings",
+   "HU2SensitiveStrings-HomeIntelligence.stringsdict",
+   "Localizable.strings"
+  ],
+  "keys": 132,
+  "out": "strings/System__Library__PrivateFrameworks__HomeUI2.framework.txt"
+ },
+ "System/Library/PrivateFrameworks/MediaRemote.framework": {
+  "files": [
+   "Localizable-J490.strings",
+   "MediaRemote.strings"
+  ],
+  "keys": 66,
+  "out": "strings/System__Library__PrivateFrameworks__MediaRemote.framework.txt"
+ },
+ "System/Library/PrivateFrameworks/MobileTimer.framework": {
+  "files": [
+   "Localizable-OrbHW.strings",
+   "Localizable.strings",
+   "Localizable_Burrito.strings",
+   "WorldClock.strings"
+  ],
+  "keys": 663,
+  "out": "strings/System__Library__PrivateFrameworks__MobileTimer.framework.txt"
+ },
+ "System/Library/PrivateFrameworks/PebbleNowPlaying.framework": {
+  "files": [
+   "Localizable.strings"
+  ],
+  "keys": 67,
+  "out": "strings/System__Library__PrivateFrameworks__PebbleNowPlaying.framework.txt"
+ },
+ "System/Library/PrivateFrameworks/PebblePlayUIFramework.framework": {
+  "files": [
+   "Localizable.strings"
+  ],
+  "keys": 31,
+  "out": "strings/System__Library__PrivateFrameworks__PebblePlayUIFramework.framework.txt"
+ },
+ "System/Library/PrivateFrameworks/PebbleSettings.framework": {
+  "files": [
+   "Localizable.strings"
+  ],
+  "keys": 53,
+  "out": "strings/System__Library__PrivateFrameworks__PebbleSettings.framework.txt"
+ },
+ "System/Library/PrivateFrameworks/PebbleSettingsKit.framework": {
+  "files": [
+   "Localizable.strings"
+  ],
+  "keys": 9,
+  "out": "strings/System__Library__PrivateFrameworks__PebbleSettingsKit.framework.txt"
+ },
+ "System/Library/PrivateFrameworks/PebbleUI.framework": {
+  "files": [
+   "Localizable.strings"
+  ],
+  "keys": 54,
+  "out": "strings/System__Library__PrivateFrameworks__PebbleUI.framework.txt"
+ },
+ "System/Library/PrivateFrameworks/PhotosPosterUI.framework": {
+  "files": [
+   "PhotosPosterUI.strings",
+   "PhotosPosterUI.stringsdict"
+  ],
+  "keys": 79,
+  "out": "strings/System__Library__PrivateFrameworks__PhotosPosterUI.framework.txt"
+ },
+ "System/Library/PrivateFrameworks/PhotosUICore.framework": {
+  "files": [
+   "GenerativeAIAttribution.strings",
+   "ImageProvenance.strings",
+   "LemonadeLocalizable.strings",
+   "MemoryCreationLocalizable.strings",
+   "MemoryCreationLocalizable.stringsdict",
+   "PXSmartAlbumStrings.strings",
+   "PXSmartAlbumStrings.stringsdict",
+   "PhotosClockPoster.strings",
+   "PhotosUICore.strings",
+   "PhotosUICore.stringsdict",
+   "PhotosUICoreCTM.strings",
+   "PhotosUICoreProvenance.strings",
+   "PhotosUICoreSharedAlbums.strings",
+   "PhotosUICoreSharedCollections.strings",
+   "PhotosUICoreSharedLibrary.strings",
+   "PhotosUICoreSharedLibrary.stringsdict",
+   "PhotosUICoreWallpaper.strings",
+   "SharedAlbums.strings",
+   "SharedAlbums.stringsdict",
+   "SpatialAudio.strings"
+  ],
+  "keys": 4352,
+  "out": "strings/System__Library__PrivateFrameworks__PhotosUICore.framework.txt"
+ },
+ "System/Library/PrivateFrameworks/PosterBoard.framework": {
+  "files": [
+   "Localizable.strings"
+  ],
+  "keys": 64,
+  "out": "strings/System__Library__PrivateFrameworks__PosterBoard.framework.txt"
+ },
+ "System/Library/PrivateFrameworks/PosterKit.framework": {
+  "files": [
+   "PosterKit-J490.strings",
+   "PosterKit.strings"
+  ],
+  "keys": 90,
+  "out": "strings/System__Library__PrivateFrameworks__PosterKit.framework.txt"
+ },
+ "System/Library/PrivateFrameworks/PosterUIFoundation.framework": {
+  "files": [
+   "Localizable.strings"
+  ],
+  "keys": 41,
+  "out": "strings/System__Library__PrivateFrameworks__PosterUIFoundation.framework.txt"
+ },
+ "System/Library/PrivateFrameworks/Proximity.framework": {
+  "files": [
+   "Localizable.strings"
+  ],
+  "keys": 5,
+  "out": "strings/System__Library__PrivateFrameworks__Proximity.framework.txt"
+ },
+ "System/Library/PrivateFrameworks/ProximityControl.framework": {
+  "files": [
+   "Localizable-J490.strings",
+   "Localizable.strings"
+  ],
+  "keys": 38,
+  "out": "strings/System__Library__PrivateFrameworks__ProximityControl.framework.txt"
+ },
+ "System/Library/PrivateFrameworks/RushmoreFramework.framework": {
+  "files": [
+   "Localizable.strings"
+  ],
+  "keys": 33,
+  "out": "strings/System__Library__PrivateFrameworks__RushmoreFramework.framework.txt"
+ },
+ "System/Library/PrivateFrameworks/SimpleClockFacePosters.framework": {
+  "files": [
+   "Localizable.strings"
+  ],
+  "keys": 82,
+  "out": "strings/System__Library__PrivateFrameworks__SimpleClockFacePosters.framework.txt"
+ },
+ "System/Library/PrivateFrameworks/SiriSetup.framework": {
+  "files": [
+   "Localizable-Availability.strings",
+   "Localizable-Availability.stringsdict",
+   "Localizable-DataSharing.strings",
+   "Localizable-DataSharing.stringsdict",
+   "Localizable-J490.strings",
+   "Localizable-Linwood.strings",
+   "Localizable-Linwood.stringsdict",
+   "Localizable-Settings.strings",
+   "Localizable-Settings.stringsdict",
+   "Localizable.strings"
+  ],
+  "keys": 435,
+  "out": "strings/System__Library__PrivateFrameworks__SiriSetup.framework.txt"
+ },
+ "System/Library/PrivateFrameworks/SiriUI.framework": {
+  "files": [
+   "InfoPlist.strings",
+   "Localizable.strings",
+   "Localizable.stringsdict"
+  ],
+  "keys": 64,
+  "out": "strings/System__Library__PrivateFrameworks__SiriUI.framework.txt"
+ },
+ "System/Library/PrivateFrameworks/SiriUICore.framework": {
+  "files": [
+   "Localizable.strings"
+  ],
+  "keys": 18,
+  "out": "strings/System__Library__PrivateFrameworks__SiriUICore.framework.txt"
+ },
+ "System/Library/PrivateFrameworks/SonicKit.framework": {
+  "files": [
+   "Localizable.strings"
+  ],
+  "keys": 1,
+  "out": "strings/System__Library__PrivateFrameworks__SonicKit.framework.txt"
+ },
+ "System/Library/PrivateFrameworks/SpringBoardHome.framework": {
+  "files": [
+   "Localizable.strings",
+   "Localizable.stringsdict",
+   "SpringBoardHome-AppClips.strings",
+   "SpringBoardHome.strings"
+  ],
+  "keys": 188,
+  "out": "strings/System__Library__PrivateFrameworks__SpringBoardHome.framework.txt"
+ },
+ "System/Library/PrivateFrameworks/Stocks.framework": {
+  "files": [
+   "Localizable.strings"
+  ],
+  "keys": 47,
+  "out": "strings/System__Library__PrivateFrameworks__Stocks.framework.txt"
+ },
+ "System/Library/PrivateFrameworks/StocksCore.framework": {
+  "files": [
+   "AccessibilityLocalizable.strings",
+   "AssistantIntents.strings",
+   "Localizable.strings"
+  ],
+  "keys": 132,
+  "out": "strings/System__Library__PrivateFrameworks__StocksCore.framework.txt"
+ },
+ "System/Library/PrivateFrameworks/TVOSUpdateUI.framework": {
+  "files": [
+   "Localizable-J490.strings",
+   "Localizable-J490.stringsdict",
+   "Localizable.strings"
+  ],
+  "keys": 22,
+  "out": "strings/System__Library__PrivateFrameworks__TVOSUpdateUI.framework.txt"
+ },
+ "System/Library/PrivateFrameworks/TVSystemPanelUI.framework": {
+  "files": [
+   "Localizable.strings"
+  ],
+  "keys": 2,
+  "out": "strings/System__Library__PrivateFrameworks__TVSystemPanelUI.framework.txt"
+ },
+ "System/Library/PrivateFrameworks/TVSystemUI.framework": {
+  "files": [
+   "Localizable.strings"
+  ],
+  "keys": 65,
+  "out": "strings/System__Library__PrivateFrameworks__TVSystemUI.framework.txt"
+ },
+ "System/Library/PrivateFrameworks/WatchFacesWallpaperSupport.framework/PlugIns/SnoopyPoster.appex": {
+  "files": [
+   "InfoPlist.strings",
+   "Localizable.strings"
+  ],
+  "keys": 209,
+  "out": "strings/System__Library__PrivateFrameworks__WatchFacesWallpaperSupport.framework__PlugIns__SnoopyPoster.appex.txt"
+ },
+ "System/Library/PrivateFrameworks/Weather.framework": {
+  "files": [
+   "InfoPlist.strings",
+   "WeatherFrameworkLocalizableStrings.strings",
+   "WeatherFrameworkLocalizableStrings.stringsdict"
+  ],
+  "keys": 567,
+  "out": "strings/System__Library__PrivateFrameworks__Weather.framework.txt"
+ },
+ "System/Library/PrivateFrameworks/WeatherAppSupport.framework": {
+  "files": [
+   "Localizable.strings",
+   "Localizable.stringsdict"
+  ],
+  "keys": 701,
+  "out": "strings/System__Library__PrivateFrameworks__WeatherAppSupport.framework.txt"
+ },
+ "System/Library/PrivateFrameworks/WeatherCore.framework": {
+  "files": [
+   "AssistantIntents.strings",
+   "Localizable.strings",
+   "Localizable.stringsdict"
+  ],
+  "keys": 357,
+  "out": "strings/System__Library__PrivateFrameworks__WeatherCore.framework.txt"
+ },
+ "System/Library/PrivateFrameworks/WeatherUI.framework": {
+  "files": [
+   "Localizable.stringsdict"
+  ],
+  "keys": 0,
+  "out": "strings/System__Library__PrivateFrameworks__WeatherUI.framework.txt"
+ },
+ "System/Library/PrivateFrameworks/WidgetKit.framework": {
+  "files": [
+   "Localizable.strings"
+  ],
+  "keys": 2,
+  "out": "strings/System__Library__PrivateFrameworks__WidgetKit.framework.txt"
+ },
+ "System/Library/UserNotifications/Bundles/com.apple.Home.bundle": {
+  "files": [
+   "InfoPlist.strings",
+   "Localizable.strings"
+  ],
+  "keys": 1,
+  "out": "strings/System__Library__UserNotifications__Bundles__com.apple.Home.bundle.txt"
+ }
+}

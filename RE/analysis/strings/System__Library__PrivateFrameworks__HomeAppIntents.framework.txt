@@ -1,0 +1,31 @@
+# Bundle: System/Library/PrivateFrameworks/HomeAppIntents.framework
+# Files: HAILocalizable.strings
+# Keys: 28
+HAIAccessoryCountTitle = %i Accessories
+HAIAnswerAirQuality = Air Quality
+HAIAnswerBatteryLevel = Battery Level
+HAIAnswerBatteryStatusNoChargingStateInRoom = in %1$@
+HAIAnswerCarbonDioxide = Carbon Dioxide
+HAIAnswerCarbonMonoxide = Carbon Monoxide
+HAIAnswerChargingState = Charging
+HAIAnswerContact = Contact
+HAIAnswerDefaultNoStatus = No status
+HAIAnswerHumidity = Humidity
+HAIAnswerLeak = Leak
+HAIAnswerLightLevel = Light Level
+HAIAnswerMotion = Motion
+HAIAnswerNoSummary = No Summary
+HAIAnswerNotChargingState = Not Charging
+HAIAnswerOccupancy = Occupancy
+HAIAnswerSmoke = Smoke
+HAIAnswerStatusInRoom = %1$@ in %2$@
+HAIAnswerTemperature = Temperature
+HAIFailed = Failed
+HAIHomeErrorDescription = Error
+HAIHomeErrorTitle = Home
+HAIMultipleRooms = Multiple Rooms
+HAINoResponse = No Response
+HAIRoomOrZoneDeviceTitle = %@ %@
+HAIRoomOrZoneDeviceTitleWithSeparator = %@ • %@
+HAIZoneAndRoomDeviceTitle = %@ %@ %@
+HAIZoneAndRoomDeviceTitleWithSeparator = %@ • %@ • %@

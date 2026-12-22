@@ -1,0 +1,380 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		F59F249F52B5171564FD7220 /* HVFullApps.m in Sources */ = {isa = PBXBuildFile; fileRef = 9968664CC612EF927CF82E2F /* HVFullApps.m */; };
+		607E5F3869DB255F2DB1EF46 /* HVFullApps.h in Sources */ = {isa = PBXBuildFile; fileRef = F1C80ACA007E40D85B173D06 /* HVFullApps.h */; };
+		F9CBE4DD354DDB57D8758F04 /* HVSetupViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 375AE9EA71E9A4D95C56763C /* HVSetupViewController.m */; };
+		15CF4F37391099D1448D9BFB /* HVSetupViewController.h in Sources */ = {isa = PBXBuildFile; fileRef = 5E221C4762DBF38034E4E93A /* HVSetupViewController.h */; };
+		39B393486F56434988BCE0BD /* main.m */ = {isa = PBXBuildFile; fileRef = C06E46C7B9DA4C62B373FC90 /* main.m */; };
+		BCA584418E5641978D39FD96 /* HVAppDelegate.m */ = {isa = PBXBuildFile; fileRef = 375937EF18F84C438A8DA31D /* HVAppDelegate.m */; };
+		3A90183AE5954CFF9AF58B4E /* HVDesignTokens.m */ = {isa = PBXBuildFile; fileRef = 809ED5B00B32439BBD35E654 /* HVDesignTokens.m */; };
+		85C04CFD260444EAA7270BE5 /* HVMetalEngine.m */ = {isa = PBXBuildFile; fileRef = 79536E981E604CFAAE7ED9F5 /* HVMetalEngine.m */; };
+		B4F7BEC8CB6840EA88929415 /* HVLiquidGlassView.m */ = {isa = PBXBuildFile; fileRef = 95C3486C02DB4CB58597028E /* HVLiquidGlassView.m */; };
+		96101D12CC8A4DE199110C1F /* HVDataEngine.m */ = {isa = PBXBuildFile; fileRef = 35DE8FE0BC244ADE9971189A /* HVDataEngine.m */; };
+		6B5C71A368BF41B2BD916946 /* HVWidgetSystem.m */ = {isa = PBXBuildFile; fileRef = 6137552A15FE41CD8EA768B2 /* HVWidgetSystem.m */; };
+		3BBD7ADD1EAF4F32AF7374CF /* HVFaceBase.m */ = {isa = PBXBuildFile; fileRef = 712B22AD329A421EB8A8A485 /* HVFaceBase.m */; };
+		00ABCCA5040E4B1782E170A6 /* HVPrimaryFaces.m */ = {isa = PBXBuildFile; fileRef = 88CE2F4E20AC464EBE76554A /* HVPrimaryFaces.m */; };
+		4C6D18E3396943549B6B5ECC /* HVShaderClockFaces.m */ = {isa = PBXBuildFile; fileRef = BD26B68B10D4460590B29216 /* HVShaderClockFaces.m */; };
+		B997EDE3EE9F4B079793DE32 /* HVOverlaysAndApps.m */ = {isa = PBXBuildFile; fileRef = B3275DAFE012443AA5257977 /* HVOverlaysAndApps.m */; };
+		E6D99E932CD142EBB6472FBA /* HVShellOverlays.m */ = {isa = PBXBuildFile; fileRef = 5DFF59BBC91D455F8DA341E4 /* HVShellOverlays.m */; };
+		80279DC205D4466880CAD313 /* HVSandwichShellViewController.m */ = {isa = PBXBuildFile; fileRef = 5B6E9F6859F34E09A7FBCF9E /* HVSandwichShellViewController.m */; };
+		CE21543B9FF14BE79D472E11 /* HVShaders.metal */ = {isa = PBXBuildFile; fileRef = 0DE0897F3A184E8992C49572 /* HVShaders.metal */; };
+		61A718FF28E543AEADECD600 /* HVShaders.metal */ = {isa = PBXBuildFile; fileRef = 0DE0897F3A184E8992C49572 /* HVShaders.metal */; };
+		81A78348ECF5AC3009E8FEEF /* HVMaterialLibrary.h in Sources */ = {isa = PBXBuildFile; fileRef = 6487139C1BFF7E76DD53ED27 /* HVMaterialLibrary.h */; };
+		15A966AFCDB48997C3AAF27A /* HVMaterialLibrary.m in Sources */ = {isa = PBXBuildFile; fileRef = DA01066AB1E869F19A4B6E71 /* HVMaterialLibrary.m */; };
+		CEDA7DE85343B30244C27600 /* HVNativeApps.h in Sources */ = {isa = PBXBuildFile; fileRef = 27B3AD625FC91C2F427CB1B7 /* HVNativeApps.h */; };
+		04C72AE114772147288C849B /* HVNativeApps.m in Sources */ = {isa = PBXBuildFile; fileRef = 29DB18010241A3034A3DC45B /* HVNativeApps.m */; };
+		38ACDA58202F2869F0F0CF46 /* HVWidgetGalleryViewController.h in Sources */ = {isa = PBXBuildFile; fileRef = 42CDAEFB39D1838530050094 /* HVWidgetGalleryViewController.h */; };
+		105B83705A800F8AF78AF453 /* HVWidgetGalleryViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = A4C46C0D046352A33F09333E /* HVWidgetGalleryViewController.m */; };
+		BDCCC86534BA9AC11BD6D008 /* HVMaterials.json in Resources */ = {isa = PBXBuildFile; fileRef = FB95EE0EF8C07A3D6ED51712 /* HVMaterials.json */; };
+		4B15F5B04A8A952E4BF838C3 /* HVFirmwareAssets.h in Sources */ = {isa = PBXBuildFile; fileRef = 13C34A6BC4F3EA4A218D7533 /* HVFirmwareAssets.h */; };
+		168E97B5020B15810F478334 /* HVFirmwareAssets.m in Sources */ = {isa = PBXBuildFile; fileRef = BA09F6BF6CB59DC36C69D93F /* HVFirmwareAssets.m */; };
+		E10E5E86871ED5E784FD8425 /* HVFirmwareSound.h in Sources */ = {isa = PBXBuildFile; fileRef = 7EEB3212D30C260DEF33185B /* HVFirmwareSound.h */; };
+		0E9396899B8129FDF202FD09 /* HVFirmwareSound.m in Sources */ = {isa = PBXBuildFile; fileRef = E17FBEC2D009AEB4B23B8E4F /* HVFirmwareSound.m */; };
+		B26955A56734C7E18AF27805 /* Resources in Resources */ = {isa = PBXBuildFile; fileRef = 042E6AB6EB0A16E074A703B5 /* Resources */; };
+		2CE9DD562F0A5DD460DF82CB /* HVControlGlyphs.h in Sources */ = {isa = PBXBuildFile; fileRef = E535BA23C264B9AF9D9BCA59 /* HVControlGlyphs.h */; };
+		0B7FDD0DC682D67E97B6E660 /* HVControlGlyphs.m in Sources */ = {isa = PBXBuildFile; fileRef = C754AB2F3D366BC687C02696 /* HVControlGlyphs.m */; };
+		45B6C677017F297C014D018D /* AppIcon60x60@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 7065DF855DD4F505FC529AD6 /* AppIcon60x60@2x.png */; };
+		C0314A9A0252016A8494E625 /* AppIcon76x76@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 6EF78D849524F897F219B59C /* AppIcon76x76@2x.png */; };
+		65226F13FD075970C67B1382 /* AppIcon83.5x83.5@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 0004ADC3A6E9A1DF35AA52E0 /* AppIcon83.5x83.5@2x.png */; };
+		5F16EDC52BD866A576C1FA38 /* AppIcon512.png in Resources */ = {isa = PBXBuildFile; fileRef = B93293B3E8469FE05985C644 /* AppIcon512.png */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		9968664CC612EF927CF82E2F /* HVFullApps.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = "HVFullApps.m"; path = "Shell/HVFullApps.m"; sourceTree = "<group>"; };
+		F1C80ACA007E40D85B173D06 /* HVFullApps.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = "HVFullApps.h"; path = "Shell/HVFullApps.h"; sourceTree = "<group>"; };
+		375AE9EA71E9A4D95C56763C /* HVSetupViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = "HVSetupViewController.m"; path = "Shell/HVSetupViewController.m"; sourceTree = "<group>"; };
+		5E221C4762DBF38034E4E93A /* HVSetupViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = "HVSetupViewController.h"; path = "Shell/HVSetupViewController.h"; sourceTree = "<group>"; };
+		8A6D21BA4B5A40ACB3883EE2 /* HomeViewOS17.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = HomeViewOS17.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		C06E46C7B9DA4C62B373FC90 /* main.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = "main.m"; path = "App/main.m"; sourceTree = "<group>"; };
+		3AE904E9EF4C4544AB0399AA /* HVAppDelegate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = "HVAppDelegate.h"; path = "App/HVAppDelegate.h"; sourceTree = "<group>"; };
+		375937EF18F84C438A8DA31D /* HVAppDelegate.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = "HVAppDelegate.m"; path = "App/HVAppDelegate.m"; sourceTree = "<group>"; };
+		B6B513F8E37348668A5C7ECB /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; name = "Info.plist"; path = "App/Info.plist"; sourceTree = "<group>"; };
+		7038A78F7DD74594A3489611 /* HVDesignTokens.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = "HVDesignTokens.h"; path = "Core/HVDesignTokens.h"; sourceTree = "<group>"; };
+		809ED5B00B32439BBD35E654 /* HVDesignTokens.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = "HVDesignTokens.m"; path = "Core/HVDesignTokens.m"; sourceTree = "<group>"; };
+		2A53CF19050842B89A102081 /* HVMetalEngine.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = "HVMetalEngine.h"; path = "Core/HVMetalEngine.h"; sourceTree = "<group>"; };
+		79536E981E604CFAAE7ED9F5 /* HVMetalEngine.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = "HVMetalEngine.m"; path = "Core/HVMetalEngine.m"; sourceTree = "<group>"; };
+		6F36EC8B7D28413E85D253AF /* HVLiquidGlassView.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = "HVLiquidGlassView.h"; path = "Core/HVLiquidGlassView.h"; sourceTree = "<group>"; };
+		95C3486C02DB4CB58597028E /* HVLiquidGlassView.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = "HVLiquidGlassView.m"; path = "Core/HVLiquidGlassView.m"; sourceTree = "<group>"; };
+		87DAE10FABB6428A9F9B55C6 /* HVDataEngine.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = "HVDataEngine.h"; path = "Core/HVDataEngine.h"; sourceTree = "<group>"; };
+		35DE8FE0BC244ADE9971189A /* HVDataEngine.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = "HVDataEngine.m"; path = "Core/HVDataEngine.m"; sourceTree = "<group>"; };
+		B28DFEE14C444713A748CF09 /* HVWidgetSystem.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = "HVWidgetSystem.h"; path = "Widgets/HVWidgetSystem.h"; sourceTree = "<group>"; };
+		6137552A15FE41CD8EA768B2 /* HVWidgetSystem.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = "HVWidgetSystem.m"; path = "Widgets/HVWidgetSystem.m"; sourceTree = "<group>"; };
+		A9C628336FFD477E8700DE7C /* HVFaceBase.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = "HVFaceBase.h"; path = "Faces/HVFaceBase.h"; sourceTree = "<group>"; };
+		712B22AD329A421EB8A8A485 /* HVFaceBase.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = "HVFaceBase.m"; path = "Faces/HVFaceBase.m"; sourceTree = "<group>"; };
+		64CC0708B53B4D8C82E00006 /* HVPrimaryFaces.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = "HVPrimaryFaces.h"; path = "Faces/HVPrimaryFaces.h"; sourceTree = "<group>"; };
+		88CE2F4E20AC464EBE76554A /* HVPrimaryFaces.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = "HVPrimaryFaces.m"; path = "Faces/HVPrimaryFaces.m"; sourceTree = "<group>"; };
+		A41C053519694EE5A13B7D94 /* HVShaderClockFaces.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = "HVShaderClockFaces.h"; path = "Faces/HVShaderClockFaces.h"; sourceTree = "<group>"; };
+		BD26B68B10D4460590B29216 /* HVShaderClockFaces.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = "HVShaderClockFaces.m"; path = "Faces/HVShaderClockFaces.m"; sourceTree = "<group>"; };
+		72EBCD70B8D6409BB3A94EB6 /* HVOverlaysAndApps.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = "HVOverlaysAndApps.h"; path = "Shell/HVOverlaysAndApps.h"; sourceTree = "<group>"; };
+		B3275DAFE012443AA5257977 /* HVOverlaysAndApps.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = "HVOverlaysAndApps.m"; path = "Shell/HVOverlaysAndApps.m"; sourceTree = "<group>"; };
+		C21E722EC687478FA09051A2 /* HVShellOverlays.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = "HVShellOverlays.h"; path = "Shell/HVShellOverlays.h"; sourceTree = "<group>"; };
+		5DFF59BBC91D455F8DA341E4 /* HVShellOverlays.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = "HVShellOverlays.m"; path = "Shell/HVShellOverlays.m"; sourceTree = "<group>"; };
+		B053A102F66B44C9940F181D /* HVSandwichShellViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = "HVSandwichShellViewController.h"; path = "Shell/HVSandwichShellViewController.h"; sourceTree = "<group>"; };
+		5B6E9F6859F34E09A7FBCF9E /* HVSandwichShellViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = "HVSandwichShellViewController.m"; path = "Shell/HVSandwichShellViewController.m"; sourceTree = "<group>"; };
+		0DE0897F3A184E8992C49572 /* HVShaders.metal */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.metal; name = "HVShaders.metal"; path = "Shaders/HVShaders.metal"; sourceTree = "<group>"; };
+		6487139C1BFF7E76DD53ED27 /* HVMaterialLibrary.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = "HVMaterialLibrary.h"; path = "Core/HVMaterialLibrary.h"; sourceTree = "<group>"; };
+		DA01066AB1E869F19A4B6E71 /* HVMaterialLibrary.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = "HVMaterialLibrary.m"; path = "Core/HVMaterialLibrary.m"; sourceTree = "<group>"; };
+		27B3AD625FC91C2F427CB1B7 /* HVNativeApps.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = "HVNativeApps.h"; path = "Shell/HVNativeApps.h"; sourceTree = "<group>"; };
+		29DB18010241A3034A3DC45B /* HVNativeApps.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = "HVNativeApps.m"; path = "Shell/HVNativeApps.m"; sourceTree = "<group>"; };
+		42CDAEFB39D1838530050094 /* HVWidgetGalleryViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = "HVWidgetGalleryViewController.h"; path = "Widgets/HVWidgetGalleryViewController.h"; sourceTree = "<group>"; };
+		A4C46C0D046352A33F09333E /* HVWidgetGalleryViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = "HVWidgetGalleryViewController.m"; path = "Widgets/HVWidgetGalleryViewController.m"; sourceTree = "<group>"; };
+		FB95EE0EF8C07A3D6ED51712 /* HVMaterials.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; name = "HVMaterials.json"; path = "HVMaterials.json"; sourceTree = "<group>"; };
+		13C34A6BC4F3EA4A218D7533 /* HVFirmwareAssets.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = "HVFirmwareAssets.h"; path = "Core/HVFirmwareAssets.h"; sourceTree = "<group>"; };
+		BA09F6BF6CB59DC36C69D93F /* HVFirmwareAssets.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = "HVFirmwareAssets.m"; path = "Core/HVFirmwareAssets.m"; sourceTree = "<group>"; };
+		7EEB3212D30C260DEF33185B /* HVFirmwareSound.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = "HVFirmwareSound.h"; path = "Core/HVFirmwareSound.h"; sourceTree = "<group>"; };
+		E17FBEC2D009AEB4B23B8E4F /* HVFirmwareSound.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = "HVFirmwareSound.m"; path = "Core/HVFirmwareSound.m"; sourceTree = "<group>"; };
+		042E6AB6EB0A16E074A703B5 /* Resources */ = {isa = PBXFileReference; lastKnownFileType = folder; name = "Resources"; path = "App/Resources"; sourceTree = "<group>"; };
+		E535BA23C264B9AF9D9BCA59 /* HVControlGlyphs.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = "HVControlGlyphs.h"; path = "Core/HVControlGlyphs.h"; sourceTree = "<group>"; };
+		C754AB2F3D366BC687C02696 /* HVControlGlyphs.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = "HVControlGlyphs.m"; path = "Core/HVControlGlyphs.m"; sourceTree = "<group>"; };
+		7065DF855DD4F505FC529AD6 /* AppIcon60x60@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "AppIcon60x60@2x.png"; path = "App/Resources/AppIcon60x60@2x.png"; sourceTree = "<group>"; };
+		6EF78D849524F897F219B59C /* AppIcon76x76@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "AppIcon76x76@2x.png"; path = "App/Resources/AppIcon76x76@2x.png"; sourceTree = "<group>"; };
+		0004ADC3A6E9A1DF35AA52E0 /* AppIcon83.5x83.5@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "AppIcon83.5x83.5@2x.png"; path = "App/Resources/AppIcon83.5x83.5@2x.png"; sourceTree = "<group>"; };
+		B93293B3E8469FE05985C644 /* AppIcon512.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; name = "AppIcon512.png"; path = "App/Resources/AppIcon512.png"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		60F5A2E7E6494385AA4FFB88 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		4565291E7BB6425EB607A127 = {
+			isa = PBXGroup;
+			children = (
+				47993DE1F4034067B18E4C5E /* App */,
+				299FC465C1714693A50E2C50 /* Core */,
+				F389BAD42BFE462FAA3D04DB /* Widgets */,
+				447468468E0D466FB8B7745A /* Faces */,
+				555E98B9F6134DF7A1F290CB /* Shell */,
+				18BDD47EE2794A45B3844155 /* Shaders */,
+				AF31C547790D4280B49EE625 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		AF31C547790D4280B49EE625 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				8A6D21BA4B5A40ACB3883EE2 /* HomeViewOS17.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		47993DE1F4034067B18E4C5E /* App */ = {
+			isa = PBXGroup;
+			children = (
+				C06E46C7B9DA4C62B373FC90 /* main.m */,
+				3AE904E9EF4C4544AB0399AA /* HVAppDelegate.h */,
+				375937EF18F84C438A8DA31D /* HVAppDelegate.m */,
+				B6B513F8E37348668A5C7ECB /* Info.plist */,
+				042E6AB6EB0A16E074A703B5 /* Resources */,
+				7065DF855DD4F505FC529AD6 /* AppIcon60x60@2x.png */,
+				6EF78D849524F897F219B59C /* AppIcon76x76@2x.png */,
+				0004ADC3A6E9A1DF35AA52E0 /* AppIcon83.5x83.5@2x.png */,
+				B93293B3E8469FE05985C644 /* AppIcon512.png */,
+			);
+			name = App;
+			sourceTree = "<group>";
+		};
+		299FC465C1714693A50E2C50 /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				7038A78F7DD74594A3489611 /* HVDesignTokens.h */,
+				809ED5B00B32439BBD35E654 /* HVDesignTokens.m */,
+				2A53CF19050842B89A102081 /* HVMetalEngine.h */,
+				79536E981E604CFAAE7ED9F5 /* HVMetalEngine.m */,
+				6F36EC8B7D28413E85D253AF /* HVLiquidGlassView.h */,
+				95C3486C02DB4CB58597028E /* HVLiquidGlassView.m */,
+				87DAE10FABB6428A9F9B55C6 /* HVDataEngine.h */,
+				35DE8FE0BC244ADE9971189A /* HVDataEngine.m */,
+				6487139C1BFF7E76DD53ED27 /* HVMaterialLibrary.h */,
+				DA01066AB1E869F19A4B6E71 /* HVMaterialLibrary.m */,
+				FB95EE0EF8C07A3D6ED51712 /* HVMaterials.json */,
+				13C34A6BC4F3EA4A218D7533 /* HVFirmwareAssets.h */,
+				BA09F6BF6CB59DC36C69D93F /* HVFirmwareAssets.m */,
+				7EEB3212D30C260DEF33185B /* HVFirmwareSound.h */,
+				E17FBEC2D009AEB4B23B8E4F /* HVFirmwareSound.m */,
+				E535BA23C264B9AF9D9BCA59 /* HVControlGlyphs.h */,
+				C754AB2F3D366BC687C02696 /* HVControlGlyphs.m */,
+			);
+			name = Core;
+			sourceTree = "<group>";
+		};
+		F389BAD42BFE462FAA3D04DB /* Widgets */ = {
+			isa = PBXGroup;
+			children = (
+				B28DFEE14C444713A748CF09 /* HVWidgetSystem.h */,
+				6137552A15FE41CD8EA768B2 /* HVWidgetSystem.m */,
+				42CDAEFB39D1838530050094 /* HVWidgetGalleryViewController.h */,
+				A4C46C0D046352A33F09333E /* HVWidgetGalleryViewController.m */,
+			);
+			name = Widgets;
+			sourceTree = "<group>";
+		};
+		447468468E0D466FB8B7745A /* Faces */ = {
+			isa = PBXGroup;
+			children = (
+				A9C628336FFD477E8700DE7C /* HVFaceBase.h */,
+				712B22AD329A421EB8A8A485 /* HVFaceBase.m */,
+				64CC0708B53B4D8C82E00006 /* HVPrimaryFaces.h */,
+				88CE2F4E20AC464EBE76554A /* HVPrimaryFaces.m */,
+				A41C053519694EE5A13B7D94 /* HVShaderClockFaces.h */,
+				BD26B68B10D4460590B29216 /* HVShaderClockFaces.m */,
+			);
+			name = Faces;
+			sourceTree = "<group>";
+		};
+		555E98B9F6134DF7A1F290CB /* Shell */ = {
+			isa = PBXGroup;
+			children = (
+				72EBCD70B8D6409BB3A94EB6 /* HVOverlaysAndApps.h */,
+				B3275DAFE012443AA5257977 /* HVOverlaysAndApps.m */,
+				C21E722EC687478FA09051A2 /* HVShellOverlays.h */,
+				5DFF59BBC91D455F8DA341E4 /* HVShellOverlays.m */,
+				B053A102F66B44C9940F181D /* HVSandwichShellViewController.h */,
+				5B6E9F6859F34E09A7FBCF9E /* HVSandwichShellViewController.m */,
+				27B3AD625FC91C2F427CB1B7 /* HVNativeApps.h */,
+				29DB18010241A3034A3DC45B /* HVNativeApps.m */,
+				9968664CC612EF927CF82E2F /* HVFullApps.m */,
+				F1C80ACA007E40D85B173D06 /* HVFullApps.h */,
+				375AE9EA71E9A4D95C56763C /* HVSetupViewController.m */,
+				5E221C4762DBF38034E4E93A /* HVSetupViewController.h */,
+			);
+			name = Shell;
+			sourceTree = "<group>";
+		};
+		18BDD47EE2794A45B3844155 /* Shaders */ = {
+			isa = PBXGroup;
+			children = (
+				0DE0897F3A184E8992C49572 /* HVShaders.metal */,
+			);
+			name = Shaders;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		59E822B6C1994636A738D260 /* HomeViewOS17 */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C694A297DCF84207B44910F4 /* Build configuration list for PBXNativeTarget "HomeViewOS17" */;
+			buildPhases = (
+				8A83B55444FD4DCB890C5E22 /* Sources */,
+				60F5A2E7E6494385AA4FFB88 /* Frameworks */,
+				F3E0879E2D844D538BC22573 /* Resources */,
+			);
+			buildRules = ();
+			dependencies = ();
+			name = HomeViewOS17;
+			productName = HomeViewOS17;
+			productReference = 8A6D21BA4B5A40ACB3883EE2 /* HomeViewOS17.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		13EBA6F8BA3749DD93EA8D1B /* Project object */ = {
+			isa = PBXProject;
+			attributes = { BuildIndependentTargetsInParallel = 1; LastUpgradeCheck = 1540; };
+			buildConfigurationList = B11972FE36914E369A8A4E77;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (en, Base);
+			mainGroup = 4565291E7BB6425EB607A127;
+			productRefGroup = AF31C547790D4280B49EE625 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (59E822B6C1994636A738D260 /* HomeViewOS17 */,);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		F3E0879E2D844D538BC22573 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				61A718FF28E543AEADECD600 /* HVShaders.metal in Resources */,
+				BDCCC86534BA9AC11BD6D008 /* HVMaterials.json in Resources */,
+				B26955A56734C7E18AF27805 /* Resources in Resources */,
+				45B6C677017F297C014D018D /* AppIcon60x60@2x.png in Resources */,
+				C0314A9A0252016A8494E625 /* AppIcon76x76@2x.png in Resources */,
+				65226F13FD075970C67B1382 /* AppIcon83.5x83.5@2x.png in Resources */,
+				5F16EDC52BD866A576C1FA38 /* AppIcon512.png in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		8A83B55444FD4DCB890C5E22 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				39B393486F56434988BCE0BD /* main.m in Sources */,
+				BCA584418E5641978D39FD96 /* HVAppDelegate.m in Sources */,
+				3A90183AE5954CFF9AF58B4E /* HVDesignTokens.m in Sources */,
+				85C04CFD260444EAA7270BE5 /* HVMetalEngine.m in Sources */,
+				B4F7BEC8CB6840EA88929415 /* HVLiquidGlassView.m in Sources */,
+				96101D12CC8A4DE199110C1F /* HVDataEngine.m in Sources */,
+				6B5C71A368BF41B2BD916946 /* HVWidgetSystem.m in Sources */,
+				3BBD7ADD1EAF4F32AF7374CF /* HVFaceBase.m in Sources */,
+				00ABCCA5040E4B1782E170A6 /* HVPrimaryFaces.m in Sources */,
+				4C6D18E3396943549B6B5ECC /* HVShaderClockFaces.m in Sources */,
+				B997EDE3EE9F4B079793DE32 /* HVOverlaysAndApps.m in Sources */,
+				E6D99E932CD142EBB6472FBA /* HVShellOverlays.m in Sources */,
+				80279DC205D4466880CAD313 /* HVSandwichShellViewController.m in Sources */,
+				CE21543B9FF14BE79D472E11 /* HVShaders.metal in Sources */,
+				81A78348ECF5AC3009E8FEEF /* HVMaterialLibrary.h in Sources */,
+				15A966AFCDB48997C3AAF27A /* HVMaterialLibrary.m in Sources */,
+				CEDA7DE85343B30244C27600 /* HVNativeApps.h in Sources */,
+				04C72AE114772147288C849B /* HVNativeApps.m in Sources */,
+				38ACDA58202F2869F0F0CF46 /* HVWidgetGalleryViewController.h in Sources */,
+				105B83705A800F8AF78AF453 /* HVWidgetGalleryViewController.m in Sources */,
+				4B15F5B04A8A952E4BF838C3 /* HVFirmwareAssets.h in Sources */,
+				168E97B5020B15810F478334 /* HVFirmwareAssets.m in Sources */,
+				E10E5E86871ED5E784FD8425 /* HVFirmwareSound.h in Sources */,
+				0E9396899B8129FDF202FD09 /* HVFirmwareSound.m in Sources */,
+				2CE9DD562F0A5DD460DF82CB /* HVControlGlyphs.h in Sources */,
+				0B7FDD0DC682D67E97B6E660 /* HVControlGlyphs.m in Sources */,
+				F59F249F52B5171564FD7220 /* HVFullApps.m in Sources */,
+				607E5F3869DB255F2DB1EF46 /* HVFullApps.h in Sources */,
+				F9CBE4DD354DDB57D8758F04 /* HVSetupViewController.m in Sources */,
+				15CF4F37391099D1448D9BFB /* HVSetupViewController.h in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		B65A5B4F06644572AC07CFFD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				HEADER_SEARCH_PATHS = ("$(SRCROOT)/Core", "$(SRCROOT)/Widgets", "$(SRCROOT)/Faces", "$(SRCROOT)/Shell", "$(SRCROOT)/App");
+				GCC_OPTIMIZATION_LEVEL = 0;
+			};
+			name = Debug;
+		};
+		6D3BE2E014DB4371BF749C1B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				HEADER_SEARCH_PATHS = ("$(SRCROOT)/Core", "$(SRCROOT)/Widgets", "$(SRCROOT)/Faces", "$(SRCROOT)/Shell", "$(SRCROOT)/App");
+				GCC_OPTIMIZATION_LEVEL = s;
+			};
+			name = Release;
+		};
+		E88E559ECE4A414FA77FFC8A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+
+				INFOPLIST_FILE = App/Info.plist;
+				PRODUCT_BUNDLE_IDENTIFIER = com.arseny.homeviewos17;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				OTHER_LDFLAGS = ("-framework", UIKit, "-framework", QuartzCore, "-framework", Metal, "-framework", CoreMotion, "-framework", AVFoundation, "-framework", HomeKit);
+
+			};
+			name = Debug;
+		};
+		D0F6B163EE5E4A098BAB7980 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+
+				INFOPLIST_FILE = App/Info.plist;
+				PRODUCT_BUNDLE_IDENTIFIER = com.arseny.homeviewos17;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				OTHER_LDFLAGS = ("-framework", UIKit, "-framework", QuartzCore, "-framework", Metal, "-framework", CoreMotion, "-framework", AVFoundation, "-framework", HomeKit);
+
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		B11972FE36914E369A8A4E77 = { isa = XCConfigurationList; buildConfigurations = (B65A5B4F06644572AC07CFFD, 6D3BE2E014DB4371BF749C1B); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+		C694A297DCF84207B44910F4 = { isa = XCConfigurationList; buildConfigurations = (E88E559ECE4A414FA77FFC8A, D0F6B163EE5E4A098BAB7980); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+/* End XCConfigurationList section */
+	};
+	rootObject = 13EBA6F8BA3749DD93EA8D1B /* Project object */;
+}

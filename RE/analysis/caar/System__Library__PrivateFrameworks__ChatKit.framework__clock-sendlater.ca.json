@@ -1,0 +1,205 @@
+{
+ "dir": "System/Library/PrivateFrameworks/ChatKit.framework/clock-sendlater.ca",
+ "index": {
+  "assetManifest": "assetManifest.caml",
+  "documentHeight": 15.0,
+  "documentResizesToView": false,
+  "documentWidth": 15.0,
+  "dynamicGuidesEnabled": true,
+  "geometryFlipped": true,
+  "guidesEnabled": false,
+  "interactiveMouseEventsEnabled": true,
+  "interactiveShowsCursor": true,
+  "interactiveTouchEventsEnabled": false,
+  "loopEnd": Infinity,
+  "loopStart": 0.0,
+  "loopingEnabled": true,
+  "multitouchDisablesMouse": false,
+  "multitouchEnabled": false,
+  "presentationMouseEventsEnabled": true,
+  "presentationShowsCursor": true,
+  "presentationTouchEventsEnabled": false,
+  "publishedObjectNames": [
+   "hour hand",
+   "wetware",
+   "minute hand",
+   "clock bg"
+  ],
+  "rootDocument": "main.caml",
+  "savesWindowFrame": false,
+  "scalesToFitInPlayer": false,
+  "showsTouches": true,
+  "snappingEnabled": true,
+  "timelineMarkers": "[(null)]",
+  "touchesColor": "1 1 0 0.8",
+  "unitsInPixelsInPlayer": true
+ },
+ "root": {
+  "_tag": "CALayer",
+  "attrs": {
+   "allowsEdgeAntialiasing": "1",
+   "allowsGroupOpacity": "1",
+   "bounds": "0 0 15 15",
+   "contentsFormat": "RGBA8",
+   "cornerCurve": "circular",
+   "name": "Root Layer",
+   "position": "7.5 7.5"
+  },
+  "props": {
+   "backgroundColor": {
+    "opacity": "0",
+    "value": "0 0 0"
+   }
+  },
+  "sublayers": [
+   {
+    "_tag": "CATransformLayer",
+    "attrs": {
+     "allowsEdgeAntialiasing": "1",
+     "allowsGroupOpacity": "1",
+     "bounds": "0 0 15 15",
+     "contentsFormat": "RGBA8",
+     "cornerCurve": "circular",
+     "name": "clock",
+     "position": "7.5 7.5"
+    },
+    "props": {},
+    "sublayers": [
+     {
+      "_tag": "CALayer",
+      "attrs": {
+       "id": "wetware",
+       "allowsEdgeAntialiasing": "1",
+       "allowsGroupOpacity": "1",
+       "bounds": "0 0 15 15",
+       "contentsFormat": "RGBA8",
+       "cornerCurve": "circular",
+       "name": "wetware",
+       "position": "7.5 7.5"
+      },
+      "props": {
+       "compositingFilter": {
+        "type": "CAFilter",
+        "filter": "destOut",
+        "name": "destOut"
+       }
+      },
+      "filters": [
+       {
+        "filter": "gaussianBlur",
+        "name": "gaussianBlur",
+        "inputRadius": "0.2",
+        "inputQuality": "default",
+        "inputHardEdges": "0",
+        "_tag": "CAFilter"
+       },
+       {
+        "filter": "alphaThreshold",
+        "name": "alphaThreshold",
+        "inputColor": "1 1 1",
+        "inputAmount": "0.5",
+        "_tag": "CAFilter"
+       }
+      ],
+      "sublayers": [
+       {
+        "_tag": "CATransformLayer",
+        "attrs": {
+         "id": "minute hand",
+         "allowsEdgeAntialiasing": "1",
+         "allowsGroupOpacity": "1",
+         "anchorPoint": "0.5 0",
+         "bounds": "0 0 1.5 6.5",
+         "contentsFormat": "RGBA8",
+         "cornerCurve": "circular",
+         "hidden": "0",
+         "name": "minute hand",
+         "position": "7.5 7.5"
+        },
+        "props": {},
+        "sublayers": []
+       },
+       {
+        "_tag": "CATransformLayer",
+        "attrs": {
+         "id": "hour hand",
+         "allowsEdgeAntialiasing": "1",
+         "allowsGroupOpacity": "1",
+         "anchorPoint": "0.5 0.005",
+         "bounds": "0 0 1.5 5.25",
+         "contentsFormat": "RGBA8",
+         "cornerCurve": "circular",
+         "name": "hour hand",
+         "position": "7.5 7.5",
+         "transform": ""
+        },
+        "props": {},
+        "sublayers": []
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "summary": {
+  "documentWidth": 15.0,
+  "documentHeight": 15.0,
+  "layers": [
+   {
+    "depth": 0,
+    "path": "Root Layer",
+    "tag": "CALayer",
+    "name": "Root Layer",
+    "bounds": "0 0 15 15",
+    "position": "7.5 7.5",
+    "cornerCurve": "circular",
+    "backgroundColor": {
+     "opacity": "0",
+     "value": "0 0 0"
+    }
+   },
+   {
+    "depth": 1,
+    "path": "Root Layer/clock",
+    "tag": "CATransformLayer",
+    "name": "clock",
+    "bounds": "0 0 15 15",
+    "position": "7.5 7.5",
+    "cornerCurve": "circular"
+   },
+   {
+    "depth": 2,
+    "path": "Root Layer/clock/wetware",
+    "tag": "CALayer",
+    "id": "wetware",
+    "name": "wetware",
+    "bounds": "0 0 15 15",
+    "position": "7.5 7.5",
+    "cornerCurve": "circular"
+   },
+   {
+    "depth": 3,
+    "path": "Root Layer/clock/wetware/minute hand",
+    "tag": "CATransformLayer",
+    "id": "minute hand",
+    "name": "minute hand",
+    "bounds": "0 0 1.5 6.5",
+    "position": "7.5 7.5",
+    "cornerCurve": "circular",
+    "hidden": "0"
+   },
+   {
+    "depth": 3,
+    "path": "Root Layer/clock/wetware/hour hand",
+    "tag": "CATransformLayer",
+    "id": "hour hand",
+    "name": "hour hand",
+    "bounds": "0 0 1.5 5.25",
+    "position": "7.5 7.5",
+    "cornerCurve": "circular",
+    "transform": ""
+   }
+  ]
+ }
+}

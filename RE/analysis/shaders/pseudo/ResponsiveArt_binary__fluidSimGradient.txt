@@ -1,0 +1,51 @@
+
+// ===== FUNCTION fluidSimGradient =====
+// args: ptr addrspace(1) %0, ptr addrspace(1) %1, ptr addrspace(1) %2, <2 x i32> noundef %3
+  %5 = get_width_texture_2d(readonly captures(none) %0, 0)
+  %6 = cast<air.convert.f.f32.u.i32>(%5)
+  %7 = ins(undef, [0]=%6)
+  %8 = get_height_texture_2d(readonly captures(none) %0, 0)
+  %9 = cast<air.convert.f.f32.u.i32>(%8)
+  %10 = ins(%7, [1]=%9)
+  %11 = splat (float 1.000000e+00) / %10
+  %12 = cast<air.convert.f.v2f32.u.v2i32>(%3)
+  %13 = %12 + splat (float 5.000000e-01)
+  %14 = %13 * %11
+  %15 = ins(%11, [1]=0.000000e+00)
+  %16 = %14 - %15
+  %17 = sample_texture_2d.v4f16(readonly captures(none) %2, readonly captures(none) @__air_sampler_state, %16, true, zeroinitializer, false, 0.000000e+00, 0.000000e+00, 0)
+  %18 = %17.f0
+  %19 = %18[0]
+  %20 = %14 + %15
+  %21 = sample_texture_2d.v4f16(readonly captures(none) %2, readonly captures(none) @__air_sampler_state, %20, true, zeroinitializer, false, 0.000000e+00, 0.000000e+00, 0)
+  %22 = %21.f0
+  %23 = %22[0]
+  %24 = ins(%11, [0]=0.000000e+00)
+  %25 = %14 - %24
+  %26 = sample_texture_2d.v4f16(readonly captures(none) %2, readonly captures(none) @__air_sampler_state, %25, true, zeroinitializer, false, 0.000000e+00, 0.000000e+00, 0)
+  %27 = %26.f0
+  %28 = %27[0]
+  %29 = %14 + %24
+  %30 = sample_texture_2d.v4f16(readonly captures(none) %2, readonly captures(none) @__air_sampler_state, %29, true, zeroinitializer, false, 0.000000e+00, 0.000000e+00, 0)
+  %31 = %30.f0
+  %32 = %31[0]
+  %33 = sample_texture_2d.v4f16(readonly captures(none) %1, readonly captures(none) @__air_sampler_state, %14, true, zeroinitializer, false, 0.000000e+00, 0.000000e+00, 0)
+  %34 = %33.f0
+  %35 = shufflevector <4 x half> %34, <4 x half> undef, <2 x i32> <i32 0, i32 1>
+  %36 = cast<air.convert.f.v2f32.f.v2f16>(%35)
+  %37 = fpext half %23 to float
+  %38 = fpext half %19 to float
+  %39 = %37 - %38
+  %40 = ins(undef, [0]=%39)
+  %41 = fpext half %32 to float
+  %42 = fpext half %28 to float
+  %43 = %41 - %42
+  %44 = ins(%40, [1]=%43)
+  %45 = %44 * splat (float 5.000000e-01)
+  %46 = %36 - %45
+  %47 = clamp(%46, splat (float -6.550400e+04), splat (float 6.550400e+04))
+  %48 = cast<air.convert.f.v2f16.f.v2f32>(%47)
+  %49 = shufflevector <2 x half> %48, <2 x half> undef, <4 x i32> <i32 0, i32 1, i32 undef, i32 undef>
+  %50 = shufflevector <4 x half> %49, <4 x half> <half undef, half undef, half 0, half 0>, <4 x i32> <i32 0, i32 1, i32 6, i32 7>
+  tail call void @air.write_texture_2d.v4f16(ptr addrspace(1) captures(none) %0, <2 x i32> %3, <4 x half> %50, i32 0, i32 2) #8, !alias.scope !23
+  ret void

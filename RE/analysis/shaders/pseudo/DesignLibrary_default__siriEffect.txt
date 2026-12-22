@@ -1,0 +1,819 @@
+
+// ===== FUNCTION _GLOBAL__sub_I_SiriEffect.metal =====
+// args: 
+  %1 = load i32, ptr addrspace(2) @_Z14siriEffectMode.MTL_FC_INIT_0_i, align 4
+  store i32 %1, ptr addrspace(2) @_ZL14siriEffectMode, align 4, !tbaa !26
+  ret void
+
+// ===== FUNCTION siriEffect =====
+// args: ptr addrspace(1) %0, ptr addrspace(2) noundef readonly align 8 dereferenceable(272) "air-buffer-no-alias" %1, <2 x i32> noundef %2
+  %4 = load i32, ptr addrspace(2) @_ZL14siriEffectMode, align 4
+  switch i32 %4, label %149 [
+  i32 0, label %5
+  i32 1, label %92
+  ]
+
+5:
+  // gep %6 = getelementptr inbounds %struct.SiriWaveUniforms, ptr addrspace(2) %1, i64 0, i32 0, i32 0
+  %7 = load float, ptr addrspace(2) %6, align 8, !tbaa.struct !30
+  // gep %8 = getelementptr inbounds %struct.SiriWaveUniforms, ptr addrspace(2) %1, i64 0, i32 0, i32 1
+  %9 = load float, ptr addrspace(2) %8, align 4, !tbaa.struct !38
+  // gep %10 = getelementptr inbounds %struct.SiriWaveUniforms, ptr addrspace(2) %1, i64 0, i32 0, i32 2
+  %11 = load float, ptr addrspace(2) %10, align 8, !tbaa.struct !39
+  // gep %12 = getelementptr inbounds %struct.SiriWaveUniforms, ptr addrspace(2) %1, i64 0, i32 0, i32 3
+  %13 = load float, ptr addrspace(2) %12, align 4, !tbaa.struct !40
+  // gep %14 = getelementptr inbounds %struct.SiriWaveUniforms, ptr addrspace(2) %1, i64 0, i32 0, i32 4
+  %15 = load float, ptr addrspace(2) %14, align 8, !tbaa.struct !41
+  // gep %16 = getelementptr inbounds %struct.SiriWaveUniforms, ptr addrspace(2) %1, i64 0, i32 0, i32 5
+  %17 = load <2 x float>, ptr addrspace(2) %16, align 8, !tbaa.struct !42
+  // gep %18 = getelementptr inbounds %struct.SiriWaveUniforms, ptr addrspace(2) %1, i64 0, i32 0, i32 6
+  %19 = load <2 x float>, ptr addrspace(2) %18, align 8, !tbaa.struct !43
+  // gep %20 = getelementptr inbounds %struct.SiriWaveUniforms, ptr addrspace(2) %1, i64 0, i32 1, i32 0
+  %21 = load float, ptr addrspace(2) %20, align 8, !tbaa.struct !44
+  // gep %22 = getelementptr inbounds %struct.SiriWaveUniforms, ptr addrspace(2) %1, i64 0, i32 1, i32 1
+  %23 = load float, ptr addrspace(2) %22, align 4, !tbaa.struct !45
+  // gep %24 = getelementptr inbounds %struct.SiriWaveUniforms, ptr addrspace(2) %1, i64 0, i32 1, i32 2
+  %25 = load float, ptr addrspace(2) %24, align 8, !tbaa.struct !46
+  // gep %26 = getelementptr inbounds %struct.SiriWaveUniforms, ptr addrspace(2) %1, i64 0, i32 1, i32 3
+  %27 = load float, ptr addrspace(2) %26, align 4, !tbaa.struct !47
+  // gep %28 = getelementptr inbounds %struct.SiriWaveUniforms, ptr addrspace(2) %1, i64 0, i32 1, i32 4
+  %29 = load float, ptr addrspace(2) %28, align 8, !tbaa.struct !48
+  // gep %30 = getelementptr inbounds %struct.SiriWaveUniforms, ptr addrspace(2) %1, i64 0, i32 1, i32 5
+  %31 = load float, ptr addrspace(2) %30, align 4, !tbaa.struct !49
+  // gep %32 = getelementptr inbounds %struct.SiriWaveUniforms, ptr addrspace(2) %1, i64 0, i32 1, i32 6
+  %33 = load float, ptr addrspace(2) %32, align 8, !tbaa.struct !50
+  // gep %34 = getelementptr inbounds %struct.SiriWaveUniforms, ptr addrspace(2) %1, i64 0, i32 1, i32 7
+  %35 = load float, ptr addrspace(2) %34, align 4, !tbaa.struct !51
+  // gep %36 = getelementptr inbounds %struct.SiriWaveUniforms, ptr addrspace(2) %1, i64 0, i32 1, i32 8
+  %37 = load float, ptr addrspace(2) %36, align 8, !tbaa.struct !52
+  // gep %38 = getelementptr inbounds %struct.SiriWaveUniforms, ptr addrspace(2) %1, i64 0, i32 1, i32 9
+  %39 = load float, ptr addrspace(2) %38, align 4, !tbaa.struct !53
+  // gep %40 = getelementptr inbounds %struct.SiriWaveUniforms, ptr addrspace(2) %1, i64 0, i32 1, i32 10
+  %41 = load float, ptr addrspace(2) %40, align 8, !tbaa.struct !54
+  // gep %42 = getelementptr inbounds %struct.SiriWaveUniforms, ptr addrspace(2) %1, i64 0, i32 1, i32 11
+  %43 = load float, ptr addrspace(2) %42, align 4, !tbaa.struct !55
+  // gep %44 = getelementptr inbounds %struct.SiriWaveUniforms, ptr addrspace(2) %1, i64 0, i32 1, i32 12
+  %45 = load float, ptr addrspace(2) %44, align 8, !tbaa.struct !56
+  // gep %46 = getelementptr inbounds %struct.SiriWaveUniforms, ptr addrspace(2) %1, i64 0, i32 1, i32 13
+  %47 = load float, ptr addrspace(2) %46, align 4, !tbaa.struct !57
+  // gep %48 = getelementptr inbounds %struct.SiriWaveUniforms, ptr addrspace(2) %1, i64 0, i32 1, i32 14
+  %49 = load float, ptr addrspace(2) %48, align 8, !tbaa.struct !58
+  // gep %50 = getelementptr inbounds %struct.SiriWaveUniforms, ptr addrspace(2) %1, i64 0, i32 1, i32 15
+  %51 = load float, ptr addrspace(2) %50, align 4, !tbaa.struct !59
+  // gep %52 = getelementptr inbounds %struct.SiriWaveUniforms, ptr addrspace(2) %1, i64 0, i32 1, i32 16
+  %53 = load float, ptr addrspace(2) %52, align 8, !tbaa.struct !60
+  // gep %54 = getelementptr inbounds %struct.SiriWaveUniforms, ptr addrspace(2) %1, i64 0, i32 1, i32 17
+  %55 = load float, ptr addrspace(2) %54, align 4, !tbaa.struct !61
+  // gep %56 = getelementptr inbounds %struct.SiriWaveUniforms, ptr addrspace(2) %1, i64 0, i32 1, i32 18
+  %57 = load float, ptr addrspace(2) %56, align 8, !tbaa.struct !62
+  // gep %58 = getelementptr inbounds %struct.SiriWaveUniforms, ptr addrspace(2) %1, i64 0, i32 1, i32 19
+  %59 = load float, ptr addrspace(2) %58, align 4, !tbaa.struct !63
+  // gep %60 = getelementptr inbounds %struct.SiriWaveUniforms, ptr addrspace(2) %1, i64 0, i32 1, i32 20
+  %61 = load float, ptr addrspace(2) %60, align 8, !tbaa.struct !64
+  // gep %62 = getelementptr inbounds %struct.SiriWaveUniforms, ptr addrspace(2) %1, i64 0, i32 1, i32 21
+  %63 = load float, ptr addrspace(2) %62, align 4, !tbaa.struct !65
+  // gep %64 = getelementptr inbounds %struct.SiriWaveUniforms, ptr addrspace(2) %1, i64 0, i32 1, i32 22
+  %65 = load float, ptr addrspace(2) %64, align 8, !tbaa.struct !66
+  // gep %66 = getelementptr inbounds %struct.SiriWaveUniforms, ptr addrspace(2) %1, i64 0, i32 1, i32 23
+  %67 = load float, ptr addrspace(2) %66, align 4, !tbaa.struct !67
+  // gep %68 = getelementptr inbounds %struct.SiriWaveUniforms, ptr addrspace(2) %1, i64 0, i32 1, i32 24
+  %69 = load float, ptr addrspace(2) %68, align 8, !tbaa.struct !68
+  // gep %70 = getelementptr inbounds %struct.SiriWaveUniforms, ptr addrspace(2) %1, i64 0, i32 1, i32 25
+  %71 = load float, ptr addrspace(2) %70, align 4, !tbaa.struct !69
+  // gep %72 = getelementptr inbounds %struct.SiriWaveUniforms, ptr addrspace(2) %1, i64 0, i32 1, i32 26
+  %73 = load float, ptr addrspace(2) %72, align 8, !tbaa.struct !70
+  // gep %74 = getelementptr inbounds %struct.SiriWaveUniforms, ptr addrspace(2) %1, i64 0, i32 1, i32 27
+  %75 = load float, ptr addrspace(2) %74, align 4, !tbaa.struct !71
+  // gep %76 = getelementptr inbounds %struct.SiriWaveUniforms, ptr addrspace(2) %1, i64 0, i32 1, i32 28
+  %77 = load float, ptr addrspace(2) %76, align 8, !tbaa.struct !72
+  // gep %78 = getelementptr inbounds %struct.SiriWaveUniforms, ptr addrspace(2) %1, i64 0, i32 1, i32 29
+  %79 = load float, ptr addrspace(2) %78, align 4, !tbaa.struct !73
+  // gep %80 = getelementptr inbounds %struct.SiriWaveUniforms, ptr addrspace(2) %1, i64 0, i32 1, i32 30
+  %81 = load float, ptr addrspace(2) %80, align 8, !tbaa.struct !74
+  // gep %82 = getelementptr inbounds %struct.SiriWaveUniforms, ptr addrspace(2) %1, i64 0, i32 1, i32 31
+  %83 = load float, ptr addrspace(2) %82, align 4, !tbaa.struct !75
+  // gep %84 = getelementptr inbounds %struct.SiriWaveUniforms, ptr addrspace(2) %1, i64 0, i32 1, i32 32
+  %85 = load float, ptr addrspace(2) %84, align 8, !tbaa.struct !76
+  // gep %86 = getelementptr inbounds %struct.SiriWaveUniforms, ptr addrspace(2) %1, i64 0, i32 1, i32 33
+  %87 = load float, ptr addrspace(2) %86, align 4, !tbaa.struct !77
+  // gep %88 = getelementptr inbounds %struct.SiriWaveUniforms, ptr addrspace(2) %1, i64 0, i32 1, i32 34
+  %89 = load float, ptr addrspace(2) %88, align 8, !tbaa.struct !78
+  // gep %90 = getelementptr inbounds %struct.SiriWaveUniforms, ptr addrspace(2) %1, i64 0, i32 1, i32 35
+  %91 = load float, ptr addrspace(2) %90, align 4, !tbaa.struct !79
+  tail call fastcc void @_Z12siriWaveCoreN5metal9texture2dIDhLNS_6accessE2ELNS_16memory_coherenceE0EvEE18SiriEffectUniforms12WaveUniformsDv2_j(ptr addrspace(1) %0, float %7, float %9, float %11, float %13, float %15, <2 x float> %17, <2 x float> %19, float %21, float %23, float %25, float %27, float %29, float %31, float %33, float %35, float %37, float %39, float %41, float %43, float %45, float %47, float %49, float %51, float %53, float %55, float %57, float %59, float %61, float %63, float %65, float %67, float %69, float %71, float %73, float %75, float %77, float %79, float %81, float %83, float %85, float %87, float %89, float %91, <2 x i32> noundef %2) #7
+  br label %149
+
+92:
+  // gep %93 = getelementptr inbounds %struct.SiriWaveUniforms, ptr addrspace(2) %1, i64 0, i32 0, i32 0
+  %94 = load float, ptr addrspace(2) %93, align 8, !tbaa.struct !30
+  // gep %95 = getelementptr inbounds %struct.SiriWaveUniforms, ptr addrspace(2) %1, i64 0, i32 0, i32 1
+  %96 = load float, ptr addrspace(2) %95, align 4, !tbaa.struct !38
+  // gep %97 = getelementptr inbounds %struct.SiriWaveUniforms, ptr addrspace(2) %1, i64 0, i32 0, i32 2
+  %98 = load float, ptr addrspace(2) %97, align 8, !tbaa.struct !39
+  // gep %99 = getelementptr inbounds %struct.SiriWaveUniforms, ptr addrspace(2) %1, i64 0, i32 0, i32 3
+  %100 = load float, ptr addrspace(2) %99, align 4, !tbaa.struct !40
+  // gep %101 = getelementptr inbounds %struct.SiriWaveUniforms, ptr addrspace(2) %1, i64 0, i32 0, i32 4
+  %102 = load float, ptr addrspace(2) %101, align 8, !tbaa.struct !41
+  // gep %103 = getelementptr inbounds %struct.SiriWaveUniforms, ptr addrspace(2) %1, i64 0, i32 0, i32 5
+  %104 = load <2 x float>, ptr addrspace(2) %103, align 8, !tbaa.struct !42
+  // gep %105 = getelementptr inbounds %struct.SiriWaveUniforms, ptr addrspace(2) %1, i64 0, i32 0, i32 6
+  %106 = load <2 x float>, ptr addrspace(2) %105, align 8, !tbaa.struct !43
+  // gep %107 = getelementptr inbounds %struct.SiriWaveUniforms, ptr addrspace(2) %1, i64 0, i32 2, i32 0
+  %108 = load float, ptr addrspace(2) %107, align 8, !tbaa.struct !59
+  // gep %109 = getelementptr inbounds %struct.SiriWaveUniforms, ptr addrspace(2) %1, i64 0, i32 2, i32 1
+  %110 = load float, ptr addrspace(2) %109, align 4, !tbaa.struct !60
+  // gep %111 = getelementptr inbounds %struct.SiriWaveUniforms, ptr addrspace(2) %1, i64 0, i32 2, i32 2
+  %112 = load float, ptr addrspace(2) %111, align 8, !tbaa.struct !61
+  // gep %113 = getelementptr inbounds %struct.SiriWaveUniforms, ptr addrspace(2) %1, i64 0, i32 2, i32 3
+  %114 = load float, ptr addrspace(2) %113, align 4, !tbaa.struct !62
+  // gep %115 = getelementptr inbounds %struct.SiriWaveUniforms, ptr addrspace(2) %1, i64 0, i32 2, i32 4
+  %116 = load float, ptr addrspace(2) %115, align 8, !tbaa.struct !63
+  // gep %117 = getelementptr inbounds %struct.SiriWaveUniforms, ptr addrspace(2) %1, i64 0, i32 2, i32 5
+  %118 = load float, ptr addrspace(2) %117, align 4, !tbaa.struct !64
+  // gep %119 = getelementptr inbounds %struct.SiriWaveUniforms, ptr addrspace(2) %1, i64 0, i32 2, i32 6
+  %120 = load float, ptr addrspace(2) %119, align 8, !tbaa.struct !65
+  // gep %121 = getelementptr inbounds %struct.SiriWaveUniforms, ptr addrspace(2) %1, i64 0, i32 2, i32 7
+  %122 = load float, ptr addrspace(2) %121, align 4, !tbaa.struct !66
+  // gep %123 = getelementptr inbounds %struct.SiriWaveUniforms, ptr addrspace(2) %1, i64 0, i32 2, i32 8
+  %124 = load float, ptr addrspace(2) %123, align 8, !tbaa.struct !67
+  // gep %125 = getelementptr inbounds %struct.SiriWaveUniforms, ptr addrspace(2) %1, i64 0, i32 2, i32 9
+  %126 = load float, ptr addrspace(2) %125, align 4, !tbaa.struct !68
+  // gep %127 = getelementptr inbounds %struct.SiriWaveUniforms, ptr addrspace(2) %1, i64 0, i32 2, i32 10
+  %128 = load float, ptr addrspace(2) %127, align 8, !tbaa.struct !69
+  // gep %129 = getelementptr inbounds %struct.SiriWaveUniforms, ptr addrspace(2) %1, i64 0, i32 2, i32 11
+  %130 = load float, ptr addrspace(2) %129, align 4, !tbaa.struct !70
+  // gep %131 = getelementptr inbounds %struct.SiriWaveUniforms, ptr addrspace(2) %1, i64 0, i32 2, i32 12
+  %132 = load float, ptr addrspace(2) %131, align 8, !tbaa.struct !71
+  // gep %133 = getelementptr inbounds %struct.SiriWaveUniforms, ptr addrspace(2) %1, i64 0, i32 2, i32 13
+  %134 = load float, ptr addrspace(2) %133, align 4, !tbaa.struct !72
+  // gep %135 = getelementptr inbounds %struct.SiriWaveUniforms, ptr addrspace(2) %1, i64 0, i32 2, i32 14
+  %136 = load float, ptr addrspace(2) %135, align 8, !tbaa.struct !73
+  // gep %137 = getelementptr inbounds %struct.SiriWaveUniforms, ptr addrspace(2) %1, i64 0, i32 2, i32 15
+  %138 = load float, ptr addrspace(2) %137, align 4, !tbaa.struct !74
+  // gep %139 = getelementptr inbounds %struct.SiriWaveUniforms, ptr addrspace(2) %1, i64 0, i32 2, i32 16
+  %140 = load float, ptr addrspace(2) %139, align 8, !tbaa.struct !75
+  // gep %141 = getelementptr inbounds %struct.SiriWaveUniforms, ptr addrspace(2) %1, i64 0, i32 2, i32 17
+  %142 = load float, ptr addrspace(2) %141, align 4, !tbaa.struct !76
+  // gep %143 = getelementptr inbounds %struct.SiriWaveUniforms, ptr addrspace(2) %1, i64 0, i32 2, i32 18
+  %144 = load float, ptr addrspace(2) %143, align 8, !tbaa.struct !77
+  // gep %145 = getelementptr inbounds %struct.SiriWaveUniforms, ptr addrspace(2) %1, i64 0, i32 2, i32 19
+  %146 = load float, ptr addrspace(2) %145, align 4, !tbaa.struct !78
+  // gep %147 = getelementptr inbounds %struct.SiriWaveUniforms, ptr addrspace(2) %1, i64 0, i32 2, i32 20
+  %148 = load float, ptr addrspace(2) %147, align 8, !tbaa.struct !79
+  tail call fastcc void @_Z17siriFluidDotsCoreN5metal9texture2dIDhLNS_6accessE2ELNS_16memory_coherenceE0EvEE18SiriEffectUniforms17FluidDotsUniformsDv2_j(ptr addrspace(1) %0, float %94, float %96, float %98, float %100, float %102, <2 x float> %104, <2 x float> %106, float %108, float %110, float %112, float %114, float %116, float %118, float %120, float %122, float %124, float %126, float %128, float %130, float %132, float %134, float %136, float %138, float %140, float %142, float %144, float %146, float %148, <2 x i32> noundef %2) #7
+  br label %149
+
+149:
+  ret void
+
+// ===== FUNCTION _Z17siriFluidDotsCoreN5metal9texture2dIDhLNS_6accessE2ELNS_16memory_coherenceE0EvEE18SiriEffectUniforms17FluidDotsUniformsDv2_j =====
+// args: ptr addrspace(1) %0, float %1, float %2, float %3, float %4, float %5, <2 x float> %6, <2 x float> %7, float %8, float %9, float %10, float %11, float %12, float %13, float %14, float %15, float %16, float %17, float %18, float %19, float %20, float %21, float %22, float %23, float %24, float %25, float %26, float %27, float %28, <2 x i32> noundef %29
+  %31 = alloca [6 x float], align 4
+  %32 = alloca [6 x <2 x float>], align 8
+  %33 = alloca [6 x <2 x float>], align 8
+  %34 = alloca [6 x float], align 4
+  %35 = %29[0]
+  %36 = %6[0]
+  %37 = cast<air.convert.u.i32.f.f32>(%36)
+  %38 = %35 ult %37
+  br i1 %38, label %39, label %238
+
+39:
+  %40 = %29[1]
+  %41 = %6[1]
+  %42 = cast<air.convert.u.i32.f.f32>(%41)
+  %43 = %40 ult %42
+  br i1 %43, label %44, label %238
+
+44:
+  %45 = fmin(%36, %41)
+  %46 = %45 * 5.000000e-01
+  %47 = cast<air.convert.f.v2f32.u.v2i32>(%29)
+  %48 = ins(undef, [0]=%46)
+  %49 = shufflevector <2 x float> %48, <2 x float> undef, <2 x i32> zeroinitializer
+  %50 = %7 + splat (float -5.000000e-01)
+  %51 = %36 / %46
+  %52 = ins(<2 x float> <float undef, float 2.000000e+00>, [0]=%51)
+  %53 = %52 * %50
+  %54 = %26 * %5
+  %55 = fmax(%54, 0.001)
+  %56 = ins(undef, [0]=%55)
+  %57 = shufflevector <2 x float> %56, <2 x float> undef, <2 x i32> zeroinitializer
+  %58 = %55 * %45
+  %59 = fmod(%1, 62.83185)
+  %60 = %59 * %8
+  %61 = bitcast ptr %31 to ptr
+  call void @llvm.lifetime.start.p0(ptr %31)
+  %62 = getelementptr inbounds [6 x float], ptr %31, i64 0, i64 0
+  store float %14, ptr %62, align 4, !tbaa !31
+  %63 = getelementptr inbounds [6 x float], ptr %31, i64 0, i64 1
+  store float %15, ptr %63, align 4, !tbaa !31
+  %64 = getelementptr inbounds [6 x float], ptr %31, i64 0, i64 2
+  store float %16, ptr %64, align 4, !tbaa !31
+  %65 = getelementptr inbounds [6 x float], ptr %31, i64 0, i64 3
+  store float %17, ptr %65, align 4, !tbaa !31
+  %66 = getelementptr inbounds [6 x float], ptr %31, i64 0, i64 4
+  store float %18, ptr %66, align 4, !tbaa !31
+  %67 = getelementptr inbounds [6 x float], ptr %31, i64 0, i64 5
+  store float %19, ptr %67, align 4, !tbaa !31
+  %68 = bitcast ptr %32 to ptr
+  call void @llvm.lifetime.start.p0(ptr %32)
+  %69 = bitcast ptr %33 to ptr
+  call void @llvm.lifetime.start.p0(ptr %33)
+  %70 = bitcast ptr %34 to ptr
+  call void @llvm.lifetime.start.p0(ptr %34)
+  %71 = cos(1.570796)
+  %72 = sin(1.570796)
+  %73 = fmax(%20, 0.001)
+  %74 = ins(undef, [0]=%9)
+  %75 = ins(undef, [0]=%27)
+  %76 = %75 * %74
+  %77 = shufflevector <2 x float> %76, <2 x float> undef, <2 x i32> zeroinitializer
+  %78 = %27 * %11
+  br label %90
+
+79:
+  %80 = %6 * splat (float -5.000000e-01)
+  %81 = %80 + splat (float 5.000000e-01)
+  %82 = %81 + %47
+  %83 = %82 / %49
+  %84 = %83 - %53
+  %85 = %84 / %57
+  %86 = %12 ugt 1.000000e-04
+  %87 = %13 ugt 1.000000e-04
+  %88 = %12 * 2.500000e-01
+  %89 = %13 * 2.500000e-01
+  br label %150
+
+90:
+  %91 = phi(i32 [ 0, %44 ], [ %135, %90 ])
+  %92 = cast<air.convert.f.f32.s.i32>(%91)
+  %93 = %92 * 1.047198
+  %94 = %93 + %60
+  %95 = cos(%94)
+  %96 = ins(undef, [0]=%95)
+  %97 = sin(%94)
+  %98 = ins(%96, [1]=%97)
+  %99 = %95 * %71
+  %100 = %97 * %72
+  %101 = %99 - %100
+  %102 = ins(undef, [0]=%101)
+  %103 = %95 * %72
+  %104 = %97 * %71
+  %105 = %104 + %103
+  %106 = ins(%102, [1]=%105)
+  %107 = %92 * %21
+  %108 = %107 + %1
+  %109 = %108 / %73
+  %110 = fract(%109)
+  %111 = %110 * 6.283185
+  %112 = cos(%111)
+  %113 = %112 * 5.000000e-01
+  %114 = 5.000000e-01 - %113
+  %115 = mix(%22, %23, %114)
+  %116 = zext i32 %91 to i64
+  %117 = getelementptr inbounds [6 x float], ptr %31, i64 0, i64 %116
+  %118 = load float, ptr %117, align 4
+  %119 = %118 * 2.000000e+00
+  %120 = 1.000000e+00 - %119
+  %121 = ins(undef, [0]=%120)
+  %122 = shufflevector <2 x float> %121, <2 x float> undef, <2 x i32> zeroinitializer
+  %123 = %77 * %98
+  %124 = %123 * %122
+  %125 = %78 * %115
+  %126 = ins(undef, [0]=%125)
+  %127 = shufflevector <2 x float> %126, <2 x float> undef, <2 x i32> zeroinitializer
+  %128 = %127 * %106
+  %129 = %124 - %128
+  %130 = getelementptr inbounds [6 x <2 x float>], ptr %32, i64 0, i64 %116
+  store <2 x float> %129, ptr %130, align 8, !tbaa !31
+  %131 = %124 + %128
+  %132 = getelementptr inbounds [6 x <2 x float>], ptr %33, i64 0, i64 %116
+  store <2 x float> %131, ptr %132, align 8, !tbaa !31
+  %133 = %115 * %10
+  %134 = getelementptr inbounds [6 x float], ptr %34, i64 0, i64 %116
+  store float %133, ptr %134, align 4, !tbaa !31
+  %135 = %91 + 1
+  %136 = %135 eq 6
+  br i1 %136, label %79, label %90, !llvm.loop !80
+
+137:
+  %138 = 2.000000e+00 / %58
+  %139 = %196 + %138
+  %140 = %138 * 2.000000e+00
+  %141 = %139 / %140
+  %142 = clamp(%141, 0.000000e+00, 1.000000e+00)
+  %143 = %142 * %142
+  %144 = %142 * 2.000000e+00
+  %145 = 3.000000e+00 - %144
+  %146 = %143 * %145
+  %147 = 1.000000e+00 - %146
+  %148 = saturate(%147)
+  %149 = %28 ogt 5.000000e-01
+  br i1 %149, label %223, label %226
+
+150:
+  %151 = phi(float [ 1.000000e+09, %79 ], [ %196, %195 ])
+  %152 = phi(float [ 0.000000e+00, %79 ], [ %220, %195 ])
+  %153 = phi(i32 [ 0, %79 ], [ %221, %195 ])
+  %154 = zext i32 %153 to i64
+  %155 = getelementptr inbounds [6 x <2 x float>], ptr %32, i64 0, i64 %154
+  %156 = load <2 x float>, ptr %155, align 8
+  %157 = %85 - %156
+  %158 = dot(%157, %157)
+  %159 = sqrt(%158)
+  %160 = getelementptr inbounds [6 x float], ptr %34, i64 0, i64 %154
+  %161 = load float, ptr %160, align 4
+  %162 = %159 - %161
+  %163 = getelementptr inbounds [6 x <2 x float>], ptr %33, i64 0, i64 %154
+  %164 = load <2 x float>, ptr %163, align 8
+  %165 = %85 - %164
+  %166 = dot(%165, %165)
+  %167 = sqrt(%166)
+  %168 = %167 - %161
+  br i1 %86, label %171, label %169
+
+169:
+  %170 = fmin(%162, %168)
+  br label %181
+
+171:
+  %172 = %159 - %167
+  %173 = fabs(%172)
+  %174 = %12 - %173
+  %175 = fmax(%174, 0.000000e+00)
+  %176 = %175 / %12
+  %177 = fmin(%162, %168)
+  %178 = %176 * %176
+  %179 = %178 * %88
+  %180 = %177 - %179
+  br label %181
+
+181:
+  %182 = phi(float [ %170, %169 ], [ %180, %171 ])
+  br i1 %87, label %185, label %183
+
+183:
+  %184 = fmin(%151, %182)
+  br label %195
+
+185:
+  %186 = %151 - %182
+  %187 = fabs(%186)
+  %188 = %13 - %187
+  %189 = fmax(%188, 0.000000e+00)
+  %190 = %189 / %13
+  %191 = fmin(%151, %182)
+  %192 = %190 * %190
+  %193 = %192 * %89
+  %194 = %191 - %193
+  br label %195
+
+195:
+  %196 = phi(float [ %184, %183 ], [ %194, %185 ])
+  %197 = fmax(%162, 0.000000e+00)
+  %198 = %161 * %24
+  %199 = fmax(%198, 1.000000e-04)
+  %200 = %197 / %199
+  %201 = %200 + 1.000000e+00
+  %202 = %200 * 0.1666667
+  %203 = saturate(%202)
+  %204 = %203 * %203
+  %205 = %204 * %204
+  %206 = 1.000000e+00 - %205
+  %207 = %206 / %201
+  %208 = %207 * %207
+  %209 = %208 + %152
+  %210 = fmax(%168, 0.000000e+00)
+  %211 = %210 / %199
+  %212 = %211 + 1.000000e+00
+  %213 = %211 * 0.1666667
+  %214 = saturate(%213)
+  %215 = %214 * %214
+  %216 = %215 * %215
+  %217 = 1.000000e+00 - %216
+  %218 = %217 / %212
+  %219 = %218 * %218
+  %220 = %209 + %219
+  %221 = %153 + 1
+  %222 = %221 eq 6
+  br i1 %222, label %137, label %150, !llvm.loop !82
+
+223:
+  %224 = fptrunc float %148 to half
+  %225 = ins(<4 x half> <half 0, half 0, half 0, half undef>, [3]=%224)
+  tail call void @air.write_texture_2d.v4f16(ptr addrspace(1) captures(none) %0, <2 x i32> %29, <4 x half> %225, i32 0, i32 2) #9
+  br label %237
+
+226:
+  %227 = %148 * 4.000000e+00
+  %228 = %220 * %25
+  %229 = %227 + %228
+  %230 = -%229
+  %231 = exp(%230)
+  %232 = 1.000000e+00 - %231
+  %233 = fptrunc float %232 to half
+  %234 = ins(undef, [0]=%233)
+  %235 = shufflevector <3 x half> %234, <3 x half> undef, <4 x i32> <i32 0, i32 0, i32 0, i32 undef>
+  %236 = ins(%235, [3]=%233)
+  tail call void @air.write_texture_2d.v4f16(ptr addrspace(1) captures(none) %0, <2 x i32> %29, <4 x half> %236, i32 0, i32 2) #9
+  br label %237
+
+237:
+  call void @llvm.lifetime.end.p0(ptr %34)
+  call void @llvm.lifetime.end.p0(ptr %33)
+  call void @llvm.lifetime.end.p0(ptr %32)
+  call void @llvm.lifetime.end.p0(ptr %31)
+  br label %238
+
+238:
+  ret void
+
+// ===== FUNCTION _Z12siriWaveCoreN5metal9texture2dIDhLNS_6accessE2ELNS_16memory_coherenceE0EvEE18SiriEffectUniforms12WaveUniformsDv2_j =====
+// args: ptr addrspace(1) %0, float %1, float %2, float %3, float %4, float %5, <2 x float> %6, <2 x float> %7, float %8, float %9, float %10, float %11, float %12, float %13, float %14, float %15, float %16, float %17, float %18, float %19, float %20, float %21, float %22, float %23, float %24, float %25, float %26, float %27, float %28, float %29, float %30, float %31, float %32, float %33, float %34, float %35, float %36, float %37, float %38, float %39, float %40, float %41, float %42, float %43, <2 x i32> noundef %44
+  %46 = alloca [4 x <2 x float>], align 8
+  %47 = alloca [3 x <3 x float>], align 16
+  %48 = alloca [3 x <3 x float>], align 16
+  %49 = alloca [3 x float], align 4
+  %50 = %44[0]
+  %51 = %6[0]
+  %52 = cast<air.convert.u.i32.f.f32>(%51)
+  %53 = %50 ult %52
+  br i1 %53, label %54, label %386
+
+54:
+  %55 = %44[1]
+  %56 = %6[1]
+  %57 = cast<air.convert.u.i32.f.f32>(%56)
+  %58 = %55 ult %57
+  br i1 %58, label %59, label %386
+
+59:
+  %60 = fmod(%12, 62.83185)
+  %61 = saturate(%33)
+  %62 = saturate(%34)
+  %63 = saturate(%35)
+  %64 = saturate(%2)
+  %65 = %15 * 0.01
+  %66 = %17 * 0.01
+  %67 = %62 * %42
+  %68 = %67 + %21
+  %69 = %23 * 0.01
+  %70 = %61 * 0.01
+  %71 = %70 * %36
+  %72 = %71 + %8
+  %73 = fmax(0.3, %8)
+  %74 = fmin(%72, %73)
+  %75 = %61 * %38
+  %76 = %62 * %41
+  %77 = %63 * %43
+  %78 = fmax(4.000000e+00, %14)
+  %79 = %74 * %64
+  %80 = %40 + %37
+  %81 = %70 * %80
+  %82 = %81 + %66
+  %83 = fmax(0.2, %66)
+  %84 = fmin(%82, %83)
+  %85 = %61 * %39
+  %86 = %62 + %61
+  %87 = %86 + %63
+  %88 = %87 * %27
+  %89 = %88 + 1.000000e+00
+  %90 = fmin(%89, 1.250000e+00)
+  %91 = %62 * 1.000000e+01
+  %92 = %61 * 1.400000e+01
+  %93 = %65 + 1.000000e-04
+  %94 = mix(0.1, %66, %64)
+  %95 = mix(0.1, %84, %64)
+  %96 = 1.000000e+00 - %64
+  %97 = %13 * %5
+  %98 = %51 / %56
+  %99 = fmax(%32, 1.000000e-04)
+  %100 = bitcast ptr %46 to ptr
+  call void @llvm.lifetime.start.p0(ptr %46)
+  %101 = getelementptr inbounds [4 x <2 x float>], ptr %46, i64 0, i64 0
+  store <2 x float> <float -1.250000e-01, float -3.750000e-01>, ptr %101, align 8
+  %102 = getelementptr inbounds [4 x <2 x float>], ptr %46, i64 0, i64 1
+  store <2 x float> <float 3.750000e-01, float -1.250000e-01>, ptr %102, align 8
+  %103 = getelementptr inbounds [4 x <2 x float>], ptr %46, i64 0, i64 2
+  store <2 x float> <float -3.750000e-01, float 1.250000e-01>, ptr %103, align 8
+  %104 = getelementptr inbounds [4 x <2 x float>], ptr %46, i64 0, i64 3
+  store <2 x float> <float 1.250000e-01, float 3.750000e-01>, ptr %104, align 8
+  %105 = bitcast ptr %47 to ptr
+  call void @llvm.lifetime.start.p0(ptr %47)
+  %106 = getelementptr inbounds [3 x <3 x float>], ptr %47, i64 0, i64 0
+  store <3 x float> splat (float 0.14), ptr %106, align 16, !tbaa !31
+  %107 = getelementptr inbounds [3 x <3 x float>], ptr %47, i64 0, i64 1
+  store <3 x float> splat (float 0.075), ptr %107, align 16, !tbaa !31
+  %108 = getelementptr inbounds [3 x <3 x float>], ptr %47, i64 0, i64 2
+  store <3 x float> splat (float 0.302), ptr %108, align 16, !tbaa !31
+  %109 = bitcast ptr %48 to ptr
+  call void @llvm.lifetime.start.p0(ptr %48)
+  %110 = ins(undef, [0]=%64)
+  %111 = shufflevector <3 x float> %110, <3 x float> undef, <3 x i32> zeroinitializer
+  br label %175
+
+112:
+  %113 = %60 * %11
+  %114 = %68 * 1.000000e-04
+  %115 = %24 * 0.01
+  %116 = %75 + %14
+  %117 = %116 + %76
+  %118 = %117 + %77
+  %119 = fmin(%118, %78)
+  %120 = %119 * %64
+  %121 = %85 + %16
+  %122 = %121 * 0.01
+  %123 = %10 * 0.01
+  %124 = %123 * %25
+  %125 = %124 * %90
+  %126 = %123 * %26
+  %127 = %126 * %90
+  %128 = %91 + 4.000000e+00
+  %129 = %92 + 4.000000e+00
+  %130 = mix(0.1, %93, %64)
+  %131 = mix(0.1, %122, %64)
+  %132 = mix(%128, 1.000000e+00, %64)
+  %133 = %96 * %129
+  %134 = fmax(%97, 0.01)
+  %135 = fmax(%98, 1.000000e+00)
+  %136 = mix(0.14, %3, %64)
+  %137 = bitcast ptr %49 to ptr
+  call void @llvm.lifetime.start.p0(ptr %49)
+  %138 = getelementptr inbounds [3 x float], ptr %49, i64 0, i64 0
+  store float -0.6, ptr %138, align 4, !tbaa !31
+  %139 = getelementptr inbounds [3 x float], ptr %49, i64 0, i64 1
+  store float 0.000000e+00, ptr %139, align 4, !tbaa !31
+  %140 = getelementptr inbounds [3 x float], ptr %49, i64 0, i64 2
+  store float 1.000000e+00, ptr %140, align 4, !tbaa !31
+  %141 = %134 * %56
+  %142 = 4.000000e+00 / %141
+  %143 = cast<air.convert.f.v2f32.u.v2i32>(%44)
+  %144 = %143 + splat (float 5.000000e-01)
+  %145 = %7 * splat (float 2.000000e+00)
+  %146 = %145 + splat (float -1.000000e+00)
+  %147 = ins(<2 x float> <float undef, float 1.000000e+00>, [0]=%98)
+  %148 = %146 * %147
+  %149 = ins(undef, [0]=%134)
+  %150 = <float 1.000000e+00, float undef> / %149
+  %151 = shufflevector <2 x float> %150, <2 x float> undef, <2 x i32> zeroinitializer
+  %152 = ins(<3 x float> <float undef, float undef, float 0.000000e+00>, [0]=%125)
+  %153 = ins(%152, [1]=%127)
+  %154 = ins(undef, [0]=%95)
+  %155 = shufflevector <3 x float> %154, <3 x float> undef, <3 x i32> zeroinitializer
+  %156 = ins(undef, [0]=%131)
+  %157 = shufflevector <3 x float> %156, <3 x float> undef, <3 x i32> zeroinitializer
+  %158 = fmax(%22, 1.000000e-04)
+  %159 = ins(undef, [0]=%158)
+  %160 = shufflevector <3 x float> %159, <3 x float> undef, <3 x i32> zeroinitializer
+  %161 = ins(undef, [0]=%114)
+  %162 = %154 * %161
+  %163 = shufflevector <3 x float> %162, <3 x float> undef, <3 x i32> zeroinitializer
+  %164 = ins(undef, [0]=%69)
+  %165 = fmax(%115, 1.000000e-04)
+  %166 = ins(undef, [0]=%165)
+  %167 = shufflevector <3 x float> %166, <3 x float> undef, <3 x i32> zeroinitializer
+  %168 = %110 * %164
+  %169 = shufflevector <3 x float> %168, <3 x float> undef, <3 x i32> zeroinitializer
+  %170 = ins(undef, [0]=%132)
+  %171 = shufflevector <3 x float> %170, <3 x float> undef, <3 x i32> zeroinitializer
+  %172 = %23 * 0.005
+  %173 = %172 * %64
+  %174 = %94 * 5.000000e-01
+  br label %186
+
+175:
+  %176 = phi(<3 x float> [ zeroinitializer, %59 ], [ %183, %175 ])
+  %177 = phi(i32 [ 0, %59 ], [ %184, %175 ])
+  %178 = zext i32 %177 to i64
+  %179 = getelementptr inbounds [3 x <3 x float>], ptr %47, i64 0, i64 %178
+  %180 = load <3 x float>, ptr %179, align 16
+  %181 = mix(splat (float 1.000000e+00), %180, %111)
+  %182 = getelementptr inbounds [3 x <3 x float>], ptr %48, i64 0, i64 %178
+  store <3 x float> %181, ptr %182, align 16, !tbaa !31
+  %183 = %181 + %176
+  %184 = %177 + 1
+  %185 = %184 eq 3
+  br i1 %185, label %112, label %175, !llvm.loop !83
+
+186:
+  %187 = phi(<2 x float> [ <float -1.250000e-01, float -3.750000e-01>, %112 ], [ %330, %326 ])
+  %188 = phi(<3 x float> [ zeroinitializer, %112 ], [ %264, %326 ])
+  %189 = phi(i32 [ 0, %112 ], [ %265, %326 ])
+  %190 = phi(i32 [ 0, %112 ], [ %327, %326 ])
+  %191 = %144 + %187
+  %192 = %191 * splat (float 2.000000e+00)
+  %193 = %192 / %6
+  %194 = %193 + splat (float -1.000000e+00)
+  %195 = %194[0]
+  %196 = %195 * %98
+  %197 = ins(%194, [0]=%196)
+  %198 = %197 - %148
+  %199 = %198 * %151
+  %200 = dot(%199, %199)
+  %201 = sqrt(%200)
+  %202 = %201 - %136
+  %203 = fmax(%202, 0.000000e+00)
+  %204 = %199[0]
+  %205 = %204 / %135
+  %206 = %205 * %29
+  %207 = fabs(%206)
+  %208 = fmin(%207, 1.000000e+00)
+  %209 = %208 * 1.570796
+  %210 = cos(%209)
+  %211 = %205 * %30
+  %212 = fabs(%211)
+  %213 = fmin(%212, 1.000000e+00)
+  %214 = %213 * 1.570796
+  %215 = cos(%214)
+  %216 = %205 * %31
+  %217 = pow(%216, 2.000000e+00)
+  %218 = %217 + 1.000000e+00
+  %219 = %205 * %99
+  %220 = atan(%219)
+  %221 = %220 * %135
+  %222 = %221 / %99
+  %223 = %215 * %215
+  %224 = %223 * %79
+  %225 = %222 * %9
+  %226 = %225 + %113
+  %227 = sin(%226)
+  %228 = %210 * %210
+  %229 = %228 * %79
+  %230 = %229 * %227
+  %231 = %222 * %10
+  %232 = %231 + %113
+  %233 = ins(undef, [0]=%224)
+  %234 = shufflevector <3 x float> %233, <3 x float> undef, <3 x i32> zeroinitializer
+  %235 = ins(undef, [0]=%203)
+  %236 = shufflevector <3 x float> %235, <3 x float> undef, <3 x i32> zeroinitializer
+  %237 = shufflevector <2 x float> %199, <2 x float> undef, <3 x i32> <i32 1, i32 1, i32 1>
+  %238 = ins(undef, [0]=%230)
+  %239 = shufflevector <3 x float> %238, <3 x float> undef, <3 x i32> zeroinitializer
+  br label %267
+
+240:
+  %241 = %317 / %183
+  %242 = %199[1]
+  %243 = %242 - %230
+  %244 = fabs(%243)
+  %245 = mix(%203, %244, %64)
+  %246 = %245 + %130
+  %247 = %245 * 0.02
+  %248 = %247 * %247
+  %249 = %248 + 1.000000e+00
+  %250 = 1.000000e+00 / %249
+  %251 = mix(%250, 1.000000e+00, %64)
+  %252 = %251 + %133
+  %253 = %174 * %252
+  %254 = %253 / %246
+  %255 = ins(undef, [0]=%254)
+  %256 = shufflevector <3 x float> %255, <3 x float> undef, <3 x i32> zeroinitializer
+  %257 = %245 + %165
+  %258 = %173 / %257
+  %259 = ins(undef, [0]=%258)
+  %260 = shufflevector <3 x float> %259, <3 x float> undef, <3 x i32> zeroinitializer
+  %261 = %260 + %241
+  %262 = %261 + %256
+  %263 = pow(%262, splat (float 1.500000e+00))
+  %264 = %263 + %188
+  %265 = %189 + 1
+  %266 = %190 eq 0
+  br i1 %266, label %320, label %323
+
+267:
+  %268 = phi(<3 x float> [ zeroinitializer, %186 ], [ %317, %267 ])
+  %269 = phi(float [ 1.000000e+09, %186 ], [ %290, %267 ])
+  %270 = phi(i32 [ 0, %186 ], [ %318, %267 ])
+  %271 = zext i32 %270 to i64
+  %272 = getelementptr inbounds [3 x float], ptr %49, i64 0, i64 %271
+  %273 = load float, ptr %272, align 4
+  %274 = %120 * %273
+  %275 = %274 / %218
+  %276 = %232 + %275
+  %277 = ins(undef, [0]=%276)
+  %278 = shufflevector <3 x float> %277, <3 x float> undef, <3 x i32> zeroinitializer
+  %279 = %278 + %153
+  %280 = sin(%279)
+  %281 = %280 * %234
+  %282 = %237 - %281
+  %283 = fabs(%282)
+  %284 = mix(%236, %283, %111)
+  %285 = %284[0]
+  %286 = %284[1]
+  %287 = %284[2]
+  %288 = fmin(%286, %287)
+  %289 = fmin(%285, %288)
+  %290 = fmin(%269, %289)
+  %291 = %284 + %157
+  %292 = %284 * splat (float 0.02)
+  %293 = %292 * %292
+  %294 = %293 + splat (float 1.000000e+00)
+  %295 = splat (float 1.000000e+00) / %294
+  %296 = mix(%295, splat (float 1.000000e+00), %111)
+  %297 = %296 * %155
+  %298 = %297 / %291
+  %299 = fmin(%239, %281)
+  %300 = fmax(%239, %281)
+  %301 = %237 - %300
+  %302 = %299 - %237
+  %303 = fmax(%301, %302)
+  %304 = fmax(zeroinitializer, %303)
+  %305 = %304 + %160
+  %306 = %163 / %305
+  %307 = fmin(%306, splat (float 5.000000e-01))
+  %308 = %307 * %111
+  %309 = %284 + %167
+  %310 = %169 / %309
+  %311 = %298 + %310
+  %312 = %311 + %308
+  %313 = getelementptr inbounds [3 x <3 x float>], ptr %48, i64 0, i64 %271
+  %314 = load <3 x float>, ptr %313, align 16
+  %315 = %314 * %171
+  %316 = %315 * %312
+  %317 = %316 + %268
+  %318 = %270 + 1
+  %319 = %318 eq 3
+  br i1 %319, label %240, label %267, !llvm.loop !84
+
+320:
+  %321 = fmin(%290, %245)
+  %322 = %321 ule %142
+  br i1 %322, label %326, label %331
+
+323:
+  %324 = %190 + 1
+  %325 = %190 ult 3
+  br i1 %325, label %326, label %331
+
+326:
+  %327 = phi(i32 [ %324, %323 ], [ 1, %320 ])
+  %328 = zext i32 %327 to i64
+  %329 = getelementptr inbounds [4 x <2 x float>], ptr %46, i64 0, i64 %328
+  %330 = load <2 x float>, ptr %329, align 8
+  br label %186, !llvm.loop !85
+
+331:
+  %332 = cast<air.convert.f.f32.s.i32>(%265)
+  %333 = ins(undef, [0]=%332)
+  %334 = shufflevector <3 x float> %333, <3 x float> undef, <3 x i32> zeroinitializer
+  %335 = %144 * splat (float 2.000000e+00)
+  %336 = %335 / %6
+  %337 = %336 + splat (float -1.000000e+00)
+  %338 = %337[0]
+  %339 = %338 * %98
+  %340 = ins(%337, [0]=%339)
+  %341 = %340 - %148
+  %342 = shufflevector <2 x float> %149, <2 x float> undef, <2 x i32> zeroinitializer
+  %343 = %341 / %342
+  %344 = %343[0]
+  %345 = %343[1]
+  %346 = fabs(%345)
+  %347 = clamp(%19, 0.000000e+00, 1.000000e+00)
+  %348 = clamp(%20, 0.000000e+00, 1.000000e+00)
+  %349 = fmax(%347, 1.000000e-04)
+  %350 = %346 + -1.000000e+00
+  %351 = %350 + %348
+  %352 = -%349
+  %353 = %351 / %352
+  %354 = clamp(%353, 0.000000e+00, 1.000000e+00)
+  %355 = %354 * %354
+  %356 = %354 * 2.000000e+00
+  %357 = 3.000000e+00 - %356
+  %358 = %355 * %357
+  %359 = %344 * %18
+  %360 = %359 / %135
+  %361 = pow(%360, 2.000000e+00)
+  %362 = -%361
+  %363 = exp(%362)
+  %364 = %358 * %363
+  %365 = mix(1.000000e+00, %364, %64)
+  %366 = ins(undef, [0]=%365)
+  %367 = shufflevector <3 x float> %366, <3 x float> undef, <3 x i32> zeroinitializer
+  %368 = %367 * %264
+  %369 = %368 / %334
+  %370 = dot(%369, <float 0.2126, float 0.7152, float 0.0722>)
+  %371 = ins(undef, [0]=%370)
+  %372 = shufflevector <3 x float> %371, <3 x float> undef, <3 x i32> zeroinitializer
+  %373 = ins(undef, [0]=%28)
+  %374 = shufflevector <3 x float> %373, <3 x float> undef, <3 x i32> zeroinitializer
+  %375 = mix(%372, %369, %374)
+  %376 = fmax(%375, zeroinitializer)
+  %377 = mix(zeroinitializer, %376, %111)
+  %378 = cast<air.convert.f.v3f16.f.v3f32>(%377)
+  %379 = %378[0]
+  %380 = %378[1]
+  %381 = %378[2]
+  %382 = fmax(%380, %381)
+  %383 = fmax(%379, %382)
+  %384 = shufflevector <3 x half> %378, <3 x half> undef, <4 x i32> <i32 0, i32 1, i32 2, i32 undef>
+  %385 = ins(%384, [3]=%383)
+  tail call void @air.write_texture_2d.v4f16(ptr addrspace(1) captures(none) %0, <2 x i32> %44, <4 x half> %385, i32 0, i32 2) #9
+  call void @llvm.lifetime.end.p0(ptr %49)
+  call void @llvm.lifetime.end.p0(ptr %48)
+  call void @llvm.lifetime.end.p0(ptr %47)
+  call void @llvm.lifetime.end.p0(ptr %46)
+  br label %386
+
+386:
+  ret void

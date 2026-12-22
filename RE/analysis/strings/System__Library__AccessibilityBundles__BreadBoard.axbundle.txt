@@ -1,0 +1,3 @@
+# Bundle: System/Library/AccessibilityBundles/BreadBoard.axbundle
+# Files: Accessibility.strings, Accessibility.stringsdict
+# Keys: 0

@@ -1,0 +1,79 @@
+
+// ===== FUNCTION spectralRings =====
+// args: ptr addrspace(1) %0, ptr addrspace(2) noundef readonly align 8 captures(none) dereferenceable(112) "air-buffer-no-alias" %1, <2 x i32> noundef %2
+  %4 = %2[0]
+  %5 = get_width_texture_2d(readonly captures(none) %0, 0)
+  %6 = %4 ult %5
+  br i1 %6, label %7, label %71
+
+7:
+  %8 = %2[1]
+  %9 = get_height_texture_2d(readonly captures(none) %0, 0)
+  %10 = %8 ult %9
+  br i1 %10, label %11, label %71
+
+11:
+  %13 = u.size  // <2 x float> @8
+  %14 = %13[0]
+  %15 = %14 * 2.000000e+00
+  %16 = %13[1]
+  %17 = %16 * 2.000000e+00
+  %18 = fmax(%15, %17)
+  %19 = cast<air.convert.f.v2f32.u.v2i32>(%2)
+  %20 = ins(undef, [0]=%18)
+  %21 = shufflevector <2 x float> %20, <2 x float> undef, <2 x i32> zeroinitializer
+  %22 = %19 / %21
+  %23 = %22 + splat (float -5.000000e-01)
+  br label %24
+
+24:
+  %25 = phi(<3 x half> [ splat (half 1), %11 ], [ %63, %24 ])
+  %26 = phi(i32 [ 0, %11 ], [ %64, %24 ])
+  %27 = zext i32 %26 to i64
+  %29 = u.ringPositions  // <2 x float> @16
+  %31 = u.ringPositions  // <2 x float> @16
+  %33 = u.ringPositions  // <2 x float> @16
+  %34 = %23 - %29
+  %35 = dot(%34, %34)
+  %36 = sqrt(%35)
+  %37 = %23 - %31
+  %38 = dot(%37, %37)
+  %39 = sqrt(%38)
+  %40 = %23 - %33
+  %41 = dot(%40, %40)
+  %42 = sqrt(%41)
+  %43 = fptrunc float %36 to half
+  %44 = ins(undef, [0]=%43)
+  %45 = fptrunc float %39 to half
+  %46 = ins(%44, [1]=%45)
+  %47 = fptrunc float %42 to half
+  %48 = ins(%46, [2]=%47)
+  %49 = %48 + splat (half -0.3000488)
+  %50 = %49 * splat (half 13.34375)
+  %51 = clamp(%50, zeroinitializer, splat (half 1))
+  %52 = %51 * %51
+  %53 = %51 * splat (half 2)
+  %54 = splat (half 3) - %53
+  %55 = %52 * %54
+  %56 = %49 * splat (half -13.32031)
+  %57 = clamp(%56, zeroinitializer, splat (half 1))
+  %58 = %57 * splat (half 2)
+  %59 = splat (half 3) - %58
+  %60 = %57 * %57
+  %61 = %60 * %59
+  %62 = %61 + %55
+  %63 = %62 * %25
+  %64 = %26 + 1
+  %65 = %64 eq 4
+  br i1 %65, label %66, label %24, !llvm.loop !32
+
+66:
+  %67 = splat (half 1) - %63
+  %68 = dot(%67, <half 0.2990723, half 0.5869141, half 0.1140137>)
+  %69 = shufflevector <3 x half> %67, <3 x half> undef, <4 x i32> <i32 0, i32 1, i32 2, i32 undef>
+  %70 = ins(%69, [3]=%68)
+  tail call void @air.write_texture_2d.v4f16(ptr addrspace(1) captures(none) %0, <2 x i32> %2, <4 x half> %70, i32 0, i32 2) #6, !alias.scope !22, !noalias !25
+  br label %71
+
+71:
+  ret void

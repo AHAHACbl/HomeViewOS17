@@ -1,0 +1,15 @@
+# Bundle: Applications/MobileSafari.app
+# Files: InfoPlist.strings, Localizable.strings, Localizable.stringsdict
+# Keys: 12
+%@ Doesn’t Recognize You = %@ Doesn’t Recognize You
+%@ needs to recognize you to show Start Page Content = %@ needs to recognize you to show Start Page Content
+All (Cloud Tabs Section) = All
+All Devices (Cloud Tabs Section) = All Devices
+InfoPlist.strings:CFBundleDisplayName = Safari
+InfoPlist.strings:CFBundleName = Safari
+InfoPlist.strings:NSLocationUsageDescription = Websites you visit may request your location.
+Search or enter a website = Search or enter a website
+Start using Safari to see your personalized home page. = Start using Safari to see your personalized home page.
+Try Again = Try Again
+You can continue using Safari, but if you’d like to get your personal content, you’ll need to confirm your identity. = You can continue using Safari, but if you’d like to get your personal content, you’ll need to confirm your identity.
+iCloud Tabs (Navigation Bar Title) = iCloud Tabs

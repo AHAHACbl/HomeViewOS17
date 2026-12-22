@@ -1,0 +1,37 @@
+# Bundle: Applications/World Clock.app
+# Files: Localizable.strings
+# Keys: 34
+ = 
+%@ = %@
+%@  = %@ 
+%@%@ = %1$@%2$@
+AX_SUNRISE_DESCRIPTION = Sunrise
+AX_SUNSET_DESCRIPTION = Sunset
+Add = Add
+Add World Clock city = Add World Clock city
+Adds a city to World Clock. = Adds a city to World Clock.
+CITY_NAME = CITY_NAME
+Choose a City = Choose a City
+City = City
+City name to add to World Clock. = City name to add to World Clock.
+City name to remove from World Clock. = City name to remove from World Clock.
+Close = Close
+Current location = Current location
+I couldn't find %@ in World Clock. = I couldn't find %@ in World Clock.
+OPEN_WORLD_CLOCKS_CITY = Show City in World Clock
+Okay, I've added %@ to World Clock. = Okay, I've added %@ to World Clock.
+Okay, I've removed %@ from World Clock. = Okay, I've removed %@ from World Clock.
+PLACEMARK = Placemark Object
+Remove World Clock city = Remove World Clock city
+Remove city = Remove city
+Removes a city to World Clock. = Removes a city to World Clock.
+Search city = Search city
+TIME_ZONE_IDENTIFIER = Time Zone Identifier
+Today = Today
+Tomorrow = Tomorrow
+WORLD_CLOCKS = World Clock App
+WORLD_CLOCKS_COMPONENT = World Clock Sections
+WORLD_CLOCKS_MAP = World Clock Map View
+WORLD_CLOCK_CITY = WORLD_CLOCK_CITY
+World Clock = World Clock
+Yesterday = Yesterday

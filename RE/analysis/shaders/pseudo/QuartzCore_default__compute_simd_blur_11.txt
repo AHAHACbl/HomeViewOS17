@@ -1,0 +1,75 @@
+
+// ===== FUNCTION compute_simd_blur_11 =====
+// args: %"struct.metal::_imageblock_base.449" %0, ptr addrspace(1) %1, ptr addrspace(1) %2, ptr addrspace(2) noundef align 4 dereferenceable(20) "air-buffer-no-alias" %3, ptr addrspace(2) noundef "air-buffer-no-alias" %4, <2 x i16> noundef %5, <2 x i16> noundef %6, <2 x i16> noundef %7, i16 noundef %8, i16 noundef %9
+  tail call fastcc void @_Z17compute_simd_blurILt11EEvN5metal10imageblockI16ComputeColorDataNS0_26imageblock_layout_explicitEvEENS0_9texture2dIDhLNS0_6accessE1ELNS0_16memory_coherenceE0EvEENS5_IDhLS6_2ELS7_0EvEERU11MTLconstantKN2CA3OGL5Metal23ComputeSIMDBlurUniformsEPU11MTLconstantKDhDv2_tSI_SI_tt(%"struct.metal::_imageblock_base.449" %0, ptr addrspace(1) %1, ptr addrspace(1) %2, ptr addrspace(2) noundef align 4 dereferenceable(20) %3, ptr addrspace(2) noundef %4, <2 x i16> noundef %5, <2 x i16> noundef %6, <2 x i16> noundef %7, i16 noundef zeroext %8, i16 noundef zeroext %9) #8
+  ret void
+
+// ===== FUNCTION _Z17compute_simd_blurILt11EEvN5metal10imageblockI16ComputeColorDataNS0_26imageblock_layout_explicitEvEENS0_9texture2dIDhLNS0_6accessE1ELNS0_16memory_coherenceE0EvEENS5_IDhLS6_2ELS7_0EvEERU11MTLconstantKN2CA3OGL5Metal23ComputeSIMDBlurUniformsEPU11MTLconstantKDhDv2_tSI_SI_tt =====
+// args: %"struct.metal::_imageblock_base.449" %0, ptr addrspace(1) %1, ptr addrspace(1) %2, ptr addrspace(2) noundef align 4 dereferenceable(20) %3, ptr addrspace(2) noundef %4, <2 x i16> noundef %5, <2 x i16> noundef %6, <2 x i16> noundef %7, i16 noundef zeroext %8, i16 noundef zeroext %9
+  %11 = getelementptr inbounds %"struct.CA::OGL::Metal::ComputeSIMDBlurUniforms.451", ptr addrspace(2) %3, i64 0, i32 4
+  %12 = load i16, ptr addrspace(2) %11, align 4
+  %13 = %12 ne 0
+  %14 = %13 ? %8 : %9
+  %15 = ins(undef, [0]=%14)
+  %16 = %13 ? %9 : %8
+  %17 = ins(%15, [1]=%16)
+  %18 = getelementptr inbounds %"struct.CA::OGL::Metal::ComputeSIMDBlurUniforms.451", ptr addrspace(2) %3, i64 0, i32 3
+  %19 = load <2 x i16>, ptr addrspace(2) %18, align 4
+  %20 = %19 * %7
+  %21 = getelementptr inbounds %"struct.CA::OGL::Metal::ComputeSIMDBlurUniforms.451", ptr addrspace(2) %3, i64 0, i32 0
+  %22 = load <2 x i16>, ptr addrspace(2) %21, align 4
+  %23 = %22 + %20
+  %24 = %23 + %17
+  %25 = get_read_sampler()
+  %26 = read_texture_2d.i16.v4f16(readonly captures(none) %1, %25, %24, zeroinitializer, 0, 1)
+  %27 = freeze { <4 x half>, i8 } %26
+  %28 = %27.f0
+  %29 = getelementptr inbounds %"struct.CA::OGL::Metal::ComputeSIMDBlurUniforms.451", ptr addrspace(2) %3, i64 0, i32 2
+  %30 = load <2 x i16>, ptr addrspace(2) %29, align 4
+  %31 = %24 + %30
+  %32 = read_texture_2d.i16.v4f16(readonly captures(none) %1, %25, %31, zeroinitializer, 0, 1)
+  %33 = %32.f0
+  %34 = get_simdgroup_size.i16()
+  br label %50
+
+35:
+  %36 = getelementptr inbounds %"struct.CA::OGL::Metal::ComputeSIMDBlurUniforms.451", ptr addrspace(2) %3, i64 0, i32 5
+  %37 = load half, ptr addrspace(2) %36, align 2
+  %38 = ins(undef, [0]=%37)
+  %39 = shufflevector <3 x half> %38, <3 x half> undef, <3 x i32> zeroinitializer
+  %40 = shufflevector <4 x half> %59, <4 x half> undef, <3 x i32> <i32 0, i32 1, i32 2>
+  %41 = %39 * %40
+  %42 = shufflevector <3 x half> %41, <3 x half> undef, <4 x i32> <i32 0, i32 1, i32 2, i32 undef>
+  %43 = shufflevector <4 x half> %42, <4 x half> %59, <4 x i32> <i32 0, i32 1, i32 2, i32 7>
+  %44 = imageblock_data(%17, 0, 0)
+  %45 = bitcast ptr addrspace(4) %44 to ptr addrspace(4)
+  store <4 x half> %43, ptr addrspace(4) %45, align 8, !tbaa !36
+  tail call void @air.wg.barrier(i32 8, i32 5, i32 1) #13
+  %46 = %6[0]
+  %47 = %6[1]
+  %48 = %46 | %47
+  %49 = %48 eq 0
+  br i1 %49, label %62, label %65
+
+50:
+  %51 = phi(<4 x half> [ zeroinitializer, %10 ], [ %59, %50 ])
+  %52 = phi(i16 [ 0, %10 ], [ %60, %50 ])
+  %53 = zext i16 %52 to i64
+  %54 = getelementptr inbounds half, ptr addrspace(2) %4, i64 %53
+  %55 = load half, ptr addrspace(2) %54, align 2
+  %56 = ins(undef, [0]=%55)
+  %57 = shufflevector <4 x half> %56, <4 x half> undef, <4 x i32> zeroinitializer
+  %58 = simd_shuffle_and_fill_down.v4f16(%28, %33, %52, %34)
+  %59 = fma(%57, %58, %51)
+  %60 = %52 + 1
+  %61 = %60 eq 11
+  br i1 %61, label %35, label %50, !llvm.loop !39
+
+62:
+  %63 = %7 shl splat (i16 5)
+  %64 = imageblock_data(zeroinitializer, 0, 0)
+  tail call void @air.write_imageblock_slice_to_texture_2d.i16.v4f16(ptr addrspace(1) captures(none) %2, ptr addrspace(4) captures(none) %64, i1 true, <2 x i16> zeroinitializer, <2 x i16> splat (i16 32), <2 x i16> %63, i16 0, i1 false, i32 2) #14
+  br label %65
+
+65:
+  ret void

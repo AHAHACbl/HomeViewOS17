@@ -1,0 +1,5 @@
+# Bundle: System/Library/PrivateFrameworks/TVSystemPanelUI.framework
+# Files: Localizable.strings
+# Keys: 2
+OFF = Off
+ON = On

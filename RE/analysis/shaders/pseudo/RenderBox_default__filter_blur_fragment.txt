@@ -1,0 +1,672 @@
+
+// ===== FUNCTION _GLOBAL__sub_I_shader_filter_blur.metal =====
+// args: 
+  %1 = load <4 x i32>, ptr addrspace(2) @_ZN2RB6Shader8Constant13_shader_stateE.MTL_FC_INIT_0_Dv4_j, align 16
+  %2 = %1[0]
+  %3 = %1[1]
+  %4 = %1[2]
+  %5 = %1[3]
+  store i32 %2, ptr addrspace(2) @_ZN2RB6Shader8ConstantL12shader_stateE.0.137, align 4, !tbaa.struct !39
+  store i32 %3, ptr addrspace(2) @_ZN2RB6Shader8ConstantL12shader_stateE.1.136, align 4, !tbaa.struct !46
+  store i32 %4, ptr addrspace(2) @_ZN2RB6Shader8ConstantL12shader_stateE.2.135, align 4, !tbaa.struct !47
+  store i32 %5, ptr addrspace(2) @_ZN2RB6Shader8ConstantL12shader_stateE.3.134, align 4, !tbaa.struct !48
+  %6 = trunc i32 %5 to i8
+  %7 = %6 lshr 6
+  %8 = %7 & 1
+  %9 = %2 & 983040
+  %10 = %9 eq 589824
+  %11 = zext i1 %10 to i8
+  %12 = %2 lshr 21
+  %13 = trunc i32 %12 to i8
+  %14 = %13 & 1
+  %15 = normalize_function_constant_predicate.i8(%14)
+  store i8 %15, ptr addrspace(2) @__metal_implicit_fc_pred_0.14, align 1
+  %16 = normalize_function_constant_predicate.i8(%8)
+  store i8 %16, ptr addrspace(2) @__metal_implicit_fc_pred_1.15, align 1
+  %17 = normalize_function_constant_predicate.i8(%11)
+  store i8 %17, ptr addrspace(2) @__metal_implicit_fc_pred_2.16, align 1
+  ret void
+
+// ===== FUNCTION filter_blur_fragment =====
+// args: <4 x float> %0, ptr addrspace(2) noundef readonly align 4 captures(none) dereferenceable(160) "air-buffer-no-alias" %1, ptr addrspace(1) readonly %2, ptr addrspace(1) readonly captures(none) %3, <2 x float> noundef %4, <4 x half> noundef %5
+  %7 = load i32, ptr addrspace(2) @_ZN2RB6Shader8ConstantL12shader_stateE.0.137, align 4, !tbaa.struct !39
+  %8 = load i32, ptr addrspace(2) @_ZN2RB6Shader8ConstantL12shader_stateE.1.136, align 4, !tbaa.struct !46
+  %9 = load i32, ptr addrspace(2) @_ZN2RB6Shader8ConstantL12shader_stateE.2.135, align 4, !tbaa.struct !47
+  %10 = load i32, ptr addrspace(2) @_ZN2RB6Shader8ConstantL12shader_stateE.3.134, align 4, !tbaa.struct !48
+  %11 = getelementptr inbounds %"struct.RB::Shader::FilterGlobals.25", ptr addrspace(2) %1, i64 0, i32 0, i32 0, i64 0, i64 0
+  %12 = load float, ptr addrspace(2) %11, align 4, !tbaa.struct !49
+  %13 = getelementptr inbounds %"struct.RB::Shader::FilterGlobals.25", ptr addrspace(2) %1, i64 0, i32 0, i32 0, i64 0, i64 1
+  %14 = load float, ptr addrspace(2) %13, align 4, !tbaa.struct !58
+  %15 = getelementptr inbounds %"struct.RB::Shader::FilterGlobals.25", ptr addrspace(2) %1, i64 0, i32 0, i32 0, i64 1, i64 0
+  %16 = load float, ptr addrspace(2) %15, align 4, !tbaa.struct !59
+  %17 = getelementptr inbounds %"struct.RB::Shader::FilterGlobals.25", ptr addrspace(2) %1, i64 0, i32 0, i32 0, i64 1, i64 1
+  %18 = load float, ptr addrspace(2) %17, align 4, !tbaa.struct !60
+  %19 = getelementptr inbounds %"struct.RB::Shader::FilterGlobals.25", ptr addrspace(2) %1, i64 0, i32 0, i32 0, i64 2, i64 0
+  %20 = load float, ptr addrspace(2) %19, align 4, !tbaa.struct !61
+  %21 = getelementptr inbounds %"struct.RB::Shader::FilterGlobals.25", ptr addrspace(2) %1, i64 0, i32 0, i32 0, i64 2, i64 1
+  %22 = load float, ptr addrspace(2) %21, align 4, !tbaa.struct !62
+  %23 = getelementptr inbounds %"struct.RB::Shader::FilterGlobals.25", ptr addrspace(2) %1, i64 0, i32 0, i32 1
+  %24 = load float, ptr addrspace(2) %23, align 4, !tbaa.struct !63
+  %25 = getelementptr inbounds %"struct.RB::Shader::FilterGlobals.25", ptr addrspace(2) %1, i64 0, i32 1, i32 0, i64 0
+  %26 = load float, ptr addrspace(2) %25, align 4, !tbaa.struct !64
+  %27 = getelementptr inbounds %"struct.RB::Shader::FilterGlobals.25", ptr addrspace(2) %1, i64 0, i32 1, i32 0, i64 1
+  %28 = load float, ptr addrspace(2) %27, align 4, !tbaa.struct !65
+  %29 = getelementptr inbounds %"struct.RB::Shader::FilterGlobals.25", ptr addrspace(2) %1, i64 0, i32 1, i32 1, i64 0
+  %30 = load float, ptr addrspace(2) %29, align 4, !tbaa.struct !66
+  %31 = getelementptr inbounds %"struct.RB::Shader::FilterGlobals.25", ptr addrspace(2) %1, i64 0, i32 1, i32 1, i64 1
+  %32 = load float, ptr addrspace(2) %31, align 4, !tbaa.struct !67
+  %33 = getelementptr inbounds %"struct.RB::Shader::FilterGlobals.25", ptr addrspace(2) %1, i64 0, i32 1, i32 2, i64 0
+  %34 = load float, ptr addrspace(2) %33, align 4, !tbaa.struct !68
+  %35 = getelementptr inbounds %"struct.RB::Shader::FilterGlobals.25", ptr addrspace(2) %1, i64 0, i32 1, i32 2, i64 1
+  %36 = load float, ptr addrspace(2) %35, align 4, !tbaa.struct !69
+  %37 = getelementptr inbounds %"struct.RB::Shader::FilterGlobals.25", ptr addrspace(2) %1, i64 0, i32 1, i32 3, i64 0
+  %38 = load float, ptr addrspace(2) %37, align 4, !tbaa.struct !70
+  %39 = getelementptr inbounds %"struct.RB::Shader::FilterGlobals.25", ptr addrspace(2) %1, i64 0, i32 1, i32 3, i64 1
+  %40 = load float, ptr addrspace(2) %39, align 4, !tbaa.struct !71
+  %41 = getelementptr inbounds %"struct.RB::Shader::FilterGlobals.25", ptr addrspace(2) %1, i64 0, i32 1, i32 4, i64 0, i64 0
+  %42 = load float, ptr addrspace(2) %41, align 4, !tbaa.struct !72
+  %43 = getelementptr inbounds %"struct.RB::Shader::FilterGlobals.25", ptr addrspace(2) %1, i64 0, i32 1, i32 4, i64 0, i64 1
+  %44 = load float, ptr addrspace(2) %43, align 4, !tbaa.struct !73
+  %45 = getelementptr inbounds %"struct.RB::Shader::FilterGlobals.25", ptr addrspace(2) %1, i64 0, i32 1, i32 4, i64 1, i64 0
+  %46 = load float, ptr addrspace(2) %45, align 4, !tbaa.struct !74
+  %47 = getelementptr inbounds %"struct.RB::Shader::FilterGlobals.25", ptr addrspace(2) %1, i64 0, i32 1, i32 4, i64 1, i64 1
+  %48 = load float, ptr addrspace(2) %47, align 4, !tbaa.struct !75
+  %49 = getelementptr inbounds %"struct.RB::Shader::FilterGlobals.25", ptr addrspace(2) %1, i64 0, i32 1, i32 4, i64 2, i64 0
+  %50 = load float, ptr addrspace(2) %49, align 4, !tbaa.struct !76
+  %51 = getelementptr inbounds %"struct.RB::Shader::FilterGlobals.25", ptr addrspace(2) %1, i64 0, i32 1, i32 4, i64 2, i64 1
+  %52 = load float, ptr addrspace(2) %51, align 4, !tbaa.struct !77
+  %53 = getelementptr inbounds %"struct.RB::Shader::FilterGlobals.25", ptr addrspace(2) %1, i64 0, i32 1, i32 4, i64 3, i64 0
+  %54 = load float, ptr addrspace(2) %53, align 4, !tbaa.struct !78
+  %55 = getelementptr inbounds %"struct.RB::Shader::FilterGlobals.25", ptr addrspace(2) %1, i64 0, i32 1, i32 4, i64 3, i64 1
+  %56 = load float, ptr addrspace(2) %55, align 4, !tbaa.struct !79
+  %57 = getelementptr inbounds %"struct.RB::Shader::FilterGlobals.25", ptr addrspace(2) %1, i64 0, i32 1, i32 4, i64 4, i64 0
+  %58 = load float, ptr addrspace(2) %57, align 4, !tbaa.struct !80
+  %59 = getelementptr inbounds %"struct.RB::Shader::FilterGlobals.25", ptr addrspace(2) %1, i64 0, i32 1, i32 4, i64 4, i64 1
+  %60 = load float, ptr addrspace(2) %59, align 4, !tbaa.struct !81
+  %61 = getelementptr inbounds %"struct.RB::Shader::FilterGlobals.25", ptr addrspace(2) %1, i64 0, i32 1, i32 4, i64 5, i64 0
+  %62 = load float, ptr addrspace(2) %61, align 4, !tbaa.struct !82
+  %63 = getelementptr inbounds %"struct.RB::Shader::FilterGlobals.25", ptr addrspace(2) %1, i64 0, i32 1, i32 4, i64 5, i64 1
+  %64 = load float, ptr addrspace(2) %63, align 4, !tbaa.struct !83
+  %65 = getelementptr inbounds %"struct.RB::Shader::FilterGlobals.25", ptr addrspace(2) %1, i64 0, i32 1, i32 4, i64 6, i64 0
+  %66 = load float, ptr addrspace(2) %65, align 4, !tbaa.struct !84
+  %67 = getelementptr inbounds %"struct.RB::Shader::FilterGlobals.25", ptr addrspace(2) %1, i64 0, i32 1, i32 4, i64 6, i64 1
+  %68 = load float, ptr addrspace(2) %67, align 4, !tbaa.struct !85
+  %69 = getelementptr inbounds %"struct.RB::Shader::FilterGlobals.25", ptr addrspace(2) %1, i64 0, i32 1, i32 4, i64 7, i64 0
+  %70 = load float, ptr addrspace(2) %69, align 4, !tbaa.struct !86
+  %71 = getelementptr inbounds %"struct.RB::Shader::FilterGlobals.25", ptr addrspace(2) %1, i64 0, i32 1, i32 4, i64 7, i64 1
+  %72 = load float, ptr addrspace(2) %71, align 4, !tbaa.struct !87
+  %73 = getelementptr inbounds %"struct.RB::Shader::FilterGlobals.25", ptr addrspace(2) %1, i64 0, i32 1, i32 5, i64 0
+  %74 = load float, ptr addrspace(2) %73, align 4, !tbaa.struct !88
+  %75 = getelementptr inbounds %"struct.RB::Shader::FilterGlobals.25", ptr addrspace(2) %1, i64 0, i32 1, i32 5, i64 1
+  %76 = load float, ptr addrspace(2) %75, align 4, !tbaa.struct !89
+  %77 = getelementptr inbounds %"struct.RB::Shader::FilterGlobals.25", ptr addrspace(2) %1, i64 0, i32 1, i32 5, i64 2
+  %78 = load float, ptr addrspace(2) %77, align 4, !tbaa.struct !90
+  %79 = getelementptr inbounds %"struct.RB::Shader::FilterGlobals.25", ptr addrspace(2) %1, i64 0, i32 1, i32 5, i64 3
+  %80 = load float, ptr addrspace(2) %79, align 4, !tbaa.struct !91
+  %81 = getelementptr inbounds %"struct.RB::Shader::FilterGlobals.25", ptr addrspace(2) %1, i64 0, i32 1, i32 5, i64 4
+  %82 = load float, ptr addrspace(2) %81, align 4, !tbaa.struct !92
+  %83 = getelementptr inbounds %"struct.RB::Shader::FilterGlobals.25", ptr addrspace(2) %1, i64 0, i32 1, i32 5, i64 5
+  %84 = load float, ptr addrspace(2) %83, align 4, !tbaa.struct !93
+  %85 = getelementptr inbounds %"struct.RB::Shader::FilterGlobals.25", ptr addrspace(2) %1, i64 0, i32 1, i32 5, i64 6
+  %86 = load float, ptr addrspace(2) %85, align 4, !tbaa.struct !94
+  %87 = getelementptr inbounds %"struct.RB::Shader::FilterGlobals.25", ptr addrspace(2) %1, i64 0, i32 1, i32 5, i64 7
+  %88 = load float, ptr addrspace(2) %87, align 4, !tbaa.struct !95
+  %89 = getelementptr inbounds %"struct.RB::Shader::FilterGlobals.25", ptr addrspace(2) %1, i64 0, i32 1, i32 6
+  %90 = load i32, ptr addrspace(2) %89, align 4, !tbaa.struct !96
+  %91 = shufflevector <4 x float> %0, <4 x float> undef, <2 x i32> <i32 0, i32 1>
+  %92 = %4[0]
+  %93 = fptrunc float %92 to half
+  %94 = insertvalue %"struct.RB::Shader::RenderState0.52.447" undef, i32 %7, 0
+  %95 = insertvalue %"struct.RB::Shader::RenderState0.52.447" undef, i32 %8, 0
+  %96 = insertvalue %"struct.RB::Shader::RenderState0.52.447" undef, i32 %9, 0
+  %97 = insertvalue %"struct.RB::Shader::RenderState0.52.447" undef, i32 %10, 0
+  %98 = insertvalue %"struct.RB::Shader::PlaneGlobals.56.445" undef, float %12, 0, 0, 0
+  %99 = insertvalue %"struct.RB::Shader::PlaneGlobals.56.445" %98, float %14, 0, 0, 1
+  %100 = insertvalue %"struct.RB::Shader::PlaneGlobals.56.445" %99, float %16, 0, 1, 0
+  %101 = insertvalue %"struct.RB::Shader::PlaneGlobals.56.445" %100, float %18, 0, 1, 1
+  %102 = insertvalue %"struct.RB::Shader::PlaneGlobals.56.445" %101, float %20, 0, 2, 0
+  %103 = insertvalue %"struct.RB::Shader::PlaneGlobals.56.445" %102, float %22, 0, 2, 1
+  %104 = insertvalue %"struct.RB::Shader::PlaneGlobals.56.445" %103, float %24, 1
+  %105 = insertvalue %"struct.RB::Shader::Filter::BlurGlobals" undef, float %26, 0, 0
+  %106 = insertvalue %"struct.RB::Shader::Filter::BlurGlobals" %105, float %28, 0, 1
+  %107 = insertvalue %"struct.RB::Shader::Filter::BlurGlobals" %106, float %30, 1, 0
+  %108 = insertvalue %"struct.RB::Shader::Filter::BlurGlobals" %107, float %32, 1, 1
+  %109 = insertvalue %"struct.RB::Shader::Filter::BlurGlobals" %108, float %34, 2, 0
+  %110 = insertvalue %"struct.RB::Shader::Filter::BlurGlobals" %109, float %36, 2, 1
+  %111 = insertvalue %"struct.RB::Shader::Filter::BlurGlobals" %110, float %38, 3, 0
+  %112 = insertvalue %"struct.RB::Shader::Filter::BlurGlobals" %111, float %40, 3, 1
+  %113 = insertvalue %"struct.RB::Shader::Filter::BlurGlobals" %112, float %42, 4, 0, 0
+  %114 = insertvalue %"struct.RB::Shader::Filter::BlurGlobals" %113, float %44, 4, 0, 1
+  %115 = insertvalue %"struct.RB::Shader::Filter::BlurGlobals" %114, float %46, 4, 1, 0
+  %116 = insertvalue %"struct.RB::Shader::Filter::BlurGlobals" %115, float %48, 4, 1, 1
+  %117 = insertvalue %"struct.RB::Shader::Filter::BlurGlobals" %116, float %50, 4, 2, 0
+  %118 = insertvalue %"struct.RB::Shader::Filter::BlurGlobals" %117, float %52, 4, 2, 1
+  %119 = insertvalue %"struct.RB::Shader::Filter::BlurGlobals" %118, float %54, 4, 3, 0
+  %120 = insertvalue %"struct.RB::Shader::Filter::BlurGlobals" %119, float %56, 4, 3, 1
+  %121 = insertvalue %"struct.RB::Shader::Filter::BlurGlobals" %120, float %58, 4, 4, 0
+  %122 = insertvalue %"struct.RB::Shader::Filter::BlurGlobals" %121, float %60, 4, 4, 1
+  %123 = insertvalue %"struct.RB::Shader::Filter::BlurGlobals" %122, float %62, 4, 5, 0
+  %124 = insertvalue %"struct.RB::Shader::Filter::BlurGlobals" %123, float %64, 4, 5, 1
+  %125 = insertvalue %"struct.RB::Shader::Filter::BlurGlobals" %124, float %66, 4, 6, 0
+  %126 = insertvalue %"struct.RB::Shader::Filter::BlurGlobals" %125, float %68, 4, 6, 1
+  %127 = insertvalue %"struct.RB::Shader::Filter::BlurGlobals" %126, float %70, 4, 7, 0
+  %128 = insertvalue %"struct.RB::Shader::Filter::BlurGlobals" %127, float %72, 4, 7, 1
+  %129 = insertvalue %"struct.RB::Shader::Filter::BlurGlobals" %128, float %74, 5, 0
+  %130 = insertvalue %"struct.RB::Shader::Filter::BlurGlobals" %129, float %76, 5, 1
+  %131 = insertvalue %"struct.RB::Shader::Filter::BlurGlobals" %130, float %78, 5, 2
+  %132 = insertvalue %"struct.RB::Shader::Filter::BlurGlobals" %131, float %80, 5, 3
+  %133 = insertvalue %"struct.RB::Shader::Filter::BlurGlobals" %132, float %82, 5, 4
+  %134 = insertvalue %"struct.RB::Shader::Filter::BlurGlobals" %133, float %84, 5, 5
+  %135 = insertvalue %"struct.RB::Shader::Filter::BlurGlobals" %134, float %86, 5, 6
+  %136 = insertvalue %"struct.RB::Shader::Filter::BlurGlobals" %135, float %88, 5, 7
+  %137 = insertvalue %"struct.RB::Shader::Filter::BlurGlobals" %136, i32 %90, 6
+  %138 = _ZN2RB6Shader11filter_blurENS0_11ShaderStateENS0_13FilterGlobalsINS0_6...(%"struct.RB::Shader::RenderState0.52.447" %94, %"struct.RB::Shader::RenderState0.52.447" %95, %"struct.RB::Shader::RenderState0.52.447" %96, %"struct.RB::Shader::RenderState0.52.447" %97, %"struct.RB::Shader::PlaneGlobals.56.445" %104, %"struct.RB::Shader::Filter::BlurGlobals" %137, noundef %91, %2, noundef %5, %93, %3)
+  ret <4 x half> %138
+
+// ===== FUNCTION _ZN2RB6Shader11filter_blurENS0_11ShaderStateENS0_13FilterGlobalsINS0_6Filter11BlurGlobalsEEEDv2_fN5metal9texture2dIDhLNS7_6accessE0ELNS7_16memory_coherenceE0EvEEDv4_DhDhSB_ =====
+// args: %"struct.RB::Shader::RenderState0.52.447" %0, %"struct.RB::Shader::RenderState0.52.447" %1, %"struct.RB::Shader::RenderState0.52.447" %2, %"struct.RB::Shader::RenderState0.52.447" %3, %"struct.RB::Shader::PlaneGlobals.56.445" %4, %"struct.RB::Shader::Filter::BlurGlobals" %5, <2 x float> noundef %6, ptr addrspace(1) %7, <4 x half> noundef %8, half noundef %9, ptr addrspace(1) readonly captures(none) %10
+  %12 = alloca %"struct.RB::Shader::FilterGlobals.25", align 4
+  %13 = %"struct.RB::Shader::RenderState0.52.447" %0.f0
+  %14 = %"struct.RB::Shader::RenderState0.52.447" %2.f0
+  %15 = %"struct.RB::Shader::PlaneGlobals.56.445" %4, 0, 0.f0
+  %16 = getelementptr inbounds %"struct.RB::Shader::FilterGlobals.25", ptr %12, i64 0, i32 0, i32 0, i64 0, i64 0
+  store float %15, ptr %16, align 4
+  %17 = %"struct.RB::Shader::PlaneGlobals.56.445" %4, 0, 0.f1
+  %18 = getelementptr inbounds %"struct.RB::Shader::FilterGlobals.25", ptr %12, i64 0, i32 0, i32 0, i64 0, i64 1
+  store float %17, ptr %18, align 4
+  %19 = %"struct.RB::Shader::PlaneGlobals.56.445" %4, 0, 1.f0
+  %20 = getelementptr inbounds %"struct.RB::Shader::FilterGlobals.25", ptr %12, i64 0, i32 0, i32 0, i64 1, i64 0
+  store float %19, ptr %20, align 4
+  %21 = %"struct.RB::Shader::PlaneGlobals.56.445" %4, 0, 1.f1
+  %22 = getelementptr inbounds %"struct.RB::Shader::FilterGlobals.25", ptr %12, i64 0, i32 0, i32 0, i64 1, i64 1
+  store float %21, ptr %22, align 4
+  %23 = %"struct.RB::Shader::PlaneGlobals.56.445" %4, 0, 2.f0
+  %24 = getelementptr inbounds %"struct.RB::Shader::FilterGlobals.25", ptr %12, i64 0, i32 0, i32 0, i64 2, i64 0
+  store float %23, ptr %24, align 4
+  %25 = %"struct.RB::Shader::PlaneGlobals.56.445" %4, 0, 2.f1
+  %26 = getelementptr inbounds %"struct.RB::Shader::FilterGlobals.25", ptr %12, i64 0, i32 0, i32 0, i64 2, i64 1
+  store float %25, ptr %26, align 4
+  %27 = %"struct.RB::Shader::PlaneGlobals.56.445" %4.f1
+  %28 = getelementptr inbounds %"struct.RB::Shader::FilterGlobals.25", ptr %12, i64 0, i32 0, i32 1
+  store float %27, ptr %28, align 4
+  %29 = %"struct.RB::Shader::Filter::BlurGlobals" %5, 0.f0
+  %30 = getelementptr inbounds %"struct.RB::Shader::FilterGlobals.25", ptr %12, i64 0, i32 1, i32 0, i64 0
+  store float %29, ptr %30, align 4
+  %31 = %"struct.RB::Shader::Filter::BlurGlobals" %5, 0.f1
+  %32 = getelementptr inbounds %"struct.RB::Shader::FilterGlobals.25", ptr %12, i64 0, i32 1, i32 0, i64 1
+  store float %31, ptr %32, align 4
+  %33 = %"struct.RB::Shader::Filter::BlurGlobals" %5, 1.f0
+  %34 = getelementptr inbounds %"struct.RB::Shader::FilterGlobals.25", ptr %12, i64 0, i32 1, i32 1, i64 0
+  store float %33, ptr %34, align 4
+  %35 = %"struct.RB::Shader::Filter::BlurGlobals" %5, 1.f1
+  %36 = getelementptr inbounds %"struct.RB::Shader::FilterGlobals.25", ptr %12, i64 0, i32 1, i32 1, i64 1
+  store float %35, ptr %36, align 4
+  %37 = %"struct.RB::Shader::Filter::BlurGlobals" %5, 2.f0
+  %38 = getelementptr inbounds %"struct.RB::Shader::FilterGlobals.25", ptr %12, i64 0, i32 1, i32 2, i64 0
+  store float %37, ptr %38, align 4
+  %39 = %"struct.RB::Shader::Filter::BlurGlobals" %5, 2.f1
+  %40 = getelementptr inbounds %"struct.RB::Shader::FilterGlobals.25", ptr %12, i64 0, i32 1, i32 2, i64 1
+  store float %39, ptr %40, align 4
+  %41 = %"struct.RB::Shader::Filter::BlurGlobals" %5, 3.f0
+  %42 = getelementptr inbounds %"struct.RB::Shader::FilterGlobals.25", ptr %12, i64 0, i32 1, i32 3, i64 0
+  store float %41, ptr %42, align 4
+  %43 = %"struct.RB::Shader::Filter::BlurGlobals" %5, 3.f1
+  %44 = getelementptr inbounds %"struct.RB::Shader::FilterGlobals.25", ptr %12, i64 0, i32 1, i32 3, i64 1
+  store float %43, ptr %44, align 4
+  %45 = %"struct.RB::Shader::Filter::BlurGlobals" %5, 4, 0.f0
+  %46 = getelementptr inbounds %"struct.RB::Shader::FilterGlobals.25", ptr %12, i64 0, i32 1, i32 4, i64 0, i64 0
+  store float %45, ptr %46, align 4
+  %47 = %"struct.RB::Shader::Filter::BlurGlobals" %5, 4, 0.f1
+  %48 = getelementptr inbounds %"struct.RB::Shader::FilterGlobals.25", ptr %12, i64 0, i32 1, i32 4, i64 0, i64 1
+  store float %47, ptr %48, align 4
+  %49 = %"struct.RB::Shader::Filter::BlurGlobals" %5, 4, 1.f0
+  %50 = getelementptr inbounds %"struct.RB::Shader::FilterGlobals.25", ptr %12, i64 0, i32 1, i32 4, i64 1, i64 0
+  store float %49, ptr %50, align 4
+  %51 = %"struct.RB::Shader::Filter::BlurGlobals" %5, 4, 1.f1
+  %52 = getelementptr inbounds %"struct.RB::Shader::FilterGlobals.25", ptr %12, i64 0, i32 1, i32 4, i64 1, i64 1
+  store float %51, ptr %52, align 4
+  %53 = %"struct.RB::Shader::Filter::BlurGlobals" %5, 4, 2.f0
+  %54 = getelementptr inbounds %"struct.RB::Shader::FilterGlobals.25", ptr %12, i64 0, i32 1, i32 4, i64 2, i64 0
+  store float %53, ptr %54, align 4
+  %55 = %"struct.RB::Shader::Filter::BlurGlobals" %5, 4, 2.f1
+  %56 = getelementptr inbounds %"struct.RB::Shader::FilterGlobals.25", ptr %12, i64 0, i32 1, i32 4, i64 2, i64 1
+  store float %55, ptr %56, align 4
+  %57 = %"struct.RB::Shader::Filter::BlurGlobals" %5, 4, 3.f0
+  %58 = getelementptr inbounds %"struct.RB::Shader::FilterGlobals.25", ptr %12, i64 0, i32 1, i32 4, i64 3, i64 0
+  store float %57, ptr %58, align 4
+  %59 = %"struct.RB::Shader::Filter::BlurGlobals" %5, 4, 3.f1
+  %60 = getelementptr inbounds %"struct.RB::Shader::FilterGlobals.25", ptr %12, i64 0, i32 1, i32 4, i64 3, i64 1
+  store float %59, ptr %60, align 4
+  %61 = %"struct.RB::Shader::Filter::BlurGlobals" %5, 4, 4.f0
+  %62 = getelementptr inbounds %"struct.RB::Shader::FilterGlobals.25", ptr %12, i64 0, i32 1, i32 4, i64 4, i64 0
+  store float %61, ptr %62, align 4
+  %63 = %"struct.RB::Shader::Filter::BlurGlobals" %5, 4, 4.f1
+  %64 = getelementptr inbounds %"struct.RB::Shader::FilterGlobals.25", ptr %12, i64 0, i32 1, i32 4, i64 4, i64 1
+  store float %63, ptr %64, align 4
+  %65 = %"struct.RB::Shader::Filter::BlurGlobals" %5, 4, 5.f0
+  %66 = getelementptr inbounds %"struct.RB::Shader::FilterGlobals.25", ptr %12, i64 0, i32 1, i32 4, i64 5, i64 0
+  store float %65, ptr %66, align 4
+  %67 = %"struct.RB::Shader::Filter::BlurGlobals" %5, 4, 5.f1
+  %68 = getelementptr inbounds %"struct.RB::Shader::FilterGlobals.25", ptr %12, i64 0, i32 1, i32 4, i64 5, i64 1
+  store float %67, ptr %68, align 4
+  %69 = %"struct.RB::Shader::Filter::BlurGlobals" %5, 4, 6.f0
+  %70 = getelementptr inbounds %"struct.RB::Shader::FilterGlobals.25", ptr %12, i64 0, i32 1, i32 4, i64 6, i64 0
+  store float %69, ptr %70, align 4
+  %71 = %"struct.RB::Shader::Filter::BlurGlobals" %5, 4, 6.f1
+  %72 = getelementptr inbounds %"struct.RB::Shader::FilterGlobals.25", ptr %12, i64 0, i32 1, i32 4, i64 6, i64 1
+  store float %71, ptr %72, align 4
+  %73 = %"struct.RB::Shader::Filter::BlurGlobals" %5, 4, 7.f0
+  %74 = getelementptr inbounds %"struct.RB::Shader::FilterGlobals.25", ptr %12, i64 0, i32 1, i32 4, i64 7, i64 0
+  store float %73, ptr %74, align 4
+  %75 = %"struct.RB::Shader::Filter::BlurGlobals" %5, 4, 7.f1
+  %76 = getelementptr inbounds %"struct.RB::Shader::FilterGlobals.25", ptr %12, i64 0, i32 1, i32 4, i64 7, i64 1
+  store float %75, ptr %76, align 4
+  %77 = %"struct.RB::Shader::Filter::BlurGlobals" %5, 5.f0
+  %78 = getelementptr inbounds %"struct.RB::Shader::FilterGlobals.25", ptr %12, i64 0, i32 1, i32 5, i64 0
+  store float %77, ptr %78, align 4
+  %79 = %"struct.RB::Shader::Filter::BlurGlobals" %5, 5.f1
+  %80 = getelementptr inbounds %"struct.RB::Shader::FilterGlobals.25", ptr %12, i64 0, i32 1, i32 5, i64 1
+  store float %79, ptr %80, align 4
+  %81 = %"struct.RB::Shader::Filter::BlurGlobals" %5, 5.f2
+  %82 = getelementptr inbounds %"struct.RB::Shader::FilterGlobals.25", ptr %12, i64 0, i32 1, i32 5, i64 2
+  store float %81, ptr %82, align 4
+  %83 = %"struct.RB::Shader::Filter::BlurGlobals" %5, 5.f3
+  %84 = getelementptr inbounds %"struct.RB::Shader::FilterGlobals.25", ptr %12, i64 0, i32 1, i32 5, i64 3
+  store float %83, ptr %84, align 4
+  %85 = %"struct.RB::Shader::Filter::BlurGlobals" %5, 5.f4
+  %86 = getelementptr inbounds %"struct.RB::Shader::FilterGlobals.25", ptr %12, i64 0, i32 1, i32 5, i64 4
+  store float %85, ptr %86, align 4
+  %87 = %"struct.RB::Shader::Filter::BlurGlobals" %5, 5.f5
+  %88 = getelementptr inbounds %"struct.RB::Shader::FilterGlobals.25", ptr %12, i64 0, i32 1, i32 5, i64 5
+  store float %87, ptr %88, align 4
+  %89 = %"struct.RB::Shader::Filter::BlurGlobals" %5, 5.f6
+  %90 = getelementptr inbounds %"struct.RB::Shader::FilterGlobals.25", ptr %12, i64 0, i32 1, i32 5, i64 6
+  store float %89, ptr %90, align 4
+  %91 = %"struct.RB::Shader::Filter::BlurGlobals" %5, 5.f7
+  %92 = getelementptr inbounds %"struct.RB::Shader::FilterGlobals.25", ptr %12, i64 0, i32 1, i32 5, i64 7
+  store float %91, ptr %92, align 4
+  %93 = %"struct.RB::Shader::Filter::BlurGlobals" %5.f6
+  %94 = getelementptr inbounds %"struct.RB::Shader::FilterGlobals.25", ptr %12, i64 0, i32 1, i32 6
+  store i32 %93, ptr %94, align 4
+  %95 = ins(undef, [0]=%29)
+  %96 = ins(%95, [1]=%31)
+  %97 = ins(undef, [0]=%33)
+  %98 = ins(%97, [1]=%35)
+  %99 = llvm.fmuladd.v2f32(%6, %96, %98)
+  %100 = ins(undef, [0]=%37)
+  %101 = ins(%100, [1]=%39)
+  %102 = ins(undef, [0]=%41)
+  %103 = ins(%102, [1]=%43)
+  %104 = %13 lshr 16
+  %105 = %104 & 15
+  switch i32 %105, label %382 [
+  i32 0, label %106
+  i32 1, label %106
+  i32 2, label %121
+  i32 3, label %121
+  i32 9, label %301
+  i32 8, label %221
+  i32 4, label %184
+  i32 5, label %183
+  i32 6, label %180
+  i32 7, label %180
+  ]
+
+106:
+  %107 = clamp(%99, %101, %103)
+  %108 = %105 eq 1
+  br i1 %108, label %109, label %112
+
+109:
+  %110 = cast<air.convert.f.f32.s.i32>(%93)
+  %111 = sample_texture_2d.v4f16(readonly captures(none) %7, readonly captures(none) @__air_sampler_state.13, %107, true, zeroinitializer, true, %110, 0.000000e+00, 0)
+  br label %114
+
+112:
+  %113 = sample_texture_2d.v4f16(readonly captures(none) %7, readonly captures(none) @__air_sampler_state, %107, true, zeroinitializer, false, 0.000000e+00, 0.000000e+00, 0)
+  br label %114
+
+114:
+  %115 = phi({ <4 x half>, i8 } [ %111, %109 ], [ %113, %112 ])
+  %116 = %115.f0
+  %117 = %14 & 131072
+  %118 = %117 eq 0
+  %119 = shufflevector <4 x half> %116, <4 x half> undef, <4 x i32> zeroinitializer
+  %120 = select nnan ninf nsz arcp afn i1 %118, <4 x half> %116, <4 x half> %119
+  br label %382
+
+121:
+  %122 = ins(undef, [0]=%45)
+  %123 = ins(%122, [1]=%47)
+  %124 = nnan ninf nsz arcp afn <2 x float> %123 + %99
+  %125 = clamp(%124, %101, %103)
+  %126 = ins(undef, [0]=%49)
+  %127 = ins(%126, [1]=%51)
+  %128 = nnan ninf nsz arcp afn <2 x float> %127 + %99
+  %129 = clamp(%128, %101, %103)
+  %130 = ins(undef, [0]=%53)
+  %131 = ins(%130, [1]=%55)
+  %132 = nnan ninf nsz arcp afn <2 x float> %131 + %99
+  %133 = clamp(%132, %101, %103)
+  %134 = ins(undef, [0]=%57)
+  %135 = ins(%134, [1]=%59)
+  %136 = nnan ninf nsz arcp afn <2 x float> %135 + %99
+  %137 = clamp(%136, %101, %103)
+  %138 = %105 eq 3
+  br i1 %138, label %139, label %145
+
+139:
+  %140 = cast<air.convert.f.f32.s.i32>(%93)
+  %141 = sample_texture_2d.v4f16(readonly captures(none) %7, readonly captures(none) @__air_sampler_state.13, %125, true, zeroinitializer, true, %140, 0.000000e+00, 0)
+  %142 = sample_texture_2d.v4f16(readonly captures(none) %7, readonly captures(none) @__air_sampler_state.13, %129, true, zeroinitializer, true, %140, 0.000000e+00, 0)
+  %143 = sample_texture_2d.v4f16(readonly captures(none) %7, readonly captures(none) @__air_sampler_state.13, %133, true, zeroinitializer, true, %140, 0.000000e+00, 0)
+  %144 = sample_texture_2d.v4f16(readonly captures(none) %7, readonly captures(none) @__air_sampler_state.13, %137, true, zeroinitializer, true, %140, 0.000000e+00, 0)
+  br label %150
+
+145:
+  %146 = sample_texture_2d.v4f16(readonly captures(none) %7, readonly captures(none) @__air_sampler_state, %125, true, zeroinitializer, false, 0.000000e+00, 0.000000e+00, 0)
+  %147 = sample_texture_2d.v4f16(readonly captures(none) %7, readonly captures(none) @__air_sampler_state, %129, true, zeroinitializer, false, 0.000000e+00, 0.000000e+00, 0)
+  %148 = sample_texture_2d.v4f16(readonly captures(none) %7, readonly captures(none) @__air_sampler_state, %133, true, zeroinitializer, false, 0.000000e+00, 0.000000e+00, 0)
+  %149 = sample_texture_2d.v4f16(readonly captures(none) %7, readonly captures(none) @__air_sampler_state, %137, true, zeroinitializer, false, 0.000000e+00, 0.000000e+00, 0)
+  br label %150
+
+150:
+  %151 = phi({ <4 x half>, i8 } [ %144, %139 ], [ %149, %145 ])
+  %152 = phi({ <4 x half>, i8 } [ %143, %139 ], [ %148, %145 ])
+  %153 = phi({ <4 x half>, i8 } [ %142, %139 ], [ %147, %145 ])
+  %154 = phi({ <4 x half>, i8 } [ %141, %139 ], [ %146, %145 ])
+  %155 = %154.f0
+  %156 = %153.f0
+  %157 = %152.f0
+  %158 = %151.f0
+  %159 = cast<air.convert.f.v4f32.f.v4f16>(%155)
+  %160 = ins(undef, [0]=%77)
+  %161 = shufflevector <4 x float> %160, <4 x float> undef, <4 x i32> zeroinitializer
+  %162 = nnan ninf nsz arcp afn <4 x float> %161 * %159
+  %163 = cast<air.convert.f.v4f32.f.v4f16>(%156)
+  %164 = ins(undef, [0]=%79)
+  %165 = shufflevector <4 x float> %164, <4 x float> undef, <4 x i32> zeroinitializer
+  %166 = llvm.fmuladd.v4f32(%163, %165, %162)
+  %167 = cast<air.convert.f.v4f32.f.v4f16>(%157)
+  %168 = ins(undef, [0]=%81)
+  %169 = shufflevector <4 x float> %168, <4 x float> undef, <4 x i32> zeroinitializer
+  %170 = llvm.fmuladd.v4f32(%167, %169, %166)
+  %171 = cast<air.convert.f.v4f32.f.v4f16>(%158)
+  %172 = ins(undef, [0]=%83)
+  %173 = shufflevector <4 x float> %172, <4 x float> undef, <4 x i32> zeroinitializer
+  %174 = llvm.fmuladd.v4f32(%171, %173, %170)
+  %175 = cast<air.convert.f.v4f16.f.v4f32>(%174)
+  %176 = %14 & 131072
+  %177 = %176 eq 0
+  %178 = shufflevector <4 x half> %175, <4 x half> undef, <4 x i32> zeroinitializer
+  %179 = select nnan ninf nsz arcp afn i1 %177, <4 x half> %175, <4 x half> %178
+  br label %382
+
+180:
+  %181 = %105 eq 6
+  %182 = %181 ? 6 : 8
+  br label %184
+
+183:
+  br label %184
+
+184:
+  %185 = phi(i32 [ %182, %180 ], [ 2, %11 ], [ 4, %183 ])
+  br label %192
+
+186:
+  %187 = cast<air.convert.f.v4f16.f.v4f32>(%217)
+  %188 = %14 & 131072
+  %189 = %188 eq 0
+  %190 = shufflevector <4 x half> %187, <4 x half> undef, <4 x i32> zeroinitializer
+  %191 = select nnan ninf nsz arcp afn i1 %189, <4 x half> %187, <4 x half> %190
+  br label %382
+
+192:
+  %193 = phi(<4 x float> [ zeroinitializer, %184 ], [ %217, %192 ])
+  %194 = phi(i16 [ 0, %184 ], [ %218, %192 ])
+  %195 = sext i16 %194 to i64
+  %196 = getelementptr inbounds %"struct.RB::Shader::FilterGlobals.25", ptr %12, i64 0, i32 1, i32 4, i64 %195, i64 0
+  %197 = load float, ptr %196, align 4
+  %198 = ins(undef, [0]=%197)
+  %199 = getelementptr inbounds %"struct.RB::Shader::FilterGlobals.25", ptr %12, i64 0, i32 1, i32 4, i64 %195, i64 1
+  %200 = load float, ptr %199, align 4
+  %201 = ins(%198, [1]=%200)
+  %202 = nnan ninf nsz arcp afn <2 x float> %99 - %201
+  %203 = clamp(%202, %101, %103)
+  %204 = nnan ninf nsz arcp afn <2 x float> %99 + %201
+  %205 = clamp(%204, %101, %103)
+  %206 = sample_texture_2d.v4f16(readonly captures(none) %7, readonly captures(none) @__air_sampler_state, %203, true, zeroinitializer, false, 0.000000e+00, 0.000000e+00, 0)
+  %207 = %206.f0
+  %208 = sample_texture_2d.v4f16(readonly captures(none) %7, readonly captures(none) @__air_sampler_state, %205, true, zeroinitializer, false, 0.000000e+00, 0.000000e+00, 0)
+  %209 = %208.f0
+  %210 = cast<air.convert.f.v4f32.f.v4f16>(%207)
+  %211 = getelementptr inbounds %"struct.RB::Shader::FilterGlobals.25", ptr %12, i64 0, i32 1, i32 5, i64 %195
+  %212 = load float, ptr %211, align 4
+  %213 = ins(undef, [0]=%212)
+  %214 = shufflevector <4 x float> %213, <4 x float> undef, <4 x i32> zeroinitializer
+  %215 = llvm.fmuladd.v4f32(%210, %214, %193)
+  %216 = cast<air.convert.f.v4f32.f.v4f16>(%209)
+  %217 = llvm.fmuladd.v4f32(%216, %214, %215)
+  %218 = %194 + 1
+  %219 = sext i16 %218 to i32
+  %220 = %185 sgt %219
+  br i1 %220, label %192, label %186, !llvm.loop !97
+
+221:
+  %222 = ins(undef, [0]=%45)
+  %223 = ins(%222, [1]=%47)
+  %224 = nnan ninf nsz arcp afn <2 x float> %99 - %223
+  %225 = clamp(%224, %101, %103)
+  %226 = ins(undef, [0]=%49)
+  %227 = ins(%226, [1]=%51)
+  %228 = nnan ninf nsz arcp afn <2 x float> %99 - %227
+  %229 = clamp(%228, %101, %103)
+  %230 = clamp(%99, %101, %103)
+  %231 = nnan ninf nsz arcp afn <2 x float> %227 + %99
+  %232 = clamp(%231, %101, %103)
+  %233 = nnan ninf nsz arcp afn <2 x float> %223 + %99
+  %234 = clamp(%233, %101, %103)
+  %235 = fptrunc float %77 to half
+  %236 = fptrunc float %79 to half
+  %237 = fptrunc float %81 to half
+  %238 = fptrunc float %83 to half
+  %239 = shufflevector <2 x float> %225, <2 x float> %230, <2 x i32> <i32 0, i32 3>
+  %240 = cast<air.convert.f.f32.s.i32>(%93)
+  %241 = sample_texture_2d.v4f16(readonly captures(none) %7, readonly captures(none) @__air_sampler_state.13, %239, true, zeroinitializer, true, %240, 0.000000e+00, 0)
+  %242 = %241.f0
+  %243 = ins(undef, [0]=%235)
+  %244 = shufflevector <4 x half> %243, <4 x half> undef, <4 x i32> zeroinitializer
+  %245 = nnan ninf nsz arcp afn <4 x half> %244 * %242
+  %246 = shufflevector <2 x float> %230, <2 x float> %225, <2 x i32> <i32 0, i32 3>
+  %247 = sample_texture_2d.v4f16(readonly captures(none) %7, readonly captures(none) @__air_sampler_state.13, %246, true, zeroinitializer, true, %240, 0.000000e+00, 0)
+  %248 = %247.f0
+  %249 = llvm.fmuladd.v4f16(%248, %244, %245)
+  %250 = shufflevector <2 x float> %230, <2 x float> %234, <2 x i32> <i32 0, i32 3>
+  %251 = sample_texture_2d.v4f16(readonly captures(none) %7, readonly captures(none) @__air_sampler_state.13, %250, true, zeroinitializer, true, %240, 0.000000e+00, 0)
+  %252 = %251.f0
+  %253 = llvm.fmuladd.v4f16(%252, %244, %249)
+  %254 = shufflevector <2 x float> %234, <2 x float> %230, <2 x i32> <i32 0, i32 3>
+  %255 = sample_texture_2d.v4f16(readonly captures(none) %7, readonly captures(none) @__air_sampler_state.13, %254, true, zeroinitializer, true, %240, 0.000000e+00, 0)
+  %256 = %255.f0
+  %257 = llvm.fmuladd.v4f16(%256, %244, %253)
+  %258 = sample_texture_2d.v4f16(readonly captures(none) %7, readonly captures(none) @__air_sampler_state.13, %229, true, zeroinitializer, true, %240, 0.000000e+00, 0)
+  %259 = %258.f0
+  %260 = ins(undef, [0]=%236)
+  %261 = shufflevector <4 x half> %260, <4 x half> undef, <4 x i32> zeroinitializer
+  %262 = llvm.fmuladd.v4f16(%259, %261, %257)
+  %263 = shufflevector <2 x float> %229, <2 x float> %232, <2 x i32> <i32 0, i32 3>
+  %264 = sample_texture_2d.v4f16(readonly captures(none) %7, readonly captures(none) @__air_sampler_state.13, %263, true, zeroinitializer, true, %240, 0.000000e+00, 0)
+  %265 = %264.f0
+  %266 = llvm.fmuladd.v4f16(%265, %261, %262)
+  %267 = shufflevector <2 x float> %232, <2 x float> %229, <2 x i32> <i32 0, i32 3>
+  %268 = sample_texture_2d.v4f16(readonly captures(none) %7, readonly captures(none) @__air_sampler_state.13, %267, true, zeroinitializer, true, %240, 0.000000e+00, 0)
+  %269 = %268.f0
+  %270 = llvm.fmuladd.v4f16(%269, %261, %266)
+  %271 = sample_texture_2d.v4f16(readonly captures(none) %7, readonly captures(none) @__air_sampler_state.13, %232, true, zeroinitializer, true, %240, 0.000000e+00, 0)
+  %272 = %271.f0
+  %273 = llvm.fmuladd.v4f16(%272, %261, %270)
+  %274 = shufflevector <2 x float> %229, <2 x float> %230, <2 x i32> <i32 0, i32 3>
+  %275 = sample_texture_2d.v4f16(readonly captures(none) %7, readonly captures(none) @__air_sampler_state.13, %274, true, zeroinitializer, true, %240, 0.000000e+00, 0)
+  %276 = %275.f0
+  %277 = ins(undef, [0]=%237)
+  %278 = shufflevector <4 x half> %277, <4 x half> undef, <4 x i32> zeroinitializer
+  %279 = llvm.fmuladd.v4f16(%276, %278, %273)
+  %280 = shufflevector <2 x float> %230, <2 x float> %229, <2 x i32> <i32 0, i32 3>
+  %281 = sample_texture_2d.v4f16(readonly captures(none) %7, readonly captures(none) @__air_sampler_state.13, %280, true, zeroinitializer, true, %240, 0.000000e+00, 0)
+  %282 = %281.f0
+  %283 = llvm.fmuladd.v4f16(%282, %278, %279)
+  %284 = shufflevector <2 x float> %230, <2 x float> %232, <2 x i32> <i32 0, i32 3>
+  %285 = sample_texture_2d.v4f16(readonly captures(none) %7, readonly captures(none) @__air_sampler_state.13, %284, true, zeroinitializer, true, %240, 0.000000e+00, 0)
+  %286 = %285.f0
+  %287 = llvm.fmuladd.v4f16(%286, %278, %283)
+  %288 = shufflevector <2 x float> %232, <2 x float> %230, <2 x i32> <i32 0, i32 3>
+  %289 = sample_texture_2d.v4f16(readonly captures(none) %7, readonly captures(none) @__air_sampler_state.13, %288, true, zeroinitializer, true, %240, 0.000000e+00, 0)
+  %290 = %289.f0
+  %291 = llvm.fmuladd.v4f16(%290, %278, %287)
+  %292 = sample_texture_2d.v4f16(readonly captures(none) %7, readonly captures(none) @__air_sampler_state.13, %230, true, zeroinitializer, true, %240, 0.000000e+00, 0)
+  %293 = %292.f0
+  %294 = ins(undef, [0]=%238)
+  %295 = shufflevector <4 x half> %294, <4 x half> undef, <4 x i32> zeroinitializer
+  %296 = llvm.fmuladd.v4f16(%293, %295, %291)
+  %297 = %14 & 131072
+  %298 = %297 eq 0
+  %299 = shufflevector <4 x half> %296, <4 x half> undef, <4 x i32> zeroinitializer
+  %300 = select nnan ninf nsz arcp afn i1 %298, <4 x half> %296, <4 x half> %299
+  br label %382
+
+301:
+  %302 = ins(undef, [0]=%45)
+  %303 = ins(%302, [1]=%47)
+  %304 = saturate(%9)
+  %305 = fptrunc float %49 to half
+  %306 = nnan ninf nsz arcp afn half %304 * %305
+  %307 = fmax(0.001000404, %306)
+  %308 = log2(%307)
+  %309 = floor(%308)
+  %310 = nnan ninf nsz arcp afn half %309 + 1
+  %311 = nnan ninf nsz arcp afn half %308 - %309
+  %312 = %14 & 131072
+  %313 = %312 eq 0
+  %314 = %14 & 1048576
+  %315 = %314 eq 0
+  %316 = shufflevector <4 x half> %8, <4 x half> undef, <4 x i32> zeroinitializer
+  %317 = select nnan ninf nsz arcp afn i1 %315, <4 x half> %8, <4 x half> %316
+  %318 = ins(undef, [0]=%311)
+  %319 = shufflevector <4 x half> %318, <4 x half> undef, <4 x i32> zeroinitializer
+  %320 = nnan ninf nsz arcp afn half 1 - %311
+  %321 = ins(undef, [0]=%320)
+  %322 = shufflevector <4 x half> %321, <4 x half> undef, <4 x i32> zeroinitializer
+  br label %323
+
+323:
+  %324 = phi(<4 x half> [ zeroinitializer, %301 ], [ %379, %377 ])
+  %325 = phi(i1 [ true, %301 ], [ false, %377 ])
+  %326 = select nnan ninf nsz arcp afn i1 %325, half %309, half %310
+  %327 = nsz arcp afn olt half %326 nnan -0.5
+  br i1 %327, label %377, label %328
+
+328:
+  %329 = fpext half %326 to float
+  %330 = -nnan ninf nsz arcp afn float %329
+  %331 = exp2(%330)
+  %332 = ins(undef, [0]=%331)
+  %333 = shufflevector <2 x float> %332, <2 x float> undef, <2 x i32> zeroinitializer
+  %334 = nnan ninf nsz arcp afn <2 x float> %99 * %333
+  %335 = llvm.fmuladd.v2f32(%101, %333, splat (float 5.000000e-01))
+  %336 = llvm.fmuladd.v2f32(%103, %333, splat (float -5.000000e-01))
+  %337 = nnan ninf nsz arcp afn <2 x float> %303 / %333
+  %338 = floor(%334)
+  %339 = nnan ninf nsz arcp afn <2 x float> %334 - %338
+  %340 = cast<air.convert.f.v2f16.f.v2f32>(%339)
+  %341 = nnan ninf nsz arcp afn <2 x half> %340 * %340
+  %342 = nnan ninf nsz arcp afn <2 x half> %340 - %341
+  %343 = nnan ninf nsz arcp afn <2 x half> %342 + splat (half 0.5)
+  %344 = llvm.fmuladd.v2f16(%341, splat (half -0.5), splat (half 1))
+  %345 = nnan ninf nsz arcp afn <2 x half> %343 / %344
+  %346 = cast<air.convert.f.v2f32.f.v2f16>(%345)
+  %347 = nnan ninf nsz arcp afn <2 x float> %338 + splat (float -5.000000e-01)
+  %348 = nnan ninf nsz arcp afn <2 x float> %347 + %346
+  %349 = nnan ninf nsz arcp afn <2 x float> %338 + splat (float 1.500000e+00)
+  %350 = clamp(%348, %335, %336)
+  %351 = clamp(%349, %335, %336)
+  %352 = nnan ninf nsz arcp afn <2 x float> %337 * %350
+  %353 = nnan ninf nsz arcp afn <2 x float> %337 * %351
+  %354 = sample_texture_2d.v4f16(readonly captures(none) %7, readonly captures(none) @__air_sampler_state.13, %352, true, zeroinitializer, true, %329, 0.000000e+00, 0)
+  %355 = %354.f0
+  %356 = shufflevector <2 x float> %353, <2 x float> %352, <2 x i32> <i32 0, i32 3>
+  %357 = sample_texture_2d.v4f16(readonly captures(none) %7, readonly captures(none) @__air_sampler_state.13, %356, true, zeroinitializer, true, %329, 0.000000e+00, 0)
+  %358 = %357.f0
+  %359 = shufflevector <2 x float> %352, <2 x float> %353, <2 x i32> <i32 0, i32 3>
+  %360 = sample_texture_2d.v4f16(readonly captures(none) %7, readonly captures(none) @__air_sampler_state.13, %359, true, zeroinitializer, true, %329, 0.000000e+00, 0)
+  %361 = %360.f0
+  %362 = sample_texture_2d.v4f16(readonly captures(none) %7, readonly captures(none) @__air_sampler_state.13, %353, true, zeroinitializer, true, %329, 0.000000e+00, 0)
+  %363 = %362.f0
+  %364 = shufflevector <2 x half> %344, <2 x half> undef, <4 x i32> zeroinitializer
+  %365 = -nnan ninf nsz arcp afn <4 x half> %358
+  %366 = fma(%364, %365, %358)
+  %367 = fma(%364, %355, %366)
+  %368 = -nnan ninf nsz arcp afn <4 x half> %363
+  %369 = fma(%364, %368, %363)
+  %370 = fma(%364, %361, %369)
+  %371 = shufflevector <2 x half> %344, <2 x half> undef, <4 x i32> <i32 1, i32 1, i32 1, i32 1>
+  %372 = -nnan ninf nsz arcp afn <4 x half> %370
+  %373 = fma(%371, %372, %370)
+  %374 = fma(%371, %367, %373)
+  %375 = shufflevector <4 x half> %374, <4 x half> undef, <4 x i32> zeroinitializer
+  %376 = select nnan ninf nsz arcp afn i1 %313, <4 x half> %374, <4 x half> %375
+  br label %377
+
+377:
+  %378 = phi(<4 x half> [ %376, %328 ], [ %317, %323 ])
+  %379 = nnan ninf nsz arcp afn <4 x half> %322 * %378
+  br i1 %325, label %323, label %380, !llvm.loop !99
+
+380:
+  %381 = llvm.fmuladd.v4f16(%378, %319, %324)
+  br label %382
+
+382:
+  %383 = phi(<4 x half> [ zeroinitializer, %11 ], [ %300, %221 ], [ %191, %186 ], [ %179, %150 ], [ %120, %114 ], [ %381, %380 ])
+  %384 = %13 & 1048576
+  %385 = %384 eq 0
+  br i1 %385, label %398, label %386
+
+386:
+  %387 = %14 & 1048576
+  %388 = %387 eq 0
+  br i1 %388, label %389, label %398
+
+389:
+  %390 = shufflevector <4 x half> %383, <4 x half> undef, <3 x i32> <i32 0, i32 1, i32 2>
+  %391 = %383[3]
+  %392 = fmax(%391, 0.005001068)
+  %393 = ins(undef, [0]=%392)
+  %394 = shufflevector <3 x half> %393, <3 x half> undef, <3 x i32> zeroinitializer
+  %395 = nnan ninf nsz arcp afn <3 x half> %390 / %394
+  %396 = shufflevector <3 x half> %395, <3 x half> undef, <4 x i32> <i32 0, i32 1, i32 2, i32 undef>
+  %397 = ins(%396, [3]=1)
+  br label %398
+
+398:
+  %399 = phi(<4 x half> [ %397, %389 ], [ %383, %382 ], [ splat (half 1), %386 ])
+  %400 = %13 & 2097152
+  %401 = %400 eq 0
+  br i1 %401, label %413, label %402
+
+402:
+  %403 = nnan ninf nsz arcp afn <2 x float> %6 * splat (float 3.125000e-02)
+  %404 = sample_texture_2d.v4f16(readonly captures(none) %10, readonly captures(none) @__air_sampler_state.17, %403, true, zeroinitializer, false, 0.000000e+00, 0.000000e+00, 0)
+  %405 = %404.f0
+  %406 = shufflevector <4 x half> %405, <4 x half> undef, <3 x i32> <i32 0, i32 1, i32 2>
+  %407 = llvm.fmuladd.v3f16(%406, splat (half 0.007843018), splat (half -0.003921509))
+  %408 = shufflevector <4 x half> %399, <4 x half> undef, <3 x i32> <i32 3, i32 3, i32 3>
+  %409 = shufflevector <4 x half> %399, <4 x half> undef, <3 x i32> <i32 0, i32 1, i32 2>
+  %410 = llvm.fmuladd.v3f16(%407, %408, %409)
+  %411 = shufflevector <3 x half> %410, <3 x half> undef, <4 x i32> <i32 0, i32 1, i32 2, i32 undef>
+  %412 = shufflevector <4 x half> %411, <4 x half> %399, <4 x i32> <i32 0, i32 1, i32 2, i32 7>
+  br label %413
+
+413:
+  %414 = phi(<4 x half> [ %412, %402 ], [ %399, %398 ])
+  ret <4 x half> %414

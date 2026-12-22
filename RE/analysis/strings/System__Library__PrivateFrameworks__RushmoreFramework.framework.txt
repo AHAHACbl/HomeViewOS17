@@ -1,0 +1,36 @@
+# Bundle: System/Library/PrivateFrameworks/RushmoreFramework.framework
+# Files: Localizable.strings
+# Keys: 33
+ = 
+%@ %@ = %1$@ %2$@
+Active Poster Extension = Active Poster Extension
+Add New = Add New
+Add face = Add face
+Allow in StandBy = Allow in StandBy
+Ask Every Time = Ask Every Time
+Cancel = Cancel
+Customize = Customize
+Delete = Delete
+Delete face = Delete face
+Delete this Face? = Delete this Face?
+Don't Allow = Don't Allow
+Edit face = Edit face
+Editing is not yet enabled on iOS. = Editing is not yet enabled on iOS.
+FACE_NUMBERING_CURRENT_%lld_TOTAL_%lld = Face %1$lld of %2$lld
+Gallery is not yet enabled on iOS. Please create configurations from the command line in the interim. = Gallery is not yet enabled on iOS. Please create configurations from the command line in the interim.
+Open = Open
+Open in = Open in
+Preview = Preview
+Remove Face = Remove Face
+Removing this Face will not delete any apps or data. = Removing this Face will not delete any apps or data.
+Returns the currently active Poster Extension = Returns the currently active Poster Extension
+Scroll to switch between faces. = Scroll to switch between faces.
+StandBy will show %@ alongside other widgets. = StandBy will show %@ alongside other widgets.
+StandBy will show a curated set of your photos alongside clocks and other widgets. = StandBy will show a curated set of your photos alongside clocks and other widgets.
+Unlock %@ in StandBy = Unlock %@ in StandBy
+Unlock to view %@ = Unlock to view %@
+editor = editor
+face = face
+gallery = gallery
+iOS StandBy Editing Not Enabled = iOS StandBy Editing Not Enabled
+iOS StandBy Gallery Not Enabled = iOS StandBy Gallery Not Enabled

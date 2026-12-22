@@ -1,0 +1,4 @@
+# Bundle: Applications/PosterBoard.app
+# Files: Localizable.strings
+# Keys: 1
+DNT = <no loc> DNT

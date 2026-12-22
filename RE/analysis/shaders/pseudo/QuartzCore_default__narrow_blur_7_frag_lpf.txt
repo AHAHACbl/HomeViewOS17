@@ -1,0 +1,76 @@
+
+// ===== FUNCTION narrow_blur_7_frag_lpf =====
+// args: <4 x float> %0, <2 x float> %1, ptr addrspace(1) readonly captures(none) %2, ptr addrspace(2) readonly captures(none) %3, ptr addrspace(2) noundef readonly align 16 captures(none) dereferenceable(112) "air-buffer-no-alias" %4, ptr addrspace(2) noundef readonly align 4 captures(none) dereferenceable(4) "air-buffer-no-alias" %5
+  %8 = u.divide  // float @96
+  %9 = %8 une 0.000000e+00
+  %12 = load float, ptr addrspace(2) %5, align 4
+  %14 = u.offset  // <2 x float> @0
+  %15 = %1 - %14
+  br i1 %9, label %16, label %48
+
+16:
+  %17 = sample_texture_2d.v4f32(readonly captures(none) %2, readonly captures(none) %3, %15, true, zeroinitializer, false, 0.000000e+00, 0.000000e+00, 0)
+  %18 = %17.f0
+  %19 = u.offset  // <2 x float> @0
+  %20 = %1 - %19
+  %21 = sample_texture_2d.v4f32(readonly captures(none) %2, readonly captures(none) %3, %20, true, zeroinitializer, false, 0.000000e+00, 0.000000e+00, 0)
+  %22 = %21.f0
+  %23 = %19 + %1
+  %24 = sample_texture_2d.v4f32(readonly captures(none) %2, readonly captures(none) %3, %23, true, zeroinitializer, false, 0.000000e+00, 0.000000e+00, 0)
+  %25 = %24.f0
+  %26 = %14 + %1
+  %27 = sample_texture_2d.v4f32(readonly captures(none) %2, readonly captures(none) %3, %26, true, zeroinitializer, false, 0.000000e+00, 0.000000e+00, 0)
+  %28 = %27.f0
+  %29 = u.weight  // <4 x float> @64
+  %30 = shufflevector <4 x float> %29, <4 x float> undef, <4 x i32> zeroinitializer
+  %31 = %25 + %22
+  %32 = %30 * %31
+  %33 = shufflevector <4 x float> %29, <4 x float> undef, <4 x i32> <i32 1, i32 1, i32 1, i32 1>
+  %34 = %28 + %18
+  %35 = %34 * %33
+  %36 = %35 + %32
+  %37 = %36[3]
+  %38 = fmax(0.001, %37)
+  %39 = ins(undef, [0]=%38)
+  %40 = shufflevector <4 x float> %39, <4 x float> undef, <4 x i32> zeroinitializer
+  %41 = %36 / %40
+  %42 = ins(undef, [0]=%12)
+  %43 = shufflevector <3 x float> %42, <3 x float> undef, <3 x i32> zeroinitializer
+  %44 = shufflevector <4 x float> %41, <4 x float> undef, <3 x i32> <i32 0, i32 1, i32 2>
+  %45 = %44 * %43
+  %46 = shufflevector <3 x float> %45, <3 x float> undef, <4 x i32> <i32 0, i32 1, i32 2, i32 undef>
+  %47 = shufflevector <4 x float> %46, <4 x float> %41, <4 x i32> <i32 0, i32 1, i32 2, i32 7>
+  br label %75
+
+48:
+  %49 = sample_texture_2d.v4f32(readonly captures(none) %2, readonly captures(none) %3, %15, true, zeroinitializer, false, 0.000000e+00, 0.000000e+00, 0)
+  %50 = %49.f0
+  %51 = u.offset  // <2 x float> @0
+  %52 = %1 - %51
+  %53 = sample_texture_2d.v4f32(readonly captures(none) %2, readonly captures(none) %3, %52, true, zeroinitializer, false, 0.000000e+00, 0.000000e+00, 0)
+  %54 = %53.f0
+  %55 = %51 + %1
+  %56 = sample_texture_2d.v4f32(readonly captures(none) %2, readonly captures(none) %3, %55, true, zeroinitializer, false, 0.000000e+00, 0.000000e+00, 0)
+  %57 = %56.f0
+  %58 = %14 + %1
+  %59 = sample_texture_2d.v4f32(readonly captures(none) %2, readonly captures(none) %3, %58, true, zeroinitializer, false, 0.000000e+00, 0.000000e+00, 0)
+  %60 = %59.f0
+  %61 = u.weight  // <4 x float> @64
+  %62 = shufflevector <4 x float> %61, <4 x float> undef, <4 x i32> zeroinitializer
+  %63 = %57 + %54
+  %64 = %62 * %63
+  %65 = shufflevector <4 x float> %61, <4 x float> undef, <4 x i32> <i32 1, i32 1, i32 1, i32 1>
+  %66 = %60 + %50
+  %67 = %66 * %65
+  %68 = %67 + %64
+  %69 = ins(undef, [0]=%12)
+  %70 = shufflevector <3 x float> %69, <3 x float> undef, <3 x i32> zeroinitializer
+  %71 = shufflevector <4 x float> %68, <4 x float> undef, <3 x i32> <i32 0, i32 1, i32 2>
+  %72 = %71 * %70
+  %73 = shufflevector <3 x float> %72, <3 x float> undef, <4 x i32> <i32 0, i32 1, i32 2, i32 undef>
+  %74 = shufflevector <4 x float> %73, <4 x float> %68, <4 x i32> <i32 0, i32 1, i32 2, i32 7>
+  br label %75
+
+75:
+  %76 = phi(<4 x float> [ %47, %16 ], [ %74, %48 ])
+  ret <4 x float> %76

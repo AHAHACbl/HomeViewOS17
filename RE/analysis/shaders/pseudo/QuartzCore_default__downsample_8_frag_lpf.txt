@@ -1,0 +1,111 @@
+
+// ===== FUNCTION downsample_8_frag_lpf =====
+// args: <4 x float> %0, <2 x float> %1, ptr addrspace(1) %2, ptr addrspace(2) readonly captures(none) %3, ptr addrspace(2) noundef readonly align 16 captures(none) dereferenceable(96) "air-buffer-no-alias" %4, ptr addrspace(2) noundef readonly align 4 captures(none) dereferenceable(4) "air-buffer-no-alias" %5
+  %8 = u.offset  // <2 x float> @0
+  %9 = %8 + %1
+  %10 = sample_texture_2d.v4f32(readonly captures(none) %2, readonly captures(none) %3, %9, true, zeroinitializer, true, 0.000000e+00, 0.000000e+00, 0)
+  %11 = %10.f0
+  %12 = fma(%11, splat (float 6.250000e-02), zeroinitializer)
+  %14 = u.offset  // <2 x float> @0
+  %15 = %14 + %1
+  %16 = sample_texture_2d.v4f32(readonly captures(none) %2, readonly captures(none) %3, %15, true, zeroinitializer, true, 0.000000e+00, 0.000000e+00, 0)
+  %17 = %16.f0
+  %18 = fma(%17, splat (float 6.250000e-02), %12)
+  %20 = u.offset  // <2 x float> @0
+  %21 = %20 + %1
+  %22 = sample_texture_2d.v4f32(readonly captures(none) %2, readonly captures(none) %3, %21, true, zeroinitializer, true, 0.000000e+00, 0.000000e+00, 0)
+  %23 = %22.f0
+  %24 = fma(%23, splat (float 6.250000e-02), %18)
+  %26 = u.offset  // <2 x float> @0
+  %27 = %26 + %1
+  %28 = sample_texture_2d.v4f32(readonly captures(none) %2, readonly captures(none) %3, %27, true, zeroinitializer, true, 0.000000e+00, 0.000000e+00, 0)
+  %29 = %28.f0
+  %30 = fma(%29, splat (float 6.250000e-02), %24)
+  %31 = %8[1]
+  %32 = -%31
+  %33 = ins(%8, [1]=%32)
+  %34 = %33 + %1
+  %35 = sample_texture_2d.v4f32(readonly captures(none) %2, readonly captures(none) %3, %34, true, zeroinitializer, true, 0.000000e+00, 0.000000e+00, 0)
+  %36 = %35.f0
+  %37 = fma(%36, splat (float 6.250000e-02), %30)
+  %38 = %14[1]
+  %39 = -%38
+  %40 = ins(%14, [1]=%39)
+  %41 = %40 + %1
+  %42 = sample_texture_2d.v4f32(readonly captures(none) %2, readonly captures(none) %3, %41, true, zeroinitializer, true, 0.000000e+00, 0.000000e+00, 0)
+  %43 = %42.f0
+  %44 = fma(%43, splat (float 6.250000e-02), %37)
+  %45 = %20[1]
+  %46 = -%45
+  %47 = ins(%20, [1]=%46)
+  %48 = %47 + %1
+  %49 = sample_texture_2d.v4f32(readonly captures(none) %2, readonly captures(none) %3, %48, true, zeroinitializer, true, 0.000000e+00, 0.000000e+00, 0)
+  %50 = %49.f0
+  %51 = fma(%50, splat (float 6.250000e-02), %44)
+  %52 = %26[1]
+  %53 = -%52
+  %54 = ins(%26, [1]=%53)
+  %55 = %54 + %1
+  %56 = sample_texture_2d.v4f32(readonly captures(none) %2, readonly captures(none) %3, %55, true, zeroinitializer, true, 0.000000e+00, 0.000000e+00, 0)
+  %57 = %56.f0
+  %58 = fma(%57, splat (float 6.250000e-02), %51)
+  %59 = %8[0]
+  %60 = -%59
+  %61 = ins(%8, [0]=%60)
+  %62 = %61 + %1
+  %63 = sample_texture_2d.v4f32(readonly captures(none) %2, readonly captures(none) %3, %62, true, zeroinitializer, true, 0.000000e+00, 0.000000e+00, 0)
+  %64 = %63.f0
+  %65 = fma(%64, splat (float 6.250000e-02), %58)
+  %66 = %14[0]
+  %67 = -%66
+  %68 = ins(%14, [0]=%67)
+  %69 = %68 + %1
+  %70 = sample_texture_2d.v4f32(readonly captures(none) %2, readonly captures(none) %3, %69, true, zeroinitializer, true, 0.000000e+00, 0.000000e+00, 0)
+  %71 = %70.f0
+  %72 = fma(%71, splat (float 6.250000e-02), %65)
+  %73 = %20[0]
+  %74 = -%73
+  %75 = ins(%20, [0]=%74)
+  %76 = %75 + %1
+  %77 = sample_texture_2d.v4f32(readonly captures(none) %2, readonly captures(none) %3, %76, true, zeroinitializer, true, 0.000000e+00, 0.000000e+00, 0)
+  %78 = %77.f0
+  %79 = fma(%78, splat (float 6.250000e-02), %72)
+  %80 = %26[0]
+  %81 = -%80
+  %82 = ins(%26, [0]=%81)
+  %83 = %82 + %1
+  %84 = sample_texture_2d.v4f32(readonly captures(none) %2, readonly captures(none) %3, %83, true, zeroinitializer, true, 0.000000e+00, 0.000000e+00, 0)
+  %85 = %84.f0
+  %86 = fma(%85, splat (float 6.250000e-02), %79)
+  %87 = ins(undef, [0]=%60)
+  %88 = ins(%87, [1]=%32)
+  %89 = %88 + %1
+  %90 = sample_texture_2d.v4f32(readonly captures(none) %2, readonly captures(none) %3, %89, true, zeroinitializer, true, 0.000000e+00, 0.000000e+00, 0)
+  %91 = %90.f0
+  %92 = fma(%91, splat (float 6.250000e-02), %86)
+  %93 = ins(undef, [0]=%67)
+  %94 = ins(%93, [1]=%39)
+  %95 = %94 + %1
+  %96 = sample_texture_2d.v4f32(readonly captures(none) %2, readonly captures(none) %3, %95, true, zeroinitializer, true, 0.000000e+00, 0.000000e+00, 0)
+  %97 = %96.f0
+  %98 = fma(%97, splat (float 6.250000e-02), %92)
+  %99 = ins(undef, [0]=%74)
+  %100 = ins(%99, [1]=%46)
+  %101 = %100 + %1
+  %102 = sample_texture_2d.v4f32(readonly captures(none) %2, readonly captures(none) %3, %101, true, zeroinitializer, true, 0.000000e+00, 0.000000e+00, 0)
+  %103 = %102.f0
+  %104 = fma(%103, splat (float 6.250000e-02), %98)
+  %105 = ins(undef, [0]=%81)
+  %106 = ins(%105, [1]=%53)
+  %107 = %106 + %1
+  %108 = sample_texture_2d.v4f32(readonly captures(none) %2, readonly captures(none) %3, %107, true, zeroinitializer, true, 0.000000e+00, 0.000000e+00, 0)
+  %109 = %108.f0
+  %110 = fma(%109, splat (float 6.250000e-02), %104)
+  %111 = load float, ptr addrspace(2) %5, align 4
+  %112 = ins(undef, [0]=%111)
+  %113 = shufflevector <3 x float> %112, <3 x float> undef, <3 x i32> zeroinitializer
+  %114 = shufflevector <4 x float> %110, <4 x float> undef, <3 x i32> <i32 0, i32 1, i32 2>
+  %115 = %113 * %114
+  %116 = shufflevector <3 x float> %115, <3 x float> undef, <4 x i32> <i32 0, i32 1, i32 2, i32 undef>
+  %117 = shufflevector <4 x float> %116, <4 x float> %110, <4 x i32> <i32 0, i32 1, i32 2, i32 7>
+  ret <4 x float> %117

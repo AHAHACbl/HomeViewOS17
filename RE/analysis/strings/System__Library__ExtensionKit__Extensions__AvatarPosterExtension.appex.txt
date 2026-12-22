@@ -1,0 +1,8 @@
+# Bundle: System/Library/ExtensionKit/Extensions/AvatarPosterExtension.appex
+# Files: Localizable.strings
+# Keys: 5
+AVATAR_PICKER_TITLE = Memoji
+AVATAR_PICKING_ACTION = Memoji Picking
+BACKGROUND_COLOR_ACTION_LABEL = Background Color
+NATURAL_LOOK = Natural
+TEXT_COLOR_ACTION_LABEL = Text Color

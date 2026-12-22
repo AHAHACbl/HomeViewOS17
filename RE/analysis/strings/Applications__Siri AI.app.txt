@@ -1,0 +1,14 @@
+# Bundle: Applications/Siri AI.app
+# Files: InfoPlist.strings, Localizable.strings
+# Keys: 11
+InfoPlist.strings:CFBundleDisplayName = Siri
+InfoPlist.strings:CFBundleName = Siri
+InfoPlist.strings:NSCameraUsageDescription = Capture a photo to get image to modify
+InfoPlist.strings:NSPhotoLibraryUsageDescription = Use your photo library to get images to modify
+InfoPlist.strings:NSSiriUsageDescription = This app lets you chat with Siri
+InfoPlist.strings:NSSpeechRecognitionUsageDescription = Transcribe speech
+InfoPlist.strings:Numbers Document = Numbers Document
+Internal Settings… = Internal Settings…
+Pin Conversation = Pin Conversation
+Siri App Settings = Siri App Settings
+Unpin Conversation = Unpin Conversation

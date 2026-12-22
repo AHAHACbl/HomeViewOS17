@@ -1,0 +1,349 @@
+{
+ "dir": "System/Library/PrivateFrameworks/SiriSetup.framework/Double Tap.ca",
+ "index": {
+  "assetManifest": "assetManifest.caml",
+  "documentHeight": 1170.0,
+  "documentResizesToView": false,
+  "documentWidth": 1170.0,
+  "dynamicGuidesEnabled": true,
+  "geometryFlipped": false,
+  "guidesEnabled": true,
+  "interactiveMouseEventsEnabled": true,
+  "interactiveShowsCursor": true,
+  "interactiveTouchEventsEnabled": false,
+  "loopEnd": Infinity,
+  "loopStart": 0.0,
+  "loopingEnabled": true,
+  "multitouchDisablesMouse": false,
+  "multitouchEnabled": false,
+  "presentationMouseEventsEnabled": true,
+  "presentationShowsCursor": true,
+  "presentationTouchEventsEnabled": false,
+  "rootDocument": "main.caml",
+  "savesWindowFrame": false,
+  "scalesToFitInPlayer": false,
+  "showsTouches": true,
+  "snappingEnabled": true,
+  "timelineMarkers": "[(null)]",
+  "touchesColor": "1 1 0 0.8",
+  "unitsInPixelsInPlayer": true
+ },
+ "root": {
+  "_tag": "CALayer",
+  "attrs": {
+   "allowsEdgeAntialiasing": "1",
+   "allowsGroupOpacity": "1",
+   "bounds": "0 0 1170 1170",
+   "contentsFormat": "RGBA8",
+   "contentsTransform": "matrix(1 0 0 1 0 0)",
+   "name": "Root Layer",
+   "position": "585 585"
+  },
+  "props": {},
+  "sublayers": [],
+  "states": [
+   {
+    "name": "Default",
+    "elements": []
+   },
+   {
+    "name": "Shrink 1",
+    "elements": [
+     {
+      "_tag": "LKStateSetValue",
+      "targetId": "#1",
+      "keyPath": "transform.scale.xy",
+      "value": {
+       "_tag": "value",
+       "type": "real",
+       "value": "0.8"
+      }
+     },
+     {
+      "_tag": "LKStateSetValue",
+      "final": "false",
+      "targetId": "#1",
+      "keyPath": "transform.scale.xy",
+      "value": {
+       "_tag": "value",
+       "type": "real",
+       "value": "0.88"
+      }
+     }
+    ],
+    "nextDelay": "0.15"
+   },
+   {
+    "name": "Default 2",
+    "elements": [
+     {
+      "_tag": "LKStateSetValue",
+      "targetId": "#1",
+      "keyPath": "transform.scale.xy",
+      "value": {
+       "_tag": "value",
+       "type": "integer",
+       "value": "1"
+      }
+     }
+    ],
+    "nextDelay": "0.1"
+   },
+   {
+    "name": "Shrink 2",
+    "elements": [
+     {
+      "_tag": "LKStateSetValue",
+      "targetId": "#1",
+      "keyPath": "transform.scale.xy",
+      "value": {
+       "_tag": "value",
+       "type": "real",
+       "value": "0.8"
+      }
+     },
+     {
+      "_tag": "LKStateSetValue",
+      "final": "false",
+      "targetId": "#1",
+      "keyPath": "transform.scale.xy",
+      "value": {
+       "_tag": "value",
+       "type": "real",
+       "value": "0.88"
+      }
+     }
+    ],
+    "nextDelay": "0.2"
+   },
+   {
+    "name": "Default 3",
+    "elements": [
+     {
+      "_tag": "LKStateSetValue",
+      "targetId": "#1",
+      "keyPath": "transform.scale.xy",
+      "value": {
+       "_tag": "value",
+       "type": "integer",
+       "value": "1"
+      }
+     },
+     {
+      "_tag": "LKStateSetValue",
+      "final": "false",
+      "targetId": "#1",
+      "keyPath": "transform.scale.xy",
+      "value": {
+       "_tag": "value",
+       "type": "integer",
+       "value": "1"
+      }
+     }
+    ]
+   }
+  ],
+  "stateTransitions": [
+   {
+    "fromState": "*",
+    "toState": "Shrink 1",
+    "elements": [
+     {
+      "_tag": "LKStateTransitionElement",
+      "key": "transform.scale.xy",
+      "targetId": "#1",
+      "animation": {
+       "_tag": "animation",
+       "type": "CASpringAnimation",
+       "damping": "167.552",
+       "mass": "2",
+       "stiffness": "3509.19",
+       "velocity": "0",
+       "mica_autorecalculatesDuration": "1",
+       "keyPath": "transform.scale.xy",
+       "duration": "0.3",
+       "fillMode": "backwards"
+      }
+     }
+    ]
+   },
+   {
+    "fromState": "Shrink 1",
+    "toState": "*",
+    "elements": [
+     {
+      "_tag": "LKStateTransitionElement",
+      "key": "transform.scale.xy",
+      "targetId": "#1",
+      "animation": {
+       "_tag": "animation",
+       "type": "CASpringAnimation",
+       "damping": "50.0666",
+       "mass": "2",
+       "stiffness": "300",
+       "velocity": "0",
+       "mica_autorecalculatesDuration": "1",
+       "keyPath": "transform.scale.xy",
+       "duration": "0.8",
+       "fillMode": "backwards"
+      }
+     }
+    ]
+   },
+   {
+    "fromState": "*",
+    "toState": "Default 2",
+    "elements": [
+     {
+      "_tag": "LKStateTransitionElement",
+      "key": "transform.scale.xy",
+      "targetId": "#1",
+      "animation": {
+       "_tag": "animation",
+       "type": "CASpringAnimation",
+       "damping": "171.589",
+       "mass": "2",
+       "stiffness": "3509.19",
+       "velocity": "0",
+       "mica_autorecalculatesDuration": "1",
+       "keyPath": "transform.scale.xy",
+       "duration": "0.3",
+       "fillMode": "backwards"
+      }
+     }
+    ]
+   },
+   {
+    "fromState": "Default 2",
+    "toState": "*",
+    "elements": [
+     {
+      "_tag": "LKStateTransitionElement",
+      "key": "transform.scale.xy",
+      "targetId": "#1",
+      "animation": {
+       "_tag": "animation",
+       "type": "CASpringAnimation",
+       "damping": "50",
+       "mass": "2",
+       "stiffness": "300",
+       "velocity": "0",
+       "mica_autorecalculatesDuration": "1",
+       "keyPath": "transform.scale.xy",
+       "duration": "0.8",
+       "fillMode": "backwards"
+      }
+     }
+    ]
+   },
+   {
+    "fromState": "*",
+    "toState": "Shrink 2",
+    "elements": [
+     {
+      "_tag": "LKStateTransitionElement",
+      "key": "transform.scale.xy",
+      "targetId": "#1",
+      "animation": {
+       "_tag": "animation",
+       "type": "CASpringAnimation",
+       "damping": "167.552",
+       "mass": "2",
+       "stiffness": "3509.19",
+       "velocity": "0",
+       "mica_autorecalculatesDuration": "1",
+       "keyPath": "transform.scale.xy",
+       "beginTime": "0",
+       "duration": "0.3",
+       "fillMode": "backwards",
+       "speed": "1"
+      }
+     }
+    ]
+   },
+   {
+    "fromState": "Shrink 2",
+    "toState": "*",
+    "elements": [
+     {
+      "_tag": "LKStateTransitionElement",
+      "key": "transform.scale.xy",
+      "targetId": "#1",
+      "animation": {
+       "_tag": "animation",
+       "type": "CASpringAnimation",
+       "damping": "50",
+       "mass": "2",
+       "stiffness": "300",
+       "velocity": "0",
+       "mica_autorecalculatesDuration": "1",
+       "keyPath": "transform.scale.xy",
+       "duration": "0.8",
+       "fillMode": "backwards"
+      }
+     }
+    ]
+   },
+   {
+    "fromState": "*",
+    "toState": "Default 3",
+    "elements": [
+     {
+      "_tag": "LKStateTransitionElement",
+      "key": "transform.scale.xy",
+      "targetId": "#1",
+      "animation": {
+       "_tag": "animation",
+       "type": "CASpringAnimation",
+       "damping": "85.6172",
+       "mass": "2",
+       "stiffness": "877.298",
+       "velocity": "0",
+       "mica_autorecalculatesDuration": "1",
+       "keyPath": "transform.scale.xy",
+       "duration": "0.5",
+       "fillMode": "backwards"
+      }
+     }
+    ]
+   },
+   {
+    "fromState": "Default 3",
+    "toState": "*",
+    "elements": [
+     {
+      "_tag": "LKStateTransitionElement",
+      "key": "transform.scale.xy",
+      "targetId": "#1",
+      "animation": {
+       "_tag": "animation",
+       "type": "CASpringAnimation",
+       "damping": "50",
+       "mass": "2",
+       "stiffness": "300",
+       "velocity": "0",
+       "mica_autorecalculatesDuration": "1",
+       "keyPath": "transform.scale.xy",
+       "duration": "0.8",
+       "fillMode": "backwards"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ "summary": {
+  "documentWidth": 1170.0,
+  "documentHeight": 1170.0,
+  "layers": [
+   {
+    "depth": 0,
+    "path": "Root Layer",
+    "tag": "CALayer",
+    "name": "Root Layer",
+    "bounds": "0 0 1170 1170",
+    "position": "585 585"
+   }
+  ]
+ }
+}

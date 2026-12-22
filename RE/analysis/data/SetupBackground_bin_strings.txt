@@ -1,0 +1,52 @@
+ crossfade duration
+### asset duration %f is not longer than 2 
+### failed to load asset duration: %@
+### failed to locate default aerial URL from IdleScreenUI
+### failed to set audio session category: %@
+### failedToPlayToEnd; rebuilding tracks
+### media services reset; rebuilding tracks
+.cxx_destruct
+/System/Library/CoreServices/SystemVersion.plist
+@48@0:8{CGRect={CGPoint=dd}{CGSize=dd}}16
+Fatal error
+Incorrect actor executor assumption; Expected same executor as 
+SetupBackground.CallbackView
+SetupBackground/BlackOverlayListener.swift
+SetupBackground/ContentView.swift
+SetupBackground/VideoManager.swift
+SetupBackground/VideoView.swift
+SetupBackground/WindowReader.swift
+TC@9
+View.task @ SetupBackground/ContentView.swift:
+_$observationRegistrar
+_setDisallowsAutoPauseOnRouteRemovalIfNoAudio:
+addBoundaryTimeObserverForTimes:queue:usingBlock:
+h@yqC
+hb@9
+iB@9
+init(coder:) has not been implemented
+init(frame:)
+initWithAsset:
+initWithCoder:
+initWithFrame:
+initWithURL:options:
+isOverlayVisible: %{bool}d
+pause()
+play()
+player interrupted by audio session; resuming
+removeTimeObserver:
+replaceCurrentItemWithPlayerItem:
+seekToTime:
+setCategory:withOptions:error:
+setHidden:
+setPlayer:
+setPreventsDisplaySleepDuringVideoPlayback:
+setRate:
+setVideoGravity:
+stop done
+stop start
+valueWithCMTime:
+wb@9
+wb@9`
+xb@9
+xb@9 

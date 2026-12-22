@@ -1,0 +1,288 @@
+
+// ===== FUNCTION downsample_blur_4_compute =====
+// args: %"struct.metal::_imageblock_base.265" %0, ptr addrspace(1) %1, ptr addrspace(1) %2, ptr addrspace(2) noundef readonly align 16 captures(none) dereferenceable(192) "air-buffer-no-alias" %3, <2 x i16> noundef %4, <2 x i16> noundef %5, <2 x i16> noundef %6
+  %8 = getelementptr inbounds %"struct.CA::OGL::Metal::ComputeBlurUniforms.267", ptr addrspace(2) %3, i64 0, i32 3
+  %9 = load <2 x i16>, ptr addrspace(2) %8, align 16
+  %10 = getelementptr inbounds %"struct.CA::OGL::Metal::ComputeBlurUniforms.267", ptr addrspace(2) %3, i64 0, i32 10
+  %11 = load i32, ptr addrspace(2) %10, align 8
+  %12 = trunc i32 %11 to i16
+  %13 = ins(undef, [0]=%12)
+  %14 = getelementptr inbounds %"struct.CA::OGL::Metal::ComputeBlurUniforms.267", ptr addrspace(2) %3, i64 0, i32 11
+  %15 = load i32, ptr addrspace(2) %14, align 4
+  %16 = trunc i32 %15 to i16
+  %17 = ins(%13, [1]=%16)
+  %18 = %17 * %9
+  %19 = %18 + %4
+  %20 = cast<air.convert.f.v2f32.u.v2i16>(%19)
+  %21 = %20 + splat (float 5.000000e-01)
+  %22 = getelementptr inbounds %"struct.CA::OGL::Metal::ComputeBlurUniforms.267", ptr addrspace(2) %3, i64 0, i32 6
+  %23 = load <2 x float>, ptr addrspace(2) %22, align 8
+  %24 = %23 * %21
+  %25 = getelementptr inbounds %"struct.CA::OGL::Metal::ComputeBlurUniforms.267", ptr addrspace(2) %3, i64 0, i32 7
+  %26 = load <2 x float>, ptr addrspace(2) %25, align 16
+  %27 = %24 + %26
+  %28 = getelementptr inbounds %"struct.CA::OGL::Metal::ComputeBlurUniforms.267", ptr addrspace(2) %3, i64 0, i32 8
+  %29 = load <4 x float>, ptr addrspace(2) %28, align 16
+  %30 = shufflevector <4 x float> %29, <4 x float> undef, <2 x i32> <i32 0, i32 1>
+  %31 = %30 * %27
+  %32 = shufflevector <4 x float> %29, <4 x float> undef, <2 x i32> <i32 2, i32 3>
+  %33 = %31 + %32
+  %34 = getelementptr inbounds %"struct.CA::OGL::Metal::ComputeBlurUniforms.267", ptr addrspace(2) %3, i64 0, i32 9
+  %35 = load <2 x float>, ptr addrspace(2) %34, align 16
+  %36 = %33 * %35
+  %37 = getelementptr inbounds %"struct.CA::OGL::Metal::ComputeBlurUniforms.267", ptr addrspace(2) %3, i64 0, i32 0, i64 5
+  %38 = load <2 x float>, ptr addrspace(2) %37, align 8
+  %39 = %36 - %38
+  %40 = sample_texture_2d.v4f16(readonly captures(none) %1, readonly captures(none) @__air_sampler_state.5, %39, true, zeroinitializer, false, 0.000000e+00, 0.000000e+00, 0)
+  %41 = %40.f0
+  %42 = getelementptr inbounds %"struct.CA::OGL::Metal::ComputeBlurUniforms.267", ptr addrspace(2) %3, i64 0, i32 0, i64 4
+  %43 = load <2 x float>, ptr addrspace(2) %42, align 16
+  %44 = %36 - %43
+  %45 = sample_texture_2d.v4f16(readonly captures(none) %1, readonly captures(none) @__air_sampler_state.5, %44, true, zeroinitializer, false, 0.000000e+00, 0.000000e+00, 0)
+  %46 = %45.f0
+  %47 = getelementptr inbounds %"struct.CA::OGL::Metal::ComputeBlurUniforms.267", ptr addrspace(2) %3, i64 0, i32 0, i64 3
+  %48 = load <2 x float>, ptr addrspace(2) %47, align 8
+  %49 = %36 - %48
+  %50 = sample_texture_2d.v4f16(readonly captures(none) %1, readonly captures(none) @__air_sampler_state.5, %49, true, zeroinitializer, false, 0.000000e+00, 0.000000e+00, 0)
+  %51 = %50.f0
+  %52 = getelementptr inbounds %"struct.CA::OGL::Metal::ComputeBlurUniforms.267", ptr addrspace(2) %3, i64 0, i32 0, i64 2
+  %53 = load <2 x float>, ptr addrspace(2) %52, align 16
+  %54 = %36 - %53
+  %55 = sample_texture_2d.v4f16(readonly captures(none) %1, readonly captures(none) @__air_sampler_state.5, %54, true, zeroinitializer, false, 0.000000e+00, 0.000000e+00, 0)
+  %56 = %55.f0
+  %57 = getelementptr inbounds %"struct.CA::OGL::Metal::ComputeBlurUniforms.267", ptr addrspace(2) %3, i64 0, i32 0, i64 1
+  %58 = load <2 x float>, ptr addrspace(2) %57, align 8
+  %59 = %36 - %58
+  %60 = sample_texture_2d.v4f16(readonly captures(none) %1, readonly captures(none) @__air_sampler_state.5, %59, true, zeroinitializer, false, 0.000000e+00, 0.000000e+00, 0)
+  %61 = %60.f0
+  %62 = getelementptr inbounds %"struct.CA::OGL::Metal::ComputeBlurUniforms.267", ptr addrspace(2) %3, i64 0, i32 0, i64 0
+  %63 = load <2 x float>, ptr addrspace(2) %62, align 16
+  %64 = %36 - %63
+  %65 = sample_texture_2d.v4f16(readonly captures(none) %1, readonly captures(none) @__air_sampler_state.5, %64, true, zeroinitializer, false, 0.000000e+00, 0.000000e+00, 0)
+  %66 = %65.f0
+  %67 = sample_texture_2d.v4f16(readonly captures(none) %1, readonly captures(none) @__air_sampler_state.5, %36, true, zeroinitializer, false, 0.000000e+00, 0.000000e+00, 0)
+  %68 = %67.f0
+  %69 = %63 + %36
+  %70 = sample_texture_2d.v4f16(readonly captures(none) %1, readonly captures(none) @__air_sampler_state.5, %69, true, zeroinitializer, false, 0.000000e+00, 0.000000e+00, 0)
+  %71 = %70.f0
+  %72 = %58 + %36
+  %73 = sample_texture_2d.v4f16(readonly captures(none) %1, readonly captures(none) @__air_sampler_state.5, %72, true, zeroinitializer, false, 0.000000e+00, 0.000000e+00, 0)
+  %74 = %73.f0
+  %75 = %53 + %36
+  %76 = sample_texture_2d.v4f16(readonly captures(none) %1, readonly captures(none) @__air_sampler_state.5, %75, true, zeroinitializer, false, 0.000000e+00, 0.000000e+00, 0)
+  %77 = %76.f0
+  %78 = %48 + %36
+  %79 = sample_texture_2d.v4f16(readonly captures(none) %1, readonly captures(none) @__air_sampler_state.5, %78, true, zeroinitializer, false, 0.000000e+00, 0.000000e+00, 0)
+  %80 = %79.f0
+  %81 = %36 + %43
+  %82 = sample_texture_2d.v4f16(readonly captures(none) %1, readonly captures(none) @__air_sampler_state.5, %81, true, zeroinitializer, false, 0.000000e+00, 0.000000e+00, 0)
+  %83 = %82.f0
+  %84 = %36 + %38
+  %85 = sample_texture_2d.v4f16(readonly captures(none) %1, readonly captures(none) @__air_sampler_state.5, %84, true, zeroinitializer, false, 0.000000e+00, 0.000000e+00, 0)
+  %86 = %85.f0
+  %87 = getelementptr inbounds %"struct.CA::OGL::Metal::ComputeBlurUniforms.267", ptr addrspace(2) %3, i64 0, i32 1, i64 0
+  %88 = load <4 x float>, ptr addrspace(2) %87, align 16
+  %89 = %88[0]
+  %90 = fptrunc float %89 to half
+  %91 = ins(undef, [0]=%90)
+  %92 = shufflevector <4 x half> %91, <4 x half> undef, <4 x i32> zeroinitializer
+  %93 = %92 * %68
+  %94 = %88[1]
+  %95 = fptrunc float %94 to half
+  %96 = ins(undef, [0]=%95)
+  %97 = shufflevector <4 x half> %96, <4 x half> undef, <4 x i32> zeroinitializer
+  %98 = %88[2]
+  %99 = fptrunc float %98 to half
+  %100 = ins(undef, [0]=%99)
+  %101 = shufflevector <4 x half> %100, <4 x half> undef, <4 x i32> zeroinitializer
+  %102 = %88[3]
+  %103 = fptrunc float %102 to half
+  %104 = ins(undef, [0]=%103)
+  %105 = shufflevector <4 x half> %104, <4 x half> undef, <4 x i32> zeroinitializer
+  %106 = getelementptr inbounds %"struct.CA::OGL::Metal::ComputeBlurUniforms.267", ptr addrspace(2) %3, i64 0, i32 1, i64 1
+  %107 = load <4 x float>, ptr addrspace(2) %106, align 16
+  %108 = %107[0]
+  %109 = fptrunc float %108 to half
+  %110 = ins(undef, [0]=%109)
+  %111 = shufflevector <4 x half> %110, <4 x half> undef, <4 x i32> zeroinitializer
+  %112 = %107[1]
+  %113 = fptrunc float %112 to half
+  %114 = ins(undef, [0]=%113)
+  %115 = shufflevector <4 x half> %114, <4 x half> undef, <4 x i32> zeroinitializer
+  %116 = %107[2]
+  %117 = fptrunc float %116 to half
+  %118 = ins(undef, [0]=%117)
+  %119 = shufflevector <4 x half> %118, <4 x half> undef, <4 x i32> zeroinitializer
+  %120 = %86 + %41
+  %121 = %119 * %120
+  %122 = %83 + %46
+  %123 = %115 * %122
+  %124 = %80 + %51
+  %125 = %111 * %124
+  %126 = %77 + %56
+  %127 = %105 * %126
+  %128 = %74 + %61
+  %129 = %101 * %128
+  %130 = %71 + %66
+  %131 = %97 * %130
+  %132 = %127 + %93
+  %133 = %132 + %129
+  %134 = %133 + %131
+  %135 = %134 + %121
+  %136 = %135 + %123
+  %137 = %136 + %125
+  %138 = getelementptr inbounds %"struct.CA::OGL::Metal::ComputeBlurUniforms.267", ptr addrspace(2) %3, i64 0, i32 5
+  %139 = load half, ptr addrspace(2) %138, align 2
+  %140 = ins(undef, [0]=%139)
+  %141 = shufflevector <3 x half> %140, <3 x half> undef, <3 x i32> zeroinitializer
+  %142 = shufflevector <4 x half> %137, <4 x half> undef, <3 x i32> <i32 0, i32 1, i32 2>
+  %143 = %142 * %141
+  %144 = shufflevector <3 x half> %143, <3 x half> undef, <4 x i32> <i32 0, i32 1, i32 2, i32 undef>
+  %145 = shufflevector <4 x half> %144, <4 x half> %137, <4 x i32> <i32 0, i32 1, i32 2, i32 7>
+  %146 = %17 + %6
+  %147 = getelementptr inbounds %"struct.CA::OGL::Metal::ComputeBlurUniforms.267", ptr addrspace(2) %3, i64 0, i32 2, i64 0
+  %148 = %146[0]
+  %149 = zext i16 %148 to i32
+  %150 = %9[0]
+  %151 = zext i16 %150 to i32
+  %152 = %149 * %151
+  %153 = load i32, ptr addrspace(2) %147, align 16
+  %154 = %152 slt %153
+  br i1 %154, label %155, label %158
+
+155:
+  %156 = getelementptr inbounds %"struct.CA::OGL::Metal::ComputeBlurUniforms.267", ptr addrspace(2) %3, i64 0, i32 2, i64 1
+  %157 = load i32, ptr addrspace(2) %156, align 4
+  br label %182
+
+158:
+  %159 = %146[1]
+  %160 = zext i16 %159 to i32
+  %161 = %9[1]
+  %162 = zext i16 %161 to i32
+  %163 = %160 * %162
+  %164 = getelementptr inbounds %"struct.CA::OGL::Metal::ComputeBlurUniforms.267", ptr addrspace(2) %3, i64 0, i32 2, i64 1
+  %165 = load i32, ptr addrspace(2) %164, align 4
+  %166 = %163 slt %165
+  br i1 %166, label %182, label %167
+
+167:
+  %168 = %149 + 1
+  %169 = %168 * %151
+  %170 = getelementptr inbounds %"struct.CA::OGL::Metal::ComputeBlurUniforms.267", ptr addrspace(2) %3, i64 0, i32 2, i64 2
+  %171 = load i32, ptr addrspace(2) %170, align 8
+  %172 = %169 sle %171
+  %173 = getelementptr inbounds %"struct.CA::OGL::Metal::ComputeBlurUniforms.267", ptr addrspace(2) %3, i64 0, i32 2, i64 3
+  %174 = %160 + 1
+  %175 = %174 * %162
+  %176 = load i32, ptr addrspace(2) %173, align 4
+  %177 = %175 sle %176
+  %178 = %172 ? %177 : false
+  br i1 %178, label %179, label %182
+
+179:
+  %180 = imageblock_data(%5, 0, 0)
+  %181 = bitcast ptr addrspace(4) %180 to ptr addrspace(4)
+  store <4 x half> %145, ptr addrspace(4) %181, align 8, !tbaa !28
+  tail call void @air.wg.barrier(i32 8, i32 5, i32 1) #9
+  br label %243
+
+182:
+  %183 = phi(i32 [ %157, %155 ], [ %165, %158 ], [ %165, %167 ])
+  %184 = %20[0]
+  %185 = cast<air.convert.f.f32.s.i32>(%153)
+  %186 = getelementptr inbounds %"struct.CA::OGL::Metal::ComputeBlurUniforms.267", ptr addrspace(2) %3, i64 0, i32 2, i64 2
+  %187 = load i32, ptr addrspace(2) %186, align 8
+  %188 = cast<air.convert.f.f32.s.i32>(%187)
+  %189 = %188 + -1.000000e+00
+  %190 = clamp(%184, %185, %189)
+  %191 = ins(undef, [0]=%190)
+  %192 = %20[1]
+  %193 = cast<air.convert.f.f32.s.i32>(%183)
+  %194 = getelementptr inbounds %"struct.CA::OGL::Metal::ComputeBlurUniforms.267", ptr addrspace(2) %3, i64 0, i32 2, i64 3
+  %195 = load i32, ptr addrspace(2) %194, align 4
+  %196 = cast<air.convert.f.f32.s.i32>(%195)
+  %197 = %196 + -1.000000e+00
+  %198 = clamp(%192, %193, %197)
+  %199 = ins(%191, [1]=%198)
+  %200 = %199 + splat (float 5.000000e-01)
+  %201 = %200 * %23
+  %202 = %201 + %26
+  %203 = %202 * %30
+  %204 = %203 + %32
+  %205 = %204 * %35
+  %206 = sample_texture_2d.v4f16(readonly captures(none) %1, readonly captures(none) @__air_sampler_state.5, %205, true, zeroinitializer, false, 0.000000e+00, 0.000000e+00, 0)
+  %207 = %206.f0
+  %208 = getelementptr inbounds %"struct.CA::OGL::Metal::ComputeBlurUniforms.267", ptr addrspace(2) %3, i64 0, i32 12
+  %209 = load i8, ptr addrspace(2) %208, align 16
+  %210 = %209 eq 0
+  %211 = %19[0]
+  %212 = zext i16 %211 to i32
+  %213 = %153 sgt %212
+  br i1 %210, label %228, label %214
+
+214:
+  br i1 %213, label %224, label %215
+
+215:
+  %216 = %19[1]
+  %217 = zext i16 %216 to i32
+  %218 = %183 sgt %217
+  br i1 %218, label %224, label %219
+
+219:
+  %220 = %187 sgt %212
+  %221 = %195 sgt %217
+  %222 = %220 ? %221 : false
+  %223 = %222 ? %145 : %207
+  br label %224
+
+224:
+  %225 = phi(<4 x half> [ %207, %215 ], [ %207, %214 ], [ %223, %219 ])
+  %226 = imageblock_data(%5, 0, 0)
+  %227 = bitcast ptr addrspace(4) %226 to ptr addrspace(4)
+  store <4 x half> %225, ptr addrspace(4) %227, align 8, !tbaa !28
+  br label %242
+
+228:
+  br i1 %213, label %238, label %229
+
+229:
+  %230 = %19[1]
+  %231 = zext i16 %230 to i32
+  %232 = %183 sgt %231
+  br i1 %232, label %238, label %233
+
+233:
+  %234 = %187 sgt %212
+  %235 = %195 sgt %231
+  %236 = %234 ? %235 : false
+  %237 = %236 ? %145 : zeroinitializer
+  br label %238
+
+238:
+  %239 = phi(<4 x half> [ zeroinitializer, %229 ], [ zeroinitializer, %228 ], [ %237, %233 ])
+  %240 = imageblock_data(%5, 0, 0)
+  %241 = bitcast ptr addrspace(4) %240 to ptr addrspace(4)
+  store <4 x half> %239, ptr addrspace(4) %241, align 8, !tbaa !28
+  br label %242
+
+242:
+  tail call void @air.wg.barrier(i32 8, i32 5, i32 1) #9
+  br label %243
+
+243:
+  %244 = %5[0]
+  %245 = %5[1]
+  %246 = %244 | %245
+  %247 = %246 eq 0
+  br i1 %247, label %248, label %251
+
+248:
+  %249 = %146 * %9
+  %250 = imageblock_data(zeroinitializer, 0, 0)
+  tail call void @air.write_imageblock_slice_to_texture_2d.i16.v4f16(ptr addrspace(1) captures(none) %2, ptr addrspace(4) captures(none) %250, i1 true, <2 x i16> zeroinitializer, <2 x i16> %9, <2 x i16> %249, i16 0, i1 false, i32 2) #10
+  br label %251
+
+251:
+  ret void

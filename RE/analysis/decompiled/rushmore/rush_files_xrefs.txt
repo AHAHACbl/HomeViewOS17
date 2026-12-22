@@ -1,0 +1,12 @@
+0x25a383860  'RushmoreFramework/EditorPortalOverlay.swift'
+    from 0x25a299570 (adrp 0x25a29956c)
+0x25a3838a0  'RushmoreFramework/EnvironmentValues+SecureRendering.swift'
+    from 0x25a29a790 (adrp 0x25a29a78c)
+0x25a3843f0  'RushmoreFramework/IdleTimer.swift'
+    from 0x25a306c98 (adrp 0x25a306c94)
+    from 0x25a306ea8 (adrp 0x25a306ea4)
+0x25a384b70  'RushmoreFramework/PosterModel.swift'
+    from 0x25a33ed28 (adrp 0x25a33ed24)
+0x25a385030  'View.task @ RushmoreFramework/RootView.swift:'
+    from 0x25a35e558 (adrp 0x25a35e554)
+    from 0x25a362860 (adrp 0x25a36285c)

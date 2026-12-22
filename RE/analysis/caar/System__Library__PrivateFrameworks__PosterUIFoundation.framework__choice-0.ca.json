@@ -1,0 +1,486 @@
+{
+ "dir": "System/Library/PrivateFrameworks/PosterUIFoundation.framework/choice-0.ca",
+ "index": {
+  "assetManifest": "assetManifest.caml",
+  "documentHeight": 54.0,
+  "documentResizesToView": false,
+  "documentWidth": 54.0,
+  "dynamicGuidesEnabled": true,
+  "geometryFlipped": false,
+  "guidesEnabled": true,
+  "interactiveMouseEventsEnabled": true,
+  "interactiveShowsCursor": true,
+  "interactiveTouchEventsEnabled": false,
+  "loopEnd": Infinity,
+  "loopStart": 0.0,
+  "loopingEnabled": true,
+  "multitouchDisablesMouse": false,
+  "multitouchEnabled": false,
+  "plugins": [],
+  "presentationMouseEventsEnabled": true,
+  "presentationShowsCursor": true,
+  "presentationTouchEventsEnabled": false,
+  "rootDocument": "main.caml",
+  "savesWindowFrame": false,
+  "scalesToFitInPlayer": false,
+  "showsTouches": true,
+  "snappingEnabled": true,
+  "timelineMarkers": "[(null)]",
+  "touchesColor": "1 1 0 0.8",
+  "unitsInPixelsInPlayer": true
+ },
+ "root": {
+  "_tag": "CALayer",
+  "attrs": {
+   "allowsEdgeAntialiasing": "1",
+   "allowsGroupOpacity": "1",
+   "bounds": "0 0 54 54",
+   "contentsFormat": "RGBA8",
+   "name": "Root Layer",
+   "position": "27 27"
+  },
+  "props": {},
+  "sublayers": [
+   {
+    "_tag": "CALayer",
+    "attrs": {
+     "allowsEdgeAntialiasing": "1",
+     "allowsGroupBlending": "0",
+     "allowsGroupOpacity": "0",
+     "bounds": "0 0 0 0",
+     "contentsFormat": "RGBA8",
+     "hidden": "0",
+     "name": "origin",
+     "position": "27 27",
+     "transform": "scale(0.33333, 0.33333, 1)"
+    },
+    "props": {},
+    "sublayers": [
+     {
+      "_tag": "CAGradientLayer",
+      "attrs": {
+       "allowsEdgeAntialiasing": "1",
+       "allowsGroupOpacity": "1",
+       "bounds": "0 0 160 160",
+       "contentsFormat": "RGBA8",
+       "cornerCurve": "continuous",
+       "cornerRadius": "33.5754",
+       "hidden": "0",
+       "name": "dark gradient",
+       "position": "4.413193366872e-14 -3.2197036154e-14",
+       "shadowPathIsBounds": "0"
+      },
+      "props": {
+       "colors": [
+        [
+         "CGColor",
+         {
+          "value": "0.07843 0.07843 0.07843"
+         }
+        ],
+        [
+         "CGColor",
+         {
+          "value": "0.1922 0.1922 0.1922"
+         }
+        ]
+       ]
+      }
+     },
+     {
+      "_tag": "CALayer",
+      "attrs": {
+       "allowsEdgeAntialiasing": "1",
+       "allowsGroupOpacity": "1",
+       "bounds": "0 0 0 0",
+       "contentsFormat": "RGBA8",
+       "hidden": "0",
+       "name": "light gradient",
+       "position": "4.413193366872e-14 -3.2197036154e-14"
+      },
+      "props": {},
+      "sublayers": [
+       {
+        "_tag": "CAGradientLayer",
+        "attrs": {
+         "allowsEdgeAntialiasing": "1",
+         "allowsGroupOpacity": "1",
+         "bounds": "0 0 160 160",
+         "contentsFormat": "RGBA8",
+         "cornerCurve": "continuous",
+         "cornerRadius": "33.5754",
+         "hidden": "0",
+         "name": "gradient",
+         "position": "4.384583215399e-14 2.544619313149e-14",
+         "shadowPathIsBounds": "0"
+        },
+        "props": {
+         "colors": [
+          [
+           "CGColor",
+           {
+            "value": "0.2005 0.6322 0.9178"
+           }
+          ],
+          [
+           "CGColor",
+           {
+            "value": "0.04122 0.3307 0.6862"
+           }
+          ]
+         ]
+        }
+       },
+       {
+        "_tag": "CALayer",
+        "attrs": {
+         "allowsEdgeAntialiasing": "1",
+         "allowsGroupOpacity": "1",
+         "backgroundColor": "0 0 0",
+         "bounds": "0 0 400 400",
+         "contentsFormat": "RGBA8",
+         "name": "gradient cut",
+         "position": "-123 160",
+         "transform": "rotate(45deg)"
+        },
+        "props": {
+         "compositingFilter": {
+          "type": "CAFilter",
+          "filter": "destIn",
+          "name": "destIn"
+         }
+        }
+       }
+      ]
+     },
+     {
+      "_tag": "CALayer",
+      "attrs": {
+       "allowsEdgeAntialiasing": "1",
+       "allowsGroupBlending": "0",
+       "allowsGroupOpacity": "0",
+       "bounds": "0 0 0 0",
+       "contentsFormat": "RGBA8",
+       "hidden": "0",
+       "name": "foreground",
+       "position": "0 0"
+      },
+      "props": {},
+      "sublayers": [
+       {
+        "_tag": "CAGradientLayer",
+        "attrs": {
+         "allowsEdgeAntialiasing": "1",
+         "allowsGroupOpacity": "1",
+         "bounds": "0 0 57.407867431641 57.407867431641",
+         "contentsFormat": "RGBA8",
+         "cornerRadius": "28.704",
+         "hidden": "0",
+         "name": "sun",
+         "position": "27.795959472656 13.302368164062"
+        },
+        "props": {
+         "colors": [
+          [
+           "CGColor",
+           {
+            "value": "0.9828 0.899 0.3091"
+           }
+          ],
+          [
+           "CGColor",
+           {
+            "value": "0.9713 0.7809 0.2653"
+           }
+          ]
+         ]
+        }
+       },
+       {
+        "_tag": "CALayer",
+        "attrs": {
+         "allowsEdgeAntialiasing": "1",
+         "allowsGroupBlending": "1",
+         "allowsGroupOpacity": "1",
+         "bounds": "0 0 0 0",
+         "contentsFormat": "RGBA8",
+         "hidden": "0",
+         "name": "masked background",
+         "position": "0 0"
+        },
+        "props": {},
+        "sublayers": [
+         {
+          "_tag": "CABackdropLayer",
+          "attrs": {
+           "scale": "0.415242",
+           "allowsEdgeAntialiasing": "1",
+           "allowsGroupOpacity": "1",
+           "bounds": "0 0 102.654632568359 71.300003051758",
+           "contentsFormat": "RGBA8",
+           "hidden": "0",
+           "name": "backdrop",
+           "position": "-6.112854003906 -5.793701171875"
+          },
+          "props": {},
+          "filters": [
+           {
+            "filter": "gaussianBlur",
+            "name": "gaussianBlur",
+            "inputRadius": "3.8",
+            "inputQuality": "default",
+            "inputNormalizeEdgesTransparent": "0",
+            "inputNormalizeEdges": "1",
+            "inputHardEdges": "1",
+            "inputDither": "0",
+            "_tag": "CAFilter"
+           }
+          ]
+         },
+         {
+          "_tag": "CALayer",
+          "attrs": {
+           "allowsEdgeAntialiasing": "1",
+           "allowsGroupBlending": "1",
+           "allowsGroupOpacity": "1",
+           "bounds": "0 0 0 0",
+           "contentsFormat": "RGBA8",
+           "hidden": "0",
+           "name": "mask",
+           "position": "0 0"
+          },
+          "props": {
+           "compositingFilter": {
+            "type": "CAFilter",
+            "filter": "destIn",
+            "name": "destIn"
+           }
+          },
+          "sublayers": []
+         }
+        ]
+       },
+       {
+        "_tag": "CALayer",
+        "attrs": {
+         "allowsEdgeAntialiasing": "1",
+         "allowsGroupBlending": "1",
+         "allowsGroupOpacity": "1",
+         "bounds": "0 0 0 0",
+         "contentsFormat": "RGBA8",
+         "hidden": "0",
+         "name": "cloud",
+         "position": "0 0"
+        },
+        "props": {},
+        "sublayers": [
+         {
+          "_tag": "CAGradientLayer",
+          "attrs": {
+           "allowsEdgeAntialiasing": "1",
+           "allowsGroupOpacity": "1",
+           "bounds": "0 0 102.654632568359 71.300003051758",
+           "contentsFormat": "RGBA8",
+           "hidden": "0",
+           "name": "cloud gradient",
+           "position": "-6.112854003906 -5.793701171875"
+          },
+          "props": {
+           "colors": [
+            [
+             "CGColor",
+             {
+              "opacity": "0.5",
+              "value": "0.7315 0.7315 0.7315"
+             }
+            ],
+            [
+             "CGColor",
+             {
+              "value": "1 1 1"
+             }
+            ]
+           ],
+           "locations": [
+            [
+             "integer",
+             {
+              "value": "0"
+             }
+            ],
+            [
+             "integer",
+             {
+              "value": "1"
+             }
+            ]
+           ]
+          }
+         },
+         {
+          "_tag": "CALayer",
+          "attrs": {
+           "allowsEdgeAntialiasing": "1",
+           "allowsGroupBlending": "1",
+           "allowsGroupOpacity": "1",
+           "bounds": "0 0 0 0",
+           "contentsFormat": "RGBA8",
+           "hidden": "0",
+           "name": "cloud mask",
+           "position": "0 0"
+          },
+          "props": {
+           "compositingFilter": {
+            "type": "CAFilter",
+            "filter": "destIn",
+            "name": "destIn"
+           }
+          },
+          "sublayers": []
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "summary": {
+  "documentWidth": 54.0,
+  "documentHeight": 54.0,
+  "layers": [
+   {
+    "depth": 0,
+    "path": "Root Layer",
+    "tag": "CALayer",
+    "name": "Root Layer",
+    "bounds": "0 0 54 54",
+    "position": "27 27"
+   },
+   {
+    "depth": 1,
+    "path": "Root Layer/origin",
+    "tag": "CALayer",
+    "name": "origin",
+    "bounds": "0 0 0 0",
+    "position": "27 27",
+    "hidden": "0",
+    "transform": "scale(0.33333, 0.33333, 1)"
+   },
+   {
+    "depth": 2,
+    "path": "Root Layer/origin/dark gradient",
+    "tag": "CAGradientLayer",
+    "name": "dark gradient",
+    "bounds": "0 0 160 160",
+    "position": "4.413193366872e-14 -3.2197036154e-14",
+    "cornerRadius": "33.5754",
+    "cornerCurve": "continuous",
+    "hidden": "0"
+   },
+   {
+    "depth": 2,
+    "path": "Root Layer/origin/light gradient",
+    "tag": "CALayer",
+    "name": "light gradient",
+    "bounds": "0 0 0 0",
+    "position": "4.413193366872e-14 -3.2197036154e-14",
+    "hidden": "0"
+   },
+   {
+    "depth": 3,
+    "path": "Root Layer/origin/light gradient/gradient",
+    "tag": "CAGradientLayer",
+    "name": "gradient",
+    "bounds": "0 0 160 160",
+    "position": "4.384583215399e-14 2.544619313149e-14",
+    "cornerRadius": "33.5754",
+    "cornerCurve": "continuous",
+    "hidden": "0"
+   },
+   {
+    "depth": 3,
+    "path": "Root Layer/origin/light gradient/gradient cut",
+    "tag": "CALayer",
+    "name": "gradient cut",
+    "bounds": "0 0 400 400",
+    "position": "-123 160",
+    "transform": "rotate(45deg)"
+   },
+   {
+    "depth": 2,
+    "path": "Root Layer/origin/foreground",
+    "tag": "CALayer",
+    "name": "foreground",
+    "bounds": "0 0 0 0",
+    "position": "0 0",
+    "hidden": "0"
+   },
+   {
+    "depth": 3,
+    "path": "Root Layer/origin/foreground/sun",
+    "tag": "CAGradientLayer",
+    "name": "sun",
+    "bounds": "0 0 57.407867431641 57.407867431641",
+    "position": "27.795959472656 13.302368164062",
+    "cornerRadius": "28.704",
+    "hidden": "0"
+   },
+   {
+    "depth": 3,
+    "path": "Root Layer/origin/foreground/masked background",
+    "tag": "CALayer",
+    "name": "masked background",
+    "bounds": "0 0 0 0",
+    "position": "0 0",
+    "hidden": "0"
+   },
+   {
+    "depth": 4,
+    "path": "Root Layer/origin/foreground/masked background/backdrop",
+    "tag": "CABackdropLayer",
+    "name": "backdrop",
+    "bounds": "0 0 102.654632568359 71.300003051758",
+    "position": "-6.112854003906 -5.793701171875",
+    "hidden": "0"
+   },
+   {
+    "depth": 4,
+    "path": "Root Layer/origin/foreground/masked background/mask",
+    "tag": "CALayer",
+    "name": "mask",
+    "bounds": "0 0 0 0",
+    "position": "0 0",
+    "hidden": "0"
+   },
+   {
+    "depth": 3,
+    "path": "Root Layer/origin/foreground/cloud",
+    "tag": "CALayer",
+    "name": "cloud",
+    "bounds": "0 0 0 0",
+    "position": "0 0",
+    "hidden": "0"
+   },
+   {
+    "depth": 4,
+    "path": "Root Layer/origin/foreground/cloud/cloud gradient",
+    "tag": "CAGradientLayer",
+    "name": "cloud gradient",
+    "bounds": "0 0 102.654632568359 71.300003051758",
+    "position": "-6.112854003906 -5.793701171875",
+    "hidden": "0"
+   },
+   {
+    "depth": 4,
+    "path": "Root Layer/origin/foreground/cloud/cloud mask",
+    "tag": "CALayer",
+    "name": "cloud mask",
+    "bounds": "0 0 0 0",
+    "position": "0 0",
+    "hidden": "0"
+   }
+  ]
+ }
+}

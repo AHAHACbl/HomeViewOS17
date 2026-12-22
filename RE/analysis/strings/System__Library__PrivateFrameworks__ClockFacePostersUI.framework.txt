@@ -1,0 +1,6 @@
+# Bundle: System/Library/PrivateFrameworks/ClockFacePostersUI.framework
+# Files: Localizable.strings
+# Keys: 3
+DATE_WIDGET_LABEL = Date
+DIGITAL_TIME_WIDGET_LABEL = Digital Time
+EDIT_MODE_WIDGETS = Widgets

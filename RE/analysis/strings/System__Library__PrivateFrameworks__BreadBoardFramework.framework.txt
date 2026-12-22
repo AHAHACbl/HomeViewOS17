@@ -1,0 +1,18 @@
+# Bundle: System/Library/PrivateFrameworks/BreadBoardFramework.framework
+# Files: Localizable.strings
+# Keys: 15
+%@ = %@
+AIRDROP_CLOSE = Close
+AIRDROP_TITLE = AirDrop
+CANDIDATE_NOTICE_HELLO = Hello
+CANDIDATE_NOTICE_LOADING = Switching…
+CANDIDATE_NOTICE_SWITCH%@ = Switch to %@?
+CANDIDATE_NOTICE_TAP = Tap to Switch
+GATHER_SYSDIAGNOSE = Gathering usage data…
+LOW_POWER_ALERT_FOOTER = Learn more at %1$@
+LOW_POWER_ALERT_MESSAGE = The power adapter or source does not meet the requirements for %1$@.
+LOW_POWER_ALERT_TITLE = Power Adapter Not Supported
+SEND_FILE = Send File
+SETTING_LANGUAGE = Setting language…
+SETTING_REGION = Setting region…
+THERMAL_TRAP_ALERT_TITLE = %1$@ is too hot

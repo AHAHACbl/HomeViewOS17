@@ -1,0 +1,41 @@
+# Bundle: System/Library/PrivateFrameworks/ProximityControl.framework
+# Files: Localizable-J490.strings, Localizable.strings
+# Keys: 38
+ALARM_DEFAULT_TEXT = Alarm
+ANNOUNCE_TEXT = Announcing…
+CALL_DEFAULT_TEXT = Phone Call
+CONNECTED_TEXT = Connected
+EDUCATION_COMPLETE_TEXT = You can bring iPhone near HomePod again later to view controls or transfer music.
+EDUCATION_CONTINUE_BUTTON_TITLE = Continue
+EDUCATION_CONTINUE_TEXT = Continue moving closer.
+EDUCATION_INTRO_TEXT = Bring iPhone close to HomePod to view controls, or when playing music, to move music between iPhone and HomePod.
+EDUCATION_TITLE_TEXT = Transfer Music and Control HomePod
+ERROR_CONNECTION_FAILED = Unable to Connect
+FACETIME_AUDIO_DEFAULT_TEXT = FaceTime Audio
+FACETIME_VIDEO_DEFAULT_TEXT = FaceTime Video
+HOMEPOD = HomePod
+HOMEPOD_TEXT = %@ HomePod
+INSTRUCTION_TEXT = Move Closer or Tap for Controls
+Localizable-J490.strings:DONE_BUTTON = Done
+Localizable-J490.strings:ERROR_ACCESS_DENIED = Access Denied
+Localizable-J490.strings:ERROR_ANOTHER_USER_IS_ACTIVE = Handoff Unavailable
+Localizable-J490.strings:ERROR_APP_NOT_AVAILABLE = App Unavailable
+Localizable-J490.strings:ERROR_DEVICE_LOCKED = Unlock iPhone to Hand Off
+Localizable-J490.strings:ERROR_JOIN_SAME_NETWORK = Same Network Required
+Localizable-J490.strings:ERROR_SAFARI_EMPTY_TAB = No Website Open
+Localizable-J490.strings:ERROR_TELEPHONY_NOT_SUPPORTED = Unable to Hand Off Call
+Localizable-J490.strings:ERROR_USER_NOT_RECOGNIZED = Recognition Required
+Localizable-J490.strings:OPEN_IN_APP = Open in %@
+Localizable-J490.strings:OPEN_ON_DEVICE = Open on %@
+Localizable-J490.strings:PRIVATE_BROWSING_HANDOFF_CONFIRMATION_ACTION = Share Tab
+Localizable-J490.strings:PRIVATE_BROWSING_HANDOFF_CONFIRMATION_MESSAGE = This tab will open on %@ and appear in your browsing history, which may sync to your other devices.
+Localizable-J490.strings:PRIVATE_BROWSING_HANDOFF_CONFIRMATION_TITLE = Share private tab?
+Localizable-J490.strings:ROOM_NAME_WITH_PRODUCT_NAME = %@ %@
+MEDIA_DEFAULT_TEXT = Media
+MEDIA_TITLE_DELIMITER =  - 
+NOT_PLAYING_TEXT = Not Playing
+PLAYING_TEXT = Playing
+TIMER_DEFAULT_TEXT = Timer
+TRANSFER_FROM_TEXT = Transfer from iPhone
+TRANSFER_TO_TEXT = Transfer to iPhone
+WAITING_TO_RECEIVE_TEXT = Waiting to receive…

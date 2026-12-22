@@ -1,0 +1,290 @@
+
+// ===== FUNCTION _GLOBAL__sub_I_SUICIntelligentLightShaders.metal =====
+// args: 
+  %1 = load i8, ptr addrspace(2) @_Z17usePerCornerRadii.MTL_FC_INIT_0_b, align 1
+  store i8 %1, ptr addrspace(2) @_ZL17usePerCornerRadii, align 1, !tbaa !30
+  ret void
+
+// ===== FUNCTION EdgeLightFragment =====
+// args: <4 x float> %0, <2 x float> %1, <3 x float> %2, <2 x float> %3, ptr addrspace(1) %4, ptr addrspace(2) noundef readonly align 8 captures(none) dereferenceable(24) "air-buffer-no-alias" %5, ptr addrspace(2) noundef readonly align 16 captures(none) dereferenceable(48) "air-buffer-no-alias" %6
+  %9 = u.noiseRotation  // half @18
+  %10 = fpext half %9 to float
+  %11 = cos(%10)
+  %12 = sin(%10)
+  %13 = -%12
+  %14 = ins(undef, [0]=%11)
+  %15 = ins(%14, [1]=%12)
+  %16 = ins(undef, [0]=%13)
+  %17 = ins(%16, [1]=%11)
+  %18 = shufflevector <3 x float> %2, <3 x float> undef, <2 x i32> <i32 0, i32 1>
+  %19 = %18 - %3
+  %20 = shufflevector <2 x float> %19, <2 x float> undef, <2 x i32> zeroinitializer
+  %21 = %15 * %20
+  %22 = shufflevector <2 x float> %19, <2 x float> undef, <2 x i32> <i32 1, i32 1>
+  %23 = %17 * %22
+  %24 = %21 + %3
+  %25 = %24 + %23
+  %26 = shufflevector <2 x float> %25, <2 x float> undef, <3 x i32> <i32 0, i32 1, i32 undef>
+  %27 = shufflevector <3 x float> %26, <3 x float> %2, <3 x i32> <i32 0, i32 1, i32 5>
+  %28 = sample_texture_3d.v4f16(readonly captures(none) %4, readonly captures(none) @__air_sampler_state, %27, true, zeroinitializer, false, 0.000000e+00, 0.000000e+00, 0)
+  %30 = u.time  // half @16
+  %31 = fpext half %30 to float
+  %32 = %31 olt 9.9
+  br i1 %32, label %33, label %83
+
+33:
+  %34 = shufflevector <4 x float> %0, <4 x float> undef, <2 x i32> <i32 0, i32 1>
+  %36 = s_SUICEdgeLightLayoutInfo.resolution  // <2 x float> @0
+  %38 = u.burstCenter  // <2 x float> @0
+  %39 = cast<air.convert.f.v2f16.f.v2f32>(%38)
+  %40 = %34 / %36
+  %41 = %40 + splat (float -5.000000e-01)
+  %42 = %36[1]
+  %43 = %36[0]
+  %44 = %41[1]
+  %45 = %44 * %42
+  %46 = %45 / %43
+  %47 = ins(%41, [1]=%46)
+  %48 = %30 * 7.199219
+  %49 = %30 + -0.08331299
+  %50 = %49 * 0.5
+  %51 = %50 * %50
+  %52 = fpext half %51 to float
+  %53 = 1.000000e+00 - %52
+  %54 = pow(%53, 1.500000e+01)
+  %55 = %54 * 0.3330078
+  %56 = fmax(0.000000e+00, %55)
+  %57 = %56 * 2.000000e+00
+  %58 = fptrunc float %57 to half
+  %59 = cast<air.convert.f.v2f16.f.v2f32>(%47)
+  %60 = %59 - %39
+  %61 = dot(%60, %60)
+  %62 = sqrt(%61)
+  %63 = %62 - %48
+  %64 = %63 * 3
+  %65 = %64 olt 0
+  br i1 %65, label %66, label %69
+
+66:
+  %67 = fpext half %58 to float
+  %68 = %67 + 1.000000e+00
+  br label %78
+
+69:
+  %70 = %64 * %64
+  %71 = 1 - %70
+  %72 = fmax(0, %71)
+  %73 = %72 * %72
+  %74 = fpext half %73 to float
+  %75 = fpext half %58 to float
+  %76 = %75 + 1.000000e+00
+  %77 = %76 * %74
+  br label %78
+
+78:
+  %79 = phi(float [ %68, %66 ], [ %77, %69 ])
+  %80 = phi(half [ half 1, %66 ], [ %73, %69 ])
+  %81 = fptrunc float %79 to half
+  %82 = %80 * %58
+  br label %86
+
+83:
+  %85 = u.defaultFlameOpacity  // half @20
+  br label %86
+
+86:
+  %87 = phi(half [ %82, %78 ], [ half 0, %83 ])
+  %88 = phi(half [ %81, %78 ], [ %85, %83 ])
+  %89 = %28.f0
+  %90 = %89[0]
+  %91 = cast<air.convert.f.v2f16.f.v2f32>(%1)
+  %93 = u.direction  // <2 x half> @8
+  %94 = %91 - %93
+  %96 = s_SUICEdgeLightLayoutInfo.yxRatio  // float @8
+  %97 = %94[1]
+  %98 = fpext half %97 to float
+  %99 = %96 * %98
+  %100 = fptrunc float %99 to half
+  %101 = ins(%94, [1]=%100)
+  %102 = %101 * %101
+  %103 = %102 * splat (half 0.1500244)
+  %105 = u.directionRadius  // half @12
+  %106 = %103[0]
+  %107 = %103[1]
+  %108 = %107 + %106
+  %109 = %105 - %108
+  %110 = fmin(1, %109)
+  %111 = fmax(0, %110)
+  %113 = s_SUICEdgeLightLayoutInfo.screenRadii  // <4 x float> @16
+  %115 = u.falloffScale  // half @14
+  %116 = %115 * %111
+  %117 = fpext half %116 to float
+  %119 = s_SUICEdgeLightLayoutInfo.flameScaleDucked  // half @38
+  %120 = _Z16maskForEdgeLightDv2_ffDv4_ffDhDh(noundef %1, %96, noundef %113, %117, %119, %90)
+  %122 = s_SUICEdgeLightLayoutInfo.burstOpacity  // half @40
+  %123 = %122 * %87
+  %124 = saturate(%120)
+  %125 = %124 * %88
+  %126 = %125 + %123
+  %127 = fpext half %126 to float
+  %128 = %127 * 0.8
+  %129 = fptrunc float %128 to half
+  %130 = fpext half %115 to float
+  %131 = fpext half %88 to float
+  %132 = fpext half %90 to float
+  %133 = %132 * %132
+  %134 = %133 * 1.7
+  %135 = %134 * %131
+  %136 = %135 * %130
+  %137 = %136 + 0.6
+  %138 = fptrunc float %137 to half
+  %139 = fmin(1.099609, %138)
+  %140 = %139 * %129
+  %141 = ins(undef, [0]=%140)
+  %143 = s_SUICEdgeLightLayoutInfo.contrast  // half @42
+  %144 = %143 * %129
+  %145 = ins(%141, [1]=%144)
+  ret <2 x half> %145
+
+// ===== FUNCTION _Z16maskForEdgeLightDv2_ffDv4_ffDhDh =====
+// args: <2 x float> noundef %0, float noundef %1, <4 x float> noundef %2, float noundef %3, half noundef %4, half noundef %5
+  %7 = %0[1]
+  %8 = %7 * %1
+  %9 = ins(%0, [1]=%8)
+  %10 = ins(<2 x float> <float 1.000000e+00, float undef>, [1]=%1)
+  %11 = %2 * splat (float 1.189207)
+  %12 = _ZL14edgeLightC2SDFDv2_fS_Dv4_f(noundef %9, noundef %10, noundef %11)
+  %13 = fpext half %4 to float
+  %14 = -%13
+  %15 = %12 * %14
+  %16 = fmax(0.000000e+00, %15)
+  %17 = fpext half %5 to float
+  %18 = %17 * %3
+  %19 = %18 * 2.000000e+00
+  %20 = 4.000000e+00 - %19
+  %21 = %18 * 0.05
+  %22 = %16 - %21
+  %23 = %22 * -6.000000e+01
+  %24 = pow(%20, %23)
+  %25 = saturate(%24)
+  %26 = mix(0.7, 1.2, %3)
+  %27 = %26 * 9.000000e+01
+  %28 = %27 + -1.200000e+02
+  %29 = %28 * %16
+  %30 = pow(2.000000e+00, %29)
+  %31 = %26 * 0.05
+  %32 = %16 * 4.000000e+00
+  %33 = 1.000000e+00 - %32
+  %34 = fmax(0.000000e+00, %33)
+  %35 = %31 * %34
+  %36 = %30 - %35
+  %37 = %17 + 0.7
+  %38 = %17 * 2.000000e+00
+  %39 = %25 * 0.8
+  %40 = pow(%39, 2.000000e+00)
+  %41 = pow(1.000000e+00, 2.000000e+00)
+  %42 = %41 + %40
+  %43 = %40 / %42
+  %44 = pow(%43, 5.000000e-01)
+  %45 = %44 * %37
+  %46 = pow(%36, 2.000000e+00)
+  %47 = %46 + %41
+  %48 = %46 / %47
+  %49 = pow(%48, 5.000000e-01)
+  %50 = %38 * %49
+  %51 = %50 + %45
+  %52 = fptrunc float %51 to half
+  ret half %52
+
+// ===== FUNCTION _ZL14edgeLightC2SDFDv2_fS_Dv4_f =====
+// args: <2 x float> noundef %0, <2 x float> noundef %1, <4 x float> noundef %2
+  %4 = load i8, ptr addrspace(2) @_ZL17usePerCornerRadii, align 1
+  %5 = %4 eq 0
+  br i1 %5, label %19, label %6
+
+6:
+  %7 = %0[0]
+  %8 = %7 olt 0.000000e+00
+  %9 = %0[1]
+  %10 = %9 olt 0.000000e+00
+  br i1 %8, label %11, label %15
+
+11:
+  %12 = %2[0]
+  %13 = %2[2]
+  %14 = %10 ? %12 : %13
+  br label %21
+
+15:
+  %16 = %2[1]
+  %17 = %2[3]
+  %18 = %10 ? %16 : %17
+  br label %21
+
+19:
+  %20 = %2[0]
+  br label %21
+
+21:
+  %22 = phi(float [ %20, %19 ], [ %14, %11 ], [ %18, %15 ])
+  %23 = fabs(%0)
+  %24 = %23 - %1
+  %25 = ins(undef, [0]=%22)
+  %26 = shufflevector <2 x float> %25, <2 x float> undef, <2 x i32> zeroinitializer
+  %27 = %24 + %26
+  %28 = %27[0]
+  %29 = %27[1]
+  %30 = fmin(%28, %29)
+  %31 = %30 olt 0.000000e+00
+  br i1 %31, label %32, label %35
+
+32:
+  %33 = fmax(%28, %29)
+  %34 = %33 - %22
+  br label %75
+
+35:
+  %36 = %28 - %29
+  %37 = fabs(%36)
+  %38 = ins(undef, [0]=%37)
+  %39 = %29 - %22
+  %40 = %39 + %28
+  %41 = ins(%38, [1]=%40)
+  %42 = %41 / %26
+  %43 = cast<air.convert.f.v2f16.f.v2f32>(%42)
+  %44 = %43[1]
+  %45 = %44 + 0.5
+  %46 = %45 * 0.6665039
+  %47 = %43[0]
+  %48 = %47 * %47
+  %49 = %46 * %46
+  %50 = %49 * %46
+  %51 = %50 + %48
+  %52 = fabs(%51)
+  %53 = sqrt(%52)
+  %54 = %53 + %47
+  %55 = pow(%54, 0.333252)
+  %56 = fpext half %55 to float
+  %57 = %56 + 1.000000e-07
+  %58 = fptrunc float %57 to half
+  %59 = %46 / %58
+  %60 = %58 - %59
+  %61 = ins(undef, [0]=%60)
+  %62 = %60 * %60
+  %63 = 1 - %62
+  %64 = %63 * 0.5
+  %65 = ins(%61, [1]=%64)
+  %66 = %43 - %65
+  %67 = dot(%66, %66)
+  %68 = sqrt(%67)
+  %69 = %44 - %64
+  %70 = sign(%69)
+  %71 = %70 * %68
+  %72 = fpext half %71 to float
+  %73 = %22 * 0.7071068
+  %74 = %73 * %72
+  br label %75
+
+75:
+  %76 = phi(float [ %34, %32 ], [ %74, %35 ])
+  ret float %76

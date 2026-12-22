@@ -1,0 +1,32 @@
+
+// ===== FUNCTION siriFlameFragmentShader =====
+// args: <4 x float> %0, <4 x float> %1, <3 x float> %2, <3 x float> %3, <3 x float> %4, float %5, float %6, float %7, float %8
+  %10 = shufflevector <3 x float> %4, <3 x float> undef, <4 x i32> <i32 0, i32 1, i32 2, i32 undef>
+  %11 = %0[1]
+  %12 = %11 - %7
+  %13 = fabs(%12)
+  %14 = ins(undef, [0]=%13)
+  %15 = shufflevector <3 x float> %14, <3 x float> undef, <3 x i32> zeroinitializer
+  %16 = %15 - %2
+  %17 = %16 * splat (float -5.000000e-01)
+  %18 = clamp(%17, zeroinitializer, splat (float 1.000000e+00))
+  %19 = %18 * %18
+  %20 = %18 * splat (float 2.000000e+00)
+  %21 = splat (float 3.000000e+00) - %20
+  %22 = %19 * %21
+  %23 = shufflevector <4 x float> <float 1.000000e+00, float 0.176, float 0.333, float undef>, <4 x float> %10, <4 x i32> <i32 0, i32 1, i32 2, i32 4>
+  %24 = shufflevector <3 x float> %22, <3 x float> undef, <4 x i32> zeroinitializer
+  %25 = %24 * %23
+  %26 = shufflevector <4 x float> <float 0.251, float 1.000000e+00, float 0.639, float undef>, <4 x float> %10, <4 x i32> <i32 0, i32 1, i32 2, i32 5>
+  %27 = shufflevector <3 x float> %22, <3 x float> undef, <4 x i32> <i32 1, i32 1, i32 1, i32 1>
+  %28 = %27 * %26
+  %29 = shufflevector <4 x float> <float 0.000000e+00, float 0.478, float 1.000000e+00, float undef>, <4 x float> %10, <4 x i32> <i32 0, i32 1, i32 2, i32 6>
+  %30 = shufflevector <3 x float> %22, <3 x float> undef, <4 x i32> <i32 2, i32 2, i32 2, i32 2>
+  %31 = %30 * %29
+  %32 = splat (float 1.000000e+00) - %25
+  %33 = splat (float 1.000000e+00) - %28
+  %34 = %32 * %33
+  %35 = splat (float 1.000000e+00) - %31
+  %36 = %34 * %35
+  %37 = splat (float 1.000000e+00) - %36
+  ret <4 x float> %37

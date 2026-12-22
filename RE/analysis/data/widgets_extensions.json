@@ -1,0 +1,472 @@
+[
+ {
+  "path": "Applications/Alarms.app/PlugIns/AlarmWidget.appex",
+  "bundleID": "com.apple.mobiletimer.Alarms.AlarmWidget",
+  "name": "AlarmWidget",
+  "displayName": "Alarm Widget",
+  "version": "1.0",
+  "build": "1",
+  "NSExtension": {
+   "NSExtensionPointIdentifier": "com.apple.widgetkit-extension"
+  },
+  "keys": [
+   "BuildMachineOSBuild",
+   "CFBundleDevelopmentRegion",
+   "CFBundleDisplayName",
+   "CFBundleExecutable",
+   "CFBundleIdentifier",
+   "CFBundleInfoDictionaryVersion",
+   "CFBundleName",
+   "CFBundlePackageType",
+   "CFBundleShortVersionString",
+   "CFBundleSupportedPlatforms",
+   "CFBundleVersion",
+   "DTCompiler",
+   "DTPlatformBuild",
+   "DTPlatformName",
+   "DTPlatformVersion",
+   "DTSDKBuild",
+   "DTSDKName",
+   "DTXcode",
+   "DTXcodeBuild",
+   "MinimumOSVersion",
+   "NSExtension",
+   "NSHumanReadableCopyright",
+   "UIDeviceFamily"
+  ],
+  "originalAppBundleIdentifier": null,
+  "CHSNominatedContainerBundleIdentifiers": null,
+  "UIDeviceFamily": [
+   3,
+   8
+  ]
+ },
+ {
+  "path": "Applications/PodcastsPebbleNonPersonal.app/PlugIns/PebblePodcastsWidgetExtension.appex",
+  "bundleID": "com.apple.podcasts.nonPersonal.widget",
+  "name": "PebblePodcastsWidgetExtension",
+  "displayName": "PebblePodcastsWidgetExtension",
+  "version": "3.9",
+  "build": "4027.320.2",
+  "NSExtension": {
+   "NSExtensionPointIdentifier": "com.apple.widgetkit-extension"
+  },
+  "keys": [
+   "BuildMachineOSBuild",
+   "CFBundleDevelopmentRegion",
+   "CFBundleDisplayName",
+   "CFBundleExecutable",
+   "CFBundleIdentifier",
+   "CFBundleInfoDictionaryVersion",
+   "CFBundleName",
+   "CFBundlePackageType",
+   "CFBundleShortVersionString",
+   "CFBundleSupportedPlatforms",
+   "CFBundleVersion",
+   "CHSNominatedContainerBundleIdentifiers",
+   "DTCompiler",
+   "DTPlatformBuild",
+   "DTPlatformName",
+   "DTPlatformVersion",
+   "DTSDKBuild",
+   "DTSDKName",
+   "DTXcode",
+   "DTXcodeBuild",
+   "MinimumOSVersion",
+   "NSAccentColorName",
+   "NSExtension",
+   "NSWidgetBackgroundColorName",
+   "UIDeviceFamily",
+   "originalAppBundleIdentifier"
+  ],
+  "originalAppBundleIdentifier": "com.apple.podcasts",
+  "CHSNominatedContainerBundleIdentifiers": [
+   "com.apple.sonic.podcasts",
+   "com.apple.mediaremoted"
+  ],
+  "UIDeviceFamily": [
+   8
+  ]
+ },
+ {
+  "path": "Applications/Home.app/PlugIns/HomeWidgetTV.appex",
+  "bundleID": "com.apple.Home.HomeWidgetTV",
+  "name": "HomeWidgetTV",
+  "displayName": "HomeWidgetTV",
+  "version": "11.0",
+  "build": "1284.3.8.6.101",
+  "NSExtension": {
+   "NSExtensionPointIdentifier": "com.apple.widgetkit-extension"
+  },
+  "keys": [
+   "BuildMachineOSBuild",
+   "CFBundleDevelopmentRegion",
+   "CFBundleDisplayName",
+   "CFBundleExecutable",
+   "CFBundleIdentifier",
+   "CFBundleInfoDictionaryVersion",
+   "CFBundleName",
+   "CFBundlePackageType",
+   "CFBundleShortVersionString",
+   "CFBundleSupportedPlatforms",
+   "CFBundleVersion",
+   "DTCompiler",
+   "DTPlatformBuild",
+   "DTPlatformName",
+   "DTPlatformVersion",
+   "DTSDKBuild",
+   "DTSDKName",
+   "DTXcode",
+   "DTXcodeBuild",
+   "MinimumOSVersion",
+   "NSAccentColorName",
+   "NSExtension",
+   "NSHumanReadableCopyright",
+   "NSWidgetWantsLocation",
+   "UIDeviceFamily"
+  ],
+  "originalAppBundleIdentifier": null,
+  "CHSNominatedContainerBundleIdentifiers": null,
+  "UIDeviceFamily": [
+   8
+  ]
+ },
+ {
+  "path": "Applications/World Clock.app/PlugIns/WorldClockWidget.appex",
+  "bundleID": "com.apple.mobiletimer.WorldClocks.WorldClockWidget",
+  "name": "WorldClockWidget",
+  "displayName": "World Clock",
+  "version": "1.1",
+  "build": "1.4",
+  "NSExtension": {
+   "NSExtensionAttributes": {
+    "NSExtensionJavaScriptPreprocessingFile": "Action",
+    "NSExtensionServiceTouchBarBezelColorName": "TouchBarBezel",
+    "NSExtensionServiceTouchBarIconName": "NSActionTemplate",
+    "NSExtensionServiceAllowsFinderPreviewItem": true,
+    "NSExtensionActivationRule": {
+     "NSExtensionActivationSupportsMovieWithMaxCount": 0,
+     "NSExtensionActivationSupportsFileWithMaxCount": 0,
+     "NSExtensionActivationSupportsWebURLWithMaxCount": 1,
+     "NSExtensionActivationSupportsImageWithMaxCount": 0,
+     "NSExtensionActivationSupportsText": false
+    },
+    "NSExtensionServiceAllowsTouchBarItem": true,
+    "NSExtensionServiceFinderPreviewIconName": "NSActionTemplate"
+   },
+   "NSExtensionPointIdentifier": "com.apple.widgetkit-extension"
+  },
+  "keys": [
+   "BuildMachineOSBuild",
+   "CFBundleDevelopmentRegion",
+   "CFBundleDisplayName",
+   "CFBundleExecutable",
+   "CFBundleIdentifier",
+   "CFBundleInfoDictionaryVersion",
+   "CFBundleName",
+   "CFBundlePackageType",
+   "CFBundleShortVersionString",
+   "CFBundleSupportedPlatforms",
+   "CFBundleVersion",
+   "DTCompiler",
+   "DTPlatformBuild",
+   "DTPlatformName",
+   "DTPlatformVersion",
+   "DTSDKBuild",
+   "DTSDKName",
+   "DTXcode",
+   "DTXcodeBuild",
+   "INIntentsExtensionBundleIdentifier",
+   "MinimumOSVersion",
+   "NSAccentColorName",
+   "NSExtension",
+   "NSWidgetBackgroundColorName",
+   "UIDeviceFamily"
+  ],
+  "originalAppBundleIdentifier": null,
+  "CHSNominatedContainerBundleIdentifiers": null,
+  "UIDeviceFamily": [
+   3
+  ]
+ },
+ {
+  "path": "Applications/SymbolProxy.app/PlugIns/StocksWidget.appex",
+  "bundleID": "com.apple.stocks.widget",
+  "name": "StocksWidget",
+  "displayName": "StocksWidget",
+  "version": "8.0",
+  "build": "2111",
+  "NSExtension": {
+   "NSExtensionPointIdentifier": "com.apple.widgetkit-extension"
+  },
+  "keys": [
+   "BuildMachineOSBuild",
+   "CFBundleDevelopmentRegion",
+   "CFBundleDisplayName",
+   "CFBundleExecutable",
+   "CFBundleIdentifier",
+   "CFBundleInfoDictionaryVersion",
+   "CFBundleName",
+   "CFBundlePackageType",
+   "CFBundleShortVersionString",
+   "CFBundleSupportedPlatforms",
+   "CFBundleVersion",
+   "DTCompiler",
+   "DTPlatformBuild",
+   "DTPlatformName",
+   "DTPlatformVersion",
+   "DTSDKBuild",
+   "DTSDKName",
+   "DTXcode",
+   "DTXcodeBuild",
+   "MinimumOSVersion",
+   "NSAccentColorName",
+   "NSExtension",
+   "NSWidgetBackgroundColorName",
+   "UIDeviceFamily",
+   "originalAppBundleIdentifier"
+  ],
+  "originalAppBundleIdentifier": "com.apple.stocks",
+  "CHSNominatedContainerBundleIdentifiers": null,
+  "UIDeviceFamily": [
+   3,
+   5,
+   8
+  ]
+ },
+ {
+  "path": "Applications/Timers.app/PlugIns/TimersWidgetExtension.appex",
+  "bundleID": "com.apple.mobiletimer.TimersWidget",
+  "name": "TimersWidgetExtension",
+  "displayName": "TimersWidget",
+  "version": "1.0",
+  "build": "1",
+  "NSExtension": {
+   "NSExtensionPointIdentifier": "com.apple.widgetkit-extension"
+  },
+  "keys": [
+   "BuildMachineOSBuild",
+   "CFBundleDevelopmentRegion",
+   "CFBundleDisplayName",
+   "CFBundleExecutable",
+   "CFBundleIdentifier",
+   "CFBundleInfoDictionaryVersion",
+   "CFBundleName",
+   "CFBundlePackageType",
+   "CFBundleShortVersionString",
+   "CFBundleSupportedPlatforms",
+   "CFBundleVersion",
+   "DTCompiler",
+   "DTPlatformBuild",
+   "DTPlatformName",
+   "DTPlatformVersion",
+   "DTSDKBuild",
+   "DTSDKName",
+   "DTXcode",
+   "DTXcodeBuild",
+   "MinimumOSVersion",
+   "NSExtension",
+   "NSHumanReadableCopyright",
+   "UIDeviceFamily"
+  ],
+  "originalAppBundleIdentifier": null,
+  "CHSNominatedContainerBundleIdentifiers": null,
+  "UIDeviceFamily": [
+   3,
+   8
+  ]
+ },
+ {
+  "path": "Applications/ClimateProxy.app/PlugIns/WeatherWidget.appex",
+  "bundleID": "com.apple.weather.nonPersonal.widget",
+  "name": "WeatherWidget",
+  "displayName": "WeatherWidget",
+  "version": "6.0",
+  "build": "1600.516.3",
+  "NSExtension": {
+   "NSExtensionPointIdentifier": "com.apple.widgetkit-extension"
+  },
+  "keys": [
+   "BuildMachineOSBuild",
+   "CFBundleDevelopmentRegion",
+   "CFBundleDisplayName",
+   "CFBundleExecutable",
+   "CFBundleIdentifier",
+   "CFBundleInfoDictionaryVersion",
+   "CFBundleName",
+   "CFBundlePackageType",
+   "CFBundleShortVersionString",
+   "CFBundleSupportedPlatforms",
+   "CFBundleVersion",
+   "CHSNominatedContainerBundleIdentifiers",
+   "DTCompiler",
+   "DTPlatformBuild",
+   "DTPlatformName",
+   "DTPlatformVersion",
+   "DTSDKBuild",
+   "DTSDKName",
+   "DTXcode",
+   "DTXcodeBuild",
+   "INIntentsExtensionBundleIdentifier",
+   "MinimumOSVersion",
+   "NSAccentColorName",
+   "NSExtension",
+   "NSLocationUsageDescription",
+   "NSLocationWhenInUseUsageDescription",
+   "NSWidgetBackgroundColorName",
+   "NSWidgetWantsLocation",
+   "UIDeviceFamily",
+   "originalAppBundleIdentifier"
+  ],
+  "originalAppBundleIdentifier": "com.apple.weather",
+  "CHSNominatedContainerBundleIdentifiers": [
+   "com.apple.Preferences",
+   "com.apple.weather.menu"
+  ],
+  "UIDeviceFamily": [
+   3,
+   5,
+   8
+  ]
+ },
+ {
+  "path": "Applications/SoundScapesApp.app/PlugIns/SoundScapesWidget.appex",
+  "bundleID": "com.apple.SoundScapesApp.SoundScapesWidget",
+  "name": "SoundScapesWidget",
+  "displayName": "SoundScapesWidget",
+  "version": "1.0",
+  "build": "1",
+  "NSExtension": {
+   "NSExtensionPointIdentifier": "com.apple.widgetkit-extension"
+  },
+  "keys": [
+   "BuildMachineOSBuild",
+   "CFBundleDevelopmentRegion",
+   "CFBundleDisplayName",
+   "CFBundleExecutable",
+   "CFBundleIdentifier",
+   "CFBundleInfoDictionaryVersion",
+   "CFBundleName",
+   "CFBundlePackageType",
+   "CFBundleShortVersionString",
+   "CFBundleSupportedPlatforms",
+   "CFBundleVersion",
+   "CHSNominatedContainerBundleIdentifiers",
+   "DTCompiler",
+   "DTPlatformBuild",
+   "DTPlatformName",
+   "DTPlatformVersion",
+   "DTSDKBuild",
+   "DTSDKName",
+   "DTXcode",
+   "DTXcodeBuild",
+   "MinimumOSVersion",
+   "NSExtension",
+   "NSHumanReadableCopyright",
+   "SBIconVisibilityDefaultVisibleFeatureFlag",
+   "SBIconVisibilitySetByAppPreference",
+   "UIDeviceFamily",
+   "originalAppBundleIdentifier"
+  ],
+  "originalAppBundleIdentifier": "com.apple.SoundScapesApp",
+  "CHSNominatedContainerBundleIdentifiers": [
+   "com.apple.mediaremoted",
+   "com.apple.SoundScapes"
+  ],
+  "UIDeviceFamily": [
+   8
+  ]
+ },
+ {
+  "path": "Applications/CalendarPebbleNonPersonal.app/PlugIns/CalendarWidgetExtension.appex",
+  "bundleID": "com.apple.CalendarPebble.nonPersonal.CalendarWidgetExtension",
+  "name": "CalendarWidgetExtension",
+  "displayName": "CalendarWidgetExtension",
+  "version": "1.0",
+  "build": "1",
+  "NSExtension": {
+   "NSExtensionPointIdentifier": "com.apple.widgetkit-extension"
+  },
+  "keys": [
+   "BuildMachineOSBuild",
+   "CFBundleDevelopmentRegion",
+   "CFBundleDisplayName",
+   "CFBundleExecutable",
+   "CFBundleIdentifier",
+   "CFBundleInfoDictionaryVersion",
+   "CFBundleName",
+   "CFBundlePackageType",
+   "CFBundleShortVersionString",
+   "CFBundleSupportedPlatforms",
+   "CFBundleVersion",
+   "DTCompiler",
+   "DTPlatformBuild",
+   "DTPlatformName",
+   "DTPlatformVersion",
+   "DTSDKBuild",
+   "DTSDKName",
+   "DTXcode",
+   "DTXcodeBuild",
+   "MinimumOSVersion",
+   "NSAccentColorName",
+   "NSExtension",
+   "NSWidgetBackgroundColorName",
+   "UIDeviceFamily",
+   "originalAppBundleIdentifier"
+  ],
+  "originalAppBundleIdentifier": "com.apple.CalendarPebble",
+  "CHSNominatedContainerBundleIdentifiers": null,
+  "UIDeviceFamily": [
+   3,
+   8
+  ]
+ },
+ {
+  "path": "Applications/MusicNonPersonal.app/PlugIns/MusicWidgets.appex",
+  "bundleID": "com.apple.Music.nonPersonal.MusicWidgets",
+  "name": "MusicWidgets",
+  "displayName": "MusicWidgets",
+  "version": "1.0",
+  "build": "1",
+  "NSExtension": {
+   "NSExtensionPointIdentifier": "com.apple.widgetkit-extension"
+  },
+  "keys": [
+   "BuildMachineOSBuild",
+   "CFBundleDevelopmentRegion",
+   "CFBundleDisplayName",
+   "CFBundleExecutable",
+   "CFBundleIdentifier",
+   "CFBundleInfoDictionaryVersion",
+   "CFBundleName",
+   "CFBundlePackageType",
+   "CFBundleShortVersionString",
+   "CFBundleSupportedPlatforms",
+   "CFBundleVersion",
+   "CHSNominatedContainerBundleIdentifiers",
+   "DTCompiler",
+   "DTPlatformBuild",
+   "DTPlatformName",
+   "DTPlatformVersion",
+   "DTSDKBuild",
+   "DTSDKName",
+   "DTXcode",
+   "DTXcodeBuild",
+   "MediaClientInfo",
+   "MinimumOSVersion",
+   "NSExtension",
+   "UIDeviceFamily",
+   "originalAppBundleIdentifier"
+  ],
+  "originalAppBundleIdentifier": "com.apple.Music",
+  "CHSNominatedContainerBundleIdentifiers": [
+   "com.apple.sonic.music",
+   "com.apple.mediaremoted",
+   "com.apple.Music",
+   "com.apple.Music.nonPersonal"
+  ],
+  "UIDeviceFamily": [
+   3
+  ]
+ }
+]

@@ -1,0 +1,9 @@
+# Bundle: System/Library/Frameworks/ContactsUI.framework/PlugIns/MonogramPosterExtension.appex
+# Files: InfoPlist.strings, Localizable.strings
+# Keys: 6
+BACKGROUND_COLOR_ACTION_LABEL = Background Color
+INITIALS_ACTION_FALLBACK = AA
+INITIALS_ACTION_LABEL = Initials
+INITIALS_ACTION_LABEL_WITH_VALUE %@ = Initials, %@
+InfoPlist.strings:CFBundleDisplayName = Monogram
+NATURAL_LOOK = Natural

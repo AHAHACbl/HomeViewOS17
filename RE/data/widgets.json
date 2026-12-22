@@ -1,0 +1,82 @@
+[
+ {
+  "bundle": "Applications/Alarms.app/PlugIns/AlarmWidget.appex",
+  "bundleIdentifier": "com.apple.mobiletimer.Alarms.AlarmWidget",
+  "displayName": "Alarm Widget",
+  "englishStringCount": 36,
+  "extensionPoint": "com.apple.widgetkit-extension",
+  "looks": []
+ },
+ {
+  "bundle": "Applications/PodcastsPebbleNonPersonal.app/PlugIns/PebblePodcastsWidgetExtension.appex",
+  "bundleIdentifier": "com.apple.podcasts.nonPersonal.widget",
+  "displayName": "PebblePodcastsWidgetExtension",
+  "englishStringCount": 2079,
+  "extensionPoint": "com.apple.widgetkit-extension",
+  "looks": []
+ },
+ {
+  "bundle": "Applications/Home.app/PlugIns/HomeWidgetTV.appex",
+  "bundleIdentifier": "com.apple.Home.HomeWidgetTV",
+  "displayName": "HomeWidgetTV",
+  "englishStringCount": 0,
+  "extensionPoint": "com.apple.widgetkit-extension",
+  "looks": []
+ },
+ {
+  "bundle": "Applications/World Clock.app/PlugIns/WorldClockWidget.appex",
+  "bundleIdentifier": "com.apple.mobiletimer.WorldClocks.WorldClockWidget",
+  "displayName": "World Clock",
+  "englishStringCount": 36,
+  "extensionPoint": "com.apple.widgetkit-extension",
+  "looks": []
+ },
+ {
+  "bundle": "Applications/SymbolProxy.app/PlugIns/StocksWidget.appex",
+  "bundleIdentifier": "com.apple.stocks.widget",
+  "displayName": "StocksWidget",
+  "englishStringCount": 348,
+  "extensionPoint": "com.apple.widgetkit-extension",
+  "looks": []
+ },
+ {
+  "bundle": "Applications/Timers.app/PlugIns/TimersWidgetExtension.appex",
+  "bundleIdentifier": "com.apple.mobiletimer.TimersWidget",
+  "displayName": "TimersWidget",
+  "englishStringCount": 0,
+  "extensionPoint": "com.apple.widgetkit-extension",
+  "looks": []
+ },
+ {
+  "bundle": "Applications/ClimateProxy.app/PlugIns/WeatherWidget.appex",
+  "bundleIdentifier": "com.apple.weather.nonPersonal.widget",
+  "displayName": "WeatherWidget",
+  "englishStringCount": 141,
+  "extensionPoint": "com.apple.widgetkit-extension",
+  "looks": []
+ },
+ {
+  "bundle": "Applications/SoundScapesApp.app/PlugIns/SoundScapesWidget.appex",
+  "bundleIdentifier": "com.apple.SoundScapesApp.SoundScapesWidget",
+  "displayName": "SoundScapesWidget",
+  "englishStringCount": 19,
+  "extensionPoint": "com.apple.widgetkit-extension",
+  "looks": []
+ },
+ {
+  "bundle": "Applications/CalendarPebbleNonPersonal.app/PlugIns/CalendarWidgetExtension.appex",
+  "bundleIdentifier": "com.apple.CalendarPebble.nonPersonal.CalendarWidgetExtension",
+  "displayName": "CalendarWidgetExtension",
+  "englishStringCount": 4,
+  "extensionPoint": "com.apple.widgetkit-extension",
+  "looks": []
+ },
+ {
+  "bundle": "Applications/MusicNonPersonal.app/PlugIns/MusicWidgets.appex",
+  "bundleIdentifier": "com.apple.Music.nonPersonal.MusicWidgets",
+  "displayName": "MusicWidgets",
+  "englishStringCount": 21,
+  "extensionPoint": "com.apple.widgetkit-extension",
+  "looks": []
+ }
+]

@@ -1,0 +1,26 @@
+# Bundle: System/Library/PrivateFrameworks/TVOSUpdateUI.framework
+# Files: Localizable-J490.strings, Localizable-J490.stringsdict, Localizable.strings
+# Keys: 22
+ButtonOK = OK
+Localizable-J490.strings:OSUpdateInstallLaterButton = Later
+Localizable-J490.strings:OSUpdateNoUnplugWarningText = Installing update…
+Stay connected to power and the internet until this is complete.
+Localizable-J490.strings:OSUpdateVerifyingSubtext = Stay connected to power and the internet until this is complete.
+OSUpdateConfirmNoMenuItem = Update Later
+OSUpdateConfirmNotReadyPrompt = An update is available to %@. Do you want to download and install it now?
+OSUpdateConfirmNotReadyPromptNoVersion = An update is available. Do you want to download and install it now?
+OSUpdateConfirmNotReadySubtextFR = This update may take some time to complete. Do not unplug your Apple TV while it downloads the update, restarts, and then installs the update.
+OSUpdateConfirmTitle = Apple TV Update
+OSUpdateConfirmYesMenuItem = Download and Install
+OSUpdateInstallHeader = Software Update
+OSUpdateInstallNowButton = Install Now
+OSUpdateNoUpdatesBetaText %@ = Your Apple TV is up to date for the %@.
+OSUpdateNoUpdatesManagedText = Your Apple TV is running the latest software update allowed by your administrator.
+OSUpdateNoUpdatesText = Your Apple TV is up to date.
+OSUpdateRestoreNoFullReplacementText = Apple TV can’t download the latest update right now. Try again later.
+OSUpdateStep2NoUnplugWarningText = Do not unplug your Apple TV while it’s updating. This may take a few minutes, during which the image on your TV may briefly disappear.
+OSUpdateVerifyingTitle = Verifying Update
+OSUpdateVersion = %@
+OSUpdateVersionInternal = %@ Internal
+OSUpdateVersionInternalWithBuild = %@ Internal (%@)
+OSUpdateVersionWithBuild = %@ (%@)

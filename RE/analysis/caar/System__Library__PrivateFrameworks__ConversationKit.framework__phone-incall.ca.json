@@ -1,0 +1,206 @@
+{
+ "dir": "System/Library/PrivateFrameworks/ConversationKit.framework/phone-incall.ca",
+ "index": {
+  "assetManifest": "assetManifest.caml",
+  "documentHeight": 15.0,
+  "documentResizesToView": false,
+  "documentWidth": 11.0,
+  "dynamicGuidesEnabled": true,
+  "geometryFlipped": false,
+  "guidesEnabled": true,
+  "interactiveMouseEventsEnabled": true,
+  "interactiveShowsCursor": true,
+  "interactiveTouchEventsEnabled": false,
+  "loopEnd": Infinity,
+  "loopStart": 0.0,
+  "loopingEnabled": true,
+  "multitouchDisablesMouse": false,
+  "multitouchEnabled": false,
+  "plugins": [],
+  "presentationMouseEventsEnabled": true,
+  "presentationShowsCursor": true,
+  "presentationTouchEventsEnabled": false,
+  "rootDocument": "main.caml",
+  "savesWindowFrame": false,
+  "scalesToFitInPlayer": false,
+  "showsTouches": true,
+  "snappingEnabled": true,
+  "timelineMarkers": "[(null)]",
+  "touchesColor": "1 1 0 0.8",
+  "unitsInPixelsInPlayer": true
+ },
+ "root": {
+  "_tag": "CALayer",
+  "attrs": {
+   "allowsEdgeAntialiasing": "1",
+   "allowsGroupOpacity": "1",
+   "bounds": "0 0 11 15",
+   "contentsFormat": "RGBA8",
+   "name": "Root Layer",
+   "position": "5.5 7.5"
+  },
+  "props": {},
+  "sublayers": [
+   {
+    "_tag": "CALayer",
+    "attrs": {
+     "allowsEdgeAntialiasing": "1",
+     "allowsGroupOpacity": "1",
+     "bounds": "0 0 57 66",
+     "contentsFormat": "RGBA8",
+     "name": "scaler",
+     "position": "6.5 9.75",
+     "transform": "scale(0.33333, 0.33333, 1)"
+    },
+    "props": {},
+    "sublayers": [
+     {
+      "_tag": "CALayer",
+      "attrs": {
+       "id": "#1",
+       "allowsEdgeAntialiasing": "1",
+       "allowsGroupOpacity": "1",
+       "bounds": "0 0 57 66",
+       "contentsFormat": "RGBA8",
+       "name": "fader",
+       "opacity": "1",
+       "position": "25 27",
+       "transform": "scale(0.862, 0.862, 1)"
+      },
+      "props": {},
+      "sublayers": [
+       {
+        "_tag": "CALayer",
+        "attrs": {
+         "allowsEdgeAntialiasing": "1",
+         "allowsGroupOpacity": "1",
+         "bounds": "0 0 102.957412719727 75.516311645508",
+         "contentsFormat": "RGBA8",
+         "hidden": "0",
+         "name": "phone",
+         "position": "30.99792824707 28.134399999999",
+         "transform": "scale(1.062, 1.062, 1)"
+        },
+        "props": {},
+        "sublayers": []
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "states": [
+   {
+    "name": "breathe",
+    "elements": [
+     {
+      "_tag": "LKStateSetValue",
+      "targetId": "#1",
+      "keyPath": "opacity",
+      "value": {
+       "_tag": "value",
+       "type": "real",
+       "value": "0.7"
+      }
+     }
+    ]
+   }
+  ],
+  "stateTransitions": [
+   {
+    "fromState": "*",
+    "toState": "breathe",
+    "elements": [
+     {
+      "_tag": "LKStateTransitionElement",
+      "key": "opacity",
+      "targetId": "#1",
+      "animation": {
+       "_tag": "animation",
+       "type": "CABasicAnimation",
+       "keyPath": "opacity",
+       "autoreverses": "1",
+       "duration": "1",
+       "fillMode": "backwards",
+       "repeatCount": "inf",
+       "timingFunction": "easeInEaseOut",
+       "CUI_autoreversingDuration": "2",
+       "_children": {
+        "animationType": {
+         "_tag": "animationType"
+        }
+       }
+      }
+     }
+    ]
+   },
+   {
+    "fromState": "breathe",
+    "toState": "*",
+    "elements": [
+     {
+      "_tag": "LKStateTransitionElement",
+      "key": "opacity",
+      "targetId": "#1",
+      "animation": {
+       "_tag": "animation",
+       "type": "CASpringAnimation",
+       "damping": "50",
+       "mass": "2",
+       "stiffness": "300",
+       "velocity": "0",
+       "mica_autorecalculatesDuration": "1",
+       "keyPath": "opacity",
+       "duration": "0.8",
+       "fillMode": "backwards"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ "summary": {
+  "documentWidth": 11.0,
+  "documentHeight": 15.0,
+  "layers": [
+   {
+    "depth": 0,
+    "path": "Root Layer",
+    "tag": "CALayer",
+    "name": "Root Layer",
+    "bounds": "0 0 11 15",
+    "position": "5.5 7.5"
+   },
+   {
+    "depth": 1,
+    "path": "Root Layer/scaler",
+    "tag": "CALayer",
+    "name": "scaler",
+    "bounds": "0 0 57 66",
+    "position": "6.5 9.75",
+    "transform": "scale(0.33333, 0.33333, 1)"
+   },
+   {
+    "depth": 2,
+    "path": "Root Layer/scaler/fader",
+    "tag": "CALayer",
+    "id": "#1",
+    "name": "fader",
+    "bounds": "0 0 57 66",
+    "position": "25 27",
+    "opacity": "1",
+    "transform": "scale(0.862, 0.862, 1)"
+   },
+   {
+    "depth": 3,
+    "path": "Root Layer/scaler/fader/phone",
+    "tag": "CALayer",
+    "name": "phone",
+    "bounds": "0 0 102.957412719727 75.516311645508",
+    "position": "30.99792824707 28.134399999999",
+    "hidden": "0",
+    "transform": "scale(1.062, 1.062, 1)"
+   }
+  ]
+ }
+}

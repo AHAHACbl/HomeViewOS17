@@ -1,0 +1,57 @@
+{
+ "animationEntries": 10308,
+ "animationFiles": 166,
+ "apps": 82,
+ "extensions": 161,
+ "firmware": {
+  "BuildID": "CAF19C62-F1FA-11F1-AD99-3EB5964FBBF1",
+  "ProductBuildVersion": "24V669",
+  "ProductCopyright": "1983-2026 Apple Inc.",
+  "ProductName": "Apple TVOS",
+  "ProductVersion": "27.3"
+ },
+ "materialFiles": 119,
+ "metallibs": 9,
+ "posterFaces": 10,
+ "restore": {
+  "DeviceMap": [
+   {
+    "BDID": 2,
+    "BoardConfig": "j490ap",
+    "CPID": 33088,
+    "Platform": "t8140",
+    "SCEP": 0,
+    "SDOM": 1
+   },
+   {
+    "BDID": 6,
+    "BoardConfig": "j491ap",
+    "CPID": 33088,
+    "Platform": "t8140",
+    "SCEP": 0,
+    "SDOM": 1
+   }
+  ],
+  "ProductBuildVersion": "24V669",
+  "ProductVersion": "27.3",
+  "SupportedProductTypeIDs": {
+   "DFU": [
+    33587520,
+    100696384
+   ],
+   "Recovery": [
+    33587520,
+    100696384
+   ]
+  },
+  "SupportedProductTypes": [
+   "HomeAccessory17,1",
+   "HomeAccessory17,2"
+  ],
+  "SystemRestoreImageFileSystems": {
+   "141-74088-081.dmg.aea": "APFS",
+   "141-74174-084.dmg.aea": "APFS"
+  }
+ },
+ "widgetExtensions": 10
+}

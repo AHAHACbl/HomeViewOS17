@@ -1,0 +1,2947 @@
+{
+ "file": "Applications/Setup.app/Home.caar",
+ "archiver": "NSKeyedArchiver",
+ "version": 100000,
+ "rootLayer": {
+  "uid": 38,
+  "class": "CALayer",
+  "allowsEdgeAntialiasing": true,
+  "allowsGroupOpacity": true,
+  "backgroundColor": {
+   "r": 0.0,
+   "g": 0.0,
+   "b": 0.0,
+   "a": 0.0,
+   "hex": "#000000",
+   "rgba255": [
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  "bounds": {
+   "type": "CGRect",
+   "x": 0.0,
+   "y": 0.0,
+   "width": 250.0,
+   "height": 250.0
+  },
+  "contentsFormat": "RGBA8",
+  "cornerCurve": "circular",
+  "name": "Root Layer",
+  "position": {
+   "type": "CGPoint",
+   "x": 125.0,
+   "y": 125.0
+  },
+  "_frame": {
+   "x": 0.0,
+   "y": 0.0,
+   "width": 250.0,
+   "height": 250.0
+  },
+  "_name": "Root Layer",
+  "sublayers": [
+   {
+    "uid": 49,
+    "class": "CALayer",
+    "allowsEdgeAntialiasing": true,
+    "allowsGroupOpacity": true,
+    "bounds": {
+     "type": "CGRect",
+     "x": 0.0,
+     "y": 0.0,
+     "width": 250.0,
+     "height": 250.0
+    },
+    "contentsFormat": "RGBA8",
+    "cornerCurve": "circular",
+    "hidden": false,
+    "name": "Wrapper",
+    "opacity": 1.0,
+    "position": {
+     "type": "CGPoint",
+     "x": 125.0,
+     "y": 125.0
+    },
+    "transform": {
+     "type": "CATransform3D"
+    },
+    "_frame": {
+     "x": 0.0,
+     "y": 0.0,
+     "width": 250.0,
+     "height": 250.0
+    },
+    "_name": "Wrapper",
+    "sublayers": [
+     {
+      "uid": 56,
+      "class": "CALayer",
+      "allowsEdgeAntialiasing": true,
+      "allowsGroupOpacity": true,
+      "bounds": {
+       "type": "CGRect",
+       "x": 0.0,
+       "y": 0.0,
+       "width": 106.0,
+       "height": 93.0
+      },
+      "contentsFormat": "RGBA8",
+      "cornerCurve": "circular",
+      "hidden": true,
+      "name": "Home",
+      "position": {
+       "type": "CGPoint",
+       "x": 125.0,
+       "y": 125.0
+      },
+      "transform": {
+       "type": "CATransform3D",
+       "m11": 2.0,
+       "m12": 0.0,
+       "m13": 0.0,
+       "m14": 0.0,
+       "m21": 0.0,
+       "m22": 2.0,
+       "m23": 0.0,
+       "m24": 0.0,
+       "m31": 0.0,
+       "m32": 0.0,
+       "m33": 1.0,
+       "m34": 0.0,
+       "m41": 0.0,
+       "m42": 0.0,
+       "m43": 0.0,
+       "m44": 1.0
+      },
+      "_frame": {
+       "x": 72.0,
+       "y": 78.5,
+       "width": 106.0,
+       "height": 93.0
+      },
+      "_name": "Home",
+      "sublayers": [
+       {
+        "uid": 62,
+        "class": "CAShapeLayer",
+        "allowsEdgeAntialiasing": true,
+        "allowsGroupOpacity": true,
+        "bounds": {
+         "type": "CGRect",
+         "x": 0.0,
+         "y": 0.0,
+         "width": 105.0,
+         "height": 92.0
+        },
+        "contentsFormat": "RGBA8",
+        "cornerCurve": "circular",
+        "fillColor": {
+         "r": 1.0,
+         "g": 1.0,
+         "b": 1.0,
+         "a": 1.0,
+         "hex": "#FFFFFF",
+         "rgba255": [
+          255,
+          255,
+          255,
+          255
+         ]
+        },
+        "name": "Home",
+        "path": {
+         "$class": "CACGPathCodingProxy",
+         "LKCGPathSegments": [
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 3.7792969000000003,
+           "LKCGPathPoint0_y": 45.4833984,
+           "LKCGPathType": 0
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 5.0097656,
+           "LKCGPathPoint0_y": 45.4833984,
+           "LKCGPathPoint1_x": 6.0205078,
+           "LKCGPathPoint1_y": 46.1425781,
+           "LKCGPathPoint2_x": 6.9433593,
+           "LKCGPathPoint2_y": 46.8896484,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 50.9326172,
+           "LKCGPathPoint0_y": 83.84765626,
+           "LKCGPathType": 1
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 51.4160156,
+           "LKCGPathPoint0_y": 84.24316408,
+           "LKCGPathPoint1_x": 51.9873047,
+           "LKCGPathPoint1_y": 84.46289064,
+           "LKCGPathPoint2_x": 52.4707031,
+           "LKCGPathPoint2_y": 84.46289064,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 52.9980469,
+           "LKCGPathPoint0_y": 84.46289064,
+           "LKCGPathPoint1_x": 53.5253906,
+           "LKCGPathPoint1_y": 84.24316408,
+           "LKCGPathPoint2_x": 54.008789,
+           "LKCGPathPoint2_y": 83.84765626,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 98.0419921,
+           "LKCGPathPoint0_y": 46.8896484,
+           "LKCGPathType": 1
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 98.9208981,
+           "LKCGPathPoint0_y": 46.1425781,
+           "LKCGPathPoint1_x": 99.9316411,
+           "LKCGPathPoint1_y": 45.4833984,
+           "LKCGPathPoint2_x": 101.1621091,
+           "LKCGPathPoint2_y": 45.4833984,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 103.5351561,
+           "LKCGPathPoint0_y": 45.4833984,
+           "LKCGPathPoint1_x": 104.9414061,
+           "LKCGPathPoint1_y": 47.1972656,
+           "LKCGPathPoint2_x": 104.9414061,
+           "LKCGPathPoint2_y": 48.9990234,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 104.9414061,
+           "LKCGPathPoint0_y": 50.0097656,
+           "LKCGPathPoint1_x": 104.5458981,
+           "LKCGPathPoint1_y": 51.0644531,
+           "LKCGPathPoint2_x": 103.5351561,
+           "LKCGPathPoint2_y": 51.8554688,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 92.1093751,
+           "LKCGPathPoint0_y": 61.4794922,
+           "LKCGPathType": 1
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 92.1093751,
+           "LKCGPathPoint0_y": 79.3212891,
+           "LKCGPathType": 1
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 92.1093751,
+           "LKCGPathPoint0_y": 81.2548828,
+           "LKCGPathPoint1_x": 90.8789061,
+           "LKCGPathPoint1_y": 82.48535158,
+           "LKCGPathPoint2_x": 88.9453121,
+           "LKCGPathPoint2_y": 82.48535158,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 84.243164,
+           "LKCGPathPoint0_y": 82.48535158,
+           "LKCGPathType": 1
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 82.3535156,
+           "LKCGPathPoint0_y": 82.48535158,
+           "LKCGPathPoint1_x": 81.0791015,
+           "LKCGPathPoint1_y": 81.2548828,
+           "LKCGPathPoint2_x": 81.0791015,
+           "LKCGPathPoint2_y": 79.3212891,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 81.0791015,
+           "LKCGPathPoint0_y": 70.7519531,
+           "LKCGPathType": 1
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 57.7441406,
+           "LKCGPathPoint0_y": 90.3076172,
+           "LKCGPathType": 1
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 56.0742187,
+           "LKCGPathPoint0_y": 91.7138672,
+           "LKCGPathPoint1_x": 54.2724609,
+           "LKCGPathPoint1_y": 92.4169922,
+           "LKCGPathPoint2_x": 52.4707031,
+           "LKCGPathPoint2_y": 92.4169922,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 50.6689453,
+           "LKCGPathPoint0_y": 92.4169922,
+           "LKCGPathPoint1_x": 48.8671875,
+           "LKCGPathPoint1_y": 91.7138672,
+           "LKCGPathPoint2_x": 47.1972656,
+           "LKCGPathPoint2_y": 90.3076172,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 1.40625,
+           "LKCGPathPoint0_y": 51.8554688,
+           "LKCGPathType": 1
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 0.4394531,
+           "LKCGPathPoint0_y": 51.0644531,
+           "LKCGPathPoint1_x": 0.0,
+           "LKCGPathPoint1_y": 50.0097656,
+           "LKCGPathPoint2_x": 0.0,
+           "LKCGPathPoint2_y": 48.9990234,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 0.0,
+           "LKCGPathPoint0_y": 47.1972656,
+           "LKCGPathPoint1_x": 1.40625,
+           "LKCGPathPoint1_y": 45.4833984,
+           "LKCGPathPoint2_x": 3.7792969000000003,
+           "LKCGPathPoint2_y": 45.4833984,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathType": 4
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 13.7109375,
+           "LKCGPathPoint0_y": 9.6679688,
+           "LKCGPathType": 0
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 13.7109375,
+           "LKCGPathPoint0_y": 3.5595703,
+           "LKCGPathPoint1_x": 17.4023437,
+           "LKCGPathPoint1_y": 0.0,
+           "LKCGPathPoint2_x": 23.5986328,
+           "LKCGPathPoint2_y": 0.0,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 81.3867187,
+           "LKCGPathPoint0_y": 0.0,
+           "LKCGPathType": 1
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 87.5830078,
+           "LKCGPathPoint0_y": 0.0,
+           "LKCGPathPoint1_x": 91.2304691,
+           "LKCGPathPoint1_y": 3.5595703,
+           "LKCGPathPoint2_x": 91.2304691,
+           "LKCGPathPoint2_y": 9.6679688,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 91.2304691,
+           "LKCGPathPoint0_y": 44.5605469,
+           "LKCGPathType": 1
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 55.1074219,
+           "LKCGPathPoint0_y": 74.8388672,
+           "LKCGPathType": 1
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 53.4375,
+           "LKCGPathPoint0_y": 76.2451172,
+           "LKCGPathPoint1_x": 51.4599609,
+           "LKCGPathPoint1_y": 76.2011719,
+           "LKCGPathPoint2_x": 49.8339843,
+           "LKCGPathPoint2_y": 74.8388672,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 13.7109375,
+           "LKCGPathPoint0_y": 44.5605469,
+           "LKCGPathType": 1
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 13.7109375,
+           "LKCGPathPoint0_y": 9.6679688,
+           "LKCGPathType": 1
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathType": 4
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 40.6054687,
+           "LKCGPathPoint0_y": 7.0751953,
+           "LKCGPathType": 0
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 40.6054687,
+           "LKCGPathPoint0_y": 32.9150391,
+           "LKCGPathType": 1
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 40.6054687,
+           "LKCGPathPoint0_y": 34.9365234,
+           "LKCGPathPoint1_x": 41.9677734,
+           "LKCGPathPoint1_y": 36.2548828,
+           "LKCGPathPoint2_x": 43.9892578,
+           "LKCGPathPoint2_y": 36.2548828,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 60.9960937,
+           "LKCGPathPoint0_y": 36.2548828,
+           "LKCGPathType": 1
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 63.0615234,
+           "LKCGPathPoint0_y": 36.2548828,
+           "LKCGPathPoint1_x": 64.3359375,
+           "LKCGPathPoint1_y": 34.9365234,
+           "LKCGPathPoint2_x": 64.3359375,
+           "LKCGPathPoint2_y": 32.9150391,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 64.3359375,
+           "LKCGPathPoint0_y": 7.0751953,
+           "LKCGPathType": 1
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 40.6054687,
+           "LKCGPathPoint0_y": 7.0751953,
+           "LKCGPathType": 1
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathType": 4
+          }
+         ]
+        },
+        "position": {
+         "type": "CGPoint",
+         "x": 53.0,
+         "y": 47.0
+        },
+        "strokeColor": {
+         "r": 0.0,
+         "g": 0.0,
+         "b": 0.0,
+         "a": 0.0,
+         "hex": "#000000",
+         "rgba255": [
+          0,
+          0,
+          0,
+          0
+         ]
+        },
+        "_frame": {
+         "x": 0.5,
+         "y": 1.0,
+         "width": 105.0,
+         "height": 92.0
+        },
+        "_name": "Home",
+        "_path": "Root Layer/Wrapper/Home/Home"
+       }
+      ],
+      "_path": "Root Layer/Wrapper/Home"
+     },
+     {
+      "uid": 131,
+      "class": "CALayer",
+      "allowsEdgeAntialiasing": true,
+      "allowsGroupOpacity": true,
+      "bounds": {
+       "type": "CGRect",
+       "x": 0.0,
+       "y": 0.0,
+       "width": 78.0,
+       "height": 77.0
+      },
+      "contentsFormat": "RGBA8",
+      "cornerCurve": "circular",
+      "hidden": false,
+      "name": "Wall",
+      "position": {
+       "type": "CGPoint",
+       "x": 125.0,
+       "y": 125.0
+      },
+      "transform": {
+       "type": "CATransform3D",
+       "m11": 2.0,
+       "m12": 0.0,
+       "m13": 0.0,
+       "m14": 0.0,
+       "m21": 0.0,
+       "m22": 2.0,
+       "m23": 0.0,
+       "m24": 0.0,
+       "m31": 0.0,
+       "m32": 0.0,
+       "m33": 1.0,
+       "m34": 0.0,
+       "m41": 0.0,
+       "m42": 0.0,
+       "m43": 0.0,
+       "m44": 1.0
+      },
+      "_frame": {
+       "x": 86.0,
+       "y": 86.5,
+       "width": 78.0,
+       "height": 77.0
+      },
+      "_name": "Wall",
+      "sublayers": [
+       {
+        "uid": 137,
+        "class": "CAShapeLayer",
+        "allowsEdgeAntialiasing": true,
+        "allowsGroupOpacity": true,
+        "bounds": {
+         "type": "CGRect",
+         "x": 0.0,
+         "y": 0.0,
+         "width": 77.5,
+         "height": 76.0
+        },
+        "contentsFormat": "RGBA8",
+        "cornerCurve": "circular",
+        "fillColor": {
+         "r": 1.0,
+         "g": 1.0,
+         "b": 1.0,
+         "a": 1.0,
+         "hex": "#FFFFFF",
+         "rgba255": [
+          255,
+          255,
+          255,
+          255
+         ]
+        },
+        "hidden": false,
+        "name": "Wall",
+        "path": {
+         "$class": "CACGPathCodingProxy",
+         "LKCGPathSegments": [
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 0.0,
+           "LKCGPathPoint0_y": 9.6679688,
+           "LKCGPathType": 0
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 0.0,
+           "LKCGPathPoint0_y": 3.5595703,
+           "LKCGPathPoint1_x": 3.6914062000000003,
+           "LKCGPathPoint1_y": 0.0,
+           "LKCGPathPoint2_x": 9.8876953,
+           "LKCGPathPoint2_y": 0.0,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 67.6757812,
+           "LKCGPathPoint0_y": 0.0,
+           "LKCGPathType": 1
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 73.8720703,
+           "LKCGPathPoint0_y": 0.0,
+           "LKCGPathPoint1_x": 77.5195316,
+           "LKCGPathPoint1_y": 3.5595703,
+           "LKCGPathPoint2_x": 77.5195316,
+           "LKCGPathPoint2_y": 9.6679688,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 77.5195316,
+           "LKCGPathPoint0_y": 44.5605469,
+           "LKCGPathType": 1
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 41.3964844,
+           "LKCGPathPoint0_y": 74.8388672,
+           "LKCGPathType": 1
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 39.7265625,
+           "LKCGPathPoint0_y": 76.2451172,
+           "LKCGPathPoint1_x": 37.7490234,
+           "LKCGPathPoint1_y": 76.2011719,
+           "LKCGPathPoint2_x": 36.1230468,
+           "LKCGPathPoint2_y": 74.8388672,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 0.0,
+           "LKCGPathPoint0_y": 44.5605469,
+           "LKCGPathType": 1
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 0.0,
+           "LKCGPathPoint0_y": 9.6679688,
+           "LKCGPathType": 1
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathType": 4
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 262.852864533333,
+           "LKCGPathPoint0_y": 29.7929688,
+           "LKCGPathType": 0
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 262.852864533333,
+           "LKCGPathPoint0_y": 55.6328126,
+           "LKCGPathType": 1
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 262.852864533333,
+           "LKCGPathPoint0_y": 57.6542969,
+           "LKCGPathPoint1_x": 273.215169233333,
+           "LKCGPathPoint1_y": 69.625,
+           "LKCGPathPoint2_x": 276.069986966667,
+           "LKCGPathPoint2_y": 58.125,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 276.069986966667,
+           "LKCGPathPoint0_y": 58.125,
+           "LKCGPathPoint1_x": 283.868489533333,
+           "LKCGPathPoint1_y": 58.9726563,
+           "LKCGPathPoint2_x": 283.868489533333,
+           "LKCGPathPoint2_y": 58.9726563,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 285.933919233333,
+           "LKCGPathPoint0_y": 58.9726563,
+           "LKCGPathPoint1_x": 287.208333333333,
+           "LKCGPathPoint1_y": 57.6542969,
+           "LKCGPathPoint2_x": 287.208333333333,
+           "LKCGPathPoint2_y": 55.6328126,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 286.583333333333,
+           "LKCGPathPoint0_y": 29.7929688,
+           "LKCGPathType": 1
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 262.852864533333,
+           "LKCGPathPoint0_y": 29.7929688,
+           "LKCGPathType": 1
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathType": 4
+          }
+         ]
+        },
+        "position": {
+         "type": "CGPoint",
+         "x": 39.0,
+         "y": 31.0
+        },
+        "strokeColor": {
+         "r": 0.0,
+         "g": 0.0,
+         "b": 0.0,
+         "a": 0.0,
+         "hex": "#000000",
+         "rgba255": [
+          0,
+          0,
+          0,
+          0
+         ]
+        },
+        "_frame": {
+         "x": 0.25,
+         "y": -7.0,
+         "width": 77.5,
+         "height": 76.0
+        },
+        "_name": "Wall",
+        "_path": "Root Layer/Wrapper/Wall/Wall"
+       }
+      ],
+      "_path": "Root Layer/Wrapper/Wall"
+     },
+     {
+      "uid": 165,
+      "class": "CALayer",
+      "allowsEdgeAntialiasing": true,
+      "allowsGroupOpacity": true,
+      "backgroundColor": {
+       "r": 0.0,
+       "g": 0.0,
+       "b": 0.0,
+       "a": 1.0,
+       "hex": "#000000",
+       "rgba255": [
+        0,
+        0,
+        0,
+        255
+       ]
+      },
+      "bounds": {
+       "type": "CGRect",
+       "x": 0.0,
+       "y": 0.0,
+       "width": 48.0,
+       "height": 58.0
+      },
+      "compositingFilter": {
+       "type": "CAFilter",
+       "filterType": "destOut",
+       "name": "destOut",
+       "inputs": null
+      },
+      "contentsFormat": "RGBA8",
+      "cornerCurve": "circular",
+      "cornerRadius": 5.0,
+      "hidden": false,
+      "maskedCorners": 12,
+      "name": "Door",
+      "position": {
+       "type": "CGPoint",
+       "x": 125.0,
+       "y": 77.0
+      },
+      "transform": {
+       "type": "CATransform3D"
+      },
+      "_frame": {
+       "x": 101.0,
+       "y": 48.0,
+       "width": 48.0,
+       "height": 58.0
+      },
+      "_name": "Door",
+      "_path": "Root Layer/Wrapper/Door"
+     },
+     {
+      "uid": 181,
+      "class": "CALayer",
+      "allowsEdgeAntialiasing": true,
+      "allowsGroupOpacity": true,
+      "bounds": {
+       "type": "CGRect",
+       "x": 0.0,
+       "y": 0.0,
+       "width": 106.0,
+       "height": 47.0
+      },
+      "contentsFormat": "RGBA8",
+      "cornerCurve": "circular",
+      "hidden": false,
+      "name": "Roof",
+      "position": {
+       "type": "CGPoint",
+       "x": 125.0,
+       "y": 171.0
+      },
+      "transform": {
+       "type": "CATransform3D",
+       "m11": 2.0,
+       "m12": 0.0,
+       "m13": 0.0,
+       "m14": 0.0,
+       "m21": 0.0,
+       "m22": 2.0,
+       "m23": 0.0,
+       "m24": 0.0,
+       "m31": 0.0,
+       "m32": 0.0,
+       "m33": 1.0,
+       "m34": 0.0,
+       "m41": 0.0,
+       "m42": 0.0,
+       "m43": 0.0,
+       "m44": 1.0
+      },
+      "_frame": {
+       "x": 72.0,
+       "y": 147.5,
+       "width": 106.0,
+       "height": 47.0
+      },
+      "_name": "Roof",
+      "sublayers": [
+       {
+        "uid": 187,
+        "class": "CAShapeLayer",
+        "allowsEdgeAntialiasing": true,
+        "allowsGroupOpacity": true,
+        "bounds": {
+         "type": "CGRect",
+         "x": 0.0,
+         "y": 0.0,
+         "width": 250.0,
+         "height": 250.0
+        },
+        "contentsFormat": "RGBA8",
+        "cornerCurve": "circular",
+        "fillColor": {
+         "r": 0.0,
+         "g": 0.0,
+         "b": 0.0,
+         "a": 0.0,
+         "hex": "#000000",
+         "rgba255": [
+          0,
+          0,
+          0,
+          0
+         ]
+        },
+        "lineCap": "round",
+        "lineJoin": "round",
+        "lineWidth": 15.0,
+        "name": "Roof Flat",
+        "path": {
+         "$class": "CACGPathCodingProxy",
+         "LKCGPathSegments": [
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 27.40625,
+           "LKCGPathPoint0_y": 131.8125,
+           "LKCGPathType": 0
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 115.40625,
+           "LKCGPathPoint0_y": 205.8125,
+           "LKCGPathType": 1
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 115.40625,
+           "LKCGPathPoint0_y": 205.8125,
+           "LKCGPathPoint1_x": 120.375,
+           "LKCGPathPoint1_y": 210.6875,
+           "LKCGPathPoint2_x": 125.0,
+           "LKCGPathPoint2_y": 210.6875,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 129.625,
+           "LKCGPathPoint0_y": 210.6875,
+           "LKCGPathPoint1_x": 134.28125,
+           "LKCGPathPoint1_y": 205.8125,
+           "LKCGPathPoint2_x": 134.28125,
+           "LKCGPathPoint2_y": 205.8125,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 222.90625,
+           "LKCGPathPoint0_y": 131.8125,
+           "LKCGPathType": 1
+          }
+         ]
+        },
+        "position": {
+         "type": "CGPoint",
+         "x": 53.0,
+         "y": 0.5
+        },
+        "strokeColor": {
+         "r": 1.0,
+         "g": 1.0,
+         "b": 1.0,
+         "a": 1.0,
+         "hex": "#FFFFFF",
+         "rgba255": [
+          255,
+          255,
+          255,
+          255
+         ]
+        },
+        "transform": {
+         "type": "CATransform3D",
+         "m11": 0.5,
+         "m12": 0.0,
+         "m13": 0.0,
+         "m14": 0.0,
+         "m21": 0.0,
+         "m22": 0.5,
+         "m23": 0.0,
+         "m24": 0.0,
+         "m31": 0.0,
+         "m32": 0.0,
+         "m33": 1.0,
+         "m34": 0.0,
+         "m41": 0.0,
+         "m42": 0.0,
+         "m43": 0.0,
+         "m44": 1.0
+        },
+        "_frame": {
+         "x": -72.0,
+         "y": -124.5,
+         "width": 250.0,
+         "height": 250.0
+        },
+        "_name": "Roof Flat",
+        "_path": "Root Layer/Wrapper/Roof/Roof Flat"
+       },
+       {
+        "uid": 207,
+        "class": "CALayer",
+        "allowsEdgeAntialiasing": true,
+        "allowsGroupOpacity": true,
+        "anchorPoint": {
+         "type": "CGPoint",
+         "x": 0.5,
+         "y": 0.0
+        },
+        "backgroundColor": {
+         "r": 1.0,
+         "g": 1.0,
+         "b": 1.0,
+         "a": 1.0,
+         "hex": "#FFFFFF",
+         "rgba255": [
+          255,
+          255,
+          255,
+          255
+         ]
+        },
+        "bounds": {
+         "type": "CGRect",
+         "x": 0.0,
+         "y": 0.0,
+         "width": 22.0,
+         "height": 42.0
+        },
+        "contentsFormat": "RGBA8",
+        "cornerCurve": "circular",
+        "cornerRadius": 5.0,
+        "maskedCorners": 12,
+        "name": "Chimney",
+        "position": {
+         "type": "CGPoint",
+         "x": 87.0,
+         "y": 16.5
+        },
+        "transform": {
+         "type": "CATransform3D",
+         "m11": 0.5,
+         "m12": 0.0,
+         "m13": 0.0,
+         "m14": 0.0,
+         "m21": 0.0,
+         "m22": 0.5,
+         "m23": 0.0,
+         "m24": 0.0,
+         "m31": 0.0,
+         "m32": 0.0,
+         "m33": 1.0,
+         "m34": 0.0,
+         "m41": 0.0,
+         "m42": 0.0,
+         "m43": 0.0,
+         "m44": 1.0
+        },
+        "_frame": {
+         "x": 76.0,
+         "y": 16.5,
+         "width": 22.0,
+         "height": 42.0
+        },
+        "_name": "Chimney",
+        "_path": "Root Layer/Wrapper/Roof/Chimney"
+       }
+      ],
+      "_path": "Root Layer/Wrapper/Roof"
+     }
+    ],
+    "_path": "Root Layer/Wrapper"
+   }
+  ],
+  "states": [
+   {
+    "type": "LKState",
+    "uid": 223,
+    "elements": [
+     {
+      "type": "LKStateSetValue",
+      "keyPath": "position.y",
+      "target": {
+       "uid": 181,
+       "name": "Roof",
+       "path": "Root Layer/Wrapper/Roof"
+      },
+      "value": 141,
+      "final": false
+     },
+     {
+      "type": "LKStateSetValue",
+      "keyPath": "bounds.size.height",
+      "target": {
+       "uid": 207,
+       "name": "Chimney",
+       "path": "Root Layer/Wrapper/Roof/Chimney"
+      },
+      "value": 0,
+      "final": false
+     },
+     {
+      "type": "LKStateSetValue",
+      "keyPath": "transform.scale.xy",
+      "target": {
+       "uid": 165,
+       "name": "Door",
+       "path": "Root Layer/Wrapper/Door"
+      },
+      "value": 0,
+      "final": false
+     },
+     {
+      "type": "LKStateSetValue",
+      "keyPath": "transform.scale.xy",
+      "target": {
+       "uid": 49,
+       "name": "Wrapper",
+       "path": "Root Layer/Wrapper"
+      },
+      "value": 0.5,
+      "final": false
+     },
+     {
+      "type": "LKStateSetValue",
+      "keyPath": "opacity",
+      "target": {
+       "uid": 49,
+       "name": "Wrapper",
+       "path": "Root Layer/Wrapper"
+      },
+      "value": 0,
+      "final": false
+     }
+    ],
+    "initial": true,
+    "name": "HOME Start"
+   },
+   {
+    "type": "LKState",
+    "uid": 240,
+    "basedOn": "HOME Start",
+    "elements": [
+     {
+      "type": "LKStateSetValue",
+      "keyPath": "position.y",
+      "target": {
+       "uid": 181,
+       "name": "Roof",
+       "path": "Root Layer/Wrapper/Roof"
+      },
+      "value": 171,
+      "final": false
+     },
+     {
+      "type": "LKStateSetValue",
+      "keyPath": "bounds.size.height",
+      "target": {
+       "uid": 207,
+       "name": "Chimney",
+       "path": "Root Layer/Wrapper/Roof/Chimney"
+      },
+      "value": 42,
+      "final": false
+     },
+     {
+      "type": "LKStateSetValue",
+      "keyPath": "transform.scale.xy",
+      "target": {
+       "uid": 165,
+       "name": "Door",
+       "path": "Root Layer/Wrapper/Door"
+      },
+      "value": 1,
+      "final": false
+     },
+     {
+      "type": "LKStateSetValue",
+      "keyPath": "transform.scale.xy",
+      "target": {
+       "uid": 49,
+       "name": "Wrapper",
+       "path": "Root Layer/Wrapper"
+      },
+      "value": 1,
+      "final": false
+     },
+     {
+      "type": "LKStateSetValue",
+      "keyPath": "opacity",
+      "target": {
+       "uid": 49,
+       "name": "Wrapper",
+       "path": "Root Layer/Wrapper"
+      },
+      "value": 1,
+      "final": false
+     }
+    ],
+    "name": "HOME End"
+   }
+  ],
+  "stateTransitions": [
+   {
+    "type": "LKStateTransition",
+    "uid": 258,
+    "elements": [
+     {
+      "type": "LKStateTransitionElement",
+      "target": {
+       "uid": 181,
+       "name": "Roof",
+       "path": "Root Layer/Wrapper/Roof"
+      },
+      "key": "position.y",
+      "animation": {
+       "type": "CASpringAnimation",
+       "uid": 263,
+       "damping": 50.0,
+       "duration": 0.8,
+       "fillMode": "backwards",
+       "keyPath": "position.y",
+       "mass": 2.0,
+       "mica_autorecalculatesDuration": true,
+       "stiffness": 300.0,
+       "velocity": 0.0,
+       "derived": {
+        "omega0": 12.24745,
+        "dampingRatio": 1.02062,
+        "criticalDamping": 48.98979,
+        "dampingRatioNote": "1=critically damped, <1 underdamped, >1 overdamped"
+       }
+      },
+      "final": false
+     },
+     {
+      "type": "LKStateTransitionElement",
+      "target": {
+       "uid": 207,
+       "name": "Chimney",
+       "path": "Root Layer/Wrapper/Roof/Chimney"
+      },
+      "key": "bounds.size.height",
+      "animation": {
+       "type": "CASpringAnimation",
+       "uid": 283,
+       "damping": 50.0,
+       "duration": 0.8,
+       "fillMode": "backwards",
+       "keyPath": "bounds.size.height",
+       "mass": 2.0,
+       "mica_autorecalculatesDuration": true,
+       "stiffness": 300.0,
+       "velocity": 0.0,
+       "derived": {
+        "omega0": 12.24745,
+        "dampingRatio": 1.02062,
+        "criticalDamping": 48.98979,
+        "dampingRatioNote": "1=critically damped, <1 underdamped, >1 overdamped"
+       }
+      },
+      "final": false
+     },
+     {
+      "type": "LKStateTransitionElement",
+      "target": {
+       "uid": 165,
+       "name": "Door",
+       "path": "Root Layer/Wrapper/Door"
+      },
+      "key": "transform.scale.xy",
+      "animation": {
+       "type": "CASpringAnimation",
+       "uid": 289,
+       "damping": 50.0,
+       "duration": 0.8,
+       "fillMode": "backwards",
+       "keyPath": "transform.scale.xy",
+       "mass": 2.0,
+       "mica_autorecalculatesDuration": true,
+       "stiffness": 300.0,
+       "velocity": 0.0,
+       "derived": {
+        "omega0": 12.24745,
+        "dampingRatio": 1.02062,
+        "criticalDamping": 48.98979,
+        "dampingRatioNote": "1=critically damped, <1 underdamped, >1 overdamped"
+       }
+      },
+      "final": false
+     },
+     {
+      "type": "LKStateTransitionElement",
+      "target": {
+       "uid": 49,
+       "name": "Wrapper",
+       "path": "Root Layer/Wrapper"
+      },
+      "key": "transform.scale.xy",
+      "animation": {
+       "type": "CASpringAnimation",
+       "uid": 295,
+       "damping": 50.0,
+       "duration": 0.8,
+       "fillMode": "backwards",
+       "keyPath": "transform.scale.xy",
+       "mass": 2.0,
+       "mica_autorecalculatesDuration": true,
+       "stiffness": 300.0,
+       "velocity": 0.0,
+       "derived": {
+        "omega0": 12.24745,
+        "dampingRatio": 1.02062,
+        "criticalDamping": 48.98979,
+        "dampingRatioNote": "1=critically damped, <1 underdamped, >1 overdamped"
+       }
+      },
+      "final": false
+     },
+     {
+      "type": "LKStateTransitionElement",
+      "target": {
+       "uid": 49,
+       "name": "Wrapper",
+       "path": "Root Layer/Wrapper"
+      },
+      "key": "opacity",
+      "animation": {
+       "type": "CASpringAnimation",
+       "uid": 301,
+       "damping": 50.0,
+       "duration": 0.8,
+       "fillMode": "backwards",
+       "keyPath": "opacity",
+       "mass": 2.0,
+       "mica_autorecalculatesDuration": true,
+       "stiffness": 300.0,
+       "velocity": 0.0,
+       "derived": {
+        "omega0": 12.24745,
+        "dampingRatio": 1.02062,
+        "criticalDamping": 48.98979,
+        "dampingRatioNote": "1=critically damped, <1 underdamped, >1 overdamped"
+       }
+      },
+      "final": false
+     }
+    ],
+    "fromState": "*",
+    "toState": "HOME Start"
+   },
+   {
+    "type": "LKStateTransition",
+    "uid": 305,
+    "elements": [
+     {
+      "type": "LKStateTransitionElement",
+      "target": {
+       "uid": 181,
+       "name": "Roof",
+       "path": "Root Layer/Wrapper/Roof"
+      },
+      "key": "position.y",
+      "animation": {
+       "type": "CASpringAnimation",
+       "uid": 309,
+       "damping": 50.0,
+       "duration": 0.8,
+       "fillMode": "backwards",
+       "keyPath": "position.y",
+       "mass": 2.0,
+       "mica_autorecalculatesDuration": true,
+       "stiffness": 300.0,
+       "velocity": 0.0,
+       "derived": {
+        "omega0": 12.24745,
+        "dampingRatio": 1.02062,
+        "criticalDamping": 48.98979,
+        "dampingRatioNote": "1=critically damped, <1 underdamped, >1 overdamped"
+       }
+      },
+      "final": false
+     },
+     {
+      "type": "LKStateTransitionElement",
+      "target": {
+       "uid": 207,
+       "name": "Chimney",
+       "path": "Root Layer/Wrapper/Roof/Chimney"
+      },
+      "key": "bounds.size.height",
+      "animation": {
+       "type": "CASpringAnimation",
+       "uid": 315,
+       "damping": 50.0,
+       "duration": 0.8,
+       "fillMode": "backwards",
+       "keyPath": "bounds.size.height",
+       "mass": 2.0,
+       "mica_autorecalculatesDuration": true,
+       "stiffness": 300.0,
+       "velocity": 0.0,
+       "derived": {
+        "omega0": 12.24745,
+        "dampingRatio": 1.02062,
+        "criticalDamping": 48.98979,
+        "dampingRatioNote": "1=critically damped, <1 underdamped, >1 overdamped"
+       }
+      },
+      "final": false
+     },
+     {
+      "type": "LKStateTransitionElement",
+      "target": {
+       "uid": 165,
+       "name": "Door",
+       "path": "Root Layer/Wrapper/Door"
+      },
+      "key": "transform.scale.xy",
+      "animation": {
+       "type": "CASpringAnimation",
+       "uid": 321,
+       "damping": 50.0,
+       "duration": 0.8,
+       "fillMode": "backwards",
+       "keyPath": "transform.scale.xy",
+       "mass": 2.0,
+       "mica_autorecalculatesDuration": true,
+       "stiffness": 300.0,
+       "velocity": 0.0,
+       "derived": {
+        "omega0": 12.24745,
+        "dampingRatio": 1.02062,
+        "criticalDamping": 48.98979,
+        "dampingRatioNote": "1=critically damped, <1 underdamped, >1 overdamped"
+       }
+      },
+      "final": false
+     },
+     {
+      "type": "LKStateTransitionElement",
+      "target": {
+       "uid": 49,
+       "name": "Wrapper",
+       "path": "Root Layer/Wrapper"
+      },
+      "key": "transform.scale.xy",
+      "animation": {
+       "type": "CASpringAnimation",
+       "uid": 327,
+       "damping": 50.0,
+       "duration": 0.8,
+       "fillMode": "backwards",
+       "keyPath": "transform.scale.xy",
+       "mass": 2.0,
+       "mica_autorecalculatesDuration": true,
+       "stiffness": 300.0,
+       "velocity": 0.0,
+       "derived": {
+        "omega0": 12.24745,
+        "dampingRatio": 1.02062,
+        "criticalDamping": 48.98979,
+        "dampingRatioNote": "1=critically damped, <1 underdamped, >1 overdamped"
+       }
+      },
+      "final": false
+     },
+     {
+      "type": "LKStateTransitionElement",
+      "target": {
+       "uid": 49,
+       "name": "Wrapper",
+       "path": "Root Layer/Wrapper"
+      },
+      "key": "opacity",
+      "animation": {
+       "type": "CASpringAnimation",
+       "uid": 333,
+       "damping": 50.0,
+       "duration": 0.8,
+       "fillMode": "backwards",
+       "keyPath": "opacity",
+       "mass": 2.0,
+       "mica_autorecalculatesDuration": true,
+       "stiffness": 300.0,
+       "velocity": 0.0,
+       "derived": {
+        "omega0": 12.24745,
+        "dampingRatio": 1.02062,
+        "criticalDamping": 48.98979,
+        "dampingRatioNote": "1=critically damped, <1 underdamped, >1 overdamped"
+       }
+      },
+      "final": false
+     }
+    ],
+    "fromState": "HOME Start",
+    "toState": "*"
+   },
+   {
+    "type": "LKStateTransition",
+    "uid": 336,
+    "elements": [
+     {
+      "type": "LKStateTransitionElement",
+      "target": {
+       "uid": 181,
+       "name": "Roof",
+       "path": "Root Layer/Wrapper/Roof"
+      },
+      "key": "position.y",
+      "animation": {
+       "type": "CASpringAnimation",
+       "uid": 339,
+       "damping": 20.0,
+       "duration": 1.0,
+       "fillMode": "backwards",
+       "keyPath": "position.y",
+       "mass": 1.0,
+       "mica_autorecalculatesDuration": true,
+       "stiffness": 100.0,
+       "velocity": 0.0,
+       "derived": {
+        "omega0": 10.0,
+        "dampingRatio": 1.0,
+        "criticalDamping": 20.0,
+        "dampingRatioNote": "1=critically damped, <1 underdamped, >1 overdamped"
+       }
+      },
+      "final": false
+     },
+     {
+      "type": "LKStateTransitionElement",
+      "target": {
+       "uid": 207,
+       "name": "Chimney",
+       "path": "Root Layer/Wrapper/Roof/Chimney"
+      },
+      "key": "bounds.size.height",
+      "animation": {
+       "type": "CASpringAnimation",
+       "uid": 347,
+       "damping": 20.0,
+       "duration": 1.0,
+       "fillMode": "backwards",
+       "keyPath": "bounds.size.height",
+       "mass": 1.0,
+       "mica_autorecalculatesDuration": true,
+       "stiffness": 100.0,
+       "velocity": 0.0,
+       "derived": {
+        "omega0": 10.0,
+        "dampingRatio": 1.0,
+        "criticalDamping": 20.0,
+        "dampingRatioNote": "1=critically damped, <1 underdamped, >1 overdamped"
+       }
+      },
+      "final": false
+     },
+     {
+      "type": "LKStateTransitionElement",
+      "target": {
+       "uid": 165,
+       "name": "Door",
+       "path": "Root Layer/Wrapper/Door"
+      },
+      "key": "transform.scale.xy",
+      "animation": {
+       "type": "CASpringAnimation",
+       "uid": 352,
+       "damping": 20.0,
+       "duration": 1.0,
+       "fillMode": "backwards",
+       "keyPath": "transform.scale.xy",
+       "mass": 1.0,
+       "mica_autorecalculatesDuration": true,
+       "stiffness": 100.0,
+       "velocity": 0.0,
+       "derived": {
+        "omega0": 10.0,
+        "dampingRatio": 1.0,
+        "criticalDamping": 20.0,
+        "dampingRatioNote": "1=critically damped, <1 underdamped, >1 overdamped"
+       }
+      },
+      "final": false
+     },
+     {
+      "type": "LKStateTransitionElement",
+      "target": {
+       "uid": 49,
+       "name": "Wrapper",
+       "path": "Root Layer/Wrapper"
+      },
+      "key": "transform.scale.xy",
+      "animation": {
+       "type": "CASpringAnimation",
+       "uid": 357,
+       "damping": 35.0,
+       "duration": 1.2,
+       "fillMode": "backwards",
+       "keyPath": "transform.scale.xy",
+       "mass": 1.0,
+       "mica_autorecalculatesDuration": true,
+       "stiffness": 60.0,
+       "velocity": 0.0,
+       "derived": {
+        "omega0": 7.74597,
+        "dampingRatio": 2.25924,
+        "criticalDamping": 15.49193,
+        "dampingRatioNote": "1=critically damped, <1 underdamped, >1 overdamped"
+       }
+      },
+      "final": false
+     },
+     {
+      "type": "LKStateTransitionElement",
+      "target": {
+       "uid": 49,
+       "name": "Wrapper",
+       "path": "Root Layer/Wrapper"
+      },
+      "key": "opacity",
+      "animation": {
+       "type": "CABasicAnimation",
+       "uid": 365,
+       "duration": 0.26,
+       "fillMode": "backwards",
+       "keyPath": "opacity",
+       "timingFunction": {
+        "type": "CAMediaTimingFunction",
+        "c1x": 0.0,
+        "c1y": 0.0,
+        "c2x": 0.3499999940395355,
+        "c2y": 1.0
+       }
+      },
+      "final": false
+     }
+    ],
+    "fromState": "*",
+    "toState": "HOME End"
+   },
+   {
+    "type": "LKStateTransition",
+    "uid": 372,
+    "elements": [
+     {
+      "type": "LKStateTransitionElement",
+      "target": {
+       "uid": 181,
+       "name": "Roof",
+       "path": "Root Layer/Wrapper/Roof"
+      },
+      "key": "position.y",
+      "animation": {
+       "type": "CASpringAnimation",
+       "uid": 375,
+       "damping": 50.0,
+       "duration": 0.8,
+       "fillMode": "backwards",
+       "keyPath": "position.y",
+       "mass": 2.0,
+       "mica_autorecalculatesDuration": true,
+       "stiffness": 300.0,
+       "velocity": 0.0,
+       "derived": {
+        "omega0": 12.24745,
+        "dampingRatio": 1.02062,
+        "criticalDamping": 48.98979,
+        "dampingRatioNote": "1=critically damped, <1 underdamped, >1 overdamped"
+       }
+      },
+      "final": false
+     },
+     {
+      "type": "LKStateTransitionElement",
+      "target": {
+       "uid": 207,
+       "name": "Chimney",
+       "path": "Root Layer/Wrapper/Roof/Chimney"
+      },
+      "key": "bounds.size.height",
+      "animation": {
+       "type": "CASpringAnimation",
+       "uid": 381,
+       "damping": 50.0,
+       "duration": 0.8,
+       "fillMode": "backwards",
+       "keyPath": "bounds.size.height",
+       "mass": 2.0,
+       "mica_autorecalculatesDuration": true,
+       "stiffness": 300.0,
+       "velocity": 0.0,
+       "derived": {
+        "omega0": 12.24745,
+        "dampingRatio": 1.02062,
+        "criticalDamping": 48.98979,
+        "dampingRatioNote": "1=critically damped, <1 underdamped, >1 overdamped"
+       }
+      },
+      "final": false
+     },
+     {
+      "type": "LKStateTransitionElement",
+      "target": {
+       "uid": 165,
+       "name": "Door",
+       "path": "Root Layer/Wrapper/Door"
+      },
+      "key": "transform.scale.xy",
+      "animation": {
+       "type": "CASpringAnimation",
+       "uid": 387,
+       "damping": 50.0,
+       "duration": 0.8,
+       "fillMode": "backwards",
+       "keyPath": "transform.scale.xy",
+       "mass": 2.0,
+       "mica_autorecalculatesDuration": true,
+       "stiffness": 300.0,
+       "velocity": 0.0,
+       "derived": {
+        "omega0": 12.24745,
+        "dampingRatio": 1.02062,
+        "criticalDamping": 48.98979,
+        "dampingRatioNote": "1=critically damped, <1 underdamped, >1 overdamped"
+       }
+      },
+      "final": false
+     },
+     {
+      "type": "LKStateTransitionElement",
+      "target": {
+       "uid": 49,
+       "name": "Wrapper",
+       "path": "Root Layer/Wrapper"
+      },
+      "key": "transform.scale.xy",
+      "animation": {
+       "type": "CASpringAnimation",
+       "uid": 393,
+       "damping": 50.0,
+       "duration": 0.8,
+       "fillMode": "backwards",
+       "keyPath": "transform.scale.xy",
+       "mass": 2.0,
+       "mica_autorecalculatesDuration": true,
+       "stiffness": 300.0,
+       "velocity": 0.0,
+       "derived": {
+        "omega0": 12.24745,
+        "dampingRatio": 1.02062,
+        "criticalDamping": 48.98979,
+        "dampingRatioNote": "1=critically damped, <1 underdamped, >1 overdamped"
+       }
+      },
+      "final": false
+     },
+     {
+      "type": "LKStateTransitionElement",
+      "target": {
+       "uid": 49,
+       "name": "Wrapper",
+       "path": "Root Layer/Wrapper"
+      },
+      "key": "opacity",
+      "animation": {
+       "type": "CASpringAnimation",
+       "uid": 399,
+       "damping": 50.0,
+       "duration": 0.8,
+       "fillMode": "backwards",
+       "keyPath": "opacity",
+       "mass": 2.0,
+       "mica_autorecalculatesDuration": true,
+       "stiffness": 300.0,
+       "velocity": 0.0,
+       "derived": {
+        "omega0": 12.24745,
+        "dampingRatio": 1.02062,
+        "criticalDamping": 48.98979,
+        "dampingRatioNote": "1=critically damped, <1 underdamped, >1 overdamped"
+       }
+      },
+      "final": false
+     }
+    ],
+    "fromState": "HOME End",
+    "toState": "*"
+   }
+  ],
+  "_path": "Root Layer"
+ },
+ "document": {
+  "dynamicGuidesEnabled": true,
+  "multitouchEnabled": false,
+  "showsTouches": true,
+  "plugins": [],
+  "loopStart": 0.0,
+  "presentationMouseEventsEnabled": true,
+  "presentationTouchEventsEnabled": false,
+  "interactiveShowsCursor": true,
+  "interactiveMouseEventsEnabled": true,
+  "unitsInPixelsInPlayer": true,
+  "geometryFlipped": false,
+  "touchesColor": "1 1 0 0.8",
+  "assetManifest": "assetManifest.caml",
+  "guidesEnabled": true,
+  "presentationShowsCursor": true,
+  "documentWidth": 250.0,
+  "multitouchDisablesMouse": false,
+  "loopingEnabled": true,
+  "rootDocument": "main.caml",
+  "documentHeight": 250.0,
+  "interactiveTouchEventsEnabled": false,
+  "savesWindowFrame": false,
+  "scalesToFitInPlayer": false,
+  "documentResizesToView": false,
+  "snappingEnabled": true,
+  "loopEnd": "inf",
+  "timelineMarkers": "[]"
+ },
+ "states": [
+  {
+   "type": "LKState",
+   "uid": 223,
+   "elements": [
+    {
+     "type": "LKStateSetValue",
+     "keyPath": "position.y",
+     "target": {
+      "uid": 181,
+      "name": "Roof",
+      "path": "Root Layer/Wrapper/Roof"
+     },
+     "value": 141,
+     "final": false
+    },
+    {
+     "type": "LKStateSetValue",
+     "keyPath": "bounds.size.height",
+     "target": {
+      "uid": 207,
+      "name": "Chimney",
+      "path": "Root Layer/Wrapper/Roof/Chimney"
+     },
+     "value": 0,
+     "final": false
+    },
+    {
+     "type": "LKStateSetValue",
+     "keyPath": "transform.scale.xy",
+     "target": {
+      "uid": 165,
+      "name": "Door",
+      "path": "Root Layer/Wrapper/Door"
+     },
+     "value": 0,
+     "final": false
+    },
+    {
+     "type": "LKStateSetValue",
+     "keyPath": "transform.scale.xy",
+     "target": {
+      "uid": 49,
+      "name": "Wrapper",
+      "path": "Root Layer/Wrapper"
+     },
+     "value": 0.5,
+     "final": false
+    },
+    {
+     "type": "LKStateSetValue",
+     "keyPath": "opacity",
+     "target": {
+      "uid": 49,
+      "name": "Wrapper",
+      "path": "Root Layer/Wrapper"
+     },
+     "value": 0,
+     "final": false
+    }
+   ],
+   "initial": true,
+   "name": "HOME Start",
+   "owner": "Root Layer"
+  },
+  {
+   "type": "LKState",
+   "uid": 240,
+   "basedOn": "HOME Start",
+   "elements": [
+    {
+     "type": "LKStateSetValue",
+     "keyPath": "position.y",
+     "target": {
+      "uid": 181,
+      "name": "Roof",
+      "path": "Root Layer/Wrapper/Roof"
+     },
+     "value": 171,
+     "final": false
+    },
+    {
+     "type": "LKStateSetValue",
+     "keyPath": "bounds.size.height",
+     "target": {
+      "uid": 207,
+      "name": "Chimney",
+      "path": "Root Layer/Wrapper/Roof/Chimney"
+     },
+     "value": 42,
+     "final": false
+    },
+    {
+     "type": "LKStateSetValue",
+     "keyPath": "transform.scale.xy",
+     "target": {
+      "uid": 165,
+      "name": "Door",
+      "path": "Root Layer/Wrapper/Door"
+     },
+     "value": 1,
+     "final": false
+    },
+    {
+     "type": "LKStateSetValue",
+     "keyPath": "transform.scale.xy",
+     "target": {
+      "uid": 49,
+      "name": "Wrapper",
+      "path": "Root Layer/Wrapper"
+     },
+     "value": 1,
+     "final": false
+    },
+    {
+     "type": "LKStateSetValue",
+     "keyPath": "opacity",
+     "target": {
+      "uid": 49,
+      "name": "Wrapper",
+      "path": "Root Layer/Wrapper"
+     },
+     "value": 1,
+     "final": false
+    }
+   ],
+   "name": "HOME End",
+   "owner": "Root Layer"
+  }
+ ],
+ "stateTransitions": [
+  {
+   "type": "LKStateTransition",
+   "uid": 258,
+   "elements": [
+    {
+     "type": "LKStateTransitionElement",
+     "target": {
+      "uid": 181,
+      "name": "Roof",
+      "path": "Root Layer/Wrapper/Roof"
+     },
+     "key": "position.y",
+     "animation": {
+      "type": "CASpringAnimation",
+      "uid": 263,
+      "damping": 50.0,
+      "duration": 0.8,
+      "fillMode": "backwards",
+      "keyPath": "position.y",
+      "mass": 2.0,
+      "mica_autorecalculatesDuration": true,
+      "stiffness": 300.0,
+      "velocity": 0.0,
+      "derived": {
+       "omega0": 12.24745,
+       "dampingRatio": 1.02062,
+       "criticalDamping": 48.98979,
+       "dampingRatioNote": "1=critically damped, <1 underdamped, >1 overdamped"
+      }
+     },
+     "final": false
+    },
+    {
+     "type": "LKStateTransitionElement",
+     "target": {
+      "uid": 207,
+      "name": "Chimney",
+      "path": "Root Layer/Wrapper/Roof/Chimney"
+     },
+     "key": "bounds.size.height",
+     "animation": {
+      "type": "CASpringAnimation",
+      "uid": 283,
+      "damping": 50.0,
+      "duration": 0.8,
+      "fillMode": "backwards",
+      "keyPath": "bounds.size.height",
+      "mass": 2.0,
+      "mica_autorecalculatesDuration": true,
+      "stiffness": 300.0,
+      "velocity": 0.0,
+      "derived": {
+       "omega0": 12.24745,
+       "dampingRatio": 1.02062,
+       "criticalDamping": 48.98979,
+       "dampingRatioNote": "1=critically damped, <1 underdamped, >1 overdamped"
+      }
+     },
+     "final": false
+    },
+    {
+     "type": "LKStateTransitionElement",
+     "target": {
+      "uid": 165,
+      "name": "Door",
+      "path": "Root Layer/Wrapper/Door"
+     },
+     "key": "transform.scale.xy",
+     "animation": {
+      "type": "CASpringAnimation",
+      "uid": 289,
+      "damping": 50.0,
+      "duration": 0.8,
+      "fillMode": "backwards",
+      "keyPath": "transform.scale.xy",
+      "mass": 2.0,
+      "mica_autorecalculatesDuration": true,
+      "stiffness": 300.0,
+      "velocity": 0.0,
+      "derived": {
+       "omega0": 12.24745,
+       "dampingRatio": 1.02062,
+       "criticalDamping": 48.98979,
+       "dampingRatioNote": "1=critically damped, <1 underdamped, >1 overdamped"
+      }
+     },
+     "final": false
+    },
+    {
+     "type": "LKStateTransitionElement",
+     "target": {
+      "uid": 49,
+      "name": "Wrapper",
+      "path": "Root Layer/Wrapper"
+     },
+     "key": "transform.scale.xy",
+     "animation": {
+      "type": "CASpringAnimation",
+      "uid": 295,
+      "damping": 50.0,
+      "duration": 0.8,
+      "fillMode": "backwards",
+      "keyPath": "transform.scale.xy",
+      "mass": 2.0,
+      "mica_autorecalculatesDuration": true,
+      "stiffness": 300.0,
+      "velocity": 0.0,
+      "derived": {
+       "omega0": 12.24745,
+       "dampingRatio": 1.02062,
+       "criticalDamping": 48.98979,
+       "dampingRatioNote": "1=critically damped, <1 underdamped, >1 overdamped"
+      }
+     },
+     "final": false
+    },
+    {
+     "type": "LKStateTransitionElement",
+     "target": {
+      "uid": 49,
+      "name": "Wrapper",
+      "path": "Root Layer/Wrapper"
+     },
+     "key": "opacity",
+     "animation": {
+      "type": "CASpringAnimation",
+      "uid": 301,
+      "damping": 50.0,
+      "duration": 0.8,
+      "fillMode": "backwards",
+      "keyPath": "opacity",
+      "mass": 2.0,
+      "mica_autorecalculatesDuration": true,
+      "stiffness": 300.0,
+      "velocity": 0.0,
+      "derived": {
+       "omega0": 12.24745,
+       "dampingRatio": 1.02062,
+       "criticalDamping": 48.98979,
+       "dampingRatioNote": "1=critically damped, <1 underdamped, >1 overdamped"
+      }
+     },
+     "final": false
+    }
+   ],
+   "fromState": "*",
+   "toState": "HOME Start",
+   "owner": "Root Layer"
+  },
+  {
+   "type": "LKStateTransition",
+   "uid": 305,
+   "elements": [
+    {
+     "type": "LKStateTransitionElement",
+     "target": {
+      "uid": 181,
+      "name": "Roof",
+      "path": "Root Layer/Wrapper/Roof"
+     },
+     "key": "position.y",
+     "animation": {
+      "type": "CASpringAnimation",
+      "uid": 309,
+      "damping": 50.0,
+      "duration": 0.8,
+      "fillMode": "backwards",
+      "keyPath": "position.y",
+      "mass": 2.0,
+      "mica_autorecalculatesDuration": true,
+      "stiffness": 300.0,
+      "velocity": 0.0,
+      "derived": {
+       "omega0": 12.24745,
+       "dampingRatio": 1.02062,
+       "criticalDamping": 48.98979,
+       "dampingRatioNote": "1=critically damped, <1 underdamped, >1 overdamped"
+      }
+     },
+     "final": false
+    },
+    {
+     "type": "LKStateTransitionElement",
+     "target": {
+      "uid": 207,
+      "name": "Chimney",
+      "path": "Root Layer/Wrapper/Roof/Chimney"
+     },
+     "key": "bounds.size.height",
+     "animation": {
+      "type": "CASpringAnimation",
+      "uid": 315,
+      "damping": 50.0,
+      "duration": 0.8,
+      "fillMode": "backwards",
+      "keyPath": "bounds.size.height",
+      "mass": 2.0,
+      "mica_autorecalculatesDuration": true,
+      "stiffness": 300.0,
+      "velocity": 0.0,
+      "derived": {
+       "omega0": 12.24745,
+       "dampingRatio": 1.02062,
+       "criticalDamping": 48.98979,
+       "dampingRatioNote": "1=critically damped, <1 underdamped, >1 overdamped"
+      }
+     },
+     "final": false
+    },
+    {
+     "type": "LKStateTransitionElement",
+     "target": {
+      "uid": 165,
+      "name": "Door",
+      "path": "Root Layer/Wrapper/Door"
+     },
+     "key": "transform.scale.xy",
+     "animation": {
+      "type": "CASpringAnimation",
+      "uid": 321,
+      "damping": 50.0,
+      "duration": 0.8,
+      "fillMode": "backwards",
+      "keyPath": "transform.scale.xy",
+      "mass": 2.0,
+      "mica_autorecalculatesDuration": true,
+      "stiffness": 300.0,
+      "velocity": 0.0,
+      "derived": {
+       "omega0": 12.24745,
+       "dampingRatio": 1.02062,
+       "criticalDamping": 48.98979,
+       "dampingRatioNote": "1=critically damped, <1 underdamped, >1 overdamped"
+      }
+     },
+     "final": false
+    },
+    {
+     "type": "LKStateTransitionElement",
+     "target": {
+      "uid": 49,
+      "name": "Wrapper",
+      "path": "Root Layer/Wrapper"
+     },
+     "key": "transform.scale.xy",
+     "animation": {
+      "type": "CASpringAnimation",
+      "uid": 327,
+      "damping": 50.0,
+      "duration": 0.8,
+      "fillMode": "backwards",
+      "keyPath": "transform.scale.xy",
+      "mass": 2.0,
+      "mica_autorecalculatesDuration": true,
+      "stiffness": 300.0,
+      "velocity": 0.0,
+      "derived": {
+       "omega0": 12.24745,
+       "dampingRatio": 1.02062,
+       "criticalDamping": 48.98979,
+       "dampingRatioNote": "1=critically damped, <1 underdamped, >1 overdamped"
+      }
+     },
+     "final": false
+    },
+    {
+     "type": "LKStateTransitionElement",
+     "target": {
+      "uid": 49,
+      "name": "Wrapper",
+      "path": "Root Layer/Wrapper"
+     },
+     "key": "opacity",
+     "animation": {
+      "type": "CASpringAnimation",
+      "uid": 333,
+      "damping": 50.0,
+      "duration": 0.8,
+      "fillMode": "backwards",
+      "keyPath": "opacity",
+      "mass": 2.0,
+      "mica_autorecalculatesDuration": true,
+      "stiffness": 300.0,
+      "velocity": 0.0,
+      "derived": {
+       "omega0": 12.24745,
+       "dampingRatio": 1.02062,
+       "criticalDamping": 48.98979,
+       "dampingRatioNote": "1=critically damped, <1 underdamped, >1 overdamped"
+      }
+     },
+     "final": false
+    }
+   ],
+   "fromState": "HOME Start",
+   "toState": "*",
+   "owner": "Root Layer"
+  },
+  {
+   "type": "LKStateTransition",
+   "uid": 336,
+   "elements": [
+    {
+     "type": "LKStateTransitionElement",
+     "target": {
+      "uid": 181,
+      "name": "Roof",
+      "path": "Root Layer/Wrapper/Roof"
+     },
+     "key": "position.y",
+     "animation": {
+      "type": "CASpringAnimation",
+      "uid": 339,
+      "damping": 20.0,
+      "duration": 1.0,
+      "fillMode": "backwards",
+      "keyPath": "position.y",
+      "mass": 1.0,
+      "mica_autorecalculatesDuration": true,
+      "stiffness": 100.0,
+      "velocity": 0.0,
+      "derived": {
+       "omega0": 10.0,
+       "dampingRatio": 1.0,
+       "criticalDamping": 20.0,
+       "dampingRatioNote": "1=critically damped, <1 underdamped, >1 overdamped"
+      }
+     },
+     "final": false
+    },
+    {
+     "type": "LKStateTransitionElement",
+     "target": {
+      "uid": 207,
+      "name": "Chimney",
+      "path": "Root Layer/Wrapper/Roof/Chimney"
+     },
+     "key": "bounds.size.height",
+     "animation": {
+      "type": "CASpringAnimation",
+      "uid": 347,
+      "damping": 20.0,
+      "duration": 1.0,
+      "fillMode": "backwards",
+      "keyPath": "bounds.size.height",
+      "mass": 1.0,
+      "mica_autorecalculatesDuration": true,
+      "stiffness": 100.0,
+      "velocity": 0.0,
+      "derived": {
+       "omega0": 10.0,
+       "dampingRatio": 1.0,
+       "criticalDamping": 20.0,
+       "dampingRatioNote": "1=critically damped, <1 underdamped, >1 overdamped"
+      }
+     },
+     "final": false
+    },
+    {
+     "type": "LKStateTransitionElement",
+     "target": {
+      "uid": 165,
+      "name": "Door",
+      "path": "Root Layer/Wrapper/Door"
+     },
+     "key": "transform.scale.xy",
+     "animation": {
+      "type": "CASpringAnimation",
+      "uid": 352,
+      "damping": 20.0,
+      "duration": 1.0,
+      "fillMode": "backwards",
+      "keyPath": "transform.scale.xy",
+      "mass": 1.0,
+      "mica_autorecalculatesDuration": true,
+      "stiffness": 100.0,
+      "velocity": 0.0,
+      "derived": {
+       "omega0": 10.0,
+       "dampingRatio": 1.0,
+       "criticalDamping": 20.0,
+       "dampingRatioNote": "1=critically damped, <1 underdamped, >1 overdamped"
+      }
+     },
+     "final": false
+    },
+    {
+     "type": "LKStateTransitionElement",
+     "target": {
+      "uid": 49,
+      "name": "Wrapper",
+      "path": "Root Layer/Wrapper"
+     },
+     "key": "transform.scale.xy",
+     "animation": {
+      "type": "CASpringAnimation",
+      "uid": 357,
+      "damping": 35.0,
+      "duration": 1.2,
+      "fillMode": "backwards",
+      "keyPath": "transform.scale.xy",
+      "mass": 1.0,
+      "mica_autorecalculatesDuration": true,
+      "stiffness": 60.0,
+      "velocity": 0.0,
+      "derived": {
+       "omega0": 7.74597,
+       "dampingRatio": 2.25924,
+       "criticalDamping": 15.49193,
+       "dampingRatioNote": "1=critically damped, <1 underdamped, >1 overdamped"
+      }
+     },
+     "final": false
+    },
+    {
+     "type": "LKStateTransitionElement",
+     "target": {
+      "uid": 49,
+      "name": "Wrapper",
+      "path": "Root Layer/Wrapper"
+     },
+     "key": "opacity",
+     "animation": {
+      "type": "CABasicAnimation",
+      "uid": 365,
+      "duration": 0.26,
+      "fillMode": "backwards",
+      "keyPath": "opacity",
+      "timingFunction": {
+       "type": "CAMediaTimingFunction",
+       "c1x": 0.0,
+       "c1y": 0.0,
+       "c2x": 0.3499999940395355,
+       "c2y": 1.0
+      }
+     },
+     "final": false
+    }
+   ],
+   "fromState": "*",
+   "toState": "HOME End",
+   "owner": "Root Layer"
+  },
+  {
+   "type": "LKStateTransition",
+   "uid": 372,
+   "elements": [
+    {
+     "type": "LKStateTransitionElement",
+     "target": {
+      "uid": 181,
+      "name": "Roof",
+      "path": "Root Layer/Wrapper/Roof"
+     },
+     "key": "position.y",
+     "animation": {
+      "type": "CASpringAnimation",
+      "uid": 375,
+      "damping": 50.0,
+      "duration": 0.8,
+      "fillMode": "backwards",
+      "keyPath": "position.y",
+      "mass": 2.0,
+      "mica_autorecalculatesDuration": true,
+      "stiffness": 300.0,
+      "velocity": 0.0,
+      "derived": {
+       "omega0": 12.24745,
+       "dampingRatio": 1.02062,
+       "criticalDamping": 48.98979,
+       "dampingRatioNote": "1=critically damped, <1 underdamped, >1 overdamped"
+      }
+     },
+     "final": false
+    },
+    {
+     "type": "LKStateTransitionElement",
+     "target": {
+      "uid": 207,
+      "name": "Chimney",
+      "path": "Root Layer/Wrapper/Roof/Chimney"
+     },
+     "key": "bounds.size.height",
+     "animation": {
+      "type": "CASpringAnimation",
+      "uid": 381,
+      "damping": 50.0,
+      "duration": 0.8,
+      "fillMode": "backwards",
+      "keyPath": "bounds.size.height",
+      "mass": 2.0,
+      "mica_autorecalculatesDuration": true,
+      "stiffness": 300.0,
+      "velocity": 0.0,
+      "derived": {
+       "omega0": 12.24745,
+       "dampingRatio": 1.02062,
+       "criticalDamping": 48.98979,
+       "dampingRatioNote": "1=critically damped, <1 underdamped, >1 overdamped"
+      }
+     },
+     "final": false
+    },
+    {
+     "type": "LKStateTransitionElement",
+     "target": {
+      "uid": 165,
+      "name": "Door",
+      "path": "Root Layer/Wrapper/Door"
+     },
+     "key": "transform.scale.xy",
+     "animation": {
+      "type": "CASpringAnimation",
+      "uid": 387,
+      "damping": 50.0,
+      "duration": 0.8,
+      "fillMode": "backwards",
+      "keyPath": "transform.scale.xy",
+      "mass": 2.0,
+      "mica_autorecalculatesDuration": true,
+      "stiffness": 300.0,
+      "velocity": 0.0,
+      "derived": {
+       "omega0": 12.24745,
+       "dampingRatio": 1.02062,
+       "criticalDamping": 48.98979,
+       "dampingRatioNote": "1=critically damped, <1 underdamped, >1 overdamped"
+      }
+     },
+     "final": false
+    },
+    {
+     "type": "LKStateTransitionElement",
+     "target": {
+      "uid": 49,
+      "name": "Wrapper",
+      "path": "Root Layer/Wrapper"
+     },
+     "key": "transform.scale.xy",
+     "animation": {
+      "type": "CASpringAnimation",
+      "uid": 393,
+      "damping": 50.0,
+      "duration": 0.8,
+      "fillMode": "backwards",
+      "keyPath": "transform.scale.xy",
+      "mass": 2.0,
+      "mica_autorecalculatesDuration": true,
+      "stiffness": 300.0,
+      "velocity": 0.0,
+      "derived": {
+       "omega0": 12.24745,
+       "dampingRatio": 1.02062,
+       "criticalDamping": 48.98979,
+       "dampingRatioNote": "1=critically damped, <1 underdamped, >1 overdamped"
+      }
+     },
+     "final": false
+    },
+    {
+     "type": "LKStateTransitionElement",
+     "target": {
+      "uid": 49,
+      "name": "Wrapper",
+      "path": "Root Layer/Wrapper"
+     },
+     "key": "opacity",
+     "animation": {
+      "type": "CASpringAnimation",
+      "uid": 399,
+      "damping": 50.0,
+      "duration": 0.8,
+      "fillMode": "backwards",
+      "keyPath": "opacity",
+      "mass": 2.0,
+      "mica_autorecalculatesDuration": true,
+      "stiffness": 300.0,
+      "velocity": 0.0,
+      "derived": {
+       "omega0": 12.24745,
+       "dampingRatio": 1.02062,
+       "criticalDamping": 48.98979,
+       "dampingRatioNote": "1=critically damped, <1 underdamped, >1 overdamped"
+      }
+     },
+     "final": false
+    }
+   ],
+   "fromState": "HOME End",
+   "toState": "*",
+   "owner": "Root Layer"
+  }
+ ],
+ "summary": {
+  "documentWidth": 250.0,
+  "documentHeight": 250.0,
+  "layers": [
+   {
+    "depth": 0,
+    "path": "Root Layer",
+    "uid": 38,
+    "class": "CALayer",
+    "name": "Root Layer",
+    "bounds": {
+     "type": "CGRect",
+     "x": 0.0,
+     "y": 0.0,
+     "width": 250.0,
+     "height": 250.0
+    },
+    "position": {
+     "type": "CGPoint",
+     "x": 125.0,
+     "y": 125.0
+    },
+    "_frame": {
+     "x": 0.0,
+     "y": 0.0,
+     "width": 250.0,
+     "height": 250.0
+    },
+    "cornerCurve": "circular",
+    "backgroundColor": {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 0.0,
+     "hex": "#000000",
+     "rgba255": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "allowsGroupOpacity": true,
+    "contentsFormat": "RGBA8"
+   },
+   {
+    "depth": 1,
+    "path": "Root Layer/Wrapper",
+    "uid": 49,
+    "class": "CALayer",
+    "name": "Wrapper",
+    "bounds": {
+     "type": "CGRect",
+     "x": 0.0,
+     "y": 0.0,
+     "width": 250.0,
+     "height": 250.0
+    },
+    "position": {
+     "type": "CGPoint",
+     "x": 125.0,
+     "y": 125.0
+    },
+    "_frame": {
+     "x": 0.0,
+     "y": 0.0,
+     "width": 250.0,
+     "height": 250.0
+    },
+    "cornerCurve": "circular",
+    "opacity": 1.0,
+    "hidden": false,
+    "transform": {
+     "type": "CATransform3D"
+    },
+    "allowsGroupOpacity": true,
+    "contentsFormat": "RGBA8"
+   },
+   {
+    "depth": 2,
+    "path": "Root Layer/Wrapper/Home",
+    "uid": 56,
+    "class": "CALayer",
+    "name": "Home",
+    "bounds": {
+     "type": "CGRect",
+     "x": 0.0,
+     "y": 0.0,
+     "width": 106.0,
+     "height": 93.0
+    },
+    "position": {
+     "type": "CGPoint",
+     "x": 125.0,
+     "y": 125.0
+    },
+    "_frame": {
+     "x": 72.0,
+     "y": 78.5,
+     "width": 106.0,
+     "height": 93.0
+    },
+    "cornerCurve": "circular",
+    "hidden": true,
+    "transform": {
+     "type": "CATransform3D",
+     "m11": 2.0,
+     "m12": 0.0,
+     "m13": 0.0,
+     "m14": 0.0,
+     "m21": 0.0,
+     "m22": 2.0,
+     "m23": 0.0,
+     "m24": 0.0,
+     "m31": 0.0,
+     "m32": 0.0,
+     "m33": 1.0,
+     "m34": 0.0,
+     "m41": 0.0,
+     "m42": 0.0,
+     "m43": 0.0,
+     "m44": 1.0
+    },
+    "allowsGroupOpacity": true,
+    "contentsFormat": "RGBA8"
+   },
+   {
+    "depth": 3,
+    "path": "Root Layer/Wrapper/Home/Home",
+    "uid": 62,
+    "class": "CAShapeLayer",
+    "name": "Home",
+    "bounds": {
+     "type": "CGRect",
+     "x": 0.0,
+     "y": 0.0,
+     "width": 105.0,
+     "height": 92.0
+    },
+    "position": {
+     "type": "CGPoint",
+     "x": 53.0,
+     "y": 47.0
+    },
+    "_frame": {
+     "x": 0.5,
+     "y": 1.0,
+     "width": 105.0,
+     "height": 92.0
+    },
+    "cornerCurve": "circular",
+    "allowsGroupOpacity": true,
+    "contentsFormat": "RGBA8"
+   },
+   {
+    "depth": 2,
+    "path": "Root Layer/Wrapper/Wall",
+    "uid": 131,
+    "class": "CALayer",
+    "name": "Wall",
+    "bounds": {
+     "type": "CGRect",
+     "x": 0.0,
+     "y": 0.0,
+     "width": 78.0,
+     "height": 77.0
+    },
+    "position": {
+     "type": "CGPoint",
+     "x": 125.0,
+     "y": 125.0
+    },
+    "_frame": {
+     "x": 86.0,
+     "y": 86.5,
+     "width": 78.0,
+     "height": 77.0
+    },
+    "cornerCurve": "circular",
+    "hidden": false,
+    "transform": {
+     "type": "CATransform3D",
+     "m11": 2.0,
+     "m12": 0.0,
+     "m13": 0.0,
+     "m14": 0.0,
+     "m21": 0.0,
+     "m22": 2.0,
+     "m23": 0.0,
+     "m24": 0.0,
+     "m31": 0.0,
+     "m32": 0.0,
+     "m33": 1.0,
+     "m34": 0.0,
+     "m41": 0.0,
+     "m42": 0.0,
+     "m43": 0.0,
+     "m44": 1.0
+    },
+    "allowsGroupOpacity": true,
+    "contentsFormat": "RGBA8"
+   },
+   {
+    "depth": 3,
+    "path": "Root Layer/Wrapper/Wall/Wall",
+    "uid": 137,
+    "class": "CAShapeLayer",
+    "name": "Wall",
+    "bounds": {
+     "type": "CGRect",
+     "x": 0.0,
+     "y": 0.0,
+     "width": 77.5,
+     "height": 76.0
+    },
+    "position": {
+     "type": "CGPoint",
+     "x": 39.0,
+     "y": 31.0
+    },
+    "_frame": {
+     "x": 0.25,
+     "y": -7.0,
+     "width": 77.5,
+     "height": 76.0
+    },
+    "cornerCurve": "circular",
+    "hidden": false,
+    "allowsGroupOpacity": true,
+    "contentsFormat": "RGBA8"
+   },
+   {
+    "depth": 2,
+    "path": "Root Layer/Wrapper/Door",
+    "uid": 165,
+    "class": "CALayer",
+    "name": "Door",
+    "bounds": {
+     "type": "CGRect",
+     "x": 0.0,
+     "y": 0.0,
+     "width": 48.0,
+     "height": 58.0
+    },
+    "position": {
+     "type": "CGPoint",
+     "x": 125.0,
+     "y": 77.0
+    },
+    "_frame": {
+     "x": 101.0,
+     "y": 48.0,
+     "width": 48.0,
+     "height": 58.0
+    },
+    "cornerRadius": 5.0,
+    "cornerCurve": "circular",
+    "backgroundColor": {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 1.0,
+     "hex": "#000000",
+     "rgba255": [
+      0,
+      0,
+      0,
+      255
+     ]
+    },
+    "hidden": false,
+    "transform": {
+     "type": "CATransform3D"
+    },
+    "allowsGroupOpacity": true,
+    "contentsFormat": "RGBA8"
+   },
+   {
+    "depth": 2,
+    "path": "Root Layer/Wrapper/Roof",
+    "uid": 181,
+    "class": "CALayer",
+    "name": "Roof",
+    "bounds": {
+     "type": "CGRect",
+     "x": 0.0,
+     "y": 0.0,
+     "width": 106.0,
+     "height": 47.0
+    },
+    "position": {
+     "type": "CGPoint",
+     "x": 125.0,
+     "y": 171.0
+    },
+    "_frame": {
+     "x": 72.0,
+     "y": 147.5,
+     "width": 106.0,
+     "height": 47.0
+    },
+    "cornerCurve": "circular",
+    "hidden": false,
+    "transform": {
+     "type": "CATransform3D",
+     "m11": 2.0,
+     "m12": 0.0,
+     "m13": 0.0,
+     "m14": 0.0,
+     "m21": 0.0,
+     "m22": 2.0,
+     "m23": 0.0,
+     "m24": 0.0,
+     "m31": 0.0,
+     "m32": 0.0,
+     "m33": 1.0,
+     "m34": 0.0,
+     "m41": 0.0,
+     "m42": 0.0,
+     "m43": 0.0,
+     "m44": 1.0
+    },
+    "allowsGroupOpacity": true,
+    "contentsFormat": "RGBA8"
+   },
+   {
+    "depth": 3,
+    "path": "Root Layer/Wrapper/Roof/Roof Flat",
+    "uid": 187,
+    "class": "CAShapeLayer",
+    "name": "Roof Flat",
+    "bounds": {
+     "type": "CGRect",
+     "x": 0.0,
+     "y": 0.0,
+     "width": 250.0,
+     "height": 250.0
+    },
+    "position": {
+     "type": "CGPoint",
+     "x": 53.0,
+     "y": 0.5
+    },
+    "_frame": {
+     "x": -72.0,
+     "y": -124.5,
+     "width": 250.0,
+     "height": 250.0
+    },
+    "cornerCurve": "circular",
+    "transform": {
+     "type": "CATransform3D",
+     "m11": 0.5,
+     "m12": 0.0,
+     "m13": 0.0,
+     "m14": 0.0,
+     "m21": 0.0,
+     "m22": 0.5,
+     "m23": 0.0,
+     "m24": 0.0,
+     "m31": 0.0,
+     "m32": 0.0,
+     "m33": 1.0,
+     "m34": 0.0,
+     "m41": 0.0,
+     "m42": 0.0,
+     "m43": 0.0,
+     "m44": 1.0
+    },
+    "allowsGroupOpacity": true,
+    "contentsFormat": "RGBA8"
+   },
+   {
+    "depth": 3,
+    "path": "Root Layer/Wrapper/Roof/Chimney",
+    "uid": 207,
+    "class": "CALayer",
+    "name": "Chimney",
+    "bounds": {
+     "type": "CGRect",
+     "x": 0.0,
+     "y": 0.0,
+     "width": 22.0,
+     "height": 42.0
+    },
+    "position": {
+     "type": "CGPoint",
+     "x": 87.0,
+     "y": 16.5
+    },
+    "_frame": {
+     "x": 76.0,
+     "y": 16.5,
+     "width": 22.0,
+     "height": 42.0
+    },
+    "anchorPoint": {
+     "type": "CGPoint",
+     "x": 0.5,
+     "y": 0.0
+    },
+    "cornerRadius": 5.0,
+    "cornerCurve": "circular",
+    "backgroundColor": {
+     "r": 1.0,
+     "g": 1.0,
+     "b": 1.0,
+     "a": 1.0,
+     "hex": "#FFFFFF",
+     "rgba255": [
+      255,
+      255,
+      255,
+      255
+     ]
+    },
+    "transform": {
+     "type": "CATransform3D",
+     "m11": 0.5,
+     "m12": 0.0,
+     "m13": 0.0,
+     "m14": 0.0,
+     "m21": 0.0,
+     "m22": 0.5,
+     "m23": 0.0,
+     "m24": 0.0,
+     "m31": 0.0,
+     "m32": 0.0,
+     "m33": 1.0,
+     "m34": 0.0,
+     "m41": 0.0,
+     "m42": 0.0,
+     "m43": 0.0,
+     "m44": 1.0
+    },
+    "allowsGroupOpacity": true,
+    "contentsFormat": "RGBA8"
+   }
+  ],
+  "stateNames": [
+   "HOME Start",
+   "HOME End"
+  ],
+  "transitionCount": 4
+ }
+}

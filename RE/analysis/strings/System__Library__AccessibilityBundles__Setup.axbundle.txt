@@ -1,0 +1,5 @@
+# Bundle: System/Library/AccessibilityBundles/Setup.axbundle
+# Files: Accessibility.strings
+# Keys: 2
+choice.header.button.hint = Swipe right to hear options
+privacy.icon = Personal Data Use

@@ -1,0 +1,21 @@
+# Bundle: System/Library/PrivateFrameworks/SiriUICore.framework
+# Files: Localizable.strings
+# Keys: 18
+AX_EDIT_UTTERANCE_ACTION_DESCRIPTION = Edit utterance
+LANGUAGE_WITH_REGION = %@ (%@)
+LANGUAGE_WITH_REGION_AND_DIALECT = %@ (%@ - %@)
+MANDARIN_SPOKEN_DIALECT = Mandarin
+REGION_AND_DIALECT = %@ - %@
+REGION_AND_GENDER = %@ (%@)
+REGION_en-AU = Australian
+REGION_en-GB = British
+REGION_en-IE = Irish
+REGION_en-IN = Indian
+REGION_en-US = American
+REGION_en-ZA = South African
+REGION_es-ES = Spanish
+REGION_es-MX = Mexican
+REGION_nl-BE = Flemish
+REGION_nl-NL = Dutch
+REGION_zh-CN = Mandarin - Chinese
+REGION_zh-TW = Mandarin - Taiwanese

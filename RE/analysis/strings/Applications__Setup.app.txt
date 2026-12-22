@@ -1,0 +1,380 @@
+# Bundle: Applications/Setup.app
+# Files: InfoPlist.strings, Localizable-J265.strings, Localizable-Linwood.strings, Localizable.strings
+# Keys: 327
+ = 
+%@ %@ = %1$@ %2$@
+%@%@%@ = %@%@%@
+**Learn more about Device Management** = **Learn more about Device Management**
+1. Unlock your iPhone or iPad.
+
+2. Connect to a Wi‑Fi network.
+
+3. Turn on Bluetooth.
+
+4. Hold the device close to this Apple TV. = 1. Unlock your iPhone or iPad.
+
+2. Connect to a Wi‑Fi network.
+
+3. Turn on Bluetooth.
+
+4. Hold the device close to this Apple TV.
+A notification was sent to %@’s iPad to change the memories for this face. = A notification was sent to %@’s iPad to change the memories for this face.
+A notification was sent to %@’s iPad to change the photos for this face. = A notification was sent to %@’s iPad to change the photos for this face.
+A notification was sent to %@’s iPad to change the shared albums for this face. = A notification was sent to %@’s iPad to change the shared albums for this face.
+A notification was sent to %@’s iPad to select memories for a new face. = A notification was sent to %@’s iPad to select memories for a new face.
+A notification was sent to %@’s iPad to select photos for a new face. = A notification was sent to %@’s iPad to select photos for a new face.
+A notification was sent to %@’s iPad to select shared albums for a new face. = A notification was sent to %@’s iPad to select shared albums for a new face.
+A notification was sent to %@’s iPhone to change the memories for this face. = A notification was sent to %@’s iPhone to change the memories for this face.
+A notification was sent to %@’s iPhone to change the photos for this face. = A notification was sent to %@’s iPhone to change the photos for this face.
+A notification was sent to %@’s iPhone to change the shared albums for this face. = A notification was sent to %@’s iPhone to change the shared albums for this face.
+A notification was sent to %@’s iPhone to select memories for a new face. = A notification was sent to %@’s iPhone to select memories for a new face.
+A notification was sent to %@’s iPhone to select photos for a new face. = A notification was sent to %@’s iPhone to select photos for a new face.
+A notification was sent to %@’s iPhone to select shared albums for a new face. = A notification was sent to %@’s iPhone to select shared albums for a new face.
+A previous setup attempt failed. Please collect logs and file a radar before restarting. = A previous setup attempt failed. Please collect logs and file a radar before restarting.
+A software update is available for your Apple TV. This update provides important bug fixes and security updates. = A software update is available for your Apple TV. This update provides important bug fixes and security updates.
+A software update is required for your Apple TV. After the update, your Apple TV will be ready to set up. = A software update is required for your Apple TV. After the update, your Apple TV will be ready to set up.
+A software update is required to get started. = A software update is required to get started.
+ACCESSIBILITY_ENABLE_VOICEOVER_MESSAGE = Perform a three-finger hold to enable VoiceOver
+About Recognition & Privacy… = About Recognition & Privacy…
+Accessibility = Accessibility
+Account Repair Failed = Account Repair Failed
+Activating Apple TV = Activating Apple TV
+Activating {ProductName} = Activating {ProductName}
+Activation Error = Activation Error
+Add New Room = Add New Room
+Add New Room… = Add New Room…
+Ages %@. = Ages %@.
+Agree = Agree
+Agree with Terms & Conditions to continue. = Agree with Terms & Conditions to continue.
+Allow 5GHz = Allow 5GHz
+Allow 5GHz Connection? = Allow 5GHz Connection?
+Alright, you're signed in. Now, let's get started with face and voice recognition so you can get a customized experience. = Alright, you're signed in. Now, let's get started with face and voice recognition so you can get a customized experience.
+Alright, you're signed in. Now, let's get started with face recognition so you can get a customized experience. = Alright, you're signed in. Now, let's get started with face recognition so you can get a customized experience.
+Alright, you're signed in. Now, let's get started with voice recognition so Siri can recognize your voice. = Alright, you're signed in. Now, let's get started with voice recognition so Siri can recognize your voice.
+Alright, you're signed in. Your face and voice profiles from another {ProductName} will be used on this one. = Alright, you're signed in. Your face and voice profiles from another {ProductName} will be used on this one.
+An error occurred during setup. = An error occurred during setup.
+An error occurred during setup. Restart Apple TV and then you can try again. = An error occurred during setup. Restart Apple TV and then you can try again.
+An error occurred during setup. Restart {ProductName} and then you can try again. = An error occurred during setup. Restart {ProductName} and then you can try again.
+An error occurred while setting up this frame. Please wait a moment then try again. = An error occurred while setting up this frame. Please wait a moment then try again.
+An error occurred while trying to set up face and voice recognition. = An error occurred while trying to set up face and voice recognition.
+An error occurred while trying to set up face recognition. = An error occurred while trying to set up face recognition.
+An error occurred while trying to set up voice recognition. = An error occurred while trying to set up voice recognition.
+An error occurred while updating this frame. Please wait a moment then try again. = An error occurred while updating this frame. Please wait a moment then try again.
+Analytics = Analytics
+App Analytics = App Analytics
+Ask Siri = Ask Siri
+Awaiting final configuration from “%@” = Awaiting final configuration from “%@”
+Awaiting final configuration from “Acme, Inc.” = Awaiting final configuration from “Acme, Inc.”
+Bold Text = Bold Text
+Bring iPhone near Apple TV. = Bring iPhone near Apple TV.
+Bring your remote closer to Apple TV. = Bring your remote closer to Apple TV.
+Cancel = Cancel
+Cancel face and voice update? = Cancel face and voice update?
+Cancel face update? = Cancel face update?
+Cancel voice update? = Cancel voice update?
+Capturing… = Capturing…
+Check the network name and try again. = Check the network name and try again.
+Checking for Update = Checking for Update
+Choose Region = Choose Region
+Choose Your Wi‑Fi Network = Choose Your Wi‑Fi Network
+Clickpad = Clickpad
+Clickpad Ring = Clickpad Ring
+Collect Sysdiagnose = Collect Sysdiagnose
+Completes the tutorial and continues with setup = Completes the tutorial and continues with setup
+Configuration Error = Configuration Error
+Configuring Apple TV = Configuring Apple TV
+Connect to the same Wi‑Fi network as your iPhone or iPad to check for software updates. = Connect to the same Wi‑Fi network as your iPhone or iPad to check for software updates.
+Connect to the same Wi‑Fi network as your iPhone or iPad. = Connect to the same Wi‑Fi network as your iPhone or iPad.
+Continue = Continue
+Continue on %@’s iPad = Continue on %@’s iPad
+Continue on %@’s iPhone = Continue on %@’s iPhone
+Continue on Mobile Device = Continue on Mobile Device
+Continue on iPad = Continue on iPad
+Continue on iPhone = Continue on iPhone
+Continue to tutorial = Continue to tutorial
+Continue with setup = Continue with setup
+Control Center = Control Center
+Country or Region = Country or Region
+Device Management = Device Management
+Device management allows the administrator of %@ to manage this Apple TV remotely. = Device management allows the administrator of %@ to manage this Apple TV remotely.
+Device management is required and will allow this organization to set up email and network accounts, update software, install and configure apps, and manage the settings of this Apple TV. = Device management is required and will allow this organization to set up email and network accounts, update software, install and configure apps, and manage the settings of this Apple TV.
+Device management will allow this organization to set up email and network accounts, update software, install and configure apps, and manage the settings of this Apple TV. = Device management will allow this organization to set up email and network accounts, update software, install and configure apps, and manage the settings of this Apple TV.
+Dictation = Dictation
+Disagree = Disagree
+Done = Done
+Don’t Send = Don’t Send
+Don’t Share = Don’t Share
+Don’t Turn On = Don’t Turn On
+Don’t Use Dictation = Don’t Use Dictation
+Don’t Use Siri = Don’t Use Siri
+Double-tap and slide with two fingers to adjust zoom level. = Double-tap and slide with two fingers to adjust zoom level.
+Drag a finger around the Touch surface to move around the screen. = Drag a finger around the Touch surface to move around the screen.
+Enter a name for your room. = Enter a name for your room.
+Enter the name of the Wi‑Fi network you want to join. = Enter the name of the Wi‑Fi network you want to join.
+Enter the password for %@ = Enter the password for %@
+Enter the password for “%@”.
+Network passwords are case-sensitive. = Enter the password for “%@”.
+Network passwords are case-sensitive.
+Enter this code on your iPad. = Enter this code on your iPad.
+Enter this code on your iPhone. = Enter this code on your iPhone.
+Enter this code on your mobile device. = Enter this code on your mobile device.
+Erase = Erase
+Exit Setup = Exit Setup
+Exit setup? = Exit setup?
+Face Recognition = Face Recognition
+Face and Voice Recognition = Face and Voice Recognition
+Face and voice recognition are now set up. = Face and voice recognition are now set up.
+Face recognition is now set up. = Face recognition is now set up.
+For more information about your remote, go to support.apple.com/tv. = For more information about your remote, go to support.apple.com/tv.
+For more information, see https://support.apple.com/appletv/HDR = For more information, see https://support.apple.com/appletv/HDR
+For more information, visit support.apple.com/guide/tv = For more information, visit support.apple.com/guide/tv
+Gathering usage data… = Gathering usage data…
+Get %@ = Get %@
+Going back will reset {ProductName} and lose your setup progress. = Going back will reset {ProductName} and lose your setup progress.
+Have a %@ subscription? = Have a %@ subscription?
+Help Apple improve Siri and Dictation by allowing Apple to store audio of your Siri and Dictation interactions from this Apple TV. Apple may review a sample of stored audio. You can change this later in the settings. = Help Apple improve Siri and Dictation by allowing Apple to store audio of your Siri and Dictation interactions from this Apple TV. Apple may review a sample of stored audio. You can change this later in the settings.
+Help Apple improve its products and services by automatically sending analytics data. Analytics data may include your location information. You can also help App Developers improve their apps by choosing to share your app activity and crash data with them through Apple. = Help Apple improve its products and services by automatically sending analytics data. Analytics data may include your location information. You can also help App Developers improve their apps by choosing to share your app activity and crash data with them through Apple.
+Help app developers improve their apps by choosing to share your app activity and crash data with them through Apple. = Help app developers improve their apps by choosing to share your app activity and crash data with them through Apple.
+Hold %@ and %@ to pair remote. = Hold %1$@ and %2$@ to pair remote.
+Hold %@’s iPhone Nearby = Hold %@’s iPhone Nearby
+Hold iPhone Nearby = Hold iPhone Nearby
+Improve Siri & Dictation = Improve Siri & Dictation
+In-App Purchases. = In-App Purchases.
+Increase Contrast = Increase Contrast
+InfoPlist.strings:CFBundleDisplayName = Setup
+Installing configuration from “%@” = Installing configuration from “%@”
+Installing configuration from “Acme, Inc.” = Installing configuration from “Acme, Inc.”
+Instantly access the TV shows, movies, and channels included in your %@ subscription. = Instantly access the TV shows, movies, and channels included in your %@ subscription.
+Join Home = Join Home
+Keep your apps and Home screen on this TV in sync with other Apple TVs where %@ is the primary profile. = Keep your apps and Home screen on this TV in sync with other Apple TVs where %@ is the primary profile.
+Language = Language
+Language & Region = Language & Region
+Language Picker Placeholder = Language Picker Placeholder
+Lastly, here are a few ways you can navigate around your {ProductName}. = Lastly, here are a few ways you can navigate around your {ProductName}.
+Learn More = Learn More
+Learn how to navigate Apple TV and find something to watch, using Siri. = Learn how to navigate Apple TV and find something to watch, using Siri.
+Leave Device Management = Leave Device Management
+Let’s get you the best picture. = Let’s get you the best picture.
+Localizable-J265.strings:Make sure Apple TV is in a quiet location without anything blocking it so your voice can be heard clearly.
+
+You can always skip this and set up Siri mic later. = Make sure Apple TV is in a quiet location without anything blocking it so your voice can be heard clearly.
+
+You can always skip this and set up Siri mic later.
+Localizable-J265.strings:Say = Say
+Localizable-J265.strings:Set Up Siri Mic = Set Up Siri Mic
+Localizable-J265.strings:Siri button will not be used to test mic. = Siri button will not be used to test mic.
+Localizable-J265.strings:Siri didn’t quite get that. = Siri didn’t quite get that.
+Localizable-J265.strings:Sound quality is good. = Sound quality is good.
+Localizable-J265.strings:Speak Directly to Siri = Speak Directly to Siri
+Localizable-J265.strings:Use your voice to interact with Siri and Apple TV. Sit at your usual viewing spot and place Apple TV where it can detect your voice clearly. = Use your voice to interact with Siri and Apple TV. Sit at your usual viewing spot and place Apple TV where it can detect your voice clearly.
+Localizable-Linwood.strings:Personalized responses from Siri require Siri AI on your iPhone. Personal content is shown only when you’re recognized. Anyone can open and play media from Music and Podcasts. = Personalized responses from Siri require Siri AI on your iPhone. Personal content is shown only when you’re recognized. Anyone can open and play media from Music and Podcasts.
+Localizable-Linwood.strings:Siri with Apple Intelligence = Siri with Apple Intelligence
+Location Services = Location Services
+Lock and unlock iPhone. = Lock and unlock iPhone.
+Log In = Log In
+Log in to “%@” = Log in to “%@”
+Make sure iPhone Bluetooth is on. = Make sure iPhone Bluetooth is on.
+Make sure iPhone is running iOS 27.2. = Make sure iPhone is running iOS 27.2.
+Make sure iPhone is running the latest version of iOS. = Make sure iPhone is running the latest version of iOS.
+More Countries and Regions = More Countries and Regions
+Network Name = Network Name
+Network Not Found = Network Not Found
+Networks = Networks
+Not Connected = Not Connected
+Not Now = Not Now
+Not a %@ Customer = Not a %@ Customer
+Not supported = Not supported
+OK = OK
+Off = Off
+On = On
+One Home Screen = One Home Screen
+Open Control Center = Open Control Center
+Other… = Other…
+Page %lld of %lld = Page %1$lld of %2$lld
+Pairing Code = Pairing Code
+Pairing remote = Pairing remote
+Partial Setup Detected = Partial Setup Detected
+Password = Password
+Photos Setup Failed = Photos Setup Failed
+Press and hold the Mic button on your remote to dictate text in places you would usually type it, such as searching for a movie or TV show. = Press and hold the Mic button on your remote to dictate text in places you would usually type it, such as searching for a movie or TV show.
+Press and hold the side button, then ask for the movies, shows, or apps you’re looking for. = Press and hold the side button, then ask for the movies, shows, or apps you’re looking for.
+Press the Touch surface three times to zoom in and out. = Press the Touch surface three times to zoom in and out.
+Press the center button to continue. = Press the center button to continue.
+Press the center button to get started. = Press the center button to get started.
+Quick Start = Quick Start
+Read and agree to the terms and conditions before using your Apple TV. = Read and agree to the terms and conditions before using your Apple TV.
+Recognition & Privacy = Recognition & Privacy
+Recognize My Voice = Recognize My Voice
+Reduce Transparency = Reduce Transparency
+Region = Region
+Reset = Reset
+Reset Setup = Reset Setup
+Reset face and voice recognition? = Reset face and voice recognition?
+Reset face recognition? = Reset face recognition?
+Reset setup? = Reset setup?
+Reset voice recognition? = Reset voice recognition?
+Restart = Restart
+Restart {ProductName} = Restart {ProductName}
+Restarting will erase logs. Make sure you collect a sysdiagnose of this {ProductName} using your Mac and file a radar before restarting. = Restarting will erase logs. Make sure you collect a sysdiagnose of this {ProductName} using your Mac and file a radar before restarting.
+Rotor options will update based on the active navigation mode. = Rotor options will update based on the active navigation mode.
+Say “Hey Siri” or swipe down from the top edge of the screen to start a conversation with Siri. = Say “Hey Siri” or swipe down from the top edge of the screen to start a conversation with Siri.
+See your apps = See your apps
+Send File = Send File
+Send to Apple = Send to Apple
+Serial Number = Serial Number
+Set Up Again = Set Up Again
+Set Up Later = Set Up Later
+Set Up Manually = Set Up Manually
+Set Up Recognition = Set Up Recognition
+Set Up Your Apple TV = Set Up Your Apple TV
+Set Up with iPhone or iPad = Set Up with iPhone or iPad
+Set up recognition later? = Set up recognition later?
+Setting Up Apple Account = Setting Up Apple Account
+Setting Up Apple Account… = Setting Up Apple Account…
+Setting Up Apple Home = Setting Up Apple Home
+Setting Up WLAN = Setting Up WLAN
+Setting Up Wi‑Fi = Setting Up Wi‑Fi
+Setup Failed = Setup Failed
+Setup View Debug = Setup View Debug
+Share = Share
+Share Audio Recordings = Share Audio Recordings
+Sign In = Sign In
+Sign in once to access all supported apps included in your %@ subscription. You can change which apps can access your subscription in Settings. = Sign in once to access all supported apps included in your %@ subscription. You can change which apps can access your subscription in Settings.
+Sign in to access apps that may be included with your TV or cable subscription. = Sign in to access apps that may be included with your TV or cable subscription.
+Siri & Dictation = Siri & Dictation
+Siri Can Recognize Your Voice = Siri Can Recognize Your Voice
+Siri Remote = Siri Remote
+Siri can recognize your voice to play your music, ask Siri questions, or complete Personal Requests. = Siri can recognize your voice to play your music, ask Siri questions, or complete Personal Requests.
+Skip = Skip
+Skip Configuration = Skip Configuration
+Skip tutorial = Skip tutorial
+Skip voice setup? = Skip voice setup?
+Skips the tutorial and continues with setup = Skips the tutorial and continues with setup
+So that you can start watching right away, the %@ app will be installed and you’ll be signed in as %@. = So that you can start watching right away, the %1$@ app will be installed and you’ll be signed in as %2$@.
+So that you can start watching right away, the %@ app will be installed. = So that you can start watching right away, the %@ app will be installed.
+Software Update = Software Update
+Some Apple TV features like AirPlay require a 5GHz connection. Allow Apple TV to join “%@” when required? = Some Apple TV features like AirPlay require a 5GHz connection. Allow Apple TV to join “%@” when required?
+Something went wrong activating {ProductName}. = Something went wrong activating {ProductName}.
+Start Watching With the %@ App = Start Watching With the %@ App
+Starts the Siri Remote tutorial = Starts the Siri Remote tutorial
+Swipe down from the top right corner of the screen to adjust brightness, volume, and more. = Swipe down from the top right corner of the screen to adjust brightness, volume, and more.
+Swipe left and right to switch to a different face. = Swipe left and right to switch to a different face.
+Swipe left or right to navigate between tutorial steps = Swipe left or right to navigate between tutorial steps
+Swipe up from the bottom edge of the screen to see all apps. = Swipe up from the bottom edge of the screen to see all apps.
+Switch between ambient faces = Switch between ambient faces
+Switching to Dolby Vision will improve video quality. Apple TV will check your HDMI cable to make sure it’s compatible. You’ll see a black screen for several seconds. If it doesn’t work, Apple TV will switch back automatically. = Switching to Dolby Vision will improve video quality. Apple TV will check your HDMI cable to make sure it’s compatible. You’ll see a black screen for several seconds. If it doesn’t work, Apple TV will switch back automatically.
+System Diagnostics = System Diagnostics
+TV Provider = TV Provider
+Tap with two fingers to enable the drag mode. = Tap with two fingers to enable the drag mode.
+Terms & Conditions = Terms & Conditions
+That's it. Now, {ProductName} will know when it's you and personalize your experience. = That's it. Now, {ProductName} will know when it's you and personalize your experience.
+The configuration for your Apple TV could not be downloaded from “%@”.
+
+%@ = The configuration for your Apple TV could not be downloaded from “%1$@”.
+
+%2$@
+There was a problem joining the Wi‑Fi network. Check the password and try again. = There was a problem joining the Wi‑Fi network. Check the password and try again.
+There was a problem repairing your Apple Account. Please wait a moment then try again. = There was a problem repairing your Apple Account. Please wait a moment then try again.
+This Apple TV is owned by:
+%@ = This Apple TV is owned by:
+%@
+This Apple TV is remotely managed. = This Apple TV is remotely managed.
+This may take a moment. = This may take a moment.
+This may take some time. Stay connected to power and the internet until this is complete. = This may take some time. Stay connected to power and the internet until this is complete.
+This will reset your progress and you’ll need to start voice recognition again. = This will reset your progress and you’ll need to start voice recognition again.
+This will reset {ProductName} and lose your setup progress. = This will reset {ProductName} and lose your setup progress.
+This {ProductName} is remotely managed and unable to start setup. = This {ProductName} is remotely managed and unable to start setup.
+This {ProductName} will leave device management and will delete all media and data, and reset all settings. = This {ProductName} will leave device management and will delete all media and data, and reset all settings.
+Time Zone = Time Zone
+Tip %lld of %lld = Tip %1$lld of %2$lld
+To learn more, go to the App Store. = To learn more, go to the App Store.
+To move around the screen, click or swipe up, down, left or right. = To move around the screen, click or swipe up, down, left or right.
+To open Control Center, press and hold the TV button. You can access Sleep Timer, Audio Output, and other tabs by navigating left and right. = To open Control Center, press and hold the TV button. You can access Sleep Timer, Audio Output, and other tabs by navigating left and right.
+To set your date and time, we need to know your time zone. Start typing the name of your closest city, then select it from the list below. = To set your date and time, we need to know your time zone. Start typing the name of your closest city, then select it from the list below.
+Try Again = Try Again
+Turn On = Turn On
+Turning on Location Services allows Apple to gather and share data based on the location of your Apple TV. = Turning on Location Services allows Apple to gather and share data based on the location of your Apple TV.
+Tutorial progress = Tutorial progress
+Tutorial step: %@ = Tutorial step: %@
+Unable to Check for Update = Unable to Check for Update
+Unable to Connect = Unable to Connect
+Unable to Join {ProductName} = Unable to Join {ProductName}
+Unable to Set Up = Unable to Set Up
+Unable to Set Up Recognition = Unable to Set Up Recognition
+Up to Date = Up to Date
+Update = Update
+Update Now = Update Now
+Use 6GHz Only = Use 6GHz Only
+Use Dictation = Use Dictation
+Use Siri = Use Siri
+Use two-finger triple tap to toggle between Navigation and Exploration modes. = Use two-finger triple tap to toggle between Navigation and Exploration modes.
+Use your iPhone or iPad to automatically add your Apple Account, Wi‑Fi, and other settings. Or set up manually with your remote. = Use your iPhone or iPad to automatically add your Apple Account, Wi‑Fi, and other settings. Or set up manually with your remote.
+Username = Username
+Using a circular gesture on the outer ring, you can move backward and forward through time to find the scene you’re looking for. = Using a circular gesture on the outer ring, you can move backward and forward through time to find the scene you’re looking for.
+Version = Version
+Version %@ = Version %@
+Voice Recognition = Voice Recognition
+Voice recognition is now set up. = Voice recognition is now set up.
+VoiceOver = VoiceOver
+VoiceOver provides spoken and braille descriptions of items on the screen and provides helpful hints. = VoiceOver provides spoken and braille descriptions of items on the screen and provides helpful hints.
+Volume = Volume
+Volume Slider = Volume Slider
+WLAN Address = WLAN Address
+Welcome to %@ = Welcome to %@
+Welcome. Swipe Up to Begin = Welcome. Swipe Up to Begin
+When you enroll in Recognition and Personal Content is turned on, your {ProductName} can recognize your face and your voice and switch to your profile when your iOS or iPadOS device is nearby so you can access Personal Content such as Messages, Calendar, and Reminders.
+
+Recognition captures images of your face and uses this information and your Siri setup to determine when you are in the proximity of the device to provide you with a personalized experience on your {ProductName}. If you are enrolled in Recognition, your {ProductName} stores these images on device and creates mathematical representations of your face to give you access to your personalized profile. Mathematical representations do not leave your device and are never accessible to Apple. The images and audio from your Siri setup captured when you enroll in Recognition are stored in iCloud using end-to-end encryption to enable Recognition on your other {ProductName} devices. The data is stored end-to-end encrypted in iCloud and cannot be read by Apple.
+
+Images stored on your {ProductName} will be refined and updated as you interact with the device to improve how Recognition works on your {ProductName}. Your {ProductName} will also update this data when it detects a close match between you and the images stored on your device, and a passcode is subsequently entered on your iOS or iPadOS device to authenticate your access to your profile on your {ProductName}.
+
+Your {ProductName} can also respond to your presence based on your proximity to the device. For example, some interactive faces on your {ProductName} screen can respond to your motion or gaze when you are close by, and the device can also detect how near people are and adjust the text on the screen to be easier to read.
+
+You Have Control Over Recognition
+
+If you are the owner or an admin of the Home this {ProductName} belongs to, you can disable Recognition for the device at any time by going to Settings > Privacy > Recognition & Sensing and tapping to turn off Automatic Face Recognition.
+
+At all times, information collected by Apple will be treated in accordance with Apple’s Privacy Policy, which can be found at www.apple.com/privacy. = When you enroll in Recognition and Personal Content is turned on, your {ProductName} can recognize your face and your voice and switch to your profile when your iOS or iPadOS device is nearby so you can access Personal Content such as Messages, Calendar, and Reminders.
+
+Recognition captures images of your face and uses this information and your Siri setup to determine when you are in the proximity of the device to provide you with a personalized experience on your {ProductName}. If you are enrolled in Recognition, your {ProductName} stores these images on device and creates mathematical representations of your face to give you access to your personalized profile. Mathematical representations do not leave your device and are never accessible to Apple. The images and audio from your Siri setup captured when you enroll in Recognition are stored in iCloud using end-to-end encryption to enable Recognition on your other {ProductName} devices. The data is stored end-to-end encrypted in iCloud and cannot be read by Apple.
+
+Images stored on your {ProductName} will be refined and updated as you interact with the device to improve how Recognition works on your {ProductName}. Your {ProductName} will also update this data when it detects a close match between you and the images stored on your device, and a passcode is subsequently entered on your iOS or iPadOS device to authenticate your access to your profile on your {ProductName}.
+
+Your {ProductName} can also respond to your presence based on your proximity to the device. For example, some interactive faces on your {ProductName} screen can respond to your motion or gaze when you are close by, and the device can also detect how near people are and adjust the text on the screen to be easier to read.
+
+You Have Control Over Recognition
+
+If you are the owner or an admin of the Home this {ProductName} belongs to, you can disable Recognition for the device at any time by going to Settings > Privacy > Recognition & Sensing and tapping to turn off Automatic Face Recognition.
+
+At all times, information collected by Apple will be treated in accordance with Apple’s Privacy Policy, which can be found at www.apple.com/privacy.
+When zoomed, tap near the edges of the Touch surface to move selection. = When zoomed, tap near the edges of the Touch surface to move selection.
+Where will you use this Apple TV? = Where will you use this Apple TV?
+Wi-Fi = Wi-Fi
+WiFi Picker Placeholder: error=%@ = WiFi Picker Placeholder: error=%@
+With Siri, you can use your voice to search for a TV show or movie, change settings, and even skip to key moments in a show. = With Siri, you can use your voice to search for a TV show or movie, change settings, and even skip to key moments in a show.
+Wi‑Fi Address = Wi‑Fi Address
+Wi‑Fi Address %@ = Wi‑Fi Address %@
+Wi‑Fi Network = Wi‑Fi Network
+Wi‑Fi Password = Wi‑Fi Password
+You can also view these terms online at apple.com/legal or in Settings {Chevron} General {Chevron} Legal. **View Terms & Conditions** = You can also view these terms online at apple.com/legal or in Settings {Chevron} General {Chevron} Legal. **View Terms & Conditions**
+You can skip voice setup and use face recognition to get your personal content on {ProductName}. = You can skip voice setup and use face recognition to get your personal content on {ProductName}.
+You must agree to the Terms & Conditions to continue setting up your {ProductName}. = You must agree to the Terms & Conditions to continue setting up your {ProductName}.
+You won’t be able to get messages, calendar events, or other personal content from your iPad until recognition is set up. You’ll still be able to play music and podcasts, check the weather, and ask Siri to set timers. = You won’t be able to get messages, calendar events, or other personal content from your iPad until recognition is set up. You’ll still be able to play music and podcasts, check the weather, and ask Siri to set timers.
+You won’t be able to get messages, calendar events, or other personal content from your iPhone until recognition is set up. You’ll still be able to play music and podcasts, check the weather, and ask Siri to set timers. = You won’t be able to get messages, calendar events, or other personal content from your iPhone until recognition is set up. You’ll still be able to play music and podcasts, check the weather, and ask Siri to set timers.
+You won’t be added to this {ProductName}, and you’ll need to restart setup if you want to join later. You can still play music, check the weather, and ask Siri to do things like set a timer. = You won’t be added to this {ProductName}, and you’ll need to restart setup if you want to join later. You can still play music, check the weather, and ask Siri to do things like set a timer.
+Your face and voice profiles from another {ProductName} will also be used on this one to recognize you. = Your face and voice profiles from another {ProductName} will also be used on this one to recognize you.
+Your face and voice will not be updated. {ProductName} will still be able to recognize you with the face and voice you previously set up. = Your face and voice will not be updated. {ProductName} will still be able to recognize you with the face and voice you previously set up.
+Your face profile from another {ProductName} will also be used on this one to recognize you. = Your face profile from another {ProductName} will also be used on this one to recognize you.
+Your face will not be updated. {ProductName} will still be able to recognize you with the face you previously set up. = Your face will not be updated. {ProductName} will still be able to recognize you with the face you previously set up.
+Your voice profile from another {ProductName} will also be used on this one to recognize you. = Your voice profile from another {ProductName} will also be used on this one to recognize you.
+Your voice will not be updated. {ProductName} will still be able to recognize you with the voice you previously set up. = Your voice will not be updated. {ProductName} will still be able to recognize you with the voice you previously set up.
+You’ll need to start face and voice recognition again. = You’ll need to start face and voice recognition again.
+You’ll need to start face recognition again. = You’ll need to start face recognition again.
+You’ll need to start voice recognition again. = You’ll need to start voice recognition again.
+Zoom = Zoom
+[Internal Only]
+Verify that you are connected to the Internal Network; install a VPN profile manually if applicable. = [Internal Only]
+Verify that you are connected to the Internal Network; install a VPN profile manually if applicable.
+{ProductName} uses face and voice recognition to customize your experience. = {ProductName} uses face and voice recognition to customize your experience.
+“ = “
+” = ”

@@ -1,0 +1,491 @@
+# Bundle: System/Library/PrivateFrameworks/SiriSetup.framework
+# Files: Localizable-Availability.strings, Localizable-Availability.stringsdict, Localizable-DataSharing.strings, Localizable-DataSharing.stringsdict, Localizable-J490.strings, Localizable-Linwood.strings, Localizable-Linwood.stringsdict, Localizable-Settings.strings, Localizable-Settings.stringsdict, Localizable.strings
+# Keys: 435
+APPLE_INTELLIGENCE_SUBTITLE = Helpful features integrated across apps and built with privacy.
+APPLE_INTELLIGENCE_TITLE = Apple Intelligence
+AX_SAY = Say: 
+AX_START_TRAINING = Start Voice Enrollment.
+AX_START_TRAINING_HINT = Double-tap to start.
+BETA_LABEL = BETA
+BUTTON_CONS_NOT_NOW = Not Now
+BUTTON_CONS_SKIP = Skip
+BUTTON_LISTEN_FOR_BOTH = Listen for “Siri” and “%TRIGGER_PHRASE%”
+BUTTON_LISTEN_FOR_HEYSIRI = Listen for “%TRIGGER_PHRASE%”
+BUTTON_NOT_NOW = Don't Use Siri
+BUTTON_SET_UP_LATER = Set Up Later
+BUTTON_TITLE_APPLE_INTELLIGENCE_NOT_NOW = Not Now
+BUTTON_TITLE_SET_UP_APPLE_INTELLIGENCE = Get Apple Intelligence
+BUTTON_TURN_ON_SIRI = Turn On Siri
+CANCEL = Cancel
+DATA_SHARING_BACK_BUTTON_TITLE = Back
+DATA_SHARING_CONFIRMATION_BUTTON_TITLE = Share Audio and Text
+DATA_SHARING_CONTINUE_BUTTON_TITLE = Continue
+DATA_SHARING_DECLINE_BUTTON_TITLE = Not Now
+DATA_SHARING_DETAIL = Help Improve Siri and Dictation by allowing Apple to store your audio interactions with Siri, Dictation, and Translate on this %DEVICE_NAME%, and on any connected Apple Watch, HomePod, or Siri-enabled accessory. You can change this later in settings.
+
+This data is not associated with your Apple Account and will only be stored for a limited time.
+DATA_SHARING_DETAIL_IPAD = Help Improve Siri and Dictation by allowing Apple to store your audio interactions with Siri, Dictation and Translate on this %DEVICE_NAME% and from any connected Apple TV or HomePod. Apple may review a sample of stored audio. You can change this later in the settings for each device.
+
+This data is not associated with your Apple Account, and will only be stored for a limited period.
+DATA_SHARING_DETAIL_IPOD = Help Improve Siri and Dictation by allowing Apple to store your audio interactions with Siri, Dictation and Translate on this %DEVICE_NAME% and from any connected Apple TV or HomePod. Apple may review a sample of stored audio. You can change this later in the settings for each device.
+
+This data is not associated with your Apple Account, and will only be stored for a limited period.
+DATA_SHARING_DETAIL_LINK = About Siri, Dictation & Privacy
+DATA_SHARING_DETAIL_MAC = Help Apple improve Siri and Dictation by allowing Apple to store audio of your Siri and Dictation interactions from this %DEVICE_NAME%. Apple may review a sample of stored audio. You can change this later in System Preferences.
+
+This data is not associated with your Apple Account, and will only be stored for a limited period.
+DATA_SHARING_DETAIL_VISION = Help improve Siri and Dictation by allowing Apple to store your audio interactions with Siri, Dictation, and Translate on this %DEVICE_NAME%, and on any connected Apple device. Apple may review a sample of stored audio. You can change this later in the settings for each device.
+DATA_SHARING_TITLE = Improve Siri & Dictation
+DICTATION_DATA_SHARING_CONFIRMATION_BUTTON_TITLE = Share…
+DICTATION_DATA_SHARING_DETAIL_ALERT = Help improve Siri and Dictation by allowing Apple to store and review audio of your Siri and Dictation interactions.
+EDUCATION_PRIMARY = Continue
+EDUCATION_SUBTITLE = Type or speak to Siri to get things done.
+EDUCATION_SUBTITLE_MAC = Type or speak to Siri anytime on your Mac.
+EDUCATION_SUBTITLE_SIDE_BUTTON = Press and hold the side button to talk to Siri anytime.
+EDUCATION_TITLE = Ask Siri
+EU_AI_DISCLOSURE_CONTINUE = Continue
+EU_AI_IMAGE_PLAYGROUND = Image Playground
+EU_AI_IMAGE_PLAYGROUND_DESC = Create and modify images in virtually any style.
+EU_AI_PHOTO_EDITING_DESC = Clean up, extend, and reframe your photo compositions.
+EU_AI_PHOTO_EDITING_TITLE = Intelligent Photo Editing
+EU_AI_SAFARI_DESC = Automatically organize tabs and get notified when a webpage has updated.
+EU_AI_SAFARI_TITLE = Do More in Safari
+EU_AI_TRANSLATION_DESC = Translate in Messages, Phone, FaceTime, and with AirPods.
+GM_CLEAN_PHOTOS_DESC = Remove distracting objects from photos.
+GM_CLEAN_PHOTOS_TITLE = Clean Up in Photos
+GM_DISCOVERY_AI_BUTTON_TITLE = Discover Apple Intelligence
+GM_GENMOJI_DESC = Create unique emoji and images.
+GM_GENMOJI_DESC_CHINA = Create unique emoji to match the moment.
+GM_GENMOJI_TITLE = Genmoji and Image Playground
+GM_GENMOJI_TITLE_CHINA = Genmoji
+GM_MEMORY_MOVIES_DESC = Make a custom memory movie in the Photos app.
+GM_MEMORY_MOVIES_TITLE = Memory Movies
+GM_PHOTOS_SEARCH_DESC = Search for photos and videos using natural language.
+GM_PHOTOS_SEARCH_TITLE = Search for Photos
+GM_SIRI_BUDDY_BUTTON_CONTINUE_SETUP = Continue
+GM_SIRI_BUDDY_BUTTON_SET_UP_LATER = Set Up Later
+GM_SIRI_BUDDY_COMPACT_SPEAK_TO_SIRI = You can say “Siri” or “Hey Siri”, or hold the side button to talk to Siri.
+GM_SIRI_BUDDY_INTRO = Siri is an intelligent assistant that helps you find information and get things done. Just speak or type a request using your own words.
+GM_SIRI_BUDDY_INTRO_CAMPO_LATER = Siri is an intelligent assistant that helps you find information and get things done. The new version of Siri can be set up later in Settings.
+GM_SIRI_BUDDY_INTRO_TITLE = Siri
+GM_SIRI_BUDDY_PRIVACY_DESC = Siri data is not associated with your Apple Account. When you make requests with Siri, Apple stores usage data, like whether a message was sent. For Search requests like playing an album or searching for world knowledge, the query will also be stored by Apple and used to improve Search, Siri, and related features. You can turn off Help Apple Improve Search in Settings. Siri may also send information like your audio, Siri setup, contacts, and location to Apple to process your request.
+GM_SIRI_BUDDY_PRIVACY_LINK_TITLE = About Siri, Dictation & Privacy…
+GM_SIRI_BUDDY_SPEAK_TO_SIRI = You can say “Hey Siri” or hold the side button to talk to Siri.
+GM_SIRI_BUDDY_SPEAK_TO_SIRI_TITLE = Speak To Siri
+GM_SIRI_BUDDY_SUCCESS_CONTENT = %DEVICE_NAME% will listen for “%COMPACT_TRIGGER_PHRASE%” or “%TRIGGER_PHRASE%” at the beginning of requests. 
+
+Once you are talking to Siri, you can add another request without saying its name again.
+GM_SIRI_BUDDY_SUCCESS_CONTENT_HS_ONLY = %DEVICE_NAME% will listen for “%TRIGGER_PHRASE%” at the beginning of requests. 
+
+Once you are talking to Siri, you can add another request without saying its name again.
+GM_SIRI_BUDDY_SUCCESS_CONTINUE = Continue
+GM_SIRI_BUDDY_SUCCESS_TITLE = “%TRIGGER_PHRASE%” Is Ready
+GM_SIRI_BUDDY_TYPE_TO_SIRI = Double-tap the bottom edge of the screen to type your request.
+GM_SIRI_BUDDY_TYPE_TO_SIRI_TITLE = Type To Siri
+GM_TRANSLATION_DESC = Communicate seamlessly across languages.
+GM_TRANSLATION_TITLE = Live Translation
+GM_VISUAL_INTELLIGENCE_DESC = Learn more about what's on the screen or in your surroundings.
+GM_VISUAL_INTELLIGENCE_DESC_CHINA = Learn more about the world around you.
+GM_VISUAL_INTELLIGENCE_TITLE = Visual Intelligence
+GM_WRITING_TOOLS_DESC = Proofread, rewrite, or summarize text virtually anywhere you type.
+GM_WRITING_TOOLS_TITLE = Writing Tools
+HS_INTRO_SUBTITLE_PROX = Talk to Siri with your AirPods or iPhone by saying “Hey Siri”.
+HS_INTRO_TITLE_PROX = “Hey Siri”
+INTRO_ENABLE_SIRI = Enable Ask Siri
+INTRO_ITEM1_SUBTITLE = Siri listens for its name at the beginning of requests.
+INTRO_ITEM1_SUBTITLE_ALT = Start by saying “Siri” and then make your request.
+INTRO_ITEM1_TITLE = Just Say “Siri” and Your Request
+INTRO_ITEM1_TITLE_ALT = Just Say “Siri”
+INTRO_ITEM2_SUBTITLE = Speak when Siri appears
+INTRO_ITEM2_SUBTITLE_ALT = You can also start a request by pressing and holding the side button.
+INTRO_ITEM2_TITLE = Or, Press and Hold the Side Button
+INTRO_ITEM2_TITLE_ALT = Press and Hold the Side Button
+INTRO_ITEM3_SUBTITLE = Continue speaking without saying “Siri” again.
+“Siri, how’s the weather?... When is my first meeting?”
+INTRO_ITEM3_TITLE = Back-to-Back Requests
+INTRO_LINK_ABOUTPRIVACY = About Siri & Privacy
+INTRO_PRIMARY_CONTINUE = Continue
+INTRO_PRIMARY_CONTINUE_VISION = Enable
+INTRO_PRIMARY_PROX = Set Up “%TRIGGER_PHRASE%”
+INTRO_PRIMARY_USE_SIRI = Use Siri
+INTRO_PRIVACY_DISCLAIMER = Siri uses on-device processing. Information from your device is sent to Apple only when this is necessary to process your requests.
+INTRO_SECONDARY = Set Up Later
+INTRO_SECONDARY_MAC = Set Up Later
+INTRO_SECONDARY_PROX = Not Now
+INTRO_SECONDARY_VISION = Enable Later in Settings
+INTRO_SUBTITLE = Siri helps you find information and get things done, just by asking.
+INTRO_SUBTITLE_LONG = Siri helps you get things done just by asking. Siri can even make suggestions before you ask in apps, and keyboards.
+INTRO_SUBTITLE_PROX = Talk to Siri with your AirPods or iPhone by saying “%TRIGGER_PHRASE%”
+INTRO_TITLE = Siri
+INTRO_TITLE_PROX = Set Up “%TRIGGER_PHRASE%”
+JS_INTRO_PRIMARY_PROX = Set Up
+JS_INTRO_SECONDARY_PROX = Not Now
+JS_INTRO_SUBTITLE_PROX = Talk to Siri with your AirPods or iPhone by saying “Siri” or “Hey Siri”.
+JS_INTRO_TITLE_PROX = Just Say “Siri”
+LANGUAGE_SELECTION_SUBTITLE = Siri supports several spoken languages for your region. Selecting a language will also apply to dictation. You can change this later in Settings.
+LANGUAGE_SELECTION_TITLE = Select your Language for Siri
+Localizable-Availability.strings:LANGUAGE_UNAVAILABILITY_DEVICE_INELIGIBLE = Apple Intelligence is not available when %1$@ is set to %2$@.
+Localizable-Availability.strings:LANGUAGE_UNAVAILABILITY_MISMATCH = Apple Intelligence requires that %1$@ and Siri are set to the same language. Currently your %1$@ is set to %2$@ and Siri is set to %3$@.
+Localizable-Availability.strings:LANGUAGE_UNAVAILABILITY_SIRI_INELIGIBLE = Apple Intelligence is not available when Siri is set to %@.
+Localizable-Availability.strings:LANGUAGE_UNAVAILABILITY_SIRI_UNSET = Apple Intelligence is not available when the Siri language is not set.
+Localizable-Availability.strings:LANGUAGE_UNAVAILABILITY_VIEW_SUPPORTED = [View supported languages…](https://support.apple.com/guide/iphone/introducing-apple-intelligence-iphc28624b81/ios)
+Localizable-Availability.strings:REGIONAL_SAFETY_ASSET_NOT_READY = The on-device safety mechanism requires an update that isn’t available for your iPhone yet. Apple Intelligence features will be unavailable until it can be updated. [Learn more…](https://support.apple.com/128117?cid=mc-ols-AppleCare-article_128117-AppleIntelligence-072826)
+Localizable-Availability.strings:REGIONAL_SAFETY_DOWNLOAD_ACTIVE = The on-device safety mechanism is downloading. Apple Intelligence features will be unavailable until the download is complete. [About Apple Intelligence & Privacy…](https://ai.privacy)
+Localizable-Availability.strings:REGIONAL_SAFETY_DOWNLOAD_OUT_OF_SPACE = More space is required to finish downloading the on-device safety mechanism. Apple Intelligence features will be unavailable until the download is complete. [Manage Storage…](settings-navigation://com.apple.Settings.General/STORAGE_MGMT)
+
+[About Apple Intelligence & Privacy…](https://ai.privacy)
+Localizable-Availability.strings:REGIONAL_SAFETY_DOWNLOAD_PAUSED = The on-device safety mechanism will download later when this iPhone is connected to WLAN. Apple Intelligence features will be unavailable until the download is complete. [About Apple Intelligence & Privacy…](https://ai.privacy)
+Localizable-Availability.strings:SIRI_ASSET_CELLULAR_ALERT_BODY = Support for Siri needs to download up to %@. Using data over a cellular network may incur additional fees.
+Localizable-Availability.strings:SIRI_ASSET_CELLULAR_ALERT_TITLE = Download Using Cellular Data?
+Localizable-Availability.strings:SIRI_ASSET_CELLULAR_DOWNLOAD = Download
+Localizable-Availability.strings:SIRI_ASSET_CELLULAR_LATER = Later on Wi-Fi
+Localizable-Availability.strings:SIRI_ASSET_CELLULAR_LATER_CHINA = Later on WLAN
+Localizable-Availability.strings:SIRI_UNAVAILABLE_DEFAULT = Siri is updating. Siri features may be unavailable until the update is complete.
+Localizable-Availability.strings:SIRI_UNAVAILABLE_DUE_TO_AI_UNAVAILABLE = Apple Intelligence & Siri is updating. Some Apple Intelligence and Siri features may be unavailable until the update is complete.
+Localizable-Availability.strings:UNAVAILABLE_DOWNLOAD_IN_PROGRESS_PERCENTAGE = %@ complete…
+Localizable-Availability.strings:UNAVAILABLE_DOWNLOAD_IN_PROGRESS_SIRI = Siri is downloading. Siri features may be unavailable until the download is complete.
+Localizable-Availability.strings:UNAVAILABLE_DOWNLOAD_IN_PROGRESS_SIRI_AND_GM = Apple Intelligence & Siri is downloading. Some Apple Intelligence and Siri features may be unavailable until the download is complete.
+Localizable-Availability.strings:UNAVAILABLE_EXPENSIVE_NETWORK_SIRI = Siri will download later when this device is connected to Wi-Fi. Siri will be unavailable until the download is complete.
+Localizable-Availability.strings:UNAVAILABLE_EXPENSIVE_NETWORK_SIRI_AND_GM = Apple Intelligence & Siri will download later when this device is connected to Wi-Fi. Some Apple Intelligence and Siri features may be unavailable until the download is complete.
+Localizable-Availability.strings:UNAVAILABLE_EXPENSIVE_NETWORK_SIRI_AND_GM_CHINA = Apple Intelligence & Siri will download later when this device is connected to WLAN. Some Apple Intelligence and Siri features may be unavailable until the download is complete.
+Localizable-Availability.strings:UNAVAILABLE_EXPENSIVE_NETWORK_SIRI_CHINA = Siri will download later when this device is connected to WLAN. Siri will be unavailable until the download is complete.
+Localizable-Availability.strings:UNAVAILABLE_EXPENSIVE_NETWORK_URL = Download using cellular data…
+Localizable-Availability.strings:UNAVAILABLE_INSUFFICIENT_DISK_SPACE_SIRI = More space is required to finish downloading Siri.
+Localizable-Availability.strings:UNAVAILABLE_INSUFFICIENT_DISK_SPACE_SIRI_AND_GM = More space is required to finish downloading Apple Intelligence & Siri.
+Localizable-Availability.strings:UNAVAILABLE_INSUFFICIENT_DISK_SPACE_URL = Manage Storage…
+Localizable-DataSharing.strings:DATA_SHARING_CONFIRMATION_BUTTON_TITLE_AUDIO_ONLY = Share Audio Recordings
+Localizable-DataSharing.strings:DATA_SHARING_DESCRIPTION = Help improve Siri and Dictation by allowing Apple to store and review audio interactions and transcripts with Siri, Dictation, and Translate on this device, and on any connected Apple Watch, HomePod, or Siri-enabled accessory. You can change this later in settings.
+
+This data is not associated with your Apple Account and will only be stored for a limited time.
+Localizable-DataSharing.strings:DATA_SHARING_DESCRIPTION_AI = Help improve foundation models and Siri by allowing Apple to collect and use your text and audio interactions with Siri, Dictation, and Translate. To protect your privacy, this data is not associated with your Apple Account and steps are taken to remove personal details.
+
+Search requests, like playing an album or searching for world knowledge, are collected unless you turn off Help Apple Improve Search in Settings.
+Localizable-DataSharing.strings:DATA_SHARING_TITLE_AI = Improve Siri & Apple Intelligence
+Localizable-J490.strings:AX_VOICE_TRAINING_REPEAT_INSTRUCTION = Repeat: 
+Localizable-J490.strings:DATA_SHARING_DECLINE_BUTTON_TITLE-TARGET_HOMEACC = Don't Share
+Localizable-J490.strings:DATA_SHARING_DETAIL-TARGET_HOMEACC = Help improve Siri and Dictation by allowing Apple to store and review audio of your Siri and Dictation interactions on this %DEVICE_NAME%, and on any connected Apple Watch or %TARGET_DEVICE_NAME%. You can change this later in the settings for each device.
+
+This data is not associated with your Apple Account, and will only be stored for a limited period.
+Localizable-J490.strings:SIRIAI_HOME_ENABLEMENT_ACCESSORY_ONLY_BODY = Ask about the world, find info from your apps, get detailed answers, and pick up where you left off with Siri AI on your Apple Home devices.
+Localizable-J490.strings:SIRIAI_HOME_ENABLEMENT_BODY = Ask about the world, find info from your apps, get detailed answers, and pick up where you left off with Siri AI on your %DEVICE_NAME% and Apple Home devices.
+Localizable-J490.strings:SIRIAI_HOME_ENABLEMENT_BUTTON_CONTINUE = Continue
+Localizable-J490.strings:SIRIAI_HOME_ENABLEMENT_BUTTON_KEEP_CLASSIC = Keep Siri Classic
+Localizable-J490.strings:SIRIAI_HOME_ENABLEMENT_BUTTON_SETUP_LATER = Set Up Later
+Localizable-J490.strings:SIRIAI_HOME_ENABLEMENT_SIDEKICK_ALERT_CANCEL = Cancel
+Localizable-J490.strings:SIRIAI_HOME_ENABLEMENT_SIDEKICK_ALERT_MESSAGE = You will no longer be able to use Siri-enabled accessories with Siri if you turn on Siri AI.
+Localizable-J490.strings:SIRIAI_HOME_ENABLEMENT_SIDEKICK_ALERT_TITLE = Siri AI Is Unavailable for Some Accessories
+Localizable-J490.strings:SIRIAI_HOME_ENABLEMENT_SIDEKICK_ALERT_TURN_ON = Continue
+Localizable-J490.strings:TRAINING_TITLE_FIVE_HOMEACC = “%COMPACT_TRIGGER_PHRASE%, set a timer for 2 minutes.”
+Localizable-J490.strings:TRAINING_TITLE_FOUR_HOMEACC = “%COMPACT_TRIGGER_PHRASE%, turn off the lights.”
+Localizable-J490.strings:TRAINING_TITLE_ONE_HOMEACC = “%TRIGGER_PHRASE%, what's the weather today?”
+Localizable-J490.strings:TRAINING_TITLE_THREE_HOMEACC = “%COMPACT_TRIGGER_PHRASE%, what time is my flight?”
+Localizable-J490.strings:TRAINING_TITLE_TWO_HOMEACC = “%TRIGGER_PHRASE%, play some music.”
+Localizable-J490.strings:VOICE_TRAINING_COACHING_FIVE_HOMEACC = You can manage your to-do's:
+Localizable-J490.strings:VOICE_TRAINING_COACHING_FOUR_HOMEACC = To play music, just ask.
+Localizable-J490.strings:VOICE_TRAINING_COACHING_ONE_HOMEACC = Let's set up voice recognition.
+Localizable-J490.strings:VOICE_TRAINING_COACHING_SEVEN_HOMEACC = Or start timers:
+Localizable-J490.strings:VOICE_TRAINING_COACHING_SIX_HOMEACC = And control your home accessories,
+Localizable-J490.strings:VOICE_TRAINING_COACHING_THREE_HOMEACC = You can ask for the weather:
+Localizable-J490.strings:VOICE_TRAINING_COACHING_TWO_HOMEACC = I'll show you a few things you can do, just read them out loud.
+Localizable-J490.strings:VOICE_TRAINING_EXIT_BACK_BUTTON = Go Back
+Localizable-J490.strings:VOICE_TRAINING_EXIT_BUTTON = Exit
+Localizable-J490.strings:VOICE_TRAINING_EXIT_TEXT = This will reset this %TARGET_DEVICE_NAME% and lose your setup progress.
+Localizable-J490.strings:VOICE_TRAINING_EXIT_TITLE = Exit Setup?
+Localizable-J490.strings:VOICE_TRAINING_INTRO_HOMEACC = Read each statement out loud so %TARGET_DEVICE_NAME% can learn what your voice sounds like.
+Localizable-J490.strings:VOICE_TRAINING_OVERLAY_TOO_LOUD = There's a lot of background noise.
+Find a quieter place to continue
+Localizable-J490.strings:VOICE_TRAINING_SECONDARY_BUTTON_HOMEACC = Accessibility Options
+Localizable-J490.strings:VOICE_TRAINING_TIMEOUT = Siri didn't quite get that.
+Try again.
+Localizable-J490.strings:VOICE_TRAINING_TYPE_TO_SIRI_PRIMARY_TTS_DISABLED = Type to Siri Instead
+Localizable-J490.strings:VOICE_TRAINING_TYPE_TO_SIRI_PRIMARY_TTS_ENABLED = OK
+Localizable-J490.strings:VOICE_TRAINING_TYPE_TO_SIRI_SUBTITLE_TTS_DISABLED = You can skip voice recognition and type to Siri instead of talking. Once you finish setup, swipe down from the top edge of the screen to type to Siri at any time. 
+Localizable-J490.strings:VOICE_TRAINING_TYPE_TO_SIRI_SUBTITLE_TTS_ENABLED = You have already turned on Type to Siri. Once you finish setup, swipe down from the top edge of the screen to type to Siri at any time.
+Localizable-J490.strings:VOICE_TRAINING_TYPE_TO_SIRI_TITLE = Type to Siri
+Localizable-Linwood.strings:CURIOSITY_DESC = Get real answers to your most pressing questions.
+Localizable-Linwood.strings:CURIOSITY_TITLE = Satisfy Your Curiosity
+Localizable-Linwood.strings:CUSTOM_VOICE_SELECTION_SUBTITLE = Scan around with your finger to find a voice that speaks to you.
+Localizable-Linwood.strings:CUSTOM_VOICE_SELECTION_TITLE = Tune Siri’s Voice
+Localizable-Linwood.strings:DATA_SHARING_INTERNAL_DISCLAIMER = [Internal Only] Devices opted in to Improve Siri and Dictation may also send full IntelligenceFlow transcripts to Apple. This includes unredacted contextual and personal information used in processing requests, including on-screen context, contacts, the content of your Messages or emails, Calendar events, information about personal documents or local search results, and any other information Siri may evaluate as potentially relevant to a request. Some of this data may be used to help develop, design, and improve Siri. The data will be used for evaluation purposes only.
+Localizable-Linwood.strings:EXPRESSIVE_VOICE_ACCENT_LABEL = Accent
+Localizable-Linwood.strings:EXPRESSIVE_VOICE_BACK_BUTTON = Back
+Localizable-Linwood.strings:EXPRESSIVE_VOICE_COMING_SOON_LABEL = Coming Soon
+Localizable-Linwood.strings:EXPRESSIVE_VOICE_EXPRESSIVITY_LABEL = Expressivity
+Localizable-Linwood.strings:EXPRESSIVE_VOICE_NEW_BADGE_LABEL = New
+Localizable-Linwood.strings:EXPRESSIVE_VOICE_NUMBERED_NAME = Voice %lu
+Localizable-Linwood.strings:EXPRESSIVE_VOICE_PACE_LABEL = Pace
+Localizable-Linwood.strings:EXPRESSIVE_VOICE_PREVIEW_STATE_PAUSED = Paused
+Localizable-Linwood.strings:EXPRESSIVE_VOICE_PREVIEW_STATE_PLAYING = Playing
+Localizable-Linwood.strings:EXPRESSIVE_VOICE_PREVIEW_STATE_STOPPED = Stopped
+Localizable-Linwood.strings:EXPRESSIVE_VOICE_PREVIEW_TOGGLE_LABEL = Voice Preview
+Localizable-Linwood.strings:EXPRESSIVE_VOICE_SELECTION_SUBTITLE = You’ll hear this voice in Siri and Safari.
+Localizable-Linwood.strings:EXPRESSIVE_VOICE_SELECTION_SUBTITLE_MAPS = You’ll hear this voice in Siri, Maps, and Safari.
+Localizable-Linwood.strings:EXPRESSIVE_VOICE_SELECTION_TITLE = Customize Your Siri Voice
+Localizable-Linwood.strings:EXPRESSIVE_VOICE_SELECTION_TITLE_LEGACY = Select a Siri Voice
+Localizable-Linwood.strings:EXPRESSIVE_VOICE_SLIDER_VALUE = %1$lu of %2$lu
+Localizable-Linwood.strings:EXPRESSIVE_VOICE_VOICE_LABEL = Voice
+Localizable-Linwood.strings:LINWOOD_INTRO_DESC = More natural, more personal, and more capable across your apps and data.
+Localizable-Linwood.strings:LINWOOD_INTRO_TITLE = Built on Apple Intelligence
+Localizable-Linwood.strings:LINWOOD_UPGRADE_BADGE = BETA
+Localizable-Linwood.strings:LINWOOD_UPGRADE_BODY = Ask about the world, find info from your apps, get detailed answers, and pick up where you left off in the new Siri app.
+Localizable-Linwood.strings:LINWOOD_UPGRADE_BUTTON_TITLE_NOT_WAITLISTED = Continue
+Localizable-Linwood.strings:LINWOOD_UPGRADE_BUTTON_TITLE_WAITLISTED = Join Waitlist
+Localizable-Linwood.strings:LINWOOD_UPGRADE_CONFIRMATION_CANCEL_BUTTON = Cancel
+Localizable-Linwood.strings:LINWOOD_UPGRADE_CONFIRMATION_DONE_BUTTON = Continue
+Localizable-Linwood.strings:LINWOOD_UPGRADE_CONFIRMATION_SUBTITLE = Your personal data and privacy are protected when using Siri.
+Localizable-Linwood.strings:LINWOOD_UPGRADE_CONFIRMATION_TITLE = Siri AI & Privacy
+Localizable-Linwood.strings:LINWOOD_UPGRADE_DISCLAIMER = Your account and device information, including device serial number, may be used to check eligibility and access.
+Localizable-Linwood.strings:LINWOOD_UPGRADE_INTRO_TITLE = Upgrade to Siri AI
+Localizable-Linwood.strings:LINWOOD_UPGRADE_SUBTITLE = More conversational, more capable, and deeply personal.
+Localizable-Linwood.strings:LINWOOD_UPGRADE_TITLE = Siri AI
+Localizable-Linwood.strings:LW_CONSENT_ALERT_ACTION_TITLE = Continue Without Personal Siri
+Localizable-Linwood.strings:LW_CONSENT_ALERT_CANCEL_TITLE = Cancel
+Localizable-Linwood.strings:LW_CONSENT_ALERT_MESSAGE = Siri will not be able to fulfill personal requests, or reference and act upon in-app content.
+Localizable-Linwood.strings:LW_CONSENT_LINK_TEXT = Learn More
+Localizable-Linwood.strings:LW_CONSENT_PRIMARY = Turn On Personal Siri
+Localizable-Linwood.strings:LW_CONSENT_SECONDARY = Not Now
+Localizable-Linwood.strings:LW_CONSENT_TEXT = Siri can use data from across your device, including apps and iCloud. This understanding of you and your content allows Siri to tailor responses to you in a more personal and natural way.
+
+Apple Intelligence prevents anyone, including Apple, from reading your private data by using on-device processing, Private Cloud Compute, and [PIR].
+Localizable-Linwood.strings:LW_CONSENT_TITLE = Turn On Personal Siri
+Localizable-Linwood.strings:LW_UPGRADE_FOOTER = A new version of Siri that’s more personal and helpful, with rich conversations, and a dedicated app.
+Localizable-Linwood.strings:LW_WAITLIST_DETAIL_TEXT = Joined Waitlist
+Localizable-Linwood.strings:LW_WAITLIST_FOOTER = You’ll be notified when the new version of Siri is available for your %@.
+Localizable-Linwood.strings:LW_WAITLIST_TEXT = Siri AI (Beta)
+Localizable-Linwood.strings:MAIN_PLACARD_VIEW_TITLE_LW = Siri
+Localizable-Linwood.strings:PRIVATE_DESC = Siri understands your apps and data, and is more secure than ever.
+Localizable-Linwood.strings:PRIVATE_TITLE = Personal and Private
+Localizable-Linwood.strings:SIRI_AI_DOWNLOAD_DESCRIPTION = You’ll be notified when Siri AI is ready for your device.
+Localizable-Linwood.strings:SIRI_AI_DOWNLOAD_TITLE = Siri Upgrade in Progress…
+Localizable-Linwood.strings:SIRI_APP_ALERT_CANCEL = Cancel
+Localizable-Linwood.strings:SIRI_APP_ALERT_CONTINUE = Continue Without Siri AI
+Localizable-Linwood.strings:SIRI_APP_ALERT_MESSAGE = You can turn on Siri AI at any time in Settings.
+Localizable-Linwood.strings:SIRI_APP_ALERT_TITLE = Continue without Siri AI?
+Localizable-Linwood.strings:SIRI_APP_CONTINUE = Continue with Siri AI
+Localizable-Linwood.strings:SIRI_APP_DESCRIPTION = A new app for Siri will be added to your Home Screen. Use it to have rich conversations with Siri, find information and take action across apps, and revisit past conversations.
+Localizable-Linwood.strings:SIRI_APP_LEARN_MORE = Learn More
+Localizable-Linwood.strings:SIRI_APP_SETUP_LATER = Set Up Later
+Localizable-Linwood.strings:SIRI_APP_TITLE = Siri App
+Localizable-Linwood.strings:SIRI_DISABLEMENT_SHEET_BODY = If you’d like to turn off certain features and keep Siri on, you can do so in Siri Settings.
+
+After turning Siri off, Siri will no longer be available on this device. In addition, the following features will also no longer be available.
+
+**Conversations in the Siri App**
+You won’t be able to start or continue conversations. Your existing conversations will still be viewable.
+
+**Siri Requests**
+You won’t be able to ask Siri questions, use voice commands, or get suggestions from Siri.
+
+**Visual Intelligence**
+Visual Intelligence will continue to work but with more limited capabilities.
+
+**HomePod**
+HomePod speakers in your home will no longer recognize your voice or help with personal content.
+
+Features like Writing Tools, Image Playground, and Shortcuts are not affected.
+
+Transcripts of your Siri & Dictation requests stored on this device will be deleted, along with Siri & Dictation interactions associated with this device that were sent to Apple servers. The information Siri used to respond to your requests will also be removed from Apple servers. If you turn Siri on later, it will take some time to sync this information again.
+
+Data that has been sampled to help improve Siri & Dictation will not be associated with this device, but may be retained for the ongoing improvement of Siri.
+Localizable-Linwood.strings:SIRI_DISABLEMENT_SHEET_GO_TO_REQUESTS_TITLE = Don’t Turn Off Siri
+Localizable-Linwood.strings:SIRI_ENABLEMENT_CLASSIC_TITLE = Siri Classic
+Localizable-Linwood.strings:SIRI_ENABLEMENT_DESCRIPTION = A new version of Siri that’s more personal and helpful, with rich conversations, and a dedicated app.
+Localizable-Linwood.strings:SIRI_ENABLEMENT_TITLE = Try Siri AI (Beta)?
+Localizable-Linwood.strings:SIRI_ENABLEMENT_TRY_NEW = Try Siri AI (Beta)
+Localizable-Linwood.strings:SIRI_ENABLEMENT_UPGRADE_SETTINGS = Upgrade to Siri AI (Beta)
+Localizable-Linwood.strings:SIRI_ENABLEMENT_USE_PREVIOUS = Use Siri Classic
+Localizable-Linwood.strings:SPEAK_NATURALLY_DESC = Type or speak to Siri as you would in everyday conversation.
+Localizable-Linwood.strings:SPEAK_NATURALLY_TITLE = Speak Naturally
+Localizable-Linwood.strings:TAKE_ACTION_DESC = Create, look up, and share content across apps with just your voice.
+Localizable-Linwood.strings:TAKE_ACTION_TITLE = Take Action, Effortlessly
+Localizable-Linwood.strings:TRAINING_TITLE_FIVE_LINWOOD = “%COMPACT_TRIGGER_PHRASE%, add these photos to my ‘Summer’ album.”
+Localizable-Linwood.strings:TRAINING_TITLE_FOUR_LINWOOD = “%TRIGGER_PHRASE%, make a dinner party menu with veggies that are in season.”
+Localizable-Linwood.strings:TRAINING_TITLE_ONE_LINWOOD = “%COMPACT_TRIGGER_PHRASE%, what are some fun things I can do indoors on a rainy day?”
+Localizable-Linwood.strings:TRAINING_TITLE_THREE_LINWOOD = “%COMPACT_TRIGGER_PHRASE%, what time does my flight leave on Saturday?”
+Localizable-Linwood.strings:TRAINING_TITLE_TWO_LINWOOD = “%TRIGGER_PHRASE%, set an alarm for 15 minutes before my next meeting.”
+Localizable-Linwood.strings:TRAINING_TITLE_TWO_LINWOOD_FEMALE = “%TRIGGER_PHRASE%, set an alarm for 15 minutes before my next meeting.”
+Localizable-Linwood.strings:TRAINING_TITLE_TWO_LINWOOD_MALE = “%TRIGGER_PHRASE%, set an alarm for 15 minutes before my next meeting.”
+Localizable-Linwood.strings:VOICE_ACCENT_AND_NUMBER = %1$@ (%2$@)
+Localizable-Linwood.strings:VOICE_TRAINING_OVERLAY_TOO_LOUD = There’s a lot of background noise.
+Find a quieter place to continue
+Localizable-Settings.strings:ACCESSIBILITY_SETTINGS_BUTTON_TITLE = Accessibility Settings
+Localizable-Settings.strings:ACTIVATION_ROW_STATUS_OFF = Off
+Localizable-Settings.strings:ACTIVATION_ROW_TITLE = Requests
+Localizable-Settings.strings:AI_PRIVACY_FOOTER_TEXT = Siri uses Apple Intelligence to find information and take action across your apps. Apple Intelligence is designed to protect your privacy and keep you in control of your personal data. [About Apple Intelligence & Privacy…](https://ai.privacy)
+Localizable-Settings.strings:AI_PRIVACY_FOOTER_TEXT_CHINA = Apple Intelligence is built for privacy. To comply with laws and regulations, Apple Intelligence in China uses a safety mechanism provided by a local company. Your requests are processed on-device and not sent to Apple or the safety mechanism provider. As required by law, Apple will collect anonymized safety results and share them in aggregate. The safety mechanism will download and update automatically. [About Apple Intelligence & Privacy…](https://ai.privacy)
+Localizable-Settings.strings:APPLE_INTELLIGENCE_DISABLEMENT_ALERT_BUTTON = Turn Off Apple Intelligence
+Localizable-Settings.strings:APPLE_INTELLIGENCE_DISABLEMENT_ALERT_TITLE = Turn off Apple Intelligence?
+Localizable-Settings.strings:APPLE_INTELLIGENCE_ENABLEMENT_ROW_TITLE = Turn On Apple Intelligence
+Localizable-Settings.strings:APPLE_INTELLIGENCE_TITLE = Apple Intelligence
+Localizable-Settings.strings:APP_ACCESS_ROW_TITLE = App Access
+Localizable-Settings.strings:APP_CLIP_ROW_TITLE = App Clips
+Localizable-Settings.strings:ASSISTANT_SETTINGS_NAVIGATION_TITLE = Siri
+Localizable-Settings.strings:ASSISTANT_SETTINGS_NAVIGATION_TITLE_CHINA_AI = Apple Intelligence & Siri
+Localizable-Settings.strings:AUTOMATIC_VISUAL_LOOK_UP_FOOTER = Identify objects and places that appear in screenshots.
+Localizable-Settings.strings:AUTOMATIC_VISUAL_LOOK_UP_TITLE = Automatic Visual Look Up
+Localizable-Settings.strings:DEFAULT_EMPTY_USER_NAME = None
+Localizable-Settings.strings:EXPRESSIVE_VOICES_FOOTER_TEXT = An early preview of more natural, expressive voices, powered by a new on-device model.
+Localizable-Settings.strings:EXPRESSIVE_VOICES_TOGGLE_TITLE = Expressive Voices Preview
+Localizable-Settings.strings:HIGHLIGHT_TO_SEARCH_FOOTER = Automatically search the web for similar images when you highlight a subject using Siri in Camera or screenshots.
+Localizable-Settings.strings:HIGHLIGHT_TO_SEARCH_TITLE = Highlight to Search
+Localizable-Settings.strings:HISTORY_ROW_TITLE = Siri & Dictation History
+Localizable-Settings.strings:LANGUAGE_ROW_TITLE = Language
+Localizable-Settings.strings:MAIN_PLACARD_SUBTITLE_AI = Siri helps you get things done, just by asking. [Learn more…](learn-more://open?id=apple-intelligence)
+Localizable-Settings.strings:MAIN_PLACARD_SUBTITLE_CLASSIC = Siri is an intelligent assistant that helps you find information and get things done. [Learn more…](learn-more://open?id=siri)
+Localizable-Settings.strings:MAIN_PLACARD_SUBTITLE_LINWOOD = Powered by Apple Intelligence. You can have rich conversations, take advantage of more personal assistance, and get more done just by asking. [Learn more…](learn-more://open?id=enhanced-siri)
+Localizable-Settings.strings:MAIN_PLACARD_VIEW_TITLE = Siri
+Localizable-Settings.strings:MAIN_PLACARD_VIEW_TITLE_CHINA_AI = Apple Intelligence & Siri
+Localizable-Settings.strings:MAIN_SECTION_PRIVACY_FOOTER = Voice recordings and transcripts are sent to Apple for improvement purposes. [About Siri, Dictation & Privacy…](https://siri.privacy)
+Localizable-Settings.strings:MAIN_SECTION_PRIVACY_FOOTER_OPTED_OUT = Voice input is processed on %@, but transcripts of your requests are sent to Apple. [About Siri, Dictation & Privacy…](https://siri.privacy)
+Localizable-Settings.strings:MAIN_SECTION_PRIVACY_FOOTER_OPTED_OUT_AI = Voice input and transcripts are processed on %@, but Search requests may be sent to Apple. [About Siri, Dictation & Privacy…](https://siri.privacy)
+Localizable-Settings.strings:MODELS_ROW_TITLE = Extensions
+Localizable-Settings.strings:MY_INFO_ROW_TITLE = Your Information
+Localizable-Settings.strings:PERSONAL_SECTION_FOOTER = Voice recordings and transcripts are sent to Apple for improvement purposes. [About Improve Siri & Privacy](https://siri.privacy)
+Localizable-Settings.strings:RESPONSE_ROW_TITLE = Responses
+Localizable-Settings.strings:RESTRICT_ACCESS_ROW_TITLE = Excluded Apps
+Localizable-Settings.strings:SIRI_APP_ROW_TITLE = App
+Localizable-Settings.strings:SIRI_ASSET_UNAVAILABLE_EXPENSIVE_NETWORK = Siri will download later when this device is connected to Wi-Fi. Siri will be unavailable until the download is complete.
+Localizable-Settings.strings:SIRI_ASSET_UNAVAILABLE_EXPENSIVE_NETWORK_CHINA = Siri will download later when this device is connected to WLAN. Siri will be unavailable until the download is complete.
+Localizable-Settings.strings:SIRI_ASSET_UNAVAILABLE_EXPENSIVE_NETWORK_LINK = Download using cellular data…
+Localizable-Settings.strings:SIRI_ASSET_UNAVAILABLE_INSUFFICIENT_DISK_SPACE = More space is required to finish downloading Siri.
+Localizable-Settings.strings:SIRI_ASSET_UNAVAILABLE_INSUFFICIENT_DISK_SPACE_LINK = Manage Storage…
+Localizable-Settings.strings:SIRI_DISABLED_REASON_GENERIC = Siri & Dictation features have been restricted on this device. [About Siri & Privacy…](https://siri.privacy)
+Localizable-Settings.strings:SIRI_DISABLED_REASON_MANAGED = The organization managing this device has disabled Siri. [About Siri & Privacy…](https://siri.privacy)
+Localizable-Settings.strings:SIRI_DISABLED_REASON_PARENTAL = Your parent or guardian has turned off Siri on this device. [About Siri & Privacy…](https://siri.privacy)
+Localizable-Settings.strings:SIRI_DISABLEMENT_ALERT_CANCEL_BUTTON_TITLE = Cancel
+Localizable-Settings.strings:SIRI_DISABLEMENT_ALERT_MESSAGE_ACCESSORIES = Apple accessories in your home won’t recognize your voice or respond with personal content.
+Localizable-Settings.strings:SIRI_DISABLEMENT_ALERT_MESSAGE_DICTATION_DISABLED = The information Siri uses to respond to your requests will be removed from Apple servers. If you want to use Siri later, it will take some time to re-send this information.
+Localizable-Settings.strings:SIRI_DISABLEMENT_ALERT_MESSAGE_DICTATION_ENABLED = The information Siri uses to respond to your requests is also used for Dictation and will remain on Apple servers unless Dictation is also turned off.
+Localizable-Settings.strings:SIRI_DISABLEMENT_ALERT_SIRI_OFF_BUTTON = Turn Off Siri
+Localizable-Settings.strings:SIRI_DISABLEMENT_ALERT_TITLE = Turn off Siri?
+Localizable-Settings.strings:SIRI_DISABLEMENT_ROW_TURN_OFF_TITLE = Turn Off Siri
+Localizable-Settings.strings:SIRI_ENABLEMENT_ALERT_CANCEL_BUTTON = Cancel
+Localizable-Settings.strings:SIRI_ENABLEMENT_ROW_TURN_ON_TITLE = Turn On Siri
+Localizable-Settings.strings:SIRI_PRIVACY_LINK_ACCESSIBILITY_HINT = Opens Siri & Privacy information
+Localizable-Settings.strings:SIRI_RECAP_FOOTER = Siri can automatically create summaries from your conversations and add them to the Siri App.
+Localizable-Settings.strings:SIRI_RECAP_OPEN_WATCH_APP_BUTTON = Open Apple Watch App
+Localizable-Settings.strings:SIRI_RECAP_OPEN_WATCH_SETTINGS_TITLE = Open Apple Watch App
+Localizable-Settings.strings:SIRI_RECAP_TITLE = Siri Recap
+Localizable-Settings.strings:SIRI_RECAP_UNAVAILABLE_CANCEL_BUTTON = Cancel
+Localizable-Settings.strings:SIRI_RECAP_UNAVAILABLE_MESSAGE = Siri Recap cannot be used right now.
+Localizable-Settings.strings:SIRI_RECAP_UNAVAILABLE_TITLE = Siri Recap Unavailable
+Localizable-Settings.strings:SUGGESTIONS_ROW_TITLE = Suggestions
+Localizable-Settings.strings:TURN_OFF_APPLE_INTELLIGENCE = Turn Off Apple Intelligence
+Localizable-Settings.strings:VISUAL_INTELLIGENCE_ROW_TITLE = Visual Intelligence
+Localizable-Settings.strings:VOICE_ROW_TITLE = Voice
+Localizable-Settings.strings:VOICE_TRIGGER_STATUS_HSJS = “Siri” or “Hey Siri”
+Localizable-Settings.strings:VOICE_TRIGGER_STATUS_HS_ONLY = “Hey Siri”
+Localizable-Settings.strings:VOICE_USAGE_FOOTER = Maps turn-by-turn guidance, Listen to Page in Safari, certain accessibility features, and Shortcuts will use this voice.
+OK = OK
+POST_UPGRADE_FOOTER_CHINA_IPAD = These and other features will be downloaded when this iPad is connected to WLAN.
+POST_UPGRADE_FOOTER_CHINA_IPHONE = These and other features will be downloaded when this iPhone is connected to WLAN.
+POST_UPGRADE_FOOTER_CHINA_MAC = These and other features will be downloaded when this Mac is connected to WLAN.
+POST_UPGRADE_FOOTER_IPAD = These and other features will be downloaded when this iPad is connected to Wi-Fi.
+POST_UPGRADE_FOOTER_IPHONE = These and other features will be downloaded when this iPhone is connected to Wi-Fi.
+POST_UPGRADE_FOOTER_MAC = These and other features will be downloaded when this Mac is connected to Wi-Fi.
+PROX_PRIVACY_FOOTER = Siri sends information like your voice input, contacts, “Siri” or “%TRIGGER_PHRASE%” enrollment, and location to Apple to process your request. [About Siri…](https://siri.privacy)
+PROX_PRIVACY_FOOTER_CHINA = Siri sends information like your voice input, “Siri” or “%TRIGGER_PHRASE%” setup, contacts, and location to Apple to process your request. Siri uses wireless data. [About Siri…](https://siri.privacy)
+PROX_PRIVACY_FOOTER_NO_LINK = Siri sends information like your voice input, contacts, “Siri” or “%TRIGGER_PHRASE%” enrollment, and location to Apple to process your request.
+REGION_en-AU = Australian
+REGION_en-GB = British
+REGION_en-IE = Irish
+REGION_en-IN = Indian
+REGION_en-US = American
+REGION_en-ZA = South African
+REGION_es-ES = Spanish
+REGION_es-MX = Mexican
+REGION_nl-BE = Flemish
+REGION_nl-NL = Dutch
+REGION_zh-CN = Mandarin - Chinese
+REGION_zh-TW = Mandarin - Taiwanese
+SAY_SIRI_OR_HS_BULLET_DESC = Now you can simply say “Siri” and your request.
+SAY_SIRI_OR_HS_BULLET_TITLE = Say “Siri” or “%TRIGGER_PHRASE%”
+SIRI_CONVERSATIONS_CONTINUE = Continue
+SIRI_CONVERSATIONS_SUBTITLE = Your virtual assistant is now even easier to talk to.
+SIRI_DESCRIPTION_SHORT = Find information and get things done, simply by asking.
+SIRI_TITLE = Siri
+SPEAK_FREELY_BULLET_DESC_IPAD = On iPad, continue speaking without saying “Siri” again. “Siri, how’s the weather?… When is my first meeting?”
+SPEAK_FREELY_BULLET_DESC_IPHONE = On iPhone, continue speaking without saying “Siri” again. “Siri, how’s the weather?… When is my first meeting?”
+SPEAK_FREELY_BULLET_DESC_MAC = On Mac, continue speaking without saying “Siri” again. “Siri, how’s the weather?… When is my first meeting?”
+SPEAK_FREELY_BULLET_TITLE = Back-to-Back Requests
+SUCCESS_PRIMARY_CONTINUE = Continue
+SUCCESS_PRIMARY_DONE = Done
+SUCCESS_SECONDARY_BACK = Back
+SUCCESS_SUBTITLE = Siri will recognize your voice whenever you say, “%TRIGGER_PHRASE%.”
+SUCCESS_SUBTITLE_HS_ONLY_IPAD = iPad will listen for “%TRIGGER_PHRASE%” at the beginning of requests.
+SUCCESS_SUBTITLE_HS_ONLY_IPHONE = iPhone will listen for “%TRIGGER_PHRASE%” at the beginning of requests.
+SUCCESS_SUBTITLE_IPAD = iPad will listen for “Siri” or “%TRIGGER_PHRASE%” at the beginning of requests.
+SUCCESS_SUBTITLE_IPHONE = iPhone will listen for “Siri” or “%TRIGGER_PHRASE%” at the beginning of requests.
+SUCCESS_SUBTITLE_SPEAK_FREELY_SUFFIX = 
+
+Once you’re talking to Siri, you can add another request without saying its name again.
+SUCCESS_TITLE = Siri Is Ready
+SUMMARIZATION_INTRO_CHOOSE_CATEGORIES = Choose Notifications to Summarize
+TEXT_MAIN_READY_MIXED_IPAD = iPad will listen for “Siri” or “%TRIGGER_PHRASE%” at the beginning of requests.
+TEXT_MAIN_READY_MIXED_IPHONE = iPhone will listen for “Siri” or “%TRIGGER_PHRASE%” at the beginning of requests.
+TEXT_MAIN_READY_MIXED_SPEAK_FREELY_SUFFIX = 
+
+Once you’re talking to Siri, you can add another request without saying its name again.
+TEXT_TITLE_JUST_SAY_BOTH = Just Say “Siri” and “%TRIGGER_PHRASE%”
+TEXT_TITLE_JUST_SAY_HEYSIRI = Just Say “%TRIGGER_PHRASE%”
+TRAINING_TITLE_FIVE = “%TRIGGER_PHRASE%, play some music.”
+TRAINING_TITLE_FOUR = “%COMPACT_TRIGGER_PHRASE%, get directions home.”
+TRAINING_TITLE_ONE = “%COMPACT_TRIGGER_PHRASE%, how’s the weather?”
+TRAINING_TITLE_THREE = “%COMPACT_TRIGGER_PHRASE%, set a timer for three minutes.”
+TRAINING_TITLE_TWO = “%COMPACT_TRIGGER_PHRASE%, send a message.”
+USE_CELLULAR = Use Cellular Data
+VISUAL_INTELLIGENCE_INTRO_BUTTON_CONTINUE = Continue
+VISUAL_INTELLIGENCE_INTRO_DETAIL = Learn about the objects and places around you and get more information about what you see.
+Open Visual Intelligence in Control Center and use the camera to identify plants and animals, translate between languages, add events, and more.
+VISUAL_INTELLIGENCE_INTRO_DETAIL_CHINA = Learn about the objects around you and get more information about what you see. 
+Open Visual Intelligence in Control Center and use the camera to summarize text.
+VISUAL_INTELLIGENCE_INTRO_TITLE = Visual Intelligence
+VOICE_DOWNLOAD_LABEL = Downloading…
+VOICE_DOWNLOAD_NO_INTERNET_PROMPT_MESSAGE = To download this voice, make sure you’re connected to the Internet.
+VOICE_DOWNLOAD_NO_INTERNET_PROMPT_TITLE = Connect to the Internet.
+VOICE_DOWNLOAD_PROGRESS_FORMAT = This Siri voice will take effect when downloaded.
+%@ complete…
+VOICE_DOWNLOAD_SIZE_USE_CELLULAR_NO_WIFI_PROMPT_MESSAGE = This voice requires a %@ download. It is recommended that you connect to Wi-Fi.
+VOICE_DOWNLOAD_SIZE_USE_CELLULAR_NO_WIFI_PROMPT_MESSAGE_CHINA = This voice requires a %@ download. It is recommended that you connect to WLAN.
+VOICE_DOWNLOAD_SWITCH_MESSAGE = This Siri voice will take effect when downloaded.
+VOICE_DOWNLOAD_USE_CELLULAR_PROMPT_TITLE = Use Cellular Data?
+VOICE_FOOTER = Siri, Maps Turn-by-turn guidance, and Listen to Page in Safari will use this voice.
+VOICE_GROUP_HEADER = Voices
+VOICE_LANGUAGE_VARIATION_HEADER = Variations
+VOICE_NAVIGATION_TITLE = Voice
+VOICE_PROFILE_REPAIR_CFU_ACTION = Continue to Setup
+VOICE_PROFILE_REPAIR_CFU_MESSAGE = Set up Talk To Siri again for more accurate voice recognition
+VOICE_PROFILE_REPAIR_CFU_TITLE = Set up Talk to Siri
+VOICE_SELECTION_CONTINUE = Continue
+VOICE_SELECTION_NEXT = Next
+VOICE_SELECTION_RANDOM = Choose for me
+VOICE_SELECTION_SUBTITLE = Choose a voice for features like Siri, Maps, and Safari. You can change this later in Siri Settings.
+VOICE_SELECTION_SUBTITLE_WATCH = Choose a voice for Siri. You can change this later in Siri settings.
+VOICE_SELECTION_TITLE = Select a Siri Voice
+VOICE_SELECTION_TITLE_ALT = Select a Voice
+VOICE_TRAINING_COACHING_FIVE = You can start timers:
+VOICE_TRAINING_COACHING_FOUR = Or send messages.
+VOICE_TRAINING_COACHING_ONE = Let's set up voice recognition.
+VOICE_TRAINING_COACHING_RETRY = Siri didn't quite get that.
+VOICE_TRAINING_COACHING_SEVEN = To play music, just ask.
+VOICE_TRAINING_COACHING_SIX = And get directions.
+VOICE_TRAINING_COACHING_THREE = You can ask for the weather:
+VOICE_TRAINING_COACHING_TWO = I'll show you a few things you can do, just read them out loud.
+VOICE_TRAINING_NAV_TITLE_FIVE = 5 of 5
+VOICE_TRAINING_NAV_TITLE_FOUR = 4 of 5
+VOICE_TRAINING_NAV_TITLE_ONE = 1 of 5
+VOICE_TRAINING_NAV_TITLE_THREE = 3 of 5
+VOICE_TRAINING_NAV_TITLE_TWO = 2 of 5
+VOICE_TRAINING_PREAMBLE_GET_STARTED = Get Started
+VOICE_TRAINING_PREAMBLE_GREAT_CHOICE = Great choice.
+VOICE_TRAINING_PREAMBLE_MAC_BODY = This helps Siri recognize your voice when you say “%COMPACT_TRIGGER_PHRASE%” or “%TRIGGER_PHRASE%.”
+VOICE_TRAINING_PREAMBLE_MAC_CONTINUE = Continue
+VOICE_TRAINING_PREAMBLE_MAC_NOT_NOW = Not Now
+VOICE_TRAINING_PREAMBLE_MAC_TITLE = Set Up Siri
+VOICE_TRAINING_PREAMBLE_SAY_PHRASES = I'm going to show you some things I can help with, and you just need to read them out loud.
+VOICE_TRAINING_PREAMBLE_SETTING_UP = Now that I've got my voice, let's learn yours.
+VOICE_TRAINING_PRELUDE_FINALLY_SAY = And finally, say
+VOICE_TRAINING_PRELUDE_SAY = Say
+VOICE_TRAINING_PRELUDE_TRY_AGAIN = Try again
+VOICE_TRAINING_SECONDARY_BUTTON = Set Up “%TRIGGER_PHRASE%” Later
+VOICE_TRAINING_SETUP_LATER = Set Up Later

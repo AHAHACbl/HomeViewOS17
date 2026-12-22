@@ -1,0 +1,23 @@
+# Bundle: System/Library/PreferenceBundles/TVPhotosSettings.bundle
+# Files: Configuration.strings, Configuration.stringsdict, InfoPlist.strings
+# Keys: 20
+Configuration.strings:AlbumsTabTitle = Albums
+Configuration.strings:DefaultUserAlertCancelAction = Not Now
+Configuration.strings:DefaultUserAlertMessage = To set up Photos, add a default profile in Profiles and Accounts. Then, return here and try again.
+Configuration.strings:DefaultUserAlertOKAction = Add Default Profile
+Configuration.strings:DefaultUserAlertTitle = Add a Default Profile
+Configuration.strings:LibraryTabTitle = Library
+Configuration.strings:MemoriesTabTitle = Memories
+Configuration.strings:RemovePhotosAlertCancelActionTitle = Cancel
+Configuration.strings:RemovePhotosAlertDisconnectActionTitle = Disconnect Photos
+Configuration.strings:RemovePhotosAlertMessage = Photos from “%@” will no longer appear on this Apple TV, but they’ll remain in your iCloud Photos library.
+Configuration.strings:RemovePhotosAlertTitle = Disconnect iCloud Photos
+Configuration.strings:RemovePhotosButtonDescription = Photos from “%@” will no longer appear on this Apple TV, but they’ll remain in your iCloud Photos library. You can sync again at any time.
+Configuration.strings:RemovePhotosButtonTitle = Disconnect Photos
+Configuration.strings:SelectPhotosButtonDescription = Using your iPhone or iPad, select the photos you want to appear on this Apple TV, from Memories, Shared Albums, Albums, and Library. 
+Configuration.strings:SelectPhotosButtonTitle = Select Photos
+Configuration.strings:SelectPhotosButtonValue = Set Up…
+Configuration.strings:SharedAlbumsTabTitle = Shared Albums
+Configuration.strings:YourAppleAccount = your Apple account
+InfoPlist.strings:CFBundleDisplayName = Photos
+InfoPlist.strings:CFBundleName = TVPhotosSettings

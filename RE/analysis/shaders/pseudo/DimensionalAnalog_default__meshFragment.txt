@@ -1,0 +1,391 @@
+
+// ===== FUNCTION meshFragment =====
+// args: <4 x float> %0, <2 x float> %1, <4 x float> %2, <3 x half> %3, <3 x half> %4, <3 x half> %5, <3 x float> %6, <3 x half> %7, half %8, ptr addrspace(2) noundef readonly align 16 captures(none) dereferenceable(80) "air-buffer-no-alias" %9, ptr addrspace(2) noundef readonly align 16 captures(none) dereferenceable(208) "air-buffer-no-alias" %10, ptr addrspace(2) noundef readonly align 8 captures(none) dereferenceable(32) "air-buffer-no-alias" %11, ptr addrspace(1) %12, ptr addrspace(1) %13, ptr addrspace(1) %14
+  %16 = dot(%3, %3)
+  %17 = rsqrt(%16)
+  %18 = ins(undef, [0]=%17)
+  %19 = shufflevector <3 x half> %18, <3 x half> undef, <3 x i32> zeroinitializer
+  %20 = %19 * %3
+  %22 = s_LightingInfo.lightDirection  // <3 x float> @16
+  %23 = cast<air.convert.f.v3f16.f.v3f32>(%22)
+  %25 = s_LightingInfo.nightMode  // float @192
+  %26 = fptrunc float %25 to half
+  %27 = ins(undef, [0]=%26)
+  %28 = shufflevector <3 x half> %27, <3 x half> undef, <3 x i32> zeroinitializer
+  %29 = mix(%23, <half 0, half 0, half -1>, %28)
+  %30 = dot(%20, %29)
+  %31 = %30 * 0.5
+  %32 = %31 + 0.5
+  %33 = %32 * %32
+  %34 = %2[0]
+  %35 = ins(undef, [0]=%34)
+  %36 = %2[1]
+  %37 = -%36
+  %38 = ins(%35, [1]=%37)
+  %39 = %38 * splat (float 5.000000e-01)
+  %40 = %39 + splat (float 5.000000e-01)
+  %41 = sample_texture_2d.v4f32(readonly captures(none) %12, readonly captures(none) @__air_sampler_state.1, %40, true, zeroinitializer, false, 0.000000e+00, 0.000000e+00, 0)
+  %42 = %41.f0
+  %43 = %42[0]
+  %44 = %2[2]
+  %45 = %43 olt %44
+  %46 = %45 ? 0.000000e+00 : 1.000000e+00
+  %47 = %42[1]
+  %48 = %43 * %43
+  %49 = %47 - %48
+  %50 = fmax(2.000000e-07, %49)
+  %51 = %44 - %43
+  %52 = %51 * %51
+  %53 = %52 + %50
+  %54 = %50 / %53
+  %55 = fmax(%46, %54)
+  %56 = saturate(%55)
+  %57 = mix(%56, 1.000000e+00, 0.2)
+  %58 = fptrunc float %57 to half
+  %59 = %6[2]
+  %61 = s_LightingInfo.handShadowHeight1  // float @48
+  %62 = -%61
+  %63 = %59 ogt %62
+  br i1 %63, label %64, label %108
+
+64:
+  %65 = shufflevector <3 x float> %6, <3 x float> undef, <2 x i32> <i32 0, i32 1>
+  %66 = shufflevector <3 x half> %29, <3 x half> undef, <2 x i32> <i32 0, i32 1>
+  %67 = cast<air.convert.f.v2f32.f.v2f16>(%66)
+  %68 = %61 + %59
+  %69 = ins(undef, [0]=%68)
+  %70 = shufflevector <2 x float> %69, <2 x float> undef, <2 x i32> zeroinitializer
+  %71 = %67 * %70
+  %72 = %29[2]
+  %73 = fabs(%72)
+  %74 = fpext half %73 to float
+  %75 = ins(undef, [0]=%74)
+  %76 = shufflevector <2 x float> %75, <2 x float> undef, <2 x i32> zeroinitializer
+  %77 = %71 / %76
+  %79 = s_LightingInfo.handShadowStart1  // <2 x float> @32
+  %81 = s_LightingInfo.handShadowEnd1  // <2 x float> @40
+  %82 = %81 - %79
+  %83 = %65 - %79
+  %84 = %83 + %77
+  %85 = dot(%84, %82)
+  %86 = dot(%82, %82)
+  %87 = %85 / %86
+  %88 = clamp(%87, 0.000000e+00, 1.000000e+00)
+  %89 = ins(undef, [0]=%88)
+  %90 = shufflevector <2 x float> %89, <2 x float> undef, <2 x i32> zeroinitializer
+  %91 = %90 * %82
+  %92 = %84 - %91
+  %93 = dot(%92, %92)
+  %94 = sqrt(%93)
+  %95 = fpext half %58 to float
+  %97 = s_LightingInfo.handShadowRadius1  // float @52
+  %98 = %97 + %94
+  %99 = %97 * 3.500000e+00
+  %100 = %98 / %99
+  %101 = clamp(%100, 0.000000e+00, 1.000000e+00)
+  %102 = %101 * 2.000000e+00
+  %103 = 3.000000e+00 - %102
+  %104 = %101 * %101
+  %105 = %104 * %95
+  %106 = %105 * %103
+  %107 = fptrunc float %106 to half
+  br label %108
+
+108:
+  %109 = phi(half [ %107, %64 ], [ %58, %15 ])
+  %111 = s_Material.subsurfaceStrength  // float @4
+  %112 = %111 ogt 0.000000e+00
+  %113 = shufflevector <3 x float> %6, <3 x float> undef, <2 x i32> <i32 0, i32 1>
+  br i1 %112, label %114, label %201
+
+114:
+  %116 = s_HandGeometryInfo.handStart  // <2 x float> @0
+  %118 = s_HandGeometryInfo.handEnd  // <2 x float> @8
+  %119 = %118 - %116
+  %120 = %113 - %116
+  %121 = dot(%120, %119)
+  %122 = dot(%119, %119)
+  %123 = %121 / %122
+  %124 = clamp(%123, 0.000000e+00, 1.000000e+00)
+  %125 = ins(undef, [0]=%124)
+  %126 = shufflevector <2 x float> %125, <2 x float> undef, <2 x i32> zeroinitializer
+  %127 = %126 * %119
+  %128 = %120 - %127
+  %129 = dot(%128, %128)
+  %130 = sqrt(%129)
+  %131 = dot(%113, %116)
+  %132 = dot(%116, %116)
+  %133 = %131 / %132
+  %134 = clamp(%133, 0.000000e+00, 1.000000e+00)
+  %135 = ins(undef, [0]=%134)
+  %136 = shufflevector <2 x float> %135, <2 x float> undef, <2 x i32> zeroinitializer
+  %137 = %136 * %116
+  %138 = %113 - %137
+  %139 = dot(%138, %138)
+  %140 = sqrt(%139)
+  %141 = dot(%113, %113)
+  %142 = sqrt(%141)
+  %143 = fmin(%130, %140)
+  %144 = fmin(%143, %142)
+  %145 = dfdx.f32(%144)
+  %146 = ins(undef, [0]=%145)
+  %147 = dfdy.f32(%144)
+  %148 = ins(%146, [1]=%147)
+  %149 = dot(%148, %148)
+  %150 = rsqrt(%149)
+  %151 = ins(undef, [0]=%150)
+  %152 = shufflevector <2 x float> %151, <2 x float> undef, <2 x i32> zeroinitializer
+  %153 = %152 * %148
+  %154 = fpext half %109 to float
+  %156 = s_HandGeometryInfo.handRadius  // float @16
+  %157 = %156 * 2.500000e-01
+  %158 = %144 - %157
+  %159 = %156 * 7.500000e-01
+  %160 = %158 / %159
+  %161 = clamp(%160, 0.000000e+00, 1.000000e+00)
+  %162 = %161 * 2.000000e+00
+  %163 = 3.000000e+00 - %162
+  %164 = %29[0]
+  %165 = fpext half %164 to float
+  %166 = ins(undef, [0]=%165)
+  %167 = %29[1]
+  %168 = -%167
+  %169 = fpext half %168 to float
+  %170 = ins(%166, [1]=%169)
+  %171 = dot(%153, %170)
+  %172 = saturate(%171)
+  %173 = %162 * %154
+  %174 = %173 * %161
+  %175 = %174 * %163
+  %176 = %175 * %172
+  %177 = fptrunc float %176 to half
+  %178 = shufflevector <3 x half> <half undef, half undef, half 0>, <3 x half> %29, <3 x i32> <i32 5, i32 5, i32 2>
+  %179 = dot(%20, %178)
+  %180 = saturate(%179)
+  %181 = fpext half %180 to float
+  %182 = %181 * 0.4
+  %183 = fptrunc float %182 to half
+  %184 = %183 + %177
+  %185 = %184 * 0.5
+  %186 = shufflevector <3 x float> %6, <3 x float> undef, <2 x i32> <i32 0, i32 1>
+  %187 = shufflevector <3 x float> %6, <3 x float> undef, <2 x i32> <i32 2, i32 2>
+  %188 = shufflevector <3 x half> %4, <3 x half> undef, <2 x i32> <i32 0, i32 1>
+  %189 = cast<air.convert.f.v2f32.f.v2f16>(%188)
+  %190 = %189 * %187
+  %191 = %190 + %186
+  %192 = %191[1]
+  %193 = -%192
+  %194 = ins(%191, [1]=%193)
+  %195 = %194 * splat (float 0.01388889)
+  %196 = %195 + splat (float 5.000000e-01)
+  %197 = sample_texture_2d.v4f16(readonly captures(none) %14, readonly captures(none) @__air_sampler_state, %196, true, zeroinitializer, false, 0.000000e+00, 0.000000e+00, 0)
+  %198 = %197.f0
+  %199 = shufflevector <4 x half> %198, <4 x half> undef, <3 x i32> <i32 0, i32 1, i32 2>
+  %200 = dot(<half 0.3000488, half 0.5898438, half 0.1099854>, %199)
+  br label %201
+
+201:
+  %202 = phi(half [ %200, %114 ], [ half 0, %108 ])
+  %203 = phi(half [ %185, %114 ], [ half 0, %108 ])
+  %204 = cast<air.convert.f.v3f32.f.v3f16>(%20)
+  %205 = sample_texture_cube.v4f16(readonly captures(none) %13, readonly captures(none) @__air_sampler_state, %204, false, 0.000000e+00, 0.000000e+00, 0)
+  %206 = %205.f0
+  %207 = %206[0]
+  %208 = fpext half %207 to float
+  %209 = %208 * 0.3
+  %210 = fptrunc float %209 to half
+  %211 = ins(undef, [0]=%210)
+  %212 = shufflevector <3 x half> %211, <3 x half> undef, <3 x i32> zeroinitializer
+  %214 = s_Material.albedo  // <3 x float> @16
+  %215 = cast<air.convert.f.v3f16.f.v3f32>(%214)
+  %217 = s_Material.transmissionFactor  // float @32
+  %218 = fptrunc float %217 to half
+  %219 = %202 * %218
+  %221 = s_Material.diffuseFactor  // float @36
+  %222 = fptrunc float %221 to half
+  %223 = 1.150391 - %222
+  %224 = fmin(%219, %223)
+  %225 = shufflevector <3 x half> %29, <3 x half> undef, <2 x i32> <i32 0, i32 1>
+  %226 = cast<air.convert.f.v2f32.f.v2f16>(%225)
+  %227 = %61 + %59
+  %228 = ins(undef, [0]=%227)
+  %229 = shufflevector <2 x float> %228, <2 x float> undef, <2 x i32> zeroinitializer
+  %230 = %29[2]
+  %231 = fabs(%230)
+  %232 = fpext half %231 to float
+  %233 = ins(undef, [0]=%232)
+  %234 = shufflevector <2 x float> %233, <2 x float> undef, <2 x i32> zeroinitializer
+  %236 = s_LightingInfo.handShadowStart1  // <2 x float> @32
+  %238 = s_LightingInfo.handShadowEnd1  // <2 x float> @40
+  %239 = %238 - %236
+  %240 = -%226
+  %241 = %229 * %240
+  %242 = %241 / %234
+  %243 = %113 - %236
+  %244 = %243 + %242
+  %245 = dot(%244, %239)
+  %246 = dot(%239, %239)
+  %247 = %245 / %246
+  %248 = clamp(%247, 0.000000e+00, 1.000000e+00)
+  %249 = ins(undef, [0]=%248)
+  %250 = shufflevector <2 x float> %249, <2 x float> undef, <2 x i32> zeroinitializer
+  %251 = %250 * %239
+  %252 = %244 - %251
+  %253 = dot(%252, %252)
+  %254 = sqrt(%253)
+  %255 = %254 * 0.3333333
+  %256 = 1.000000e+00 - %255
+  %257 = saturate(%256)
+  %258 = fptrunc float %257 to half
+  %259 = %258 * %258
+  %261 = s_LightingInfo.handGlowStrength1  // float @56
+  %262 = fptrunc float %261 to half
+  %263 = %259 * %262
+  %264 = ins(undef, [0]=%263)
+  %265 = shufflevector <3 x half> %264, <3 x half> undef, <3 x i32> zeroinitializer
+  %267 = s_LightingInfo.handGlowColor1  // <3 x float> @64
+  %268 = cast<air.convert.f.v3f16.f.v3f32>(%267)
+  %269 = 1.5 / %8
+  %270 = saturate(%269)
+  %271 = %8 ogt 0
+  br i1 %271, label %272, label %305
+
+272:
+  %274 = s_HandGeometryInfo.centerRadius  // float @24
+  %275 = fptrunc float %274 to half
+  %277 = s_HandGeometryInfo.handRadius  // float @16
+  %278 = fptrunc float %277 to half
+  %279 = %278 * %8
+  %280 = %279 - %278
+  %281 = %280 * 2
+  %282 = fmin(%281, %278)
+  %283 = %7[0]
+  %284 = fabs(%283)
+  %285 = %282 - %279
+  %286 = %285 + %284
+  %287 = %286 / %282
+  %288 = clamp(%287, 0, 1)
+  %289 = %288 * %288
+  %290 = %288 * 2
+  %291 = 3 - %290
+  %292 = %289 * %291
+  %293 = 1 - %292
+  %294 = shufflevector <3 x half> %7, <3 x half> undef, <2 x i32> <i32 0, i32 1>
+  %295 = dot(%294, %294)
+  %296 = sqrt(%295)
+  %297 = %296 - %275
+  %298 = %297 * 5
+  %299 = clamp(%298, 0, 1)
+  %300 = %299 * %299
+  %301 = %299 * 2
+  %302 = 3 - %301
+  %303 = %300 * %302
+  %304 = mix(1, %293, %303)
+  br label %305
+
+305:
+  %306 = phi(half [ %304, %272 ], [ half 1, %201 ])
+  %307 = %306 * %270
+  %308 = %25 ogt 0.000000e+00
+  br i1 %112, label %309, label %352
+
+309:
+  br i1 %308, label %310, label %315
+
+310:
+  %311 = mix(%212, zeroinitializer, %28)
+  %312 = mix(%33, 0, %26)
+  %313 = mix(%224, 0, %26)
+  %314 = mix(%203, 0, %26)
+  br label %315
+
+315:
+  %316 = phi(<3 x half> [ %311, %310 ], [ %212, %309 ])
+  %317 = phi(half [ %313, %310 ], [ %224, %309 ])
+  %318 = phi(half [ %314, %310 ], [ %203, %309 ])
+  %319 = phi(half [ %312, %310 ], [ %33, %309 ])
+  %321 = s_Material.emissiveFactor  // float @64
+  %322 = fptrunc float %321 to half
+  %323 = ins(undef, [0]=%322)
+  %324 = shufflevector <3 x half> %323, <3 x half> undef, <3 x i32> zeroinitializer
+  %326 = s_Material.emissive  // <3 x float> @48
+  %327 = cast<air.convert.f.v3f16.f.v3f32>(%326)
+  %328 = %324 * %327
+  %329 = %109 * %222
+  %330 = %329 * %319
+  %331 = ins(undef, [0]=%330)
+  %332 = fpext half %318 to float
+  %333 = %111 * %332
+  %334 = fptrunc float %333 to half
+  %335 = ins(undef, [0]=%334)
+  %336 = %331 + %335
+  %337 = shufflevector <3 x half> %336, <3 x half> undef, <3 x i32> zeroinitializer
+  %338 = %337 + %316
+  %340 = s_LightingInfo.lightColor  // <3 x float> @0
+  %341 = cast<air.convert.f.v3f16.f.v3f32>(%340)
+  %342 = %338 * %341
+  %343 = ins(undef, [0]=%317)
+  %344 = shufflevector <3 x half> %343, <3 x half> undef, <3 x i32> zeroinitializer
+  %345 = %265 * %268
+  %346 = %344 + %345
+  %347 = %346 + %342
+  %348 = %347 * %215
+  %349 = %348 + %328
+  %350 = shufflevector <3 x half> %349, <3 x half> undef, <4 x i32> <i32 0, i32 1, i32 2, i32 undef>
+  %351 = ins(%350, [3]=%307)
+  br label %394
+
+352:
+  br i1 %308, label %353, label %356
+
+353:
+  %354 = mix(%212, zeroinitializer, %28)
+  %355 = mix(%33, 0, %26)
+  br label %356
+
+356:
+  %357 = phi(<3 x half> [ %354, %353 ], [ %212, %352 ])
+  %358 = phi(half [ %355, %353 ], [ %33, %352 ])
+  %360 = s_Material.emissiveFactor  // float @64
+  %361 = %360 ogt 0.000000e+00
+  br i1 %361, label %362, label %373
+
+362:
+  %363 = fptrunc float %360 to half
+  %364 = fpext half %363 to float
+  %365 = %221 * %364
+  %366 = fptrunc float %365 to half
+  %367 = ins(undef, [0]=%366)
+  %368 = shufflevector <3 x half> %367, <3 x half> undef, <3 x i32> zeroinitializer
+  %370 = s_Material.emissive  // <3 x float> @48
+  %371 = cast<air.convert.f.v3f16.f.v3f32>(%370)
+  %372 = %371 * %368
+  br label %379
+
+373:
+  %375 = s_LightingInfo.handsEmissiveGlowColor  // <3 x float> @176
+  %376 = cast<air.convert.f.v3f16.f.v3f32>(%375)
+  %377 = %376 * %215
+  %378 = mix(zeroinitializer, %377, %28)
+  br label %379
+
+379:
+  %380 = phi(<3 x half> [ %372, %362 ], [ %378, %373 ])
+  %381 = %109 * %222
+  %382 = %381 * %358
+  %383 = ins(undef, [0]=%382)
+  %384 = shufflevector <3 x half> %383, <3 x half> undef, <3 x i32> zeroinitializer
+  %385 = %384 + %357
+  %386 = %385 * %215
+  %388 = s_LightingInfo.lightColor  // <3 x float> @0
+  %389 = cast<air.convert.f.v3f16.f.v3f32>(%388)
+  %390 = %386 * %389
+  %391 = %390 + %380
+  %392 = shufflevector <3 x half> %391, <3 x half> undef, <4 x i32> <i32 0, i32 1, i32 2, i32 undef>
+  %393 = ins(%392, [3]=%307)
+  br label %394
+
+394:
+  %395 = phi(<4 x half> [ %351, %315 ], [ %393, %379 ])
+  %396 = insertvalue <{ <4 x half> }> undef, <4 x half> %395, 0
+  ret <{ <4 x half> }> %396

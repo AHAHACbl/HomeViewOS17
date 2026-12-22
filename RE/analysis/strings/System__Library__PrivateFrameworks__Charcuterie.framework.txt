@@ -1,0 +1,59 @@
+# Bundle: System/Library/PrivateFrameworks/Charcuterie.framework
+# Files: Localizable.strings
+# Keys: 43
+%@
+%@ = %1$@
+%2$@
+%@%@ = %1$@%2$@
+%@, %@ = %1$@, %2$@
+AFTERNOON1_GREETING_%@ = Good Afternoon,
+%@
+AFTERNOON2_GREETING_%@ = Good Afternoon,
+%@
+APP_UNAVAILABLE_DETAIL = This app uses features that are not available on %1$@.
+APP_UNAVAILABLE_TITLE = App Unavailable
+Ask Siri = Ask Siri
+CF_NOTIFICATION_OK = OK
+DRAWER_STYLE_EDITOR_COLORSCHEME_ALWAYS = Always
+DRAWER_STYLE_EDITOR_COLORSCHEME_AUTO = Auto
+DRAWER_STYLE_EDITOR_COLORSCHEME_DARK = Dark
+DRAWER_STYLE_EDITOR_COLORSCHEME_LIGHT = Light
+DRAWER_STYLE_EDITOR_TAB_CLEAR = Clear
+DRAWER_STYLE_EDITOR_TAB_DARK = Dark
+DRAWER_STYLE_EDITOR_TAB_DEFAULT = Default
+DRAWER_STYLE_EDITOR_TAB_TINTED = Tinted
+DRAWER_VIEW_ADD_WIDGET = Add Widget
+DRAWER_VIEW_CUSTOMIZE = Customize
+DRAWER_VIEW_DONE = Done
+DRAWER_VIEW_EDIT = Edit
+EVENING1_GREETING_%@ = Good Evening,
+%@
+EVENING2_GREETING_%@ = Good Evening,
+%@
+HOME_SCREEN_EDITING_IDENTIFICATION_REQUIRED = Confirm Your Identity to Edit Home Screen
+HOME_SCREEN_EDITING_UNRECOGNIZED_USER = Recognition Required to Edit Home Screen
+MIDNIGHT_GREETING_%@ = Good Evening,
+%@
+MORNING1_GREETING_%@ = Good Morning,
+%@
+MORNING2_GREETING_%@ = Good Morning,
+%@
+NIGHT1_GREETING_%@ = Good Evening,
+%@
+NIGHT2_GREETING_%@ = Good Evening,
+%@
+NOON_GREETING_%@ = Good Afternoon,
+%@
+Swipe up to begin = Swipe up to begin
+UNKNOWN_GREETING_%@ = Hello,
+%@
+USER_PROFILE = User Profile
+WIDGET_GRID_VIEW_ADD_WIDGET = Touch and Hold to Add Widgets
+WIDGET_GRID_VIEW_CANCEL = Cancel
+WIDGET_GRID_VIEW_REMOVE = Remove
+WIDGET_GRID_VIEW_REMOVE_%@_APP = Remove “%@”?
+WIDGET_GRID_VIEW_REMOVE_%@_WIDGET = Remove “%@” Widget?
+WIDGET_GRID_VIEW_REMOVE_APP_MESSAGE = This app will be removed from your Home Screen and widgets. You can manage which apps appear for you in Apps settings.
+WIDGET_GRID_VIEW_REMOVE_WIDGET_MESSAGE = Removing this widget will not delete any apps or data.
+WIDGET_GRID_VIEW_REMOVE_WIDGET_STACK = Remove Stack?
+WIDGET_STACK_SMART_ROTATE = Smart Rotate

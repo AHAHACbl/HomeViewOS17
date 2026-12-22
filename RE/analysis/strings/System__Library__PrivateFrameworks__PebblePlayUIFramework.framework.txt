@@ -1,0 +1,34 @@
+# Bundle: System/Library/PrivateFrameworks/PebblePlayUIFramework.framework
+# Files: Localizable.strings
+# Keys: 31
+ = 
+%@ %@ = %1$@ %2$@
+%lldm = %lldm
+%llds = %llds
+App Unavailable = App Unavailable
+App not compatible = App not compatible
+Ask Siri to Play Audio = Ask Siri to Play Audio
+Bookmarks = Bookmarks
+Contacts = Contacts
+Downloads = Downloads
+Favorites = Favorites
+Featured = Featured
+History = History
+Loading... = Loading…
+More = More
+Most Recent = Most Recent
+Most Viewed = Most Viewed
+OK = OK
+Personal Content Unavailable = Personal Content Unavailable
+Recents = Recents
+Search = Search
+Software Update Required = Software Update Required
+The organization or person managing your %@ doesn’t allow personal content on a %@. = The organization or person managing your %1$@ doesn’t allow personal content on a %2$@.
+This app is not available when an iPad is set as your primary device. You can manage which device is used as your primary device in Find My settings. = This app is not available when an iPad is set as your primary device. You can manage which device is used as your primary device in Find My settings.
+Top Rated = Top Rated
+Unable to Play Media = Unable to Play Media
+Unknown = Unknown
+Update to the latest software avaliable to use this app. = Update to the latest software avaliable to use this app.
+You can try again later. = You can try again later.
+You'll need to update this app to its latest version on %@. = You'll need to update this app to its latest version on %@.
+You'll need to update your primary iPhone to the latest version of iOS = You’ll need to update your primary iPhone to the latest version of iOS

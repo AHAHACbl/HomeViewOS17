@@ -1,0 +1,1180 @@
+[
+ {
+  "bundle": "Applications/Home.app/Extensions/CameraFace.appex",
+  "bundleIdentifier": "com.apple.Home.CameraFace",
+  "displayName": "Home Cameras",
+  "englishStringCount": 11,
+  "extensionPoint": "com.apple.posterkit.provider",
+  "looks": [],
+  "posterRoles": []
+ },
+ {
+  "bundle": "Applications/Home.app/Extensions/HomeFace.appex",
+  "bundleIdentifier": "com.apple.Home.HomeFace",
+  "displayName": "Home Modular",
+  "englishStringCount": 90,
+  "extensionPoint": "com.apple.posterkit.provider",
+  "looks": [],
+  "posterRoles": [],
+  "staticDescriptors": {
+   "default-installer-color-0": {
+    "displayNameKey": "Home Modular",
+    "posterData": {
+     "background": "material1",
+     "colorLook": {
+      "glass": {}
+     },
+     "items": [
+      {
+       "identifier": "93B16B4A-97FE-41D8-9C0D-F1C72729C2EC",
+       "type": {
+        "placeholder": {}
+       }
+      },
+      {
+       "identifier": "93B16B4A-97FE-41D8-9C0D-F1C72729C2EC",
+       "type": {
+        "placeholder": {}
+       }
+      },
+      {
+       "identifier": "93B16B4A-97FE-41D8-9C0D-F1C72729C2EC",
+       "type": {
+        "placeholder": {}
+       }
+      },
+      {
+       "identifier": "93B16B4A-97FE-41D8-9C0D-F1C72729C2EC",
+       "type": {
+        "placeholder": {}
+       }
+      },
+      {
+       "identifier": "93B16B4A-97FE-41D8-9C0D-F1C72729C2EC",
+       "type": {
+        "placeholder": {}
+       }
+      },
+      {
+       "identifier": "93B16B4A-97FE-41D8-9C0D-F1C72729C2EC",
+       "type": {
+        "placeholder": {}
+       }
+      },
+      {
+       "identifier": "93B16B4A-97FE-41D8-9C0D-F1C72729C2EC",
+       "type": {
+        "placeholder": {}
+       }
+      },
+      {
+       "identifier": "93B16B4A-97FE-41D8-9C0D-F1C72729C2EC",
+       "type": {
+        "placeholder": {}
+       }
+      },
+      {
+       "identifier": "93B16B4A-97FE-41D8-9C0D-F1C72729C2EC",
+       "type": {
+        "placeholder": {}
+       }
+      }
+     ],
+     "overrideColorScheme": "automatic",
+     "style": "threeColumnSixItems",
+     "version": 1.2
+    },
+    "role": "PRPosterRoleAmbient"
+   },
+   "default-installer-color-1": {
+    "displayNameKey": "Home Modular",
+    "posterData": {
+     "background": "material1",
+     "colorLook": {
+      "glass": {}
+     },
+     "items": [
+      {
+       "identifier": "F374C5BB-19DE-4A8A-945A-A244D29D225F",
+       "type": {
+        "placeholder": {}
+       }
+      },
+      {
+       "identifier": "F374C5BB-19DE-4A8A-945A-A244D29D225F",
+       "type": {
+        "placeholder": {}
+       }
+      },
+      {
+       "identifier": "F374C5BB-19DE-4A8A-945A-A244D29D225F",
+       "type": {
+        "placeholder": {}
+       }
+      },
+      {
+       "identifier": "F374C5BB-19DE-4A8A-945A-A244D29D225F",
+       "type": {
+        "placeholder": {}
+       }
+      },
+      {
+       "identifier": "F374C5BB-19DE-4A8A-945A-A244D29D225F",
+       "type": {
+        "placeholder": {}
+       }
+      },
+      {
+       "identifier": "F374C5BB-19DE-4A8A-945A-A244D29D225F",
+       "type": {
+        "placeholder": {}
+       }
+      },
+      {
+       "identifier": "F374C5BB-19DE-4A8A-945A-A244D29D225F",
+       "type": {
+        "placeholder": {}
+       }
+      },
+      {
+       "identifier": "F374C5BB-19DE-4A8A-945A-A244D29D225F",
+       "type": {
+        "placeholder": {}
+       }
+      },
+      {
+       "identifier": "F374C5BB-19DE-4A8A-945A-A244D29D225F",
+       "type": {
+        "placeholder": {}
+       }
+      }
+     ],
+     "overrideColorScheme": "automatic",
+     "style": "threeColumnSixItems",
+     "version": 1.2
+    },
+    "role": "PRPosterRoleAmbient"
+   },
+   "default-installer-color-2": {
+    "displayNameKey": "Home Modular",
+    "posterData": {
+     "background": "material2",
+     "colorLook": {
+      "glass": {}
+     },
+     "items": [
+      {
+       "identifier": "F74A64C9-0613-4543-88D0-B66BFE4CA86A",
+       "type": {
+        "placeholder": {}
+       }
+      },
+      {
+       "identifier": "F74A64C9-0613-4543-88D0-B66BFE4CA86A",
+       "type": {
+        "placeholder": {}
+       }
+      },
+      {
+       "identifier": "F74A64C9-0613-4543-88D0-B66BFE4CA86A",
+       "type": {
+        "placeholder": {}
+       }
+      },
+      {
+       "identifier": "F74A64C9-0613-4543-88D0-B66BFE4CA86A",
+       "type": {
+        "placeholder": {}
+       }
+      },
+      {
+       "identifier": "F74A64C9-0613-4543-88D0-B66BFE4CA86A",
+       "type": {
+        "placeholder": {}
+       }
+      },
+      {
+       "identifier": "F74A64C9-0613-4543-88D0-B66BFE4CA86A",
+       "type": {
+        "placeholder": {}
+       }
+      },
+      {
+       "identifier": "F74A64C9-0613-4543-88D0-B66BFE4CA86A",
+       "type": {
+        "placeholder": {}
+       }
+      },
+      {
+       "identifier": "F74A64C9-0613-4543-88D0-B66BFE4CA86A",
+       "type": {
+        "placeholder": {}
+       }
+      },
+      {
+       "identifier": "F74A64C9-0613-4543-88D0-B66BFE4CA86A",
+       "type": {
+        "placeholder": {}
+       }
+      }
+     ],
+     "overrideColorScheme": "automatic",
+     "style": "threeColumnSixItems",
+     "version": 1.2
+    },
+    "role": "PRPosterRoleAmbient"
+   },
+   "default-installer-color-3": {
+    "displayNameKey": "Home Modular",
+    "posterData": {
+     "background": "material4",
+     "colorLook": {
+      "glass": {}
+     },
+     "items": [
+      {
+       "identifier": "C75BA723-DAD4-45E2-8648-1BCE2E5EF326",
+       "type": {
+        "placeholder": {}
+       }
+      },
+      {
+       "identifier": "C75BA723-DAD4-45E2-8648-1BCE2E5EF326",
+       "type": {
+        "placeholder": {}
+       }
+      },
+      {
+       "identifier": "C75BA723-DAD4-45E2-8648-1BCE2E5EF326",
+       "type": {
+        "placeholder": {}
+       }
+      },
+      {
+       "identifier": "C75BA723-DAD4-45E2-8648-1BCE2E5EF326",
+       "type": {
+        "placeholder": {}
+       }
+      },
+      {
+       "identifier": "C75BA723-DAD4-45E2-8648-1BCE2E5EF326",
+       "type": {
+        "placeholder": {}
+       }
+      },
+      {
+       "identifier": "C75BA723-DAD4-45E2-8648-1BCE2E5EF326",
+       "type": {
+        "placeholder": {}
+       }
+      },
+      {
+       "identifier": "C75BA723-DAD4-45E2-8648-1BCE2E5EF326",
+       "type": {
+        "placeholder": {}
+       }
+      },
+      {
+       "identifier": "C75BA723-DAD4-45E2-8648-1BCE2E5EF326",
+       "type": {
+        "placeholder": {}
+       }
+      },
+      {
+       "identifier": "C75BA723-DAD4-45E2-8648-1BCE2E5EF326",
+       "type": {
+        "placeholder": {}
+       }
+      }
+     ],
+     "overrideColorScheme": "automatic",
+     "style": "threeColumnSixItems",
+     "version": 1.2
+    },
+    "role": "PRPosterRoleAmbient"
+   },
+   "default-installer-color-4": {
+    "displayNameKey": "Home Modular",
+    "posterData": {
+     "background": "material3",
+     "colorLook": {
+      "glass": {}
+     },
+     "items": [
+      {
+       "identifier": "EC55179E-6D7B-4AE5-8FC1-7EAF0DE85A2D",
+       "type": {
+        "placeholder": {}
+       }
+      },
+      {
+       "identifier": "EC55179E-6D7B-4AE5-8FC1-7EAF0DE85A2D",
+       "type": {
+        "placeholder": {}
+       }
+      },
+      {
+       "identifier": "EC55179E-6D7B-4AE5-8FC1-7EAF0DE85A2D",
+       "type": {
+        "placeholder": {}
+       }
+      },
+      {
+       "identifier": "EC55179E-6D7B-4AE5-8FC1-7EAF0DE85A2D",
+       "type": {
+        "placeholder": {}
+       }
+      },
+      {
+       "identifier": "EC55179E-6D7B-4AE5-8FC1-7EAF0DE85A2D",
+       "type": {
+        "placeholder": {}
+       }
+      },
+      {
+       "identifier": "EC55179E-6D7B-4AE5-8FC1-7EAF0DE85A2D",
+       "type": {
+        "placeholder": {}
+       }
+      },
+      {
+       "identifier": "EC55179E-6D7B-4AE5-8FC1-7EAF0DE85A2D",
+       "type": {
+        "placeholder": {}
+       }
+      },
+      {
+       "identifier": "EC55179E-6D7B-4AE5-8FC1-7EAF0DE85A2D",
+       "type": {
+        "placeholder": {}
+       }
+      },
+      {
+       "identifier": "EC55179E-6D7B-4AE5-8FC1-7EAF0DE85A2D",
+       "type": {
+        "placeholder": {}
+       }
+      }
+     ],
+     "overrideColorScheme": "automatic",
+     "style": "threeColumnSixItems",
+     "version": 1.2
+    },
+    "role": "PRPosterRoleAmbient"
+   }
+  }
+ },
+ {
+  "bundle": "Applications/CalendarPebble.app/Extensions/CalendarPosterExtension.appex",
+  "bundleIdentifier": "com.apple.CalendarPebble.CalendarPosterExtension",
+  "displayName": "Calendar",
+  "englishStringCount": 1,
+  "extensionPoint": "com.apple.posterkit.provider",
+  "looks": [],
+  "posterRoles": [],
+  "staticDescriptors": {
+   "default-color-1": {
+    "displayNameKey": "CALENDAR_TITLE",
+    "posterData": {
+     "background": "dynamic",
+     "header": {
+      "dateFormat": {
+       "_0": {
+        "format": "E h:mm",
+        "title": "Day and Time"
+       }
+      }
+     },
+     "look": {
+      "colors": [],
+      "customIdentifier": "Red-Blue",
+      "typeIdentifier": "uncustomizable"
+     },
+     "numerals": "arabic",
+     "style": "month",
+     "typeface": "newYork",
+     "version": 1
+    },
+    "role": "PRPosterRoleAmbient"
+   },
+   "default-color-2": {
+    "displayNameKey": "CALENDAR_TITLE",
+    "posterData": {
+     "background": "dynamic",
+     "header": {
+      "dateFormat": {
+       "_0": {
+        "format": "E h:mm",
+        "title": "Day and Time"
+       }
+      }
+     },
+     "look": {
+      "colors": [],
+      "customIdentifier": "Neon-Blue",
+      "typeIdentifier": "uncustomizable"
+     },
+     "numerals": "arabic",
+     "style": "month",
+     "typeface": "soft",
+     "version": 1
+    },
+    "role": "PRPosterRoleAmbient"
+   },
+   "default-color-3": {
+    "displayNameKey": "CALENDAR_TITLE",
+    "posterData": {
+     "background": "dynamic",
+     "header": {
+      "dateFormat": {
+       "_0": {
+        "format": "E h:mm",
+        "title": "Day and Time"
+       }
+      }
+     },
+     "look": {
+      "colors": [],
+      "customIdentifier": "Blue-Orange",
+      "typeIdentifier": "uncustomizable"
+     },
+     "numerals": "arabic",
+     "style": "month",
+     "typeface": "stencil",
+     "version": 1
+    },
+    "role": "PRPosterRoleAmbient"
+   },
+   "default-color-4": {
+    "displayNameKey": "CALENDAR_TITLE",
+    "posterData": {
+     "background": "dynamic",
+     "header": {
+      "dateFormat": {
+       "_0": {
+        "format": "E h:mm",
+        "title": "Day and Time"
+       }
+      }
+     },
+     "look": {
+      "colors": [],
+      "customIdentifier": "Orange-Purple",
+      "typeIdentifier": "uncustomizable"
+     },
+     "numerals": "arabic",
+     "style": "month",
+     "typeface": "newYork",
+     "version": 1
+    },
+    "role": "PRPosterRoleAmbient"
+   }
+  }
+ },
+ {
+  "bundle": "Applications/Weather.app/PlugIns/WeatherFace.appex",
+  "bundleIdentifier": "com.apple.weather.face",
+  "displayName": "Weather",
+  "englishStringCount": 41,
+  "extensionPoint": "com.apple.posterkit.provider",
+  "looks": [],
+  "posterRoles": [],
+  "staticDescriptors": {
+   "weather": {
+    "displayNameKey": "WEATHER_FACE_DESCRIPTOR",
+    "posterData": {
+     "complication": "automatic",
+     "style": "Complication",
+     "version": 0.1
+    },
+    "role": "PRPosterRoleAmbient"
+   }
+  }
+ },
+ {
+  "bundle": "System/Library/PrivateFrameworks/WatchFacesWallpaperSupport.framework/PlugIns/SnoopyPoster.appex",
+  "bundleIdentifier": "com.apple.WatchFacesWallpaperSupport.SnoopyPoster",
+  "displayName": "Snoopy",
+  "englishStringCount": 207,
+  "extensionPoint": "com.apple.posterkit.provider",
+  "looks": [
+   "Beach Teal",
+   "Blanket Blue",
+   "Campfire Orange",
+   "Doghouse Red",
+   "Great Pumpkin",
+   "Lucy Blue",
+   "Lunar Lavender",
+   "Newspaper",
+   "Peppermint Patty",
+   "Scout Green",
+   "Sunday Surprise",
+   "Sunset Pink",
+   "Violet Gray",
+   "Woodstock Yellow"
+  ],
+  "posterRoles": [],
+  "staticDescriptors": {
+   "default-color-1": {
+    "displayNameKey": "SNOOPY_TITLE",
+    "posterData": {
+     "background": "dynamic",
+     "header": {
+      "dateFormat": {
+       "_0": {
+        "format": "E h:mm",
+        "title": "Day/Time"
+       }
+      }
+     },
+     "look": "sundaySurprise",
+     "version": 1
+    },
+    "role": "PRPosterRoleAmbient"
+   },
+   "default-color-2": {
+    "displayNameKey": "SNOOPY_TITLE",
+    "posterData": {
+     "background": "dynamic",
+     "header": {
+      "dateFormat": {
+       "_0": {
+        "format": "E h:mm",
+        "title": "Day/Time"
+       }
+      }
+     },
+     "look": "sundaySurprise",
+     "version": 1
+    },
+    "role": "PRPosterRoleAmbient"
+   },
+   "default-color-3": {
+    "displayNameKey": "SNOOPY_TITLE",
+    "posterData": {
+     "background": "dynamic",
+     "header": {
+      "dateFormat": {
+       "_0": {
+        "format": "E h:mm",
+        "title": "Day/Time"
+       }
+      }
+     },
+     "look": "sundaySurprise",
+     "version": 1
+    },
+    "role": "PRPosterRoleAmbient"
+   },
+   "default-color-4": {
+    "displayNameKey": "SNOOPY_TITLE",
+    "posterData": {
+     "background": "dynamic",
+     "header": {
+      "dateFormat": {
+       "_0": {
+        "format": "E h:mm",
+        "title": "Day/Time"
+       }
+      }
+     },
+     "look": "sundaySurprise",
+     "version": 1
+    },
+    "role": "PRPosterRoleAmbient"
+   }
+  }
+ },
+ {
+  "bundle": "System/Library/PrivateFrameworks/ClockFacePosters.framework/PlugIns/DimensionalAnalogPosterExtension.appex",
+  "bundleIdentifier": "com.apple.ClockFacePosters.DimensionalAnalogPosterExtension",
+  "displayName": "Fade",
+  "englishStringCount": 69,
+  "extensionPoint": "com.apple.posterkit.provider",
+  "looks": [
+   "Anthracite background with space gray hands",
+   "Blue and midnight blue",
+   "Blue background with midnight blue hands",
+   "Blue background with sky blue hands",
+   "Blush and pomegranate",
+   "Blush background with pomegranate hands",
+   "Burnt umber background with light peach hands",
+   "Charcoal background with white hands",
+   "Cream and charcoal",
+   "Cream background with charcoal hands",
+   "Dark bronze background with pale yellow hands",
+   "Dark burgundy background with blush hands",
+   "Dark mauve background with light mauve hands",
+   "Dark moss green background with light sage green hands",
+   "Dark purple background with lavender hands",
+   "Dark sienna background with sienna hands",
+   "Dark spruce background with light eucalyptus hands",
+   "Evergreen background with mint hands",
+   "Graphite background with silver hands",
+   "Green and evergreen",
+   "Green background with evergreen hands",
+   "Hunter green background with mint hands",
+   "Lavender and purple",
+   "Lavender background with purple hands",
+   "Light eucalyptus and dark spruce",
+   "Light eucalyptus background with dark spruce hands",
+   "Light mauve and dark mauve",
+   "Light mauve background with dark mauve hands",
+   "Light peach and terracotta",
+   "Light peach background with terracotta hands",
+   "Light sage green and dark moss green",
+   "Light sage green background with dark moss green hands",
+   "Marigold and walnut",
+   "Marigold background with walnut hands",
+   "Midnight blue background with sky blue hands",
+   "Mint and hunter green",
+   "Mint background with hunter green hands",
+   "Mushroom background with starlight hands",
+   "Numerals",
+   "Orange and burnt umber",
+   "Orange background with burnt umber hands",
+   "Pale yellow and dark bronze",
+   "Pale yellow background with dark bronze hands",
+   "Pink and dark burgundy",
+   "Pink background with dark burgundy hands",
+   "Pomegranate background with blush hands",
+   "Purple and dark purple",
+   "Purple background with dark purple hands",
+   "Purple background with lavender hands",
+   "Red clay background with rose hands",
+   "Rose and red clay",
+   "Rose background with red clay hands",
+   "Sienna and dark sienna",
+   "Sienna background with dark sienna hands",
+   "Silver and graphite",
+   "Silver background with graphite hands",
+   "Sky blue and blue",
+   "Sky blue background with blue hands",
+   "Space gray and anthracite",
+   "Space gray background with anthracite hands",
+   "Starlight and mushroom",
+   "Starlight background with mushroom hands",
+   "Terracotta background with light peach hands",
+   "Ticks",
+   "Walnut background with pale yellow hands"
+  ],
+  "posterRoles": [],
+  "staticDescriptors": {
+   "default-color-1": {
+    "displayNameKey": "RESPONSIVE_ANALOG_CLOCK_TITLE",
+    "posterData": {
+     "background": "dynamic",
+     "deboss": {
+      "rawValue": 2
+     },
+     "layout": 0,
+     "look": "silver",
+     "version": 1
+    },
+    "role": "PRPosterRoleAmbient"
+   },
+   "default-color-2": {
+    "displayNameKey": "RESPONSIVE_ANALOG_CLOCK_TITLE",
+    "posterData": {
+     "background": "dynamic",
+     "deboss": {
+      "rawValue": 2
+     },
+     "layout": 0,
+     "look": "gray",
+     "version": 1
+    },
+    "role": "PRPosterRoleAmbient"
+   },
+   "default-color-3": {
+    "displayNameKey": "RESPONSIVE_ANALOG_CLOCK_TITLE",
+    "posterData": {
+     "background": "dynamic",
+     "deboss": {
+      "rawValue": 2
+     },
+     "layout": 0,
+     "look": "gold",
+     "version": 1
+    },
+    "role": "PRPosterRoleAmbient"
+   },
+   "default-color-4": {
+    "displayNameKey": "RESPONSIVE_ANALOG_CLOCK_TITLE",
+    "posterData": {
+     "background": "dynamic",
+     "deboss": {
+      "rawValue": 2
+     },
+     "layout": 0,
+     "look": "rosegold",
+     "version": 1
+    },
+    "role": "PRPosterRoleAmbient"
+   }
+  }
+ },
+ {
+  "bundle": "System/Library/PrivateFrameworks/ClockFacePosters.framework/PlugIns/SimpleClockPosterExtension.appex",
+  "bundleIdentifier": "com.apple.ClockFacePosters.SimpleClockPosterExtension",
+  "displayName": "SimpleClockPosterExtension",
+  "englishStringCount": 80,
+  "extensionPoint": "com.apple.posterkit.provider",
+  "looks": [
+   "Amber and dark khaki",
+   "Amber background with golden yellow hour marks",
+   "Black background with blue hour marks",
+   "Black background with celadon hour marks",
+   "Black background with fog hour marks",
+   "Black background with green hour marks",
+   "Black background with linen hour marks",
+   "Black background with orange hour marks",
+   "Black background with pink hour marks",
+   "Black background with purple hour marks",
+   "Black background with quartz hour marks",
+   "Black background with rose hour marks",
+   "Black background with sandstone hour marks",
+   "Black background with silver hour marks",
+   "Black background with space gray hour marks",
+   "Black background with starlight hour marks",
+   "Black background with yellow hour marks",
+   "Blue background with black hour marks",
+   "Blue background with sky blue hour marks",
+   "Blush background with pink hour marks",
+   "Burnt umber background with light peach hour marks",
+   "Burnt umber background with orange hour marks",
+   "Celadon background with black hour marks",
+   "Cerulean and dark mahogany",
+   "Cerulean background with dark mahogany hour marks",
+   "Classic",
+   "Dark burgundy background with blush hour marks",
+   "Dark burgundy background with pink hour marks",
+   "Dark khaki background with amber hour marks",
+   "Dark mahogany background with cerulean hour marks",
+   "Dark olive background with olive hour marks",
+   "Dark pine background with teal hour marks",
+   "Dark purple background with lavender hour marks",
+   "Dark purple background with purple hour marks",
+   "Evergreen background with green hour marks",
+   "Evergreen background with mint hour marks",
+   "Fog background with black hour marks",
+   "Green background with black hour marks",
+   "Green background with mint hour marks",
+   "Lavender background with purple hour marks",
+   "Light peach background with orange hour marks",
+   "Lilac and dark pine",
+   "Lilac background with dark pine hour marks",
+   "Linen background with black hour marks",
+   "Marigold background with pale yellow hour marks",
+   "Midnight blue background with blue hour marks",
+   "Midnight blue background with sky blue hour marks",
+   "Mint background with green hour marks",
+   "Modern",
+   "Numerals Dial",
+   "Numerals Large",
+   "Olive and dark olive",
+   "Olive background with light yellow hour marks",
+   "Orange background with black hour marks",
+   "Orange background with light peach hour marks",
+   "Pale yellow background with marigold hour marks",
+   "Pink background with black hour marks",
+   "Pink background with blush hour marks",
+   "Purple background with black hour marks",
+   "Purple background with lavender hour marks",
+   "Quartz background with black hour marks",
+   "Rose",
+   "Rose background with black hour marks",
+   "Sandstone background with black hour marks",
+   "Silver",
+   "Silver background with black hour marks",
+   "Sky blue background with blue hour marks",
+   "Space Gray",
+   "Space gray background with black hour marks",
+   "Starlight",
+   "Starlight background with black hour marks",
+   "Ticks",
+   "Ticks and Major Numerals",
+   "Walnut background with marigold hour marks",
+   "Walnut background with pale yellow hour marks",
+   "Yellow background with black hour marks"
+  ],
+  "posterRoles": [],
+  "staticDescriptors": {
+   "default-color-1": {
+    "displayNameKey": "ANALOG_CLOCK_TITLE",
+    "posterData": {
+     "background": "dynamic",
+     "dialStyle": "square",
+     "layout": "numeralsLarge",
+     "look": {
+      "colors": [
+       {
+        "identifier": "purple"
+       }
+      ],
+      "customIdentifier": "purple",
+      "typeIdentifier": "color"
+     },
+     "numerals": "arabic",
+     "primaryWidget": {
+      "dateFormat": {
+       "_0": {
+        "format": "h:mm:ss",
+        "title": "Digital Time"
+       }
+      }
+     },
+     "typeface": "soft",
+     "version": 1
+    },
+    "role": "PRPosterRoleAmbient"
+   },
+   "default-color-2": {
+    "displayNameKey": "ANALOG_CLOCK_TITLE",
+    "posterData": {
+     "background": "dynamic",
+     "dialStyle": "square",
+     "layout": "numeralsLarge",
+     "look": {
+      "colors": [
+       {
+        "identifier": "green"
+       }
+      ],
+      "customIdentifier": "green",
+      "typeIdentifier": "color"
+     },
+     "numerals": "arabic",
+     "primaryWidget": {
+      "dateFormat": {
+       "_0": {
+        "format": "h:mm:ss",
+        "title": "Digital Time"
+       }
+      }
+     },
+     "typeface": "soft",
+     "version": 1
+    },
+    "role": "PRPosterRoleAmbient"
+   },
+   "default-color-3": {
+    "displayNameKey": "ANALOG_CLOCK_TITLE",
+    "posterData": {
+     "background": "dynamic",
+     "dialStyle": "square",
+     "layout": "numeralsLarge",
+     "look": {
+      "colors": [
+       {
+        "identifier": "blue"
+       }
+      ],
+      "customIdentifier": "blue",
+      "typeIdentifier": "color"
+     },
+     "numerals": "arabic",
+     "primaryWidget": {
+      "dateFormat": {
+       "_0": {
+        "format": "h:mm:ss",
+        "title": "Digital Time"
+       }
+      }
+     },
+     "typeface": "soft",
+     "version": 1
+    },
+    "role": "PRPosterRoleAmbient"
+   },
+   "default-color-4": {
+    "displayNameKey": "ANALOG_CLOCK_TITLE",
+    "posterData": {
+     "background": "dynamic",
+     "dialStyle": "square",
+     "layout": "numeralsLarge",
+     "look": {
+      "colors": [
+       {
+        "identifier": "pink"
+       }
+      ],
+      "customIdentifier": "pink",
+      "typeIdentifier": "color"
+     },
+     "numerals": "arabic",
+     "primaryWidget": {
+      "dateFormat": {
+       "_0": {
+        "format": "h:mm:ss",
+        "title": "Digital Time"
+       }
+      }
+     },
+     "typeface": "soft",
+     "version": 1
+    },
+    "role": "PRPosterRoleAmbient"
+   }
+  }
+ },
+ {
+  "bundle": "System/Library/PrivateFrameworks/ClockFacePosters.framework/PlugIns/SimpleDigitalPosterExtension.appex",
+  "bundleIdentifier": "com.apple.ClockFacePosters.SimpleDigitalPosterExtension",
+  "displayName": "SimpleDigitalPosterExtension",
+  "englishStringCount": 34,
+  "extensionPoint": "com.apple.posterkit.provider",
+  "looks": [
+   "Black background with rose numerals",
+   "Black background with silver numerals",
+   "Black background with space gray numerals",
+   "Black background with starlight numerals",
+   "Bottom",
+   "Classic",
+   "Dark blue-green background with blush numerals",
+   "Dark gold and dark sepia",
+   "Dark gold background with mint numerals",
+   "Dark sepia background with mint numerals",
+   "Dark sky blue and navy",
+   "Dark sky blue background with lemon yellow numerals",
+   "Dark taupe background with coral numerals",
+   "Light khaki and dark taupe",
+   "Light khaki background with coral numerals",
+   "Middle",
+   "Modern",
+   "Navy background with lemon yellow numerals",
+   "Rose",
+   "Rose background with black numerals",
+   "Rounded",
+   "Sea blue and dark blue-green",
+   "Sea blue background with blush numerals",
+   "Silver",
+   "Silver background with black numerals",
+   "Space Gray",
+   "Space gray background with black numerals",
+   "Stacked",
+   "Starlight",
+   "Starlight background with black numerals",
+   "Top"
+  ],
+  "posterRoles": [],
+  "staticDescriptors": {
+   "default-color-1": {
+    "displayNameKey": "DIGITAL_CLOCK_TITLE",
+    "posterData": {
+     "background": "dynamic",
+     "layout": "largeStacked",
+     "look": {
+      "colors": [
+       {
+        "identifier": "yellow-1"
+       }
+      ],
+      "customIdentifier": "yellow-1",
+      "typeIdentifier": "color"
+     },
+     "numerals": "arabic",
+     "primaryWidget": {
+      "widget": {
+       "widget": {
+        "id": "1A62BBE3-04D9-4A35-A331-FD756B3977F9",
+        "widget": "YnBsaXN0MDDUAQIDBAUGBwpYJHZlcnNpb25ZJGFyY2hpdmVyVCR0b3BYJG9iamVjdHMSAAGGoF8QD05TS2V5ZWRBcmNoaXZlctEICVRyb290gAGoCwwbIyQlLC1VJG51bGzXDQ4PEBESExQVFhYWGRpWJGNsYXNzVmZhbWlseV8QEXBlcnNvbmFJZGVudGlmaWVyXxASYWN0aXZpdHlJZGVudGlmaWVyV2ludGVudDJUa2luZF8QEWV4dGVuc2lvbklkZW50aXR5gAcQDIAAgACAAIAGgALUHB0eDRYgISJfEBBkZXZpY2VJZGVudGlmaWVyXxAZY29udGFpbmVyQnVuZGxlSWRlbnRpZmllcl8QGWV4dGVuc2lvbkJ1bmRsZUlkZW50aWZpZXKAAIAEgAOABV8QJGNvbS5hcHBsZS53ZWF0aGVyLm5vblBlcnNvbmFsLndpZGdldF8QHWNvbS5hcHBsZS53ZWF0aGVyLm5vblBlcnNvbmFs0iYnKClaJGNsYXNzbmFtZVgkY2xhc3Nlc18QFENIU0V4dGVuc2lvbklkZW50aXR5oiorXxAUQ0hTRXh0ZW5zaW9uSWRlbnRpdHlYTlNPYmplY3RfECljb20uYXBwbGUud2VhdGhlci5jb21wbGljYXRpb24uY29uZGl0aW9uc9ImJy4vWUNIU1dpZGdldKIuKwAIABEAGgAkACkAMgA3AEkATABRAFMAXABiAHEAeAB/AJMAqACwALUAyQDLAM0AzwDRANMA1QDXAOAA8wEPASsBLQEvATEBMwFaAXoBfwGKAZMBqgGtAcQBzQH5Af4CCAAAAAAAAAIBAAAAAAAAADAAAAAAAAAAAAAAAAAAAAIL"
+       }
+      }
+     },
+     "secondaryWidget": {
+      "widget": {
+       "widget": {
+        "id": "1C052847-2486-46BB-9B6A-91D637F38B2A",
+        "widget": "YnBsaXN0MDDUAQIDBAUGBwpYJHZlcnNpb25ZJGFyY2hpdmVyVCR0b3BYJG9iamVjdHMSAAGGoF8QD05TS2V5ZWRBcmNoaXZlctEICVRyb290gAGoCwwbIyQlLC1VJG51bGzXDQ4PEBESExQVFhYWGRpWJGNsYXNzVmZhbWlseV8QEXBlcnNvbmFJZGVudGlmaWVyXxASYWN0aXZpdHlJZGVudGlmaWVyV2ludGVudDJUa2luZF8QEWV4dGVuc2lvbklkZW50aXR5gAcQDIAAgACAAIAGgALUHB0eDRYgISJfEBBkZXZpY2VJZGVudGlmaWVyXxAZY29udGFpbmVyQnVuZGxlSWRlbnRpZmllcl8QGWV4dGVuc2lvbkJ1bmRsZUlkZW50aWZpZXKAAIAEgAOABV8QJGNvbS5hcHBsZS53ZWF0aGVyLm5vblBlcnNvbmFsLndpZGdldF8QHWNvbS5hcHBsZS53ZWF0aGVyLm5vblBlcnNvbmFs0iYnKClaJGNsYXNzbmFtZVgkY2xhc3Nlc18QFENIU0V4dGVuc2lvbklkZW50aXR5oiorXxAUQ0hTRXh0ZW5zaW9uSWRlbnRpdHlYTlNPYmplY3RfEChjb20uYXBwbGUud2VhdGhlci5jb21wbGljYXRpb24uc3VuRXZlbnRz0iYnLi9ZQ0hTV2lkZ2V0oi4rAAgAEQAaACQAKQAyADcASQBMAFEAUwBcAGIAcQB4AH8AkwCoALAAtQDJAMsAzQDPANEA0wDVANcA4ADzAQ8BKwEtAS8BMQEzAVoBegF/AYoBkwGqAa0BxAHNAfgB/QIHAAAAAAAAAgEAAAAAAAAAMAAAAAAAAAAAAAAAAAAAAgo="
+       }
+      }
+     },
+     "typeface": "softNumeric",
+     "version": 1
+    },
+    "role": "PRPosterRoleAmbient"
+   },
+   "default-color-2": {
+    "displayNameKey": "DIGITAL_CLOCK_TITLE",
+    "posterData": {
+     "background": "dynamic",
+     "layout": "largeStacked",
+     "look": {
+      "colors": [
+       {
+        "identifier": "purple-1"
+       }
+      ],
+      "customIdentifier": "purple-1",
+      "typeIdentifier": "color"
+     },
+     "numerals": "arabic",
+     "primaryWidget": {
+      "widget": {
+       "widget": {
+        "id": "1A62BBE3-04D9-4A35-A331-FD756B3977F9",
+        "widget": "YnBsaXN0MDDUAQIDBAUGBwpYJHZlcnNpb25ZJGFyY2hpdmVyVCR0b3BYJG9iamVjdHMSAAGGoF8QD05TS2V5ZWRBcmNoaXZlctEICVRyb290gAGoCwwbIyQlLC1VJG51bGzXDQ4PEBESExQVFhYWGRpWJGNsYXNzVmZhbWlseV8QEXBlcnNvbmFJZGVudGlmaWVyXxASYWN0aXZpdHlJZGVudGlmaWVyV2ludGVudDJUa2luZF8QEWV4dGVuc2lvbklkZW50aXR5gAcQDIAAgACAAIAGgALUHB0eDRYgISJfEBBkZXZpY2VJZGVudGlmaWVyXxAZY29udGFpbmVyQnVuZGxlSWRlbnRpZmllcl8QGWV4dGVuc2lvbkJ1bmRsZUlkZW50aWZpZXKAAIAEgAOABV8QJGNvbS5hcHBsZS53ZWF0aGVyLm5vblBlcnNvbmFsLndpZGdldF8QHWNvbS5hcHBsZS53ZWF0aGVyLm5vblBlcnNvbmFs0iYnKClaJGNsYXNzbmFtZVgkY2xhc3Nlc18QFENIU0V4dGVuc2lvbklkZW50aXR5oiorXxAUQ0hTRXh0ZW5zaW9uSWRlbnRpdHlYTlNPYmplY3RfECljb20uYXBwbGUud2VhdGhlci5jb21wbGljYXRpb24uY29uZGl0aW9uc9ImJy4vWUNIU1dpZGdldKIuKwAIABEAGgAkACkAMgA3AEkATABRAFMAXABiAHEAeAB/AJMAqACwALUAyQDLAM0AzwDRANMA1QDXAOAA8wEPASsBLQEvATEBMwFaAXoBfwGKAZMBqgGtAcQBzQH5Af4CCAAAAAAAAAIBAAAAAAAAADAAAAAAAAAAAAAAAAAAAAIL"
+       }
+      }
+     },
+     "secondaryWidget": {
+      "widget": {
+       "widget": {
+        "id": "1C052847-2486-46BB-9B6A-91D637F38B2A",
+        "widget": "YnBsaXN0MDDUAQIDBAUGBwpYJHZlcnNpb25ZJGFyY2hpdmVyVCR0b3BYJG9iamVjdHMSAAGGoF8QD05TS2V5ZWRBcmNoaXZlctEICVRyb290gAGoCwwbIyQlLC1VJG51bGzXDQ4PEBESExQVFhYWGRpWJGNsYXNzVmZhbWlseV8QEXBlcnNvbmFJZGVudGlmaWVyXxASYWN0aXZpdHlJZGVudGlmaWVyV2ludGVudDJUa2luZF8QEWV4dGVuc2lvbklkZW50aXR5gAcQDIAAgACAAIAGgALUHB0eDRYgISJfEBBkZXZpY2VJZGVudGlmaWVyXxAZY29udGFpbmVyQnVuZGxlSWRlbnRpZmllcl8QGWV4dGVuc2lvbkJ1bmRsZUlkZW50aWZpZXKAAIAEgAOABV8QJGNvbS5hcHBsZS53ZWF0aGVyLm5vblBlcnNvbmFsLndpZGdldF8QHWNvbS5hcHBsZS53ZWF0aGVyLm5vblBlcnNvbmFs0iYnKClaJGNsYXNzbmFtZVgkY2xhc3Nlc18QFENIU0V4dGVuc2lvbklkZW50aXR5oiorXxAUQ0hTRXh0ZW5zaW9uSWRlbnRpdHlYTlNPYmplY3RfEChjb20uYXBwbGUud2VhdGhlci5jb21wbGljYXRpb24uc3VuRXZlbnRz0iYnLi9ZQ0hTV2lkZ2V0oi4rAAgAEQAaACQAKQAyADcASQBMAFEAUwBcAGIAcQB4AH8AkwCoALAAtQDJAMsAzQDPANEA0wDVANcA4ADzAQ8BKwEtAS8BMQEzAVoBegF/AYoBkwGqAa0BxAHNAfgB/QIHAAAAAAAAAgEAAAAAAAAAMAAAAAAAAAAAAAAAAAAAAgo="
+       }
+      }
+     },
+     "typeface": "softNumeric",
+     "version": 1
+    },
+    "role": "PRPosterRoleAmbient"
+   },
+   "default-color-3": {
+    "displayNameKey": "DIGITAL_CLOCK_TITLE",
+    "posterData": {
+     "background": "dynamic",
+     "layout": "largeStacked",
+     "look": {
+      "colors": [
+       {
+        "identifier": "orange-1"
+       }
+      ],
+      "customIdentifier": "orange-1",
+      "typeIdentifier": "color"
+     },
+     "numerals": "arabic",
+     "primaryWidget": {
+      "widget": {
+       "widget": {
+        "id": "1A62BBE3-04D9-4A35-A331-FD756B3977F9",
+        "widget": "YnBsaXN0MDDUAQIDBAUGBwpYJHZlcnNpb25ZJGFyY2hpdmVyVCR0b3BYJG9iamVjdHMSAAGGoF8QD05TS2V5ZWRBcmNoaXZlctEICVRyb290gAGoCwwbIyQlLC1VJG51bGzXDQ4PEBESExQVFhYWGRpWJGNsYXNzVmZhbWlseV8QEXBlcnNvbmFJZGVudGlmaWVyXxASYWN0aXZpdHlJZGVudGlmaWVyV2ludGVudDJUa2luZF8QEWV4dGVuc2lvbklkZW50aXR5gAcQDIAAgACAAIAGgALUHB0eDRYgISJfEBBkZXZpY2VJZGVudGlmaWVyXxAZY29udGFpbmVyQnVuZGxlSWRlbnRpZmllcl8QGWV4dGVuc2lvbkJ1bmRsZUlkZW50aWZpZXKAAIAEgAOABV8QJGNvbS5hcHBsZS53ZWF0aGVyLm5vblBlcnNvbmFsLndpZGdldF8QHWNvbS5hcHBsZS53ZWF0aGVyLm5vblBlcnNvbmFs0iYnKClaJGNsYXNzbmFtZVgkY2xhc3Nlc18QFENIU0V4dGVuc2lvbklkZW50aXR5oiorXxAUQ0hTRXh0ZW5zaW9uSWRlbnRpdHlYTlNPYmplY3RfECljb20uYXBwbGUud2VhdGhlci5jb21wbGljYXRpb24uY29uZGl0aW9uc9ImJy4vWUNIU1dpZGdldKIuKwAIABEAGgAkACkAMgA3AEkATABRAFMAXABiAHEAeAB/AJMAqACwALUAyQDLAM0AzwDRANMA1QDXAOAA8wEPASsBLQEvATEBMwFaAXoBfwGKAZMBqgGtAcQBzQH5Af4CCAAAAAAAAAIBAAAAAAAAADAAAAAAAAAAAAAAAAAAAAIL"
+       }
+      }
+     },
+     "secondaryWidget": {
+      "widget": {
+       "widget": {
+        "id": "1C052847-2486-46BB-9B6A-91D637F38B2A",
+        "widget": "YnBsaXN0MDDUAQIDBAUGBwpYJHZlcnNpb25ZJGFyY2hpdmVyVCR0b3BYJG9iamVjdHMSAAGGoF8QD05TS2V5ZWRBcmNoaXZlctEICVRyb290gAGoCwwbIyQlLC1VJG51bGzXDQ4PEBESExQVFhYWGRpWJGNsYXNzVmZhbWlseV8QEXBlcnNvbmFJZGVudGlmaWVyXxASYWN0aXZpdHlJZGVudGlmaWVyV2ludGVudDJUa2luZF8QEWV4dGVuc2lvbklkZW50aXR5gAcQDIAAgACAAIAGgALUHB0eDRYgISJfEBBkZXZpY2VJZGVudGlmaWVyXxAZY29udGFpbmVyQnVuZGxlSWRlbnRpZmllcl8QGWV4dGVuc2lvbkJ1bmRsZUlkZW50aWZpZXKAAIAEgAOABV8QJGNvbS5hcHBsZS53ZWF0aGVyLm5vblBlcnNvbmFsLndpZGdldF8QHWNvbS5hcHBsZS53ZWF0aGVyLm5vblBlcnNvbmFs0iYnKClaJGNsYXNzbmFtZVgkY2xhc3Nlc18QFENIU0V4dGVuc2lvbklkZW50aXR5oiorXxAUQ0hTRXh0ZW5zaW9uSWRlbnRpdHlYTlNPYmplY3RfEChjb20uYXBwbGUud2VhdGhlci5jb21wbGljYXRpb24uc3VuRXZlbnRz0iYnLi9ZQ0hTV2lkZ2V0oi4rAAgAEQAaACQAKQAyADcASQBMAFEAUwBcAGIAcQB4AH8AkwCoALAAtQDJAMsAzQDPANEA0wDVANcA4ADzAQ8BKwEtAS8BMQEzAVoBegF/AYoBkwGqAa0BxAHNAfgB/QIHAAAAAAAAAgEAAAAAAAAAMAAAAAAAAAAAAAAAAAAAAgo="
+       }
+      }
+     },
+     "typeface": "softNumeric",
+     "version": 1
+    },
+    "role": "PRPosterRoleAmbient"
+   },
+   "default-color-4": {
+    "displayNameKey": "DIGITAL_CLOCK_TITLE",
+    "posterData": {
+     "background": "dynamic",
+     "layout": "largeStacked",
+     "look": {
+      "colors": [
+       {
+        "identifier": "green-1"
+       }
+      ],
+      "customIdentifier": "green-1",
+      "typeIdentifier": "color"
+     },
+     "numerals": "arabic",
+     "primaryWidget": {
+      "widget": {
+       "widget": {
+        "id": "1A62BBE3-04D9-4A35-A331-FD756B3977F9",
+        "widget": "YnBsaXN0MDDUAQIDBAUGBwpYJHZlcnNpb25ZJGFyY2hpdmVyVCR0b3BYJG9iamVjdHMSAAGGoF8QD05TS2V5ZWRBcmNoaXZlctEICVRyb290gAGoCwwbIyQlLC1VJG51bGzXDQ4PEBESExQVFhYWGRpWJGNsYXNzVmZhbWlseV8QEXBlcnNvbmFJZGVudGlmaWVyXxASYWN0aXZpdHlJZGVudGlmaWVyV2ludGVudDJUa2luZF8QEWV4dGVuc2lvbklkZW50aXR5gAcQDIAAgACAAIAGgALUHB0eDRYgISJfEBBkZXZpY2VJZGVudGlmaWVyXxAZY29udGFpbmVyQnVuZGxlSWRlbnRpZmllcl8QGWV4dGVuc2lvbkJ1bmRsZUlkZW50aWZpZXKAAIAEgAOABV8QJGNvbS5hcHBsZS53ZWF0aGVyLm5vblBlcnNvbmFsLndpZGdldF8QHWNvbS5hcHBsZS53ZWF0aGVyLm5vblBlcnNvbmFs0iYnKClaJGNsYXNzbmFtZVgkY2xhc3Nlc18QFENIU0V4dGVuc2lvbklkZW50aXR5oiorXxAUQ0hTRXh0ZW5zaW9uSWRlbnRpdHlYTlNPYmplY3RfECljb20uYXBwbGUud2VhdGhlci5jb21wbGljYXRpb24uY29uZGl0aW9uc9ImJy4vWUNIU1dpZGdldKIuKwAIABEAGgAkACkAMgA3AEkATABRAFMAXABiAHEAeAB/AJMAqACwALUAyQDLAM0AzwDRANMA1QDXAOAA8wEPASsBLQEvATEBMwFaAXoBfwGKAZMBqgGtAcQBzQH5Af4CCAAAAAAAAAIBAAAAAAAAADAAAAAAAAAAAAAAAAAAAAIL"
+       }
+      }
+     },
+     "secondaryWidget": {
+      "widget": {
+       "widget": {
+        "id": "1C052847-2486-46BB-9B6A-91D637F38B2A",
+        "widget": "YnBsaXN0MDDUAQIDBAUGBwpYJHZlcnNpb25ZJGFyY2hpdmVyVCR0b3BYJG9iamVjdHMSAAGGoF8QD05TS2V5ZWRBcmNoaXZlctEICVRyb290gAGoCwwbIyQlLC1VJG51bGzXDQ4PEBESExQVFhYWGRpWJGNsYXNzVmZhbWlseV8QEXBlcnNvbmFJZGVudGlmaWVyXxASYWN0aXZpdHlJZGVudGlmaWVyV2ludGVudDJUa2luZF8QEWV4dGVuc2lvbklkZW50aXR5gAcQDIAAgACAAIAGgALUHB0eDRYgISJfEBBkZXZpY2VJZGVudGlmaWVyXxAZY29udGFpbmVyQnVuZGxlSWRlbnRpZmllcl8QGWV4dGVuc2lvbkJ1bmRsZUlkZW50aWZpZXKAAIAEgAOABV8QJGNvbS5hcHBsZS53ZWF0aGVyLm5vblBlcnNvbmFsLndpZGdldF8QHWNvbS5hcHBsZS53ZWF0aGVyLm5vblBlcnNvbmFs0iYnKClaJGNsYXNzbmFtZVgkY2xhc3Nlc18QFENIU0V4dGVuc2lvbklkZW50aXR5oiorXxAUQ0hTRXh0ZW5zaW9uSWRlbnRpdHlYTlNPYmplY3RfEChjb20uYXBwbGUud2VhdGhlci5jb21wbGljYXRpb24uc3VuRXZlbnRz0iYnLi9ZQ0hTV2lkZ2V0oi4rAAgAEQAaACQAKQAyADcASQBMAFEAUwBcAGIAcQB4AH8AkwCoALAAtQDJAMsAzQDPANEA0wDVANcA4ADzAQ8BKwEtAS8BMQEzAVoBegF/AYoBkwGqAa0BxAHNAfgB/QIHAAAAAAAAAgEAAAAAAAAAMAAAAAAAAAAAAAAAAAAAAgo="
+       }
+      }
+     },
+     "typeface": "softNumeric",
+     "version": 1
+    },
+    "role": "PRPosterRoleAmbient"
+   }
+  }
+ },
+ {
+  "bundle": "System/Library/PrivateFrameworks/ClockFacePosters.framework/PlugIns/ResponsiveArtPosterExtension.appex",
+  "bundleIdentifier": "com.apple.ClockFacePosters.ResponsiveArtPosterExtension",
+  "displayName": "ResponsiveArtPosterExtension",
+  "englishStringCount": 55,
+  "extensionPoint": "com.apple.posterkit.provider",
+  "looks": [
+   "Blue",
+   "Blue and Pink",
+   "Dark Blue",
+   "Dark Blue and Pink",
+   "Dark Green",
+   "Dark Green and Blue",
+   "Dark Metallic",
+   "Dark Monochrome Rainbow",
+   "Dark Orange",
+   "Dark Orange and Green",
+   "Dark Pink",
+   "Dark Purple",
+   "Dark Rainbow",
+   "Dark Rose",
+   "Dark Silver",
+   "Dark Space Gray",
+   "Dark Starlight",
+   "Dark Teal and Purple",
+   "Dark Yellow",
+   "Green",
+   "Green and Blue",
+   "Light Blue",
+   "Light Blue and Pink",
+   "Light Green",
+   "Light Green and Blue",
+   "Light Metallic",
+   "Light Monochrome Rainbow",
+   "Light Orange",
+   "Light Orange and Green",
+   "Light Pink",
+   "Light Purple",
+   "Light Rainbow",
+   "Light Rose",
+   "Light Silver",
+   "Light Space Gray",
+   "Light Starlight",
+   "Light Teal and Purple",
+   "Light Yellow",
+   "Metallic",
+   "Monochrome Rainbow",
+   "Murano Solid",
+   "Murano Stencil",
+   "Orange",
+   "Orange and Green",
+   "Pink",
+   "Purple",
+   "Rainbow",
+   "Rose",
+   "Silver",
+   "Space Gray",
+   "Starlight",
+   "Teal and Purple",
+   "Yellow"
+  ],
+  "posterRoles": []
+ },
+ {
+  "bundle": "System/Library/Frameworks/ContactsUI.framework/PlugIns/MonogramPosterExtension.appex",
+  "bundleIdentifier": "com.apple.ContactsUI.MonogramPosterExtension",
+  "displayName": "Monogram",
+  "englishStringCount": 5,
+  "extensionPoint": "com.apple.posterkit.provider",
+  "looks": [],
+  "posterRoles": []
+ }
+]

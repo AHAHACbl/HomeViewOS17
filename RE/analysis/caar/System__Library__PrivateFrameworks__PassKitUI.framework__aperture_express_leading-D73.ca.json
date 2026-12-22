@@ -1,0 +1,3713 @@
+{
+ "dir": "System/Library/PrivateFrameworks/PassKitUI.framework/aperture_express_leading-D73.ca",
+ "index": {
+  "assetManifest": "assetManifest.caml",
+  "documentHeight": 150.0,
+  "documentResizesToView": false,
+  "documentWidth": 200.0,
+  "dynamicGuidesEnabled": false,
+  "geometryFlipped": false,
+  "guidesEnabled": true,
+  "interactiveMouseEventsEnabled": true,
+  "interactiveShowsCursor": true,
+  "interactiveTouchEventsEnabled": false,
+  "loopEnd": Infinity,
+  "loopStart": 0.0,
+  "loopingEnabled": true,
+  "multitouchDisablesMouse": true,
+  "multitouchEnabled": true,
+  "plugins": [],
+  "presentationMouseEventsEnabled": true,
+  "presentationShowsCursor": true,
+  "presentationTouchEventsEnabled": true,
+  "publishedObjectNames": [
+   "cardback",
+   "cardfront"
+  ],
+  "rootDocument": "main.caml",
+  "savesWindowFrame": false,
+  "scalesToFitInPlayer": true,
+  "showsTouches": true,
+  "snappingEnabled": true,
+  "timelineMarkers": "[(null)]",
+  "touchesColor": "0 0.457481 1 0.8",
+  "unitsInPixelsInPlayer": true,
+  "useSingleAppMode": true
+ },
+ "root": {
+  "_tag": "CALayer",
+  "attrs": {
+   "allowsEdgeAntialiasing": "1",
+   "allowsGroupOpacity": "1",
+   "bounds": "0 0 200 150",
+   "contentsFormat": "RGBA8",
+   "name": "Root Layer",
+   "position": "100 75",
+   "sortsSublayers": "1"
+  },
+  "props": {
+   "backgroundColor": {
+    "opacity": "0",
+    "value": "0 0 0"
+   }
+  },
+  "sublayers": [
+   {
+    "_tag": "CATransformLayer",
+    "attrs": {
+     "allowsEdgeAntialiasing": "1",
+     "allowsGroupOpacity": "1",
+     "bounds": "0 0 1179 2556",
+     "contentsFormat": "RGBA8",
+     "name": "holder",
+     "position": "100.5 -231.9",
+     "transform": "scale(0.33333, 0.33333, 1)"
+    },
+    "props": {},
+    "sublayers": [
+     {
+      "_tag": "CATransformLayer",
+      "attrs": {
+       "id": "#5",
+       "allowsEdgeAntialiasing": "1",
+       "allowsGroupOpacity": "1",
+       "anchorPoint": "0.5033927056828 0.9655712050078",
+       "bounds": "0 0 1179 2556",
+       "contentsFormat": "RGBA8",
+       "name": "scaler",
+       "position": "593.833320000007 2467.6627",
+       "transform": "scale(1.26, 1.26, 1)"
+      },
+      "props": {},
+      "sublayers": [
+       {
+        "_tag": "CALayer",
+        "attrs": {
+         "id": "#3",
+         "allowsEdgeAntialiasing": "1",
+         "allowsGroupOpacity": "1",
+         "bounds": "0 0 1179 2556",
+         "contentsFormat": "RGBA8",
+         "minificationFilter": "trilinear",
+         "name": "card",
+         "position": "589.500000000001 1278"
+        },
+        "props": {},
+        "filters": [
+         {
+          "filter": "gaussianBlur",
+          "name": "gaussianBlur",
+          "inputRadius": "2",
+          "inputQuality": "default",
+          "inputHardEdges": "0",
+          "_tag": "CAFilter"
+         }
+        ],
+        "sublayers": [
+         {
+          "_tag": "CATransformLayer",
+          "attrs": {
+           "id": "#2",
+           "allowsEdgeAntialiasing": "1",
+           "allowsGroupOpacity": "1",
+           "bounds": "0 0 525.111465454102 340.466247558594",
+           "contentsFormat": "RGBA8",
+           "doubleSided": "1",
+           "name": "Transform Layer 1",
+           "position": "597.657 2147.75",
+           "sortsSublayers": "1",
+           "sublayerTransform": "perspective(1216.2)"
+          },
+          "props": {},
+          "sublayers": [
+           {
+            "_tag": "CATransformLayer",
+            "attrs": {
+             "id": "#6",
+             "allowsEdgeAntialiasing": "1",
+             "allowsGroupOpacity": "1",
+             "bounds": "0 0 317.5277 192.132476806641",
+             "contentsFormat": "RGBA8",
+             "name": "manual flip",
+             "position": "256.8264 319.4129",
+             "transform": ""
+            },
+            "props": {},
+            "sublayers": [
+             {
+              "_tag": "CATransformLayer",
+              "attrs": {
+               "id": "#18",
+               "allowsEdgeAntialiasing": "1",
+               "allowsGroupOpacity": "1",
+               "bounds": "0 0 317.5277 192.132476806641",
+               "contentsFormat": "RGBA8",
+               "name": "scale1",
+               "position": "158.76385 96.066238403321",
+               "transform": ""
+              },
+              "props": {},
+              "sublayers": [
+               {
+                "_tag": "CATransformLayer",
+                "attrs": {
+                 "id": "#10",
+                 "allowsEdgeAntialiasing": "1",
+                 "allowsGroupOpacity": "1",
+                 "bounds": "0 0 317.5277 192.132476806641",
+                 "contentsFormat": "RGBA8",
+                 "name": "flip container 2",
+                 "position": "158.76385 96.06623840332",
+                 "transform": ""
+                },
+                "props": {},
+                "sublayers": [
+                 {
+                  "_tag": "CATransformLayer",
+                  "attrs": {
+                   "id": "#11",
+                   "allowsEdgeAntialiasing": "1",
+                   "allowsGroupOpacity": "1",
+                   "bounds": "0 0 317.5277 192.132476806641",
+                   "contentsFormat": "RGBA8",
+                   "doubleSided": "1",
+                   "name": "flip container",
+                   "position": "158.763850000002 96.066238403321",
+                   "sortsSublayers": "1",
+                   "transform": "rotate(-90deg, 0, 1, 0)"
+                  },
+                  "props": {},
+                  "sublayers": [
+                   {
+                    "_tag": "CALayer",
+                    "attrs": {
+                     "allowsEdgeAntialiasing": "1",
+                     "allowsGroupOpacity": "1",
+                     "backgroundColor": "0.2229 0.4533 0.9371",
+                     "bounds": "0 0 317.5277 196.7798",
+                     "contentsFormat": "RGBA8",
+                     "continuousCorners": "1",
+                     "cornerRadius": "25",
+                     "doubleSided": "1",
+                     "hidden": "0",
+                     "masksToBounds": "1",
+                     "minificationFilter": "trilinear",
+                     "name": "cardfront container",
+                     "position": "158.763849999996 93.7426",
+                     "sortsSublayers": "1"
+                    },
+                    "props": {},
+                    "sublayers": [
+                     {
+                      "_tag": "CALayer",
+                      "attrs": {
+                       "id": "cardfront",
+                       "allowsEdgeAntialiasing": "1",
+                       "allowsGroupOpacity": "1",
+                       "backgroundColor": "0.8717 0.8717 0.8717",
+                       "bounds": "0 0 766 478",
+                       "contentsFormat": "RGBA8",
+                       "doubleSided": "1",
+                       "minificationFilter": "trilinear",
+                       "name": "cardfront",
+                       "position": "157.2055 98.1078",
+                       "transform": "scale(0.423, 0.423, 1)"
+                      },
+                      "props": {},
+                      "sublayers": [
+                       {
+                        "_tag": "CABackdropLayer",
+                        "attrs": {
+                         "allowsEdgeAntialiasing": "1",
+                         "allowsGroupOpacity": "1",
+                         "bounds": "0 0 766 478",
+                         "contentsFormat": "RGBA8",
+                         "name": "Backdrop Layer 1",
+                         "position": "383 239"
+                        },
+                        "props": {},
+                        "filters": [
+                         {
+                          "filter": "vibrantColorMatrix",
+                          "name": "vibrantColorMatrix",
+                          "inputColorMatrix": "matrix(0 0 0 0 0.402 0 0 0 0 0.402 0 0 0 0 0.402 -0.213 -0.715 -0.072 0.226 0)",
+                          "_tag": "CAFilter"
+                         }
+                        ]
+                       }
+                      ]
+                     },
+                     {
+                      "_tag": "CALayer",
+                      "attrs": {
+                       "id": "#4",
+                       "allowsEdgeAntialiasing": "1",
+                       "allowsGroupOpacity": "1",
+                       "bounds": "0 0 358 225",
+                       "contentsFormat": "RGBA8",
+                       "minificationFilter": "trilinear",
+                       "name": "shine front",
+                       "opacity": "0.364018",
+                       "position": "351.855197018795 131.63701358583",
+                       "transform": "rotate(90deg) scale(3.86, 1.715, 1)"
+                      },
+                      "props": {
+                       "compositingFilter": {
+                        "type": "CAFilter",
+                        "filter": "overlayBlendMode",
+                        "name": "overlayBlendMode"
+                       },
+                       "contents": {
+                        "type": "CGImage",
+                        "src": "assets/sharp%20shine%202.png"
+                       }
+                      }
+                     }
+                    ]
+                   },
+                   {
+                    "_tag": "CALayer",
+                    "attrs": {
+                     "id": "cardback",
+                     "allowsEdgeAntialiasing": "1",
+                     "allowsGroupOpacity": "1",
+                     "backgroundColor": "0.6654 0.6654 0.6654",
+                     "bounds": "0 0 317.5277 192.132476806641",
+                     "contentsFormat": "RGBA8",
+                     "continuousCorners": "1",
+                     "cornerRadius": "30",
+                     "doubleSided": "1",
+                     "hidden": "0",
+                     "masksToBounds": "1",
+                     "minificationFilter": "trilinear",
+                     "name": "cardback",
+                     "position": "158.763850000002 96.06623840332",
+                     "sortsSublayers": "1",
+                     "zPosition": "-5"
+                    },
+                    "props": {},
+                    "sublayers": [
+                     {
+                      "_tag": "CAPortalLayer",
+                      "attrs": {
+                       "allowsEdgeAntialiasing": "1",
+                       "allowsGroupOpacity": "1",
+                       "bounds": "0 0 317.5277 192.132476806641",
+                       "contentsFormat": "RGBA8",
+                       "name": "portal of cardfront",
+                       "position": "158.763850005383 96.06623840347",
+                       "transform": "scale(1.81, 1.81, 1)"
+                      },
+                      "props": {
+                       "sourceLayer": {
+                        "object": "cardfront"
+                       }
+                      },
+                      "filters": [
+                       {
+                        "filter": "gaussianBlur",
+                        "name": "gaussianBlur",
+                        "inputRadius": "35",
+                        "inputQuality": "default",
+                        "inputHardEdges": "1",
+                        "_tag": "CAFilter"
+                       },
+                       {
+                        "filter": "colorSaturate",
+                        "name": "saturation",
+                        "inputAmount": "1.08",
+                        "_tag": "CAFilter"
+                       }
+                      ]
+                     },
+                     {
+                      "_tag": "CALayer",
+                      "attrs": {
+                       "allowsEdgeAntialiasing": "1",
+                       "allowsGroupOpacity": "1",
+                       "bounds": "0 0 358 225",
+                       "contentsFormat": "RGBA8",
+                       "minificationFilter": "trilinear",
+                       "name": "shine backside",
+                       "opacity": "0.181493",
+                       "position": "351.855197018795 131.63701358583",
+                       "transform": "rotate(90deg) scale(3.86, 3.86, 1)"
+                      },
+                      "props": {
+                       "contents": {
+                        "type": "CGImage",
+                        "src": "assets/sharp%20shine%202%20black.png"
+                       }
+                      },
+                      "animations": [
+                       {
+                        "_tag": "animation",
+                        "type": "CAKeyframeAnimation",
+                        "keyPath": "position.x",
+                        "autoreverses": "1",
+                        "beginTime": "1e-100",
+                        "duration": "1",
+                        "fillMode": "both",
+                        "removedOnCompletion": "0",
+                        "repeatCount": "inf",
+                        "timingFunction": "easeInEaseOut",
+                        "_children": {
+                         "keyTimes": [
+                          {
+                           "_tag": "keyTimes",
+                           "attrs": {},
+                           "children": [
+                            {
+                             "_tag": "integer",
+                             "value": "0"
+                            },
+                            {
+                             "_tag": "integer",
+                             "value": "1"
+                            }
+                           ]
+                          }
+                         ],
+                         "values": [
+                          {
+                           "_tag": "values",
+                           "attrs": {},
+                           "children": [
+                            {
+                             "_tag": "real",
+                             "value": "351.855"
+                            },
+                            {
+                             "_tag": "real",
+                             "value": "39.8552"
+                            }
+                           ]
+                          }
+                         ]
+                        }
+                       }
+                      ]
+                     }
+                    ]
+                   },
+                   {
+                    "_tag": "CATransformLayer",
+                    "attrs": {
+                     "id": "#7",
+                     "allowsEdgeAntialiasing": "1",
+                     "allowsGroupOpacity": "1",
+                     "bounds": "0 0 111 111",
+                     "contentsFormat": "RGBA8",
+                     "hidden": "0",
+                     "name": "circle",
+                     "opacity": "0",
+                     "position": "190 -35",
+                     "transform": "scale(0.9, 0.9, 1)",
+                     "zPosition": "51"
+                    },
+                    "props": {},
+                    "sublayers": [
+                     {
+                      "_tag": "CATransformLayer",
+                      "attrs": {
+                       "id": "#17",
+                       "allowsEdgeAntialiasing": "1",
+                       "allowsGroupOpacity": "1",
+                       "bounds": "0 0 111 111",
+                       "contentsFormat": "RGBA8",
+                       "name": "shake1",
+                       "position": "55.500000000001 55.5"
+                      },
+                      "props": {},
+                      "sublayers": [
+                       {
+                        "_tag": "CATransformLayer",
+                        "attrs": {
+                         "id": "#16",
+                         "allowsEdgeAntialiasing": "1",
+                         "allowsGroupOpacity": "1",
+                         "bounds": "0 0 111 111",
+                         "contentsFormat": "RGBA8",
+                         "name": "shake2",
+                         "position": "55.5 55.5"
+                        },
+                        "props": {},
+                        "sublayers": [
+                         {
+                          "_tag": "CALayer",
+                          "attrs": {
+                           "id": "#13",
+                           "allowsEdgeAntialiasing": "1",
+                           "allowsGroupOpacity": "1",
+                           "bounds": "0 0 382 381",
+                           "contentsFormat": "RGBA8",
+                           "name": "shadow",
+                           "opacity": "0.16",
+                           "position": "16 60",
+                           "transform": "scale(1.403, 1.403, 1)",
+                           "zPosition": "-45"
+                          },
+                          "props": {
+                           "contents": {
+                            "type": "CGImage",
+                            "src": "assets/shadow2.png"
+                           }
+                          }
+                         },
+                         {
+                          "_tag": "CAShapeLayer",
+                          "attrs": {
+                           "id": "#12",
+                           "lineCap": "round",
+                           "lineJoin": "round",
+                           "lineWidth": "14.1",
+                           "path": "239 119.5 m 239 53.5019723989 185.4980276011 0 119.5 0 c 53.5019723989 0 0 53.5019723989 0 119.5 c 0 185.4980276011 53.5019723989 239 119.5 239 c 185.4980276011 239 239 185.4980276011 239 119.5 c h",
+                           "strokeColor": "0.9981 0.9981 0.9981",
+                           "strokeEnd": "1",
+                           "allowsEdgeAntialiasing": "1",
+                           "allowsGroupOpacity": "1",
+                           "bounds": "0 0 239 239",
+                           "contentsFormat": "RGBA8",
+                           "name": "Circle Front",
+                           "opacity": "0",
+                           "position": "15.700000000001 60.312",
+                           "transform": "scale(0.3, 0.3, 1)",
+                           "zPosition": "0"
+                          },
+                          "props": {
+                           "fillColor": {
+                            "opacity": "0",
+                            "value": "0 0 0"
+                           }
+                          },
+                          "filters": [
+                           {
+                            "filter": "gaussianBlur",
+                            "name": "gaussianBlur",
+                            "inputRadius": "15",
+                            "inputQuality": "low",
+                            "inputHardEdges": "0",
+                            "_tag": "CAFilter"
+                           }
+                          ]
+                         },
+                         {
+                          "_tag": "CALayer",
+                          "attrs": {
+                           "id": "#14",
+                           "allowsEdgeAntialiasing": "1",
+                           "allowsGroupOpacity": "1",
+                           "bounds": "0 0 111 111",
+                           "contentsFormat": "RGBA8",
+                           "contentsMultiplyColor": "0.4381 0.9981 0.3668",
+                           "hidden": "0",
+                           "name": "Checkmark Holder",
+                           "position": "16.193434434233 60.311996219921",
+                           "shadowOffset": "0 0",
+                           "shadowOpacity": "1",
+                           "shadowRadius": "37",
+                           "zPosition": "0"
+                          },
+                          "props": {},
+                          "sublayers": [
+                           {
+                            "_tag": "CAShapeLayer",
+                            "attrs": {
+                             "id": "#8",
+                             "lineCap": "round",
+                             "lineWidth": "17.8148",
+                             "path": "152.062304899882 196.142324582239 m 188.074749561414 149.86488356422 l 188.074749561414 149.86488356422 201.376769383198 136.003607025979 213.822197866457 154.494752417683 c 226.267626349716 172.985897809387 284.678996217848 263.969181973871 284.678996217848 263.969181973871 c",
+                             "strokeColor": "1 1 1",
+                             "strokeEnd": "0",
+                             "allowsEdgeAntialiasing": "1",
+                             "allowsGroupOpacity": "1",
+                             "bounds": "0 0 433.099990844727 419.869720458984",
+                             "contentsFormat": "RGBA8",
+                             "hidden": "0",
+                             "name": "Checkmark",
+                             "opacity": "0.6",
+                             "position": "54.105263157894 57.655162767339",
+                             "transform": "scale(0.34, 0.34, 1)"
+                            },
+                            "props": {
+                             "fillColor": {
+                              "opacity": "0",
+                              "value": "0 0 0"
+                             }
+                            },
+                            "filters": [
+                             {
+                              "filter": "gaussianBlur",
+                              "name": "gaussianBlur",
+                              "inputRadius": "0",
+                              "inputQuality": "low",
+                              "inputHardEdges": "0",
+                              "_tag": "CAFilter"
+                             }
+                            ]
+                           }
+                          ]
+                         },
+                         {
+                          "_tag": "CALayer",
+                          "attrs": {
+                           "id": "#15",
+                           "allowsEdgeAntialiasing": "1",
+                           "allowsGroupOpacity": "1",
+                           "bounds": "0 0 111 111",
+                           "contentsFormat": "RGBA8",
+                           "hidden": "1",
+                           "name": "Exclamation Holder",
+                           "opacity": "0",
+                           "position": "16.1934 33.312",
+                           "transform": "scale(0.53, 0.53, 1)",
+                           "zPosition": "-30"
+                          },
+                          "props": {},
+                          "filters": [
+                           {
+                            "filter": "gaussianBlur",
+                            "name": "gaussianBlur",
+                            "inputRadius": "9.0309",
+                            "inputQuality": "low",
+                            "inputHardEdges": "0",
+                            "_tag": "CAFilter"
+                           }
+                          ],
+                          "sublayers": []
+                         }
+                        ]
+                       }
+                      ]
+                     }
+                    ]
+                   }
+                  ]
+                 }
+                ]
+               }
+              ]
+             }
+            ]
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "states": [
+   {
+    "name": "bloom-check",
+    "elements": [
+     {
+      "_tag": "LKStateSetValue",
+      "targetId": "#2",
+      "keyPath": "position.y",
+      "value": {
+       "_tag": "value",
+       "type": "real",
+       "value": "2147.75"
+      }
+     },
+     {
+      "_tag": "LKStateSetValue",
+      "targetId": "#3",
+      "keyPath": "filters.gaussianBlur.inputRadius",
+      "value": {
+       "_tag": "value",
+       "type": "integer",
+       "value": "0"
+      }
+     },
+     {
+      "_tag": "LKStateSetValue",
+      "targetId": "#3",
+      "keyPath": "opacity",
+      "value": {
+       "_tag": "value",
+       "type": "integer",
+       "value": "1"
+      }
+     },
+     {
+      "_tag": "LKStateSetValue",
+      "targetId": "#4",
+      "keyPath": "position.x",
+      "value": {
+       "_tag": "value",
+       "type": "real",
+       "value": "-34.1448"
+      }
+     },
+     {
+      "_tag": "LKStateSetValue",
+      "targetId": "#2",
+      "keyPath": "position.x",
+      "value": {
+       "_tag": "value",
+       "type": "real",
+       "value": "597.657"
+      }
+     },
+     {
+      "_tag": "LKStateSetValue",
+      "targetId": "#5",
+      "keyPath": "transform.scale.xy",
+      "value": {
+       "_tag": "value",
+       "type": "real",
+       "value": "1.26"
+      }
+     },
+     {
+      "_tag": "LKStateSetValue",
+      "targetId": "#6",
+      "keyPath": "transform.scale.xy",
+      "value": {
+       "_tag": "value",
+       "type": "integer",
+       "value": "1"
+      }
+     },
+     {
+      "_tag": "LKStateSetValue",
+      "targetId": "#7",
+      "keyPath": "opacity",
+      "value": {
+       "_tag": "value",
+       "type": "integer",
+       "value": "1"
+      }
+     },
+     {
+      "_tag": "LKStateSetValue",
+      "targetId": "#8",
+      "keyPath": "strokeEnd",
+      "value": {
+       "_tag": "value",
+       "type": "integer",
+       "value": "1"
+      }
+     },
+     {
+      "_tag": "LKStateSetValue",
+      "targetId": "cardfront",
+      "keyPath": "position.x",
+      "value": {
+       "_tag": "value",
+       "type": "real",
+       "value": "158.706"
+      }
+     },
+     {
+      "_tag": "LKStateSetValue",
+      "targetId": "cardfront",
+      "keyPath": "transform.scale.xy",
+      "value": {
+       "_tag": "value",
+       "type": "real",
+       "value": "0.414"
+      }
+     },
+     {
+      "_tag": "LKStateSetValue",
+      "targetId": "#9",
+      "keyPath": "position.x",
+      "value": {
+       "_tag": "value",
+       "type": "real",
+       "value": "170.764"
+      }
+     },
+     {
+      "_tag": "LKStateSetValue",
+      "targetId": "#10",
+      "keyPath": "transform.rotation.y",
+      "value": {
+       "_tag": "value",
+       "type": "real",
+       "value": "1.5708"
+      }
+     },
+     {
+      "_tag": "LKStateSetValue",
+      "targetId": "#11",
+      "keyPath": "position.y",
+      "value": {
+       "_tag": "value",
+       "type": "real",
+       "value": "46.0662"
+      }
+     },
+     {
+      "_tag": "LKStateSetValue",
+      "targetId": "#10",
+      "keyPath": "position.y",
+      "value": {
+       "_tag": "value",
+       "type": "real",
+       "value": "146.066"
+      }
+     },
+     {
+      "_tag": "LKStateSetValue",
+      "targetId": "#12",
+      "keyPath": "transform.rotation.z",
+      "value": {
+       "_tag": "value",
+       "type": "integer",
+       "value": "0"
+      }
+     },
+     {
+      "_tag": "LKStateSetValue",
+      "targetId": "#13",
+      "keyPath": "opacity",
+      "value": {
+       "_tag": "value",
+       "type": "integer",
+       "value": "0"
+      }
+     },
+     {
+      "_tag": "LKStateSetValue",
+      "targetId": "#12",
+      "keyPath": "position.y",
+      "value": {
+       "_tag": "value",
+       "type": "real",
+       "value": "33.6"
+      }
+     },
+     {
+      "_tag": "LKStateSetValue",
+      "targetId": "#8",
+      "keyPath": "opacity",
+      "value": {
+       "_tag": "value",
+       "type": "integer",
+       "value": "1"
+      }
+     },
+     {
+      "_tag": "LKStateSetValue",
+      "targetId": "#12",
+      "keyPath": "zPosition",
+      "value": {
+       "_tag": "value",
+       "type": "integer",
+       "value": "-50"
+      }
+     },
+     {
+      "_tag": "LKStateSetValue",
+      "targetId": "#12",
+      "keyPath": "transform.scale.xy",
+      "value": {
+       "_tag": "value",
+       "type": "real",
+       "value": "0.06"
+      }
+     },
+     {
+      "_tag": "LKStateSetValue",
+      "targetId": "#12",
+      "keyPath": "lineWidth",
+      "value": {
+       "_tag": "value",
+       "type": "real",
+       "value": "36.4762"
+      }
+     },
+     {
+      "_tag": "LKStateSetValue",
+      "targetId": "#12",
+      "keyPath": "filters.gaussianBlur.inputRadius",
+      "value": {
+       "_tag": "value",
+       "type": "real",
+       "value": "40.1607"
+      }
+     },
+     {
+      "_tag": "LKStateSetValue",
+      "targetId": "#8",
+      "keyPath": "position.y",
+      "value": {
+       "_tag": "value",
+       "type": "real",
+       "value": "27.6552"
+      }
+     },
+     {
+      "_tag": "LKStateSetValue",
+      "targetId": "#8",
+      "keyPath": "transform.scale.xy",
+      "value": {
+       "_tag": "value",
+       "type": "real",
+       "value": "0.31"
+      }
+     },
+     {
+      "_tag": "LKStateSetValue",
+      "targetId": "#8",
+      "keyPath": "lineWidth",
+      "value": {
+       "_tag": "value",
+       "type": "real",
+       "value": "22.8"
+      }
+     }
+    ]
+   },
+   {
+    "name": "bloom-spinner",
+    "elements": [
+     {
+      "_tag": "LKStateSetValue",
+      "targetId": "#8",
+      "keyPath": "filters.gaussianBlur.inputRadius",
+      "value": {
+       "_tag": "value",
+       "type": "real",
+       "value": "18.1963"
+      }
+     },
+     {
+      "_tag": "LKStateSetValue",
+      "targetId": "#8",
+      "keyPath": "opacity",
+      "value": {
+       "_tag": "value",
+       "type": "integer",
+       "value": "0"
+      }
+     },
+     {
+      "_tag": "LKStateSetValue",
+      "targetId": "#8",
+      "keyPath": "strokeEnd",
+      "value": {
+       "_tag": "value",
+       "type": "integer",
+       "value": "0"
+      }
+     },
+     {
+      "_tag": "LKStateSetValue",
+      "targetId": "#12",
+      "keyPath": "strokeEnd",
+      "value": {
+       "_tag": "value",
+       "type": "real",
+       "value": "0.848"
+      }
+     },
+     {
+      "_tag": "LKStateSetValue",
+      "targetId": "#14",
+      "keyPath": "zPosition",
+      "value": {
+       "_tag": "value",
+       "type": "integer",
+       "value": "-40"
+      }
+     },
+     {
+      "_tag": "LKStateSetValue",
+      "targetId": "#13",
+      "keyPath": "opacity",
+      "value": {
+       "_tag": "value",
+       "type": "real",
+       "value": "0.25"
+      }
+     },
+     {
+      "_tag": "LKStateSetValue",
+      "targetId": "#12",
+      "keyPath": "filters.gaussianBlur.inputRadius",
+      "value": {
+       "_tag": "value",
+       "type": "integer",
+       "value": "0"
+      }
+     },
+     {
+      "_tag": "LKStateSetValue",
+      "targetId": "#12",
+      "keyPath": "opacity",
+      "value": {
+       "_tag": "value",
+       "type": "integer",
+       "value": "1"
+      }
+     },
+     {
+      "_tag": "LKStateSetValue",
+      "targetId": "#12",
+      "keyPath": "transform.scale.xy",
+      "value": {
+       "_tag": "value",
+       "type": "real",
+       "value": "0.25"
+      }
+     },
+     {
+      "_tag": "LKStateSetValue",
+      "targetId": "#12",
+      "keyPath": "zPosition",
+      "value": {
+       "_tag": "value",
+       "type": "integer",
+       "value": "0"
+      }
+     },
+     {
+      "_tag": "LKStateSetValue",
+      "targetId": "#12",
+      "keyPath": "lineWidth",
+      "value": {
+       "_tag": "value",
+       "type": "real",
+       "value": "17.6018"
+      }
+     }
+    ],
+    "basedOn": "bloom-check"
+   },
+   {
+    "name": "bloom-error",
+    "elements": [
+     {
+      "_tag": "LKStateSetValue",
+      "targetId": "#12",
+      "keyPath": "strokeEnd",
+      "value": {
+       "_tag": "value",
+       "type": "integer",
+       "value": "1"
+      }
+     },
+     {
+      "_tag": "LKStateSetValue",
+      "targetId": "#12",
+      "keyPath": "strokeColor",
+      "value": {
+       "_tag": "value",
+       "type": "CGColor",
+       "value": "0.9469 0.3707 0.31"
+      }
+     },
+     {
+      "_tag": "LKStateSetValue",
+      "targetId": "#15",
+      "keyPath": "hidden",
+      "value": {
+       "_tag": "value",
+       "type": "integer",
+       "value": "0"
+      }
+     },
+     {
+      "_tag": "LKStateSetValue",
+      "targetId": "#15",
+      "keyPath": "opacity",
+      "value": {
+       "_tag": "value",
+       "type": "integer",
+       "value": "1"
+      }
+     },
+     {
+      "_tag": "LKStateSetValue",
+      "targetId": "#15",
+      "keyPath": "filters.gaussianBlur.inputRadius",
+      "value": {
+       "_tag": "value",
+       "type": "integer",
+       "value": "0"
+      }
+     },
+     {
+      "_tag": "LKStateSetValue",
+      "targetId": "#15",
+      "keyPath": "zPosition",
+      "value": {
+       "_tag": "value",
+       "type": "integer",
+       "value": "5"
+      }
+     },
+     {
+      "_tag": "LKStateSetValue",
+      "targetId": "#16",
+      "keyPath": "position.x",
+      "value": {
+       "_tag": "value",
+       "type": "real",
+       "value": "65.5"
+      }
+     },
+     {
+      "_tag": "LKStateSetValue",
+      "targetId": "#17",
+      "keyPath": "position.x",
+      "value": {
+       "_tag": "value",
+       "type": "real",
+       "value": "45.5"
+      }
+     }
+    ],
+    "basedOn": "bloom-spinner"
+   },
+   {
+    "name": "mini",
+    "elements": [
+     {
+      "_tag": "LKStateSetValue",
+      "targetId": "#8",
+      "keyPath": "strokeEnd",
+      "value": {
+       "_tag": "value",
+       "type": "integer",
+       "value": "1"
+      }
+     },
+     {
+      "_tag": "LKStateSetValue",
+      "targetId": "#7",
+      "keyPath": "opacity",
+      "value": {
+       "_tag": "value",
+       "type": "integer",
+       "value": "0"
+      }
+     },
+     {
+      "_tag": "LKStateSetValue",
+      "targetId": "#11",
+      "keyPath": "transform.rotation.y",
+      "value": {
+       "_tag": "value",
+       "type": "real",
+       "value": "3.14159"
+      }
+     },
+     {
+      "_tag": "LKStateSetValue",
+      "targetId": "#9",
+      "keyPath": "position.x",
+      "value": {
+       "_tag": "value",
+       "type": "real",
+       "value": "162.764"
+      }
+     },
+     {
+      "_tag": "LKStateSetValue",
+      "targetId": "#4",
+      "keyPath": "opacity",
+      "value": {
+       "_tag": "value",
+       "type": "integer",
+       "value": "0"
+      }
+     },
+     {
+      "_tag": "LKStateSetValue",
+      "targetId": "#11",
+      "keyPath": "position.y",
+      "value": {
+       "_tag": "value",
+       "type": "real",
+       "value": "66.0662"
+      }
+     },
+     {
+      "_tag": "LKStateSetValue",
+      "targetId": "#10",
+      "keyPath": "position.y",
+      "value": {
+       "_tag": "value",
+       "type": "real",
+       "value": "126.066"
+      }
+     },
+     {
+      "_tag": "LKStateSetValue",
+      "targetId": "#6",
+      "keyPath": "transform.scale.xy",
+      "value": {
+       "_tag": "value",
+       "type": "real",
+       "value": "0.6"
+      }
+     },
+     {
+      "_tag": "LKStateSetValue",
+      "targetId": "#18",
+      "keyPath": "transform.scale.xy",
+      "value": {
+       "_tag": "value",
+       "type": "real",
+       "value": "1.5"
+      }
+     },
+     {
+      "_tag": "LKStateSetValue",
+      "targetId": "#10",
+      "keyPath": "transform.rotation.y",
+      "value": {
+       "_tag": "value",
+       "type": "real",
+       "value": "1.58301"
+      }
+     },
+     {
+      "_tag": "LKStateSetValue",
+      "targetId": "#5",
+      "keyPath": "transform.scale.xy",
+      "value": {
+       "_tag": "value",
+       "type": "real",
+       "value": "1.39"
+      }
+     },
+     {
+      "_tag": "LKStateSetValue",
+      "targetId": "#2",
+      "keyPath": "position.y",
+      "value": {
+       "_tag": "value",
+       "type": "real",
+       "value": "2163.75"
+      }
+     }
+    ],
+    "basedOn": "bloom-check"
+   }
+  ],
+  "stateTransitions": [
+   {
+    "fromState": "*",
+    "toState": "mini",
+    "elements": [
+     {
+      "_tag": "LKStateTransitionElement",
+      "key": "transform.scale.xy",
+      "targetId": "#5",
+      "animation": {
+       "_tag": "animation",
+       "type": "CASpringAnimation",
+       "damping": "50",
+       "mass": "2",
+       "stiffness": "300",
+       "velocity": "0",
+       "mica_preservesVelocity": "1",
+       "mica_autorecalculatesDuration": "1",
+       "keyPath": "transform.scale.xy",
+       "beginTime": "0",
+       "duration": "0.666667",
+       "fillMode": "backwards",
+       "preferredFrameRateRangeMinimum": "120",
+       "preferredFrameRateRangePreferred": "120",
+       "speed": "1.2"
+      }
+     },
+     {
+      "_tag": "LKStateTransitionElement",
+      "key": "transform.scale.xy",
+      "targetId": "#6",
+      "animation": {
+       "_tag": "animation",
+       "type": "CASpringAnimation",
+       "damping": "50",
+       "mass": "2",
+       "stiffness": "300",
+       "velocity": "0",
+       "mica_preservesVelocity": "1",
+       "mica_autorecalculatesDuration": "1",
+       "keyPath": "transform.scale.xy",
+       "beginTime": "0.29",
+       "duration": "0.8",
+       "fillMode": "backwards",
+       "preferredFrameRateRangeMinimum": "120",
+       "preferredFrameRateRangePreferred": "120"
+      }
+     },
+     {
+      "_tag": "LKStateTransitionElement",
+      "key": "transform.scale.xy",
+      "targetId": "#18",
+      "animation": {
+       "_tag": "animation",
+       "type": "CASpringAnimation",
+       "damping": "25",
+       "mass": "2",
+       "stiffness": "300",
+       "velocity": "0",
+       "mica_preservesVelocity": "1",
+       "keyPath": "transform.scale.xy",
+       "beginTime": "0.565",
+       "duration": "1.2",
+       "fillMode": "backwards",
+       "preferredFrameRateRangeMinimum": "120",
+       "preferredFrameRateRangePreferred": "120",
+       "speed": "0.7"
+      }
+     },
+     {
+      "_tag": "LKStateTransitionElement",
+      "key": "strokeEnd",
+      "targetId": "#8",
+      "animation": {
+       "_tag": "animation",
+       "type": "CASpringAnimation",
+       "damping": "50",
+       "mass": "2",
+       "stiffness": "300",
+       "velocity": "0",
+       "mica_autorecalculatesDuration": "1",
+       "keyPath": "strokeEnd",
+       "duration": "0.8",
+       "fillMode": "backwards",
+       "preferredFrameRateRangeMinimum": "120",
+       "preferredFrameRateRangePreferred": "120"
+      }
+     },
+     {
+      "_tag": "LKStateTransitionElement",
+      "key": "opacity",
+      "targetId": "#7",
+      "animation": {
+       "_tag": "animation",
+       "type": "CASpringAnimation",
+       "damping": "50",
+       "mass": "2",
+       "stiffness": "300",
+       "velocity": "0",
+       "mica_autorecalculatesDuration": "1",
+       "keyPath": "opacity",
+       "duration": "0.4",
+       "fillMode": "backwards",
+       "preferredFrameRateRangeMinimum": "120",
+       "preferredFrameRateRangePreferred": "120",
+       "speed": "2"
+      }
+     },
+     {
+      "_tag": "LKStateTransitionElement",
+      "key": "transform.rotation.y",
+      "targetId": "#11",
+      "animation": {
+       "_tag": "animation",
+       "type": "CAKeyframeAnimation",
+       "calculationMode": "linear",
+       "additive": "0",
+       "cumulative": "1",
+       "keyPath": "transform.rotation.y",
+       "beginTime": "1e-100",
+       "duration": "1",
+       "fillMode": "both",
+       "preferredFrameRateRangeMinimum": "120",
+       "preferredFrameRateRangePreferred": "120",
+       "removedOnCompletion": "1",
+       "repeatCount": "1",
+       "_children": {
+        "keyTimes": {
+         "_tag": "keyTimes",
+         "attrs": {},
+         "children": [
+          {
+           "_tag": "integer",
+           "value": "0"
+          },
+          {
+           "_tag": "real",
+           "value": "0.269875"
+          },
+          {
+           "_tag": "integer",
+           "value": "1"
+          }
+         ]
+        },
+        "timingFunctions": {
+         "_tag": "timingFunctions",
+         "attrs": {},
+         "children": [
+          {
+           "_tag": "CAMediaTimingFunction",
+           "value": "0.14489 0.069505 0.63061 0.53093"
+          },
+          {
+           "_tag": "CAMediaTimingFunction",
+           "value": "0.14029 0.2038 0.21291 0.99787"
+          }
+         ]
+        },
+        "values": {
+         "_tag": "values",
+         "attrs": {},
+         "children": [
+          {
+           "_tag": "real",
+           "value": "-1.5708"
+          },
+          {
+           "_tag": "real",
+           "value": "0.376884"
+          },
+          {
+           "_tag": "real",
+           "value": "4.71239"
+          }
+         ]
+        }
+       }
+      }
+     },
+     {
+      "_tag": "LKStateTransitionElement",
+      "key": "position.x",
+      "targetId": "#9",
+      "animation": {
+       "_tag": "animation",
+       "type": "CABasicAnimation",
+       "keyPath": "position.x",
+       "duration": "30",
+       "fillMode": "backwards",
+       "preferredFrameRateRangeMinimum": "120",
+       "preferredFrameRateRangePreferred": "120",
+       "_children": {
+        "animationType": {
+         "_tag": "animationType"
+        }
+       }
+      }
+     },
+     {
+      "_tag": "LKStateTransitionElement",
+      "key": "opacity",
+      "targetId": "#4",
+      "animation": {
+       "_tag": "animation",
+       "type": "CASpringAnimation",
+       "damping": "50",
+       "mass": "2",
+       "stiffness": "300",
+       "velocity": "0",
+       "mica_autorecalculatesDuration": "1",
+       "keyPath": "opacity",
+       "beginTime": "1.115",
+       "duration": "0.8",
+       "fillMode": "backwards",
+       "preferredFrameRateRangeMinimum": "120",
+       "preferredFrameRateRangePreferred": "120"
+      }
+     },
+     {
+      "_tag": "LKStateTransitionElement",
+      "key": "position.y",
+      "targetId": "#11",
+      "animation": {
+       "_tag": "animation",
+       "type": "CASpringAnimation",
+       "damping": "50",
+       "mass": "2",
+       "stiffness": "300",
+       "velocity": "0",
+       "mica_autorecalculatesDuration": "1",
+       "keyPath": "position.y",
+       "beginTime": "0.500343",
+       "duration": "0.706714",
+       "fillMode": "backwards",
+       "preferredFrameRateRangeMinimum": "120",
+       "preferredFrameRateRangePreferred": "120",
+       "speed": "1.132",
+       "timingFunction": "easeInEaseOut"
+      }
+     },
+     {
+      "_tag": "LKStateTransitionElement",
+      "key": "position.y",
+      "targetId": "#10",
+      "animation": {
+       "_tag": "animation",
+       "type": "CASpringAnimation",
+       "damping": "50",
+       "mass": "2",
+       "stiffness": "300",
+       "velocity": "0",
+       "mica_autorecalculatesDuration": "1",
+       "keyPath": "position.y",
+       "beginTime": "0",
+       "duration": "0.8",
+       "fillMode": "backwards",
+       "preferredFrameRateRangeMinimum": "120",
+       "preferredFrameRateRangePreferred": "120",
+       "timingFunction": "easeInEaseOut"
+      }
+     },
+     {
+      "_tag": "LKStateTransitionElement",
+      "key": "transform.rotation.y",
+      "targetId": "#10",
+      "animation": {
+       "_tag": "animation",
+       "type": "CABasicAnimation",
+       "keyPath": "transform.rotation.y",
+       "autoreverses": "1",
+       "duration": "1",
+       "fillMode": "backwards",
+       "preferredFrameRateRangeMinimum": "120",
+       "preferredFrameRateRangePreferred": "120",
+       "repeatCount": "inf",
+       "timingFunction": "easeInEaseOut",
+       "CUI_autoreversingDuration": "2",
+       "_children": {
+        "animationType": {
+         "_tag": "animationType"
+        }
+       }
+      }
+     },
+     {
+      "_tag": "LKStateTransitionElement",
+      "key": "position.y",
+      "targetId": "#2",
+      "animation": {
+       "_tag": "animation",
+       "type": "CASpringAnimation",
+       "damping": "50",
+       "mass": "2",
+       "stiffness": "300",
+       "velocity": "0",
+       "mica_autorecalculatesDuration": "1",
+       "keyPath": "position.y",
+       "duration": "0.8",
+       "fillMode": "backwards",
+       "preferredFrameRateRangeMinimum": "120",
+       "preferredFrameRateRangePreferred": "120"
+      }
+     }
+    ]
+   },
+   {
+    "fromState": "mini",
+    "toState": "*",
+    "elements": [
+     {
+      "_tag": "LKStateTransitionElement",
+      "key": "transform.scale.xy",
+      "targetId": "#5",
+      "animation": {
+       "_tag": "animation",
+       "type": "CASpringAnimation",
+       "damping": "50",
+       "mass": "2",
+       "stiffness": "300",
+       "velocity": "0",
+       "mica_autorecalculatesDuration": "1",
+       "keyPath": "transform.scale.xy",
+       "duration": "0.8",
+       "fillMode": "backwards"
+      }
+     },
+     {
+      "_tag": "LKStateTransitionElement",
+      "key": "transform.scale.xy",
+      "targetId": "#6",
+      "animation": {
+       "_tag": "animation",
+       "type": "CASpringAnimation",
+       "damping": "50",
+       "mass": "2",
+       "stiffness": "300",
+       "velocity": "0",
+       "mica_autorecalculatesDuration": "1",
+       "keyPath": "transform.scale.xy",
+       "duration": "0.8",
+       "fillMode": "backwards"
+      }
+     },
+     {
+      "_tag": "LKStateTransitionElement",
+      "key": "transform.scale.xy",
+      "targetId": "#18",
+      "animation": {
+       "_tag": "animation",
+       "type": "CASpringAnimation",
+       "damping": "50",
+       "mass": "2",
+       "stiffness": "300",
+       "velocity": "0",
+       "mica_autorecalculatesDuration": "1",
+       "keyPath": "transform.scale.xy",
+       "duration": "0.8",
+       "fillMode": "backwards"
+      }
+     },
+     {
+      "_tag": "LKStateTransitionElement",
+      "key": "strokeEnd",
+      "targetId": "#8",
+      "animation": {
+       "_tag": "animation",
+       "type": "CASpringAnimation",
+       "damping": "50",
+       "mass": "2",
+       "stiffness": "300",
+       "velocity": "0",
+       "mica_autorecalculatesDuration": "1",
+       "keyPath": "strokeEnd",
+       "duration": "0.8",
+       "fillMode": "backwards"
+      }
+     },
+     {
+      "_tag": "LKStateTransitionElement",
+      "key": "opacity",
+      "targetId": "#7",
+      "animation": {
+       "_tag": "animation",
+       "type": "CASpringAnimation",
+       "damping": "50",
+       "mass": "2",
+       "stiffness": "300",
+       "velocity": "0",
+       "mica_autorecalculatesDuration": "1",
+       "keyPath": "opacity",
+       "duration": "0.8",
+       "fillMode": "backwards"
+      }
+     },
+     {
+      "_tag": "LKStateTransitionElement",
+      "key": "transform.rotation.y",
+      "targetId": "#11",
+      "animation": {
+       "_tag": "animation",
+       "type": "CASpringAnimation",
+       "damping": "50",
+       "mass": "2",
+       "stiffness": "300",
+       "velocity": "0",
+       "mica_autorecalculatesDuration": "1",
+       "keyPath": "transform.rotation.y",
+       "duration": "0.8",
+       "fillMode": "backwards"
+      }
+     },
+     {
+      "_tag": "LKStateTransitionElement",
+      "key": "position.x",
+      "targetId": "#9",
+      "animation": {
+       "_tag": "animation",
+       "type": "CASpringAnimation",
+       "damping": "50",
+       "mass": "2",
+       "stiffness": "300",
+       "velocity": "0",
+       "mica_autorecalculatesDuration": "1",
+       "keyPath": "position.x",
+       "duration": "0.8",
+       "fillMode": "backwards"
+      }
+     },
+     {
+      "_tag": "LKStateTransitionElement",
+      "key": "opacity",
+      "targetId": "#4",
+      "animation": {
+       "_tag": "animation",
+       "type": "CASpringAnimation",
+       "damping": "50",
+       "mass": "2",
+       "stiffness": "300",
+       "velocity": "0",
+       "mica_autorecalculatesDuration": "1",
+       "keyPath": "opacity",
+       "duration": "0.8",
+       "fillMode": "backwards"
+      }
+     },
+     {
+      "_tag": "LKStateTransitionElement",
+      "key": "position.y",
+      "targetId": "#11",
+      "animation": {
+       "_tag": "animation",
+       "type": "CASpringAnimation",
+       "damping": "50",
+       "mass": "2",
+       "stiffness": "300",
+       "velocity": "0",
+       "mica_autorecalculatesDuration": "1",
+       "keyPath": "position.y",
+       "duration": "0.8",
+       "fillMode": "backwards"
+      }
+     },
+     {
+      "_tag": "LKStateTransitionElement",
+      "key": "position.y",
+      "targetId": "#10",
+      "animation": {
+       "_tag": "animation",
+       "type": "CASpringAnimation",
+       "damping": "50",
+       "mass": "2",
+       "stiffness": "300",
+       "velocity": "0",
+       "mica_autorecalculatesDuration": "1",
+       "keyPath": "position.y",
+       "duration": "0.8",
+       "fillMode": "backwards"
+      }
+     },
+     {
+      "_tag": "LKStateTransitionElement",
+      "key": "transform.rotation.y",
+      "targetId": "#10",
+      "animation": {
+       "_tag": "animation",
+       "type": "CASpringAnimation",
+       "damping": "50",
+       "mass": "2",
+       "stiffness": "300",
+       "velocity": "0",
+       "mica_autorecalculatesDuration": "1",
+       "keyPath": "transform.rotation.y",
+       "duration": "0.8",
+       "fillMode": "backwards"
+      }
+     },
+     {
+      "_tag": "LKStateTransitionElement",
+      "key": "position.y",
+      "targetId": "#2",
+      "animation": {
+       "_tag": "animation",
+       "type": "CASpringAnimation",
+       "damping": "50",
+       "mass": "2",
+       "stiffness": "300",
+       "velocity": "0",
+       "mica_autorecalculatesDuration": "1",
+       "keyPath": "position.y",
+       "duration": "0.8",
+       "fillMode": "backwards"
+      }
+     }
+    ]
+   },
+   {
+    "fromState": "*",
+    "toState": "bloom-check",
+    "elements": [
+     {
+      "_tag": "LKStateTransitionElement",
+      "key": "transform.scale.xy",
+      "targetId": "#6",
+      "animation": {
+       "_tag": "animation",
+       "type": "CASpringAnimation",
+       "damping": "50",
+       "mass": "2",
+       "stiffness": "300",
+       "velocity": "0",
+       "mica_autorecalculatesDuration": "1",
+       "keyPath": "transform.scale.xy",
+       "beginTime": "0.05",
+       "duration": "0.8",
+       "fillMode": "backwards",
+       "preferredFrameRateRangeMinimum": "120",
+       "preferredFrameRateRangePreferred": "120"
+      }
+     },
+     {
+      "_tag": "LKStateTransitionElement",
+      "key": "position.y",
+      "targetId": "#2",
+      "animation": {
+       "_tag": "animation",
+       "type": "CASpringAnimation",
+       "damping": "50",
+       "mass": "2",
+       "stiffness": "300",
+       "velocity": "0",
+       "mica_autorecalculatesDuration": "1",
+       "keyPath": "position.y",
+       "beginTime": "0.05",
+       "duration": "0.8",
+       "fillMode": "backwards",
+       "preferredFrameRateRangeMinimum": "120",
+       "preferredFrameRateRangePreferred": "120"
+      }
+     },
+     {
+      "_tag": "LKStateTransitionElement",
+      "key": "transform.scale.xy",
+      "targetId": "#5",
+      "animation": {
+       "_tag": "animation",
+       "type": "CASpringAnimation",
+       "damping": "50",
+       "mass": "2",
+       "stiffness": "300",
+       "velocity": "0",
+       "mica_autorecalculatesDuration": "1",
+       "keyPath": "transform.scale.xy",
+       "beginTime": "0.05",
+       "duration": "0.8",
+       "fillMode": "backwards",
+       "preferredFrameRateRangeMinimum": "120",
+       "preferredFrameRateRangePreferred": "120"
+      }
+     },
+     {
+      "_tag": "LKStateTransitionElement",
+      "key": "filters.gaussianBlur.inputRadius",
+      "targetId": "#3",
+      "animation": {
+       "_tag": "animation",
+       "type": "CABasicAnimation",
+       "keyPath": "filters.gaussianBlur.inputRadius",
+       "beginTime": "0.07",
+       "duration": "0.49327",
+       "fillMode": "backwards",
+       "preferredFrameRateRangeMinimum": "120",
+       "preferredFrameRateRangePreferred": "120",
+       "speed": "1.844",
+       "timingFunction": "default",
+       "CUI_autoreversingDuration": "0.49327",
+       "_children": {
+        "animationType": {
+         "_tag": "animationType"
+        }
+       }
+      }
+     },
+     {
+      "_tag": "LKStateTransitionElement",
+      "key": "opacity",
+      "targetId": "#3",
+      "animation": {
+       "_tag": "animation",
+       "type": "CABasicAnimation",
+       "keyPath": "opacity",
+       "beginTime": "0.05",
+       "duration": "0.05",
+       "fillMode": "backwards",
+       "preferredFrameRateRangeMinimum": "120",
+       "preferredFrameRateRangePreferred": "120",
+       "speed": "1.844",
+       "timingFunction": "default",
+       "CUI_autoreversingDuration": "0.05",
+       "_children": {
+        "animationType": {
+         "_tag": "animationType"
+        }
+       }
+      }
+     },
+     {
+      "_tag": "LKStateTransitionElement",
+      "key": "position.x",
+      "targetId": "#4",
+      "animation": {
+       "_tag": "animation",
+       "type": "CABasicAnimation",
+       "keyPath": "position.x",
+       "autoreverses": "1",
+       "beginTime": "0.075",
+       "duration": "1",
+       "fillMode": "backwards",
+       "preferredFrameRateRangeMinimum": "120",
+       "preferredFrameRateRangePreferred": "120",
+       "repeatCount": "1",
+       "speed": "1",
+       "timingFunction": "easeInEaseOut",
+       "CUI_autoreversingDuration": "2",
+       "_children": {
+        "animationType": {
+         "_tag": "animationType"
+        }
+       }
+      }
+     },
+     {
+      "_tag": "LKStateTransitionElement",
+      "key": "position.x",
+      "targetId": "#2",
+      "animation": {
+       "_tag": "animation",
+       "type": "CASpringAnimation",
+       "damping": "50",
+       "mass": "2",
+       "stiffness": "300",
+       "velocity": "0",
+       "mica_autorecalculatesDuration": "1",
+       "keyPath": "position.x",
+       "beginTime": "0.05",
+       "duration": "0.8",
+       "fillMode": "backwards",
+       "preferredFrameRateRangeMinimum": "120",
+       "preferredFrameRateRangePreferred": "120"
+      }
+     },
+     {
+      "_tag": "LKStateTransitionElement",
+      "key": "opacity",
+      "targetId": "#7",
+      "animation": {
+       "_tag": "animation",
+       "type": "CASpringAnimation",
+       "damping": "46.1671",
+       "mass": "1",
+       "stiffness": "532.85",
+       "velocity": "0",
+       "keyPath": "opacity",
+       "beginTime": "0.245",
+       "duration": "0.5",
+       "fillMode": "backwards",
+       "preferredFrameRateRangeMinimum": "120",
+       "preferredFrameRateRangePreferred": "120",
+       "speed": "1.5"
+      }
+     },
+     {
+      "_tag": "LKStateTransitionElement",
+      "key": "strokeEnd",
+      "targetId": "#8",
+      "animation": {
+       "_tag": "animation",
+       "type": "CASpringAnimation",
+       "damping": "50",
+       "mass": "2",
+       "stiffness": "300",
+       "velocity": "0",
+       "mica_autorecalculatesDuration": "1",
+       "keyPath": "strokeEnd",
+       "beginTime": "0.395",
+       "duration": "0.8",
+       "fillMode": "backwards",
+       "preferredFrameRateRangeMinimum": "120",
+       "preferredFrameRateRangePreferred": "120"
+      }
+     },
+     {
+      "_tag": "LKStateTransitionElement",
+      "key": "transform.scale.xy",
+      "targetId": "cardfront",
+      "animation": {
+       "_tag": "animation",
+       "type": "CASpringAnimation",
+       "damping": "50",
+       "mass": "2",
+       "stiffness": "300",
+       "velocity": "0",
+       "mica_preservesVelocity": "1",
+       "mica_autorecalculatesDuration": "1",
+       "keyPath": "transform.scale.xy",
+       "beginTime": "0.05",
+       "duration": "0.8",
+       "fillMode": "backwards",
+       "preferredFrameRateRangeMinimum": "120",
+       "preferredFrameRateRangePreferred": "120"
+      }
+     },
+     {
+      "_tag": "LKStateTransitionElement",
+      "key": "position.x",
+      "targetId": "cardfront",
+      "animation": {
+       "_tag": "animation",
+       "type": "CASpringAnimation",
+       "damping": "50",
+       "mass": "2",
+       "stiffness": "300",
+       "velocity": "0",
+       "mica_preservesVelocity": "1",
+       "mica_autorecalculatesDuration": "1",
+       "keyPath": "position.x",
+       "beginTime": "0.05",
+       "duration": "0.8",
+       "fillMode": "backwards",
+       "preferredFrameRateRangeMinimum": "120",
+       "preferredFrameRateRangePreferred": "120"
+      }
+     },
+     {
+      "_tag": "LKStateTransitionElement",
+      "key": "position.x",
+      "targetId": "#9",
+      "animation": {
+       "_tag": "animation",
+       "type": "CABasicAnimation",
+       "keyPath": "position.x",
+       "beginTime": "0.05",
+       "duration": "10",
+       "fillMode": "backwards",
+       "preferredFrameRateRangeMinimum": "120",
+       "preferredFrameRateRangePreferred": "120",
+       "_children": {
+        "animationType": {
+         "_tag": "animationType"
+        }
+       }
+      }
+     },
+     {
+      "_tag": "LKStateTransitionElement",
+      "key": "transform.rotation.y",
+      "targetId": "#10",
+      "animation": {
+       "_tag": "animation",
+       "type": "CAKeyframeAnimation",
+       "keyPath": "transform.rotation.y",
+       "beginTime": "0.186514",
+       "duration": "2.31167",
+       "fillMode": "both",
+       "preferredFrameRateRangeMinimum": "120",
+       "preferredFrameRateRangePreferred": "120",
+       "removedOnCompletion": "1",
+       "_children": {
+        "keyTimes": {
+         "_tag": "keyTimes",
+         "attrs": {},
+         "children": [
+          {
+           "_tag": "integer",
+           "value": "0"
+          },
+          {
+           "_tag": "real",
+           "value": "0.204758"
+          },
+          {
+           "_tag": "integer",
+           "value": "1"
+          }
+         ]
+        },
+        "timingFunctions": {
+         "_tag": "timingFunctions",
+         "attrs": {},
+         "children": [
+          {
+           "_tag": "CAMediaTimingFunction",
+           "value": "0.2042 0.65554 0.59864 0.92425"
+          },
+          {
+           "_tag": "CAMediaTimingFunction",
+           "value": "0.11152 0.50271 0.41409 0.97438"
+          }
+         ]
+        },
+        "values": {
+         "_tag": "values",
+         "attrs": {},
+         "children": [
+          {
+           "_tag": "integer",
+           "value": "0"
+          },
+          {
+           "_tag": "real",
+           "value": "1.60212"
+          },
+          {
+           "_tag": "real",
+           "value": "1.86265"
+          }
+         ]
+        }
+       }
+      }
+     },
+     {
+      "_tag": "LKStateTransitionElement",
+      "key": "position.y",
+      "targetId": "#11",
+      "animation": {
+       "_tag": "animation",
+       "type": "CASpringAnimation",
+       "damping": "50",
+       "mass": "2",
+       "stiffness": "300",
+       "velocity": "0",
+       "mica_autorecalculatesDuration": "1",
+       "keyPath": "position.y",
+       "beginTime": "0.05",
+       "duration": "0.687285",
+       "fillMode": "backwards",
+       "preferredFrameRateRangeMinimum": "120",
+       "preferredFrameRateRangePreferred": "120",
+       "speed": "1.164"
+      }
+     },
+     {
+      "_tag": "LKStateTransitionElement",
+      "key": "position.y",
+      "targetId": "#10",
+      "animation": {
+       "_tag": "animation",
+       "type": "CASpringAnimation",
+       "damping": "50",
+       "mass": "2",
+       "stiffness": "300",
+       "velocity": "0",
+       "mica_autorecalculatesDuration": "1",
+       "keyPath": "position.y",
+       "beginTime": "0.100841",
+       "duration": "1",
+       "fillMode": "backwards",
+       "preferredFrameRateRangeMinimum": "120",
+       "preferredFrameRateRangePreferred": "120",
+       "speed": "0.8"
+      }
+     },
+     {
+      "_tag": "LKStateTransitionElement",
+      "key": "transform.rotation.z",
+      "targetId": "#12",
+      "animation": {
+       "_tag": "animation",
+       "type": "CAKeyframeAnimation",
+       "keyPath": "transform.rotation.z",
+       "beginTime": "0.05",
+       "duration": "2",
+       "fillMode": "both",
+       "preferredFrameRateRangeMinimum": "120",
+       "preferredFrameRateRangePreferred": "120",
+       "removedOnCompletion": "1",
+       "repeatCount": "inf",
+       "_children": {
+        "keyTimes": {
+         "_tag": "keyTimes",
+         "attrs": {},
+         "children": [
+          {
+           "_tag": "integer",
+           "value": "0"
+          },
+          {
+           "_tag": "integer",
+           "value": "1"
+          }
+         ]
+        },
+        "values": {
+         "_tag": "values",
+         "attrs": {},
+         "children": [
+          {
+           "_tag": "integer",
+           "value": "0"
+          },
+          {
+           "_tag": "real",
+           "value": "-6.28319"
+          }
+         ]
+        }
+       }
+      }
+     },
+     {
+      "_tag": "LKStateTransitionElement",
+      "key": "position.y",
+      "targetId": "#8",
+      "animation": {
+       "_tag": "animation",
+       "type": "CASpringAnimation",
+       "damping": "25",
+       "mass": "2",
+       "stiffness": "300",
+       "velocity": "0",
+       "mica_autorecalculatesDuration": "1",
+       "keyPath": "position.y",
+       "beginTime": "0.05",
+       "duration": "1.17978",
+       "fillMode": "backwards",
+       "preferredFrameRateRangeMinimum": "120",
+       "preferredFrameRateRangePreferred": "120"
+      }
+     },
+     {
+      "_tag": "LKStateTransitionElement",
+      "key": "lineWidth",
+      "targetId": "#8",
+      "animation": {
+       "_tag": "animation",
+       "type": "CASpringAnimation",
+       "damping": "50",
+       "mass": "2",
+       "stiffness": "300",
+       "velocity": "0",
+       "mica_autorecalculatesDuration": "1",
+       "keyPath": "lineWidth",
+       "beginTime": "0.05",
+       "duration": "0.8",
+       "fillMode": "backwards",
+       "preferredFrameRateRangeMinimum": "120",
+       "preferredFrameRateRangePreferred": "120"
+      }
+     },
+     {
+      "_tag": "LKStateTransitionElement",
+      "key": "opacity",
+      "targetId": "#13",
+      "animation": {
+       "_tag": "animation",
+       "type": "CASpringAnimation",
+       "damping": "50",
+       "mass": "2",
+       "stiffness": "300",
+       "velocity": "0",
+       "mica_autorecalculatesDuration": "1",
+       "keyPath": "opacity",
+       "beginTime": "0.05",
+       "duration": "0.8",
+       "fillMode": "backwards",
+       "preferredFrameRateRangeMinimum": "120",
+       "preferredFrameRateRangePreferred": "120"
+      }
+     },
+     {
+      "_tag": "LKStateTransitionElement",
+      "key": "position.y",
+      "targetId": "#12",
+      "animation": {
+       "_tag": "animation",
+       "type": "CASpringAnimation",
+       "damping": "25",
+       "mass": "2",
+       "stiffness": "300",
+       "velocity": "0",
+       "mica_autorecalculatesDuration": "1",
+       "keyPath": "position.y",
+       "beginTime": "0.05",
+       "duration": "1.17978",
+       "fillMode": "backwards",
+       "preferredFrameRateRangeMinimum": "120",
+       "preferredFrameRateRangePreferred": "120"
+      }
+     },
+     {
+      "_tag": "LKStateTransitionElement",
+      "key": "opacity",
+      "targetId": "#8",
+      "animation": {
+       "_tag": "animation",
+       "type": "CASpringAnimation",
+       "damping": "50",
+       "mass": "2",
+       "stiffness": "300",
+       "velocity": "0",
+       "mica_autorecalculatesDuration": "1",
+       "keyPath": "opacity",
+       "beginTime": "0.05",
+       "duration": "0.8",
+       "fillMode": "backwards",
+       "preferredFrameRateRangeMinimum": "120",
+       "preferredFrameRateRangePreferred": "120"
+      }
+     },
+     {
+      "_tag": "LKStateTransitionElement",
+      "key": "zPosition",
+      "targetId": "#12",
+      "animation": {
+       "_tag": "animation",
+       "type": "CASpringAnimation",
+       "damping": "50",
+       "mass": "2",
+       "stiffness": "300",
+       "velocity": "0",
+       "mica_autorecalculatesDuration": "1",
+       "keyPath": "zPosition",
+       "beginTime": "0.05",
+       "duration": "0.8",
+       "fillMode": "backwards",
+       "preferredFrameRateRangeMinimum": "120",
+       "preferredFrameRateRangePreferred": "120"
+      }
+     },
+     {
+      "_tag": "LKStateTransitionElement",
+      "key": "transform.scale.xy",
+      "targetId": "#12",
+      "animation": {
+       "_tag": "animation",
+       "type": "CASpringAnimation",
+       "damping": "50",
+       "mass": "2",
+       "stiffness": "300",
+       "velocity": "0",
+       "mica_autorecalculatesDuration": "1",
+       "keyPath": "transform.scale.xy",
+       "beginTime": "0.05",
+       "duration": "0.8",
+       "fillMode": "backwards",
+       "preferredFrameRateRangeMinimum": "120",
+       "preferredFrameRateRangePreferred": "120"
+      }
+     },
+     {
+      "_tag": "LKStateTransitionElement",
+      "key": "lineWidth",
+      "targetId": "#12",
+      "animation": {
+       "_tag": "animation",
+       "type": "CASpringAnimation",
+       "damping": "50",
+       "mass": "2",
+       "stiffness": "300",
+       "velocity": "0",
+       "mica_autorecalculatesDuration": "1",
+       "keyPath": "lineWidth",
+       "beginTime": "0.05",
+       "duration": "0.8",
+       "fillMode": "backwards",
+       "preferredFrameRateRangeMinimum": "120",
+       "preferredFrameRateRangePreferred": "120"
+      }
+     },
+     {
+      "_tag": "LKStateTransitionElement",
+      "key": "filters.gaussianBlur.inputRadius",
+      "targetId": "#12",
+      "animation": {
+       "_tag": "animation",
+       "type": "CASpringAnimation",
+       "damping": "50",
+       "mass": "2",
+       "stiffness": "300",
+       "velocity": "0",
+       "mica_autorecalculatesDuration": "1",
+       "keyPath": "filters.gaussianBlur.inputRadius",
+       "beginTime": "0.05",
+       "duration": "0.8",
+       "fillMode": "backwards",
+       "preferredFrameRateRangeMinimum": "120",
+       "preferredFrameRateRangePreferred": "120"
+      }
+     },
+     {
+      "_tag": "LKStateTransitionElement",
+      "key": "transform.scale.xy",
+      "targetId": "#8",
+      "animation": {
+       "_tag": "animation",
+       "type": "CASpringAnimation",
+       "damping": "50",
+       "mass": "2",
+       "stiffness": "300",
+       "velocity": "0",
+       "mica_autorecalculatesDuration": "1",
+       "keyPath": "transform.scale.xy",
+       "beginTime": "0.05",
+       "duration": "0.8",
+       "fillMode": "backwards",
+       "preferredFrameRateRangeMinimum": "120",
+       "preferredFrameRateRangePreferred": "120"
+      }
+     }
+    ]
+   },
+   {
+    "fromState": "bloom-check",
+    "toState": "*",
+    "elements": [
+     {
+      "_tag": "LKStateTransitionElement",
+      "key": "transform.scale.xy",
+      "targetId": "#6",
+      "animation": {
+       "_tag": "animation",
+       "type": "CASpringAnimation",
+       "damping": "50",
+       "mass": "2",
+       "stiffness": "300",
+       "velocity": "0",
+       "mica_autorecalculatesDuration": "1",
+       "keyPath": "transform.scale.xy",
+       "duration": "0.8",
+       "fillMode": "backwards"
+      }
+     },
+     {
+      "_tag": "LKStateTransitionElement",
+      "key": "position.y",
+      "targetId": "#2",
+      "animation": {
+       "_tag": "animation",
+       "type": "CASpringAnimation",
+       "damping": "50",
+       "mass": "2",
+       "stiffness": "300",
+       "velocity": "0",
+       "mica_autorecalculatesDuration": "1",
+       "keyPath": "position.y",
+       "duration": "0.8",
+       "fillMode": "backwards"
+      }
+     },
+     {
+      "_tag": "LKStateTransitionElement",
+      "key": "transform.scale.xy",
+      "targetId": "#5",
+      "animation": {
+       "_tag": "animation",
+       "type": "CASpringAnimation",
+       "damping": "50",
+       "mass": "2",
+       "stiffness": "300",
+       "velocity": "0",
+       "mica_autorecalculatesDuration": "1",
+       "keyPath": "transform.scale.xy",
+       "duration": "0.8",
+       "fillMode": "backwards"
+      }
+     },
+     {
+      "_tag": "LKStateTransitionElement",
+      "key": "filters.gaussianBlur.inputRadius",
+      "targetId": "#3",
+      "animation": {
+       "_tag": "animation",
+       "type": "CABasicAnimation",
+       "keyPath": "filters.gaussianBlur.inputRadius",
+       "beginTime": "0",
+       "duration": "0.10142",
+       "fillMode": "backwards",
+       "speed": "1.844",
+       "timingFunction": "default",
+       "CUI_autoreversingDuration": "0.10142",
+       "_children": {
+        "animationType": {
+         "_tag": "animationType"
+        }
+       }
+      }
+     },
+     {
+      "_tag": "LKStateTransitionElement",
+      "key": "opacity",
+      "targetId": "#3",
+      "animation": {
+       "_tag": "animation",
+       "type": "CABasicAnimation",
+       "keyPath": "opacity",
+       "beginTime": "0",
+       "duration": "0.30426",
+       "fillMode": "backwards",
+       "speed": "1.844",
+       "timingFunction": "default",
+       "CUI_autoreversingDuration": "0.30426",
+       "_children": {
+        "animationType": {
+         "_tag": "animationType"
+        }
+       }
+      }
+     },
+     {
+      "_tag": "LKStateTransitionElement",
+      "key": "position.x",
+      "targetId": "#4",
+      "animation": {
+       "_tag": "animation",
+       "type": "CASpringAnimation",
+       "damping": "50",
+       "mass": "2",
+       "stiffness": "300",
+       "velocity": "0",
+       "mica_autorecalculatesDuration": "1",
+       "keyPath": "position.x",
+       "duration": "0.8",
+       "fillMode": "backwards"
+      }
+     },
+     {
+      "_tag": "LKStateTransitionElement",
+      "key": "position.x",
+      "targetId": "#2",
+      "animation": {
+       "_tag": "animation",
+       "type": "CASpringAnimation",
+       "damping": "50",
+       "mass": "2",
+       "stiffness": "300",
+       "velocity": "0",
+       "mica_autorecalculatesDuration": "1",
+       "keyPath": "position.x",
+       "beginTime": "0.025",
+       "duration": "0.8",
+       "fillMode": "backwards"
+      }
+     },
+     {
+      "_tag": "LKStateTransitionElement",
+      "key": "opacity",
+      "targetId": "#7",
+      "animation": {
+       "_tag": "animation",
+       "type": "CASpringAnimation",
+       "damping": "50",
+       "mass": "2",
+       "stiffness": "300",
+       "velocity": "0",
+       "mica_autorecalculatesDuration": "1",
+       "keyPath": "opacity",
+       "duration": "0.8",
+       "fillMode": "backwards"
+      }
+     },
+     {
+      "_tag": "LKStateTransitionElement",
+      "key": "strokeEnd",
+      "targetId": "#8",
+      "animation": {
+       "_tag": "animation",
+       "type": "CASpringAnimation",
+       "damping": "50",
+       "mass": "2",
+       "stiffness": "300",
+       "velocity": "0",
+       "mica_autorecalculatesDuration": "1",
+       "keyPath": "strokeEnd",
+       "duration": "0.8",
+       "fillMode": "backwards"
+      }
+     },
+     {
+      "_tag": "LKStateTransitionElement",
+      "key": "transform.scale.xy",
+      "targetId": "cardfront",
+      "animation": {
+       "_tag": "animation",
+       "type": "CASpringAnimation",
+       "damping": "50",
+       "mass": "2",
+       "stiffness": "300",
+       "velocity": "0",
+       "mica_autorecalculatesDuration": "1",
+       "keyPath": "transform.scale.xy",
+       "duration": "0.8",
+       "fillMode": "backwards"
+      }
+     },
+     {
+      "_tag": "LKStateTransitionElement",
+      "key": "position.x",
+      "targetId": "cardfront",
+      "animation": {
+       "_tag": "animation",
+       "type": "CASpringAnimation",
+       "damping": "50",
+       "mass": "2",
+       "stiffness": "300",
+       "velocity": "0",
+       "mica_autorecalculatesDuration": "1",
+       "keyPath": "position.x",
+       "duration": "0.8",
+       "fillMode": "backwards"
+      }
+     },
+     {
+      "_tag": "LKStateTransitionElement",
+      "key": "position.x",
+      "targetId": "#9",
+      "animation": {
+       "_tag": "animation",
+       "type": "CASpringAnimation",
+       "damping": "50",
+       "mass": "2",
+       "stiffness": "300",
+       "velocity": "0",
+       "mica_autorecalculatesDuration": "1",
+       "keyPath": "position.x",
+       "duration": "0.8",
+       "fillMode": "backwards"
+      }
+     },
+     {
+      "_tag": "LKStateTransitionElement",
+      "key": "transform.rotation.y",
+      "targetId": "#10",
+      "animation": {
+       "_tag": "animation",
+       "type": "CASpringAnimation",
+       "damping": "50",
+       "mass": "2",
+       "stiffness": "300",
+       "velocity": "0",
+       "mica_autorecalculatesDuration": "1",
+       "keyPath": "transform.rotation.y",
+       "duration": "0.8",
+       "fillMode": "backwards"
+      }
+     },
+     {
+      "_tag": "LKStateTransitionElement",
+      "key": "position.y",
+      "targetId": "#11",
+      "animation": {
+       "_tag": "animation",
+       "type": "CASpringAnimation",
+       "damping": "50",
+       "mass": "2",
+       "stiffness": "300",
+       "velocity": "0",
+       "mica_autorecalculatesDuration": "1",
+       "keyPath": "position.y",
+       "duration": "0.8",
+       "fillMode": "backwards"
+      }
+     },
+     {
+      "_tag": "LKStateTransitionElement",
+      "key": "position.y",
+      "targetId": "#10",
+      "animation": {
+       "_tag": "animation",
+       "type": "CASpringAnimation",
+       "damping": "50",
+       "mass": "2",
+       "stiffness": "300",
+       "velocity": "0",
+       "mica_autorecalculatesDuration": "1",
+       "keyPath": "position.y",
+       "duration": "0.8",
+       "fillMode": "backwards"
+      }
+     },
+     {
+      "_tag": "LKStateTransitionElement",
+      "key": "transform.rotation.z",
+      "targetId": "#12",
+      "animation": {
+       "_tag": "animation",
+       "type": "CASpringAnimation",
+       "damping": "50",
+       "mass": "2",
+       "stiffness": "300",
+       "velocity": "0",
+       "mica_autorecalculatesDuration": "1",
+       "keyPath": "transform.rotation.z",
+       "duration": "0.8",
+       "fillMode": "backwards"
+      }
+     },
+     {
+      "_tag": "LKStateTransitionElement",
+      "key": "position.y",
+      "targetId": "#8",
+      "animation": {
+       "_tag": "animation",
+       "type": "CASpringAnimation",
+       "damping": "50",
+       "mass": "2",
+       "stiffness": "300",
+       "velocity": "0",
+       "mica_autorecalculatesDuration": "1",
+       "keyPath": "position.y",
+       "duration": "0.8",
+       "fillMode": "backwards"
+      }
+     },
+     {
+      "_tag": "LKStateTransitionElement",
+      "key": "lineWidth",
+      "targetId": "#8",
+      "animation": {
+       "_tag": "animation",
+       "type": "CASpringAnimation",
+       "damping": "50",
+       "mass": "2",
+       "stiffness": "300",
+       "velocity": "0",
+       "mica_autorecalculatesDuration": "1",
+       "keyPath": "lineWidth",
+       "duration": "0.8",
+       "fillMode": "backwards"
+      }
+     },
+     {
+      "_tag": "LKStateTransitionElement",
+      "key": "opacity",
+      "targetId": "#13",
+      "animation": {
+       "_tag": "animation",
+       "type": "CASpringAnimation",
+       "damping": "50",
+       "mass": "2",
+       "stiffness": "300",
+       "velocity": "0",
+       "mica_autorecalculatesDuration": "1",
+       "keyPath": "opacity",
+       "duration": "0.8",
+       "fillMode": "backwards"
+      }
+     },
+     {
+      "_tag": "LKStateTransitionElement",
+      "key": "position.y",
+      "targetId": "#12",
+      "animation": {
+       "_tag": "animation",
+       "type": "CASpringAnimation",
+       "damping": "50",
+       "mass": "2",
+       "stiffness": "300",
+       "velocity": "0",
+       "mica_autorecalculatesDuration": "1",
+       "keyPath": "position.y",
+       "duration": "0.8",
+       "fillMode": "backwards"
+      }
+     },
+     {
+      "_tag": "LKStateTransitionElement",
+      "key": "opacity",
+      "targetId": "#8",
+      "animation": {
+       "_tag": "animation",
+       "type": "CASpringAnimation",
+       "damping": "50",
+       "mass": "2",
+       "stiffness": "300",
+       "velocity": "0",
+       "mica_autorecalculatesDuration": "1",
+       "keyPath": "opacity",
+       "duration": "0.8",
+       "fillMode": "backwards"
+      }
+     },
+     {
+      "_tag": "LKStateTransitionElement",
+      "key": "zPosition",
+      "targetId": "#12",
+      "animation": {
+       "_tag": "animation",
+       "type": "CASpringAnimation",
+       "damping": "50",
+       "mass": "2",
+       "stiffness": "300",
+       "velocity": "0",
+       "mica_autorecalculatesDuration": "1",
+       "keyPath": "zPosition",
+       "duration": "0.8",
+       "fillMode": "backwards"
+      }
+     },
+     {
+      "_tag": "LKStateTransitionElement",
+      "key": "transform.scale.xy",
+      "targetId": "#12",
+      "animation": {
+       "_tag": "animation",
+       "type": "CASpringAnimation",
+       "damping": "50",
+       "mass": "2",
+       "stiffness": "300",
+       "velocity": "0",
+       "mica_autorecalculatesDuration": "1",
+       "keyPath": "transform.scale.xy",
+       "duration": "0.8",
+       "fillMode": "backwards"
+      }
+     },
+     {
+      "_tag": "LKStateTransitionElement",
+      "key": "lineWidth",
+      "targetId": "#12",
+      "animation": {
+       "_tag": "animation",
+       "type": "CASpringAnimation",
+       "damping": "50",
+       "mass": "2",
+       "stiffness": "300",
+       "velocity": "0",
+       "mica_autorecalculatesDuration": "1",
+       "keyPath": "lineWidth",
+       "duration": "0.8",
+       "fillMode": "backwards"
+      }
+     },
+     {
+      "_tag": "LKStateTransitionElement",
+      "key": "filters.gaussianBlur.inputRadius",
+      "targetId": "#12",
+      "animation": {
+       "_tag": "animation",
+       "type": "CASpringAnimation",
+       "damping": "50",
+       "mass": "2",
+       "stiffness": "300",
+       "velocity": "0",
+       "mica_autorecalculatesDuration": "1",
+       "keyPath": "filters.gaussianBlur.inputRadius",
+       "duration": "0.8",
+       "fillMode": "backwards"
+      }
+     },
+     {
+      "_tag": "LKStateTransitionElement",
+      "key": "transform.scale.xy",
+      "targetId": "#8",
+      "animation": {
+       "_tag": "animation",
+       "type": "CASpringAnimation",
+       "damping": "50",
+       "mass": "2",
+       "stiffness": "300",
+       "velocity": "0",
+       "mica_autorecalculatesDuration": "1",
+       "keyPath": "transform.scale.xy",
+       "duration": "0.8",
+       "fillMode": "backwards"
+      }
+     }
+    ]
+   },
+   {
+    "fromState": "*",
+    "toState": "bloom-spinner",
+    "elements": [
+     {
+      "_tag": "LKStateTransitionElement",
+      "key": "filters.gaussianBlur.inputRadius",
+      "targetId": "#8",
+      "animation": {
+       "_tag": "animation",
+       "type": "CASpringAnimation",
+       "damping": "50",
+       "mass": "2",
+       "stiffness": "300",
+       "velocity": "0",
+       "mica_autorecalculatesDuration": "1",
+       "keyPath": "filters.gaussianBlur.inputRadius",
+       "duration": "0.8",
+       "fillMode": "backwards"
+      }
+     },
+     {
+      "_tag": "LKStateTransitionElement",
+      "key": "opacity",
+      "targetId": "#8",
+      "animation": {
+       "_tag": "animation",
+       "type": "CASpringAnimation",
+       "damping": "50",
+       "mass": "2",
+       "stiffness": "300",
+       "velocity": "0",
+       "mica_autorecalculatesDuration": "1",
+       "keyPath": "opacity",
+       "duration": "0.8",
+       "fillMode": "backwards"
+      }
+     },
+     {
+      "_tag": "LKStateTransitionElement",
+      "key": "strokeEnd",
+      "targetId": "#8",
+      "animation": {
+       "_tag": "animation",
+       "type": "CASpringAnimation",
+       "damping": "50",
+       "mass": "2",
+       "stiffness": "300",
+       "velocity": "0",
+       "mica_autorecalculatesDuration": "1",
+       "keyPath": "strokeEnd",
+       "duration": "0.8",
+       "fillMode": "backwards"
+      }
+     },
+     {
+      "_tag": "LKStateTransitionElement",
+      "key": "zPosition",
+      "targetId": "#14",
+      "animation": {
+       "_tag": "animation",
+       "type": "CASpringAnimation",
+       "damping": "50",
+       "mass": "2",
+       "stiffness": "300",
+       "velocity": "0",
+       "mica_autorecalculatesDuration": "1",
+       "keyPath": "zPosition",
+       "duration": "0.8",
+       "fillMode": "backwards"
+      }
+     },
+     {
+      "_tag": "LKStateTransitionElement",
+      "key": "strokeEnd",
+      "targetId": "#12",
+      "animation": {
+       "_tag": "animation",
+       "type": "CASpringAnimation",
+       "damping": "50",
+       "mass": "2",
+       "stiffness": "300",
+       "velocity": "0",
+       "mica_autorecalculatesDuration": "1",
+       "keyPath": "strokeEnd",
+       "duration": "0.8",
+       "fillMode": "backwards"
+      }
+     },
+     {
+      "_tag": "LKStateTransitionElement",
+      "key": "opacity",
+      "targetId": "#12",
+      "animation": {
+       "_tag": "animation",
+       "type": "CASpringAnimation",
+       "damping": "50",
+       "mass": "2",
+       "stiffness": "300",
+       "velocity": "0",
+       "mica_autorecalculatesDuration": "1",
+       "keyPath": "opacity",
+       "duration": "0.8",
+       "fillMode": "backwards"
+      }
+     },
+     {
+      "_tag": "LKStateTransitionElement",
+      "key": "opacity",
+      "targetId": "#13",
+      "animation": {
+       "_tag": "animation",
+       "type": "CASpringAnimation",
+       "damping": "50",
+       "mass": "2",
+       "stiffness": "300",
+       "velocity": "0",
+       "mica_autorecalculatesDuration": "1",
+       "keyPath": "opacity",
+       "duration": "0.8",
+       "fillMode": "backwards"
+      }
+     },
+     {
+      "_tag": "LKStateTransitionElement",
+      "key": "filters.gaussianBlur.inputRadius",
+      "targetId": "#12",
+      "animation": {
+       "_tag": "animation",
+       "type": "CASpringAnimation",
+       "damping": "50",
+       "mass": "2",
+       "stiffness": "300",
+       "velocity": "0",
+       "mica_autorecalculatesDuration": "1",
+       "keyPath": "filters.gaussianBlur.inputRadius",
+       "duration": "0.8",
+       "fillMode": "backwards"
+      }
+     },
+     {
+      "_tag": "LKStateTransitionElement",
+      "key": "lineWidth",
+      "targetId": "#12",
+      "animation": {
+       "_tag": "animation",
+       "type": "CASpringAnimation",
+       "damping": "50",
+       "mass": "2",
+       "stiffness": "300",
+       "velocity": "0",
+       "mica_autorecalculatesDuration": "1",
+       "keyPath": "lineWidth",
+       "duration": "0.8",
+       "fillMode": "backwards"
+      }
+     },
+     {
+      "_tag": "LKStateTransitionElement",
+      "key": "transform.scale.xy",
+      "targetId": "#12",
+      "animation": {
+       "_tag": "animation",
+       "type": "CASpringAnimation",
+       "damping": "50",
+       "mass": "2",
+       "stiffness": "300",
+       "velocity": "0",
+       "mica_autorecalculatesDuration": "1",
+       "keyPath": "transform.scale.xy",
+       "duration": "0.8",
+       "fillMode": "backwards"
+      }
+     },
+     {
+      "_tag": "LKStateTransitionElement",
+      "key": "zPosition",
+      "targetId": "#12",
+      "animation": {
+       "_tag": "animation",
+       "type": "CASpringAnimation",
+       "damping": "50",
+       "mass": "2",
+       "stiffness": "300",
+       "velocity": "0",
+       "mica_autorecalculatesDuration": "1",
+       "keyPath": "zPosition",
+       "duration": "0.8",
+       "fillMode": "backwards"
+      }
+     }
+    ]
+   },
+   {
+    "fromState": "bloom-spinner",
+    "toState": "*",
+    "elements": [
+     {
+      "_tag": "LKStateTransitionElement",
+      "key": "filters.gaussianBlur.inputRadius",
+      "targetId": "#8",
+      "animation": {
+       "_tag": "animation",
+       "type": "CASpringAnimation",
+       "damping": "50",
+       "mass": "2",
+       "stiffness": "300",
+       "velocity": "0",
+       "mica_autorecalculatesDuration": "1",
+       "keyPath": "filters.gaussianBlur.inputRadius",
+       "duration": "0.8",
+       "fillMode": "backwards"
+      }
+     },
+     {
+      "_tag": "LKStateTransitionElement",
+      "key": "opacity",
+      "targetId": "#8",
+      "animation": {
+       "_tag": "animation",
+       "type": "CASpringAnimation",
+       "damping": "50",
+       "mass": "2",
+       "stiffness": "300",
+       "velocity": "0",
+       "mica_autorecalculatesDuration": "1",
+       "keyPath": "opacity",
+       "duration": "0.8",
+       "fillMode": "backwards"
+      }
+     },
+     {
+      "_tag": "LKStateTransitionElement",
+      "key": "strokeEnd",
+      "targetId": "#8",
+      "animation": {
+       "_tag": "animation",
+       "type": "CASpringAnimation",
+       "damping": "50",
+       "mass": "2",
+       "stiffness": "300",
+       "velocity": "0",
+       "mica_autorecalculatesDuration": "1",
+       "keyPath": "strokeEnd",
+       "beginTime": "0.19",
+       "duration": "0.8",
+       "fillMode": "backwards"
+      }
+     },
+     {
+      "_tag": "LKStateTransitionElement",
+      "key": "zPosition",
+      "targetId": "#14",
+      "animation": {
+       "_tag": "animation",
+       "type": "CASpringAnimation",
+       "damping": "25",
+       "mass": "2",
+       "stiffness": "300",
+       "velocity": "0",
+       "mica_autorecalculatesDuration": "1",
+       "keyPath": "zPosition",
+       "duration": "1.47472",
+       "fillMode": "backwards",
+       "speed": "0.8"
+      }
+     },
+     {
+      "_tag": "LKStateTransitionElement",
+      "key": "strokeEnd",
+      "targetId": "#12",
+      "animation": {
+       "_tag": "animation",
+       "type": "CASpringAnimation",
+       "damping": "50",
+       "mass": "2",
+       "stiffness": "300",
+       "velocity": "0",
+       "mica_autorecalculatesDuration": "1",
+       "keyPath": "strokeEnd",
+       "duration": "0.8",
+       "fillMode": "backwards"
+      }
+     },
+     {
+      "_tag": "LKStateTransitionElement",
+      "key": "opacity",
+      "targetId": "#12",
+      "animation": {
+       "_tag": "animation",
+       "type": "CASpringAnimation",
+       "damping": "50",
+       "mass": "2",
+       "stiffness": "300",
+       "velocity": "0",
+       "mica_autorecalculatesDuration": "1",
+       "keyPath": "opacity",
+       "duration": "0.8",
+       "fillMode": "backwards"
+      }
+     },
+     {
+      "_tag": "LKStateTransitionElement",
+      "key": "opacity",
+      "targetId": "#13",
+      "animation": {
+       "_tag": "animation",
+       "type": "CASpringAnimation",
+       "damping": "50",
+       "mass": "2",
+       "stiffness": "300",
+       "velocity": "0",
+       "mica_autorecalculatesDuration": "1",
+       "keyPath": "opacity",
+       "duration": "0.8",
+       "fillMode": "backwards"
+      }
+     },
+     {
+      "_tag": "LKStateTransitionElement",
+      "key": "filters.gaussianBlur.inputRadius",
+      "targetId": "#12",
+      "animation": {
+       "_tag": "animation",
+       "type": "CASpringAnimation",
+       "damping": "50",
+       "mass": "2",
+       "stiffness": "300",
+       "velocity": "0",
+       "mica_autorecalculatesDuration": "1",
+       "keyPath": "filters.gaussianBlur.inputRadius",
+       "duration": "0.8",
+       "fillMode": "backwards"
+      }
+     },
+     {
+      "_tag": "LKStateTransitionElement",
+      "key": "lineWidth",
+      "targetId": "#12",
+      "animation": {
+       "_tag": "animation",
+       "type": "CASpringAnimation",
+       "damping": "50",
+       "mass": "2",
+       "stiffness": "300",
+       "velocity": "0",
+       "mica_autorecalculatesDuration": "1",
+       "keyPath": "lineWidth",
+       "duration": "0.615385",
+       "fillMode": "backwards",
+       "speed": "1.3"
+      }
+     },
+     {
+      "_tag": "LKStateTransitionElement",
+      "key": "transform.scale.xy",
+      "targetId": "#12",
+      "animation": {
+       "_tag": "animation",
+       "type": "CASpringAnimation",
+       "damping": "50",
+       "mass": "2",
+       "stiffness": "300",
+       "velocity": "0",
+       "mica_autorecalculatesDuration": "1",
+       "keyPath": "transform.scale.xy",
+       "duration": "0.615385",
+       "fillMode": "backwards",
+       "speed": "1.3"
+      }
+     },
+     {
+      "_tag": "LKStateTransitionElement",
+      "key": "zPosition",
+      "targetId": "#12",
+      "animation": {
+       "_tag": "animation",
+       "type": "CASpringAnimation",
+       "damping": "50",
+       "mass": "2",
+       "stiffness": "300",
+       "velocity": "0",
+       "mica_autorecalculatesDuration": "1",
+       "keyPath": "zPosition",
+       "duration": "0.615385",
+       "fillMode": "backwards",
+       "speed": "1.3"
+      }
+     }
+    ]
+   },
+   {
+    "fromState": "*",
+    "toState": "bloom-error",
+    "elements": [
+     {
+      "_tag": "LKStateTransitionElement",
+      "key": "strokeEnd",
+      "targetId": "#12",
+      "animation": {
+       "_tag": "animation",
+       "type": "CASpringAnimation",
+       "damping": "50",
+       "mass": "2",
+       "stiffness": "300",
+       "velocity": "0",
+       "mica_autorecalculatesDuration": "1",
+       "keyPath": "strokeEnd",
+       "duration": "0.4",
+       "fillMode": "backwards",
+       "speed": "2"
+      }
+     },
+     {
+      "_tag": "LKStateTransitionElement",
+      "key": "strokeColor",
+      "targetId": "#12",
+      "animation": {
+       "_tag": "animation",
+       "type": "CASpringAnimation",
+       "damping": "50",
+       "mass": "2",
+       "stiffness": "300",
+       "velocity": "0",
+       "mica_autorecalculatesDuration": "1",
+       "keyPath": "strokeColor",
+       "duration": "0.8",
+       "fillMode": "backwards"
+      }
+     },
+     {
+      "_tag": "LKStateTransitionElement",
+      "key": "hidden",
+      "targetId": "#15",
+      "animation": {
+       "_tag": "animation",
+       "type": "CABasicAnimation",
+       "keyPath": "hidden",
+       "duration": "0",
+       "fillMode": "backwards",
+       "_children": {
+        "animationType": {
+         "_tag": "animationType"
+        }
+       }
+      }
+     },
+     {
+      "_tag": "LKStateTransitionElement",
+      "key": "opacity",
+      "targetId": "#15",
+      "animation": {
+       "_tag": "animation",
+       "type": "CASpringAnimation",
+       "damping": "50",
+       "mass": "2",
+       "stiffness": "300",
+       "velocity": "0",
+       "mica_autorecalculatesDuration": "1",
+       "keyPath": "opacity",
+       "duration": "0.8",
+       "fillMode": "backwards"
+      }
+     },
+     {
+      "_tag": "LKStateTransitionElement",
+      "key": "filters.gaussianBlur.inputRadius",
+      "targetId": "#15",
+      "animation": {
+       "_tag": "animation",
+       "type": "CASpringAnimation",
+       "damping": "50",
+       "mass": "2",
+       "stiffness": "300",
+       "velocity": "0",
+       "mica_autorecalculatesDuration": "1",
+       "keyPath": "filters.gaussianBlur.inputRadius",
+       "duration": "0.8",
+       "fillMode": "backwards"
+      }
+     },
+     {
+      "_tag": "LKStateTransitionElement",
+      "key": "zPosition",
+      "targetId": "#15",
+      "animation": {
+       "_tag": "animation",
+       "type": "CASpringAnimation",
+       "damping": "25",
+       "mass": "2",
+       "stiffness": "300",
+       "velocity": "0",
+       "mica_autorecalculatesDuration": "1",
+       "keyPath": "zPosition",
+       "duration": "1.47472",
+       "fillMode": "backwards",
+       "speed": "0.8"
+      }
+     },
+     {
+      "_tag": "LKStateTransitionElement",
+      "key": "position.x",
+      "targetId": "#16",
+      "animation": {
+       "_tag": "animation",
+       "type": "CASpringAnimation",
+       "damping": "400",
+       "mass": "2",
+       "stiffness": "300",
+       "keyPath": "position.x",
+       "beginTime": "0",
+       "duration": "3",
+       "fillMode": "backwards"
+      }
+     },
+     {
+      "_tag": "LKStateTransitionElement",
+      "key": "position.x",
+      "targetId": "#17",
+      "animation": {
+       "_tag": "animation",
+       "type": "CASpringAnimation",
+       "damping": "10",
+       "mass": "1",
+       "stiffness": "800",
+       "keyPath": "position.x",
+       "beginTime": "0.155",
+       "duration": "3",
+       "fillMode": "backwards"
+      }
+     }
+    ]
+   },
+   {
+    "fromState": "bloom-error",
+    "toState": "*",
+    "elements": [
+     {
+      "_tag": "LKStateTransitionElement",
+      "key": "strokeEnd",
+      "targetId": "#12",
+      "animation": {
+       "_tag": "animation",
+       "type": "CASpringAnimation",
+       "damping": "50",
+       "mass": "2",
+       "stiffness": "300",
+       "velocity": "0",
+       "mica_autorecalculatesDuration": "1",
+       "keyPath": "strokeEnd",
+       "duration": "0.8",
+       "fillMode": "backwards"
+      }
+     },
+     {
+      "_tag": "LKStateTransitionElement",
+      "key": "strokeColor",
+      "targetId": "#12",
+      "animation": {
+       "_tag": "animation",
+       "type": "CASpringAnimation",
+       "damping": "50",
+       "mass": "2",
+       "stiffness": "300",
+       "velocity": "0",
+       "mica_autorecalculatesDuration": "1",
+       "keyPath": "strokeColor",
+       "duration": "0.8",
+       "fillMode": "backwards"
+      }
+     },
+     {
+      "_tag": "LKStateTransitionElement",
+      "key": "hidden",
+      "targetId": "#15",
+      "animation": {
+       "_tag": "animation",
+       "type": "CASpringAnimation",
+       "damping": "50",
+       "mass": "2",
+       "stiffness": "300",
+       "velocity": "0",
+       "mica_autorecalculatesDuration": "1",
+       "keyPath": "hidden",
+       "duration": "0.8",
+       "fillMode": "backwards"
+      }
+     },
+     {
+      "_tag": "LKStateTransitionElement",
+      "key": "opacity",
+      "targetId": "#15",
+      "animation": {
+       "_tag": "animation",
+       "type": "CASpringAnimation",
+       "damping": "50",
+       "mass": "2",
+       "stiffness": "300",
+       "velocity": "0",
+       "mica_autorecalculatesDuration": "1",
+       "keyPath": "opacity",
+       "duration": "0.8",
+       "fillMode": "backwards"
+      }
+     },
+     {
+      "_tag": "LKStateTransitionElement",
+      "key": "filters.gaussianBlur.inputRadius",
+      "targetId": "#15",
+      "animation": {
+       "_tag": "animation",
+       "type": "CASpringAnimation",
+       "damping": "50",
+       "mass": "2",
+       "stiffness": "300",
+       "velocity": "0",
+       "mica_autorecalculatesDuration": "1",
+       "keyPath": "filters.gaussianBlur.inputRadius",
+       "duration": "0.8",
+       "fillMode": "backwards"
+      }
+     },
+     {
+      "_tag": "LKStateTransitionElement",
+      "key": "zPosition",
+      "targetId": "#15",
+      "animation": {
+       "_tag": "animation",
+       "type": "CASpringAnimation",
+       "damping": "50",
+       "mass": "2",
+       "stiffness": "300",
+       "velocity": "0",
+       "mica_autorecalculatesDuration": "1",
+       "keyPath": "zPosition",
+       "duration": "0.8",
+       "fillMode": "backwards"
+      }
+     },
+     {
+      "_tag": "LKStateTransitionElement",
+      "key": "position.x",
+      "targetId": "#16",
+      "animation": {
+       "_tag": "animation",
+       "type": "CASpringAnimation",
+       "damping": "50",
+       "mass": "2",
+       "stiffness": "300",
+       "velocity": "0",
+       "mica_autorecalculatesDuration": "1",
+       "keyPath": "position.x",
+       "duration": "0.8",
+       "fillMode": "backwards"
+      }
+     },
+     {
+      "_tag": "LKStateTransitionElement",
+      "key": "position.x",
+      "targetId": "#17",
+      "animation": {
+       "_tag": "animation",
+       "type": "CASpringAnimation",
+       "damping": "50",
+       "mass": "2",
+       "stiffness": "300",
+       "velocity": "0",
+       "mica_autorecalculatesDuration": "1",
+       "keyPath": "position.x",
+       "duration": "0.8",
+       "fillMode": "backwards"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ "summary": {
+  "documentWidth": 200.0,
+  "documentHeight": 150.0,
+  "layers": [
+   {
+    "depth": 0,
+    "path": "Root Layer",
+    "tag": "CALayer",
+    "name": "Root Layer",
+    "bounds": "0 0 200 150",
+    "position": "100 75",
+    "backgroundColor": {
+     "opacity": "0",
+     "value": "0 0 0"
+    }
+   },
+   {
+    "depth": 1,
+    "path": "Root Layer/holder",
+    "tag": "CATransformLayer",
+    "name": "holder",
+    "bounds": "0 0 1179 2556",
+    "position": "100.5 -231.9",
+    "transform": "scale(0.33333, 0.33333, 1)"
+   },
+   {
+    "depth": 2,
+    "path": "Root Layer/holder/scaler",
+    "tag": "CATransformLayer",
+    "id": "#5",
+    "name": "scaler",
+    "bounds": "0 0 1179 2556",
+    "position": "593.833320000007 2467.6627",
+    "transform": "scale(1.26, 1.26, 1)"
+   },
+   {
+    "depth": 3,
+    "path": "Root Layer/holder/scaler/card",
+    "tag": "CALayer",
+    "id": "#3",
+    "name": "card",
+    "bounds": "0 0 1179 2556",
+    "position": "589.500000000001 1278"
+   },
+   {
+    "depth": 4,
+    "path": "Root Layer/holder/scaler/card/Transform Layer 1",
+    "tag": "CATransformLayer",
+    "id": "#2",
+    "name": "Transform Layer 1",
+    "bounds": "0 0 525.111465454102 340.466247558594",
+    "position": "597.657 2147.75"
+   },
+   {
+    "depth": 5,
+    "path": "Root Layer/holder/scaler/card/Transform Layer 1/manual flip",
+    "tag": "CATransformLayer",
+    "id": "#6",
+    "name": "manual flip",
+    "bounds": "0 0 317.5277 192.132476806641",
+    "position": "256.8264 319.4129",
+    "transform": ""
+   },
+   {
+    "depth": 6,
+    "path": "Root Layer/holder/scaler/card/Transform Layer 1/manual flip/scale1",
+    "tag": "CATransformLayer",
+    "id": "#18",
+    "name": "scale1",
+    "bounds": "0 0 317.5277 192.132476806641",
+    "position": "158.76385 96.066238403321",
+    "transform": ""
+   },
+   {
+    "depth": 7,
+    "path": "Root Layer/holder/scaler/card/Transform Layer 1/manual flip/scale1/flip container 2",
+    "tag": "CATransformLayer",
+    "id": "#10",
+    "name": "flip container 2",
+    "bounds": "0 0 317.5277 192.132476806641",
+    "position": "158.76385 96.06623840332",
+    "transform": ""
+   },
+   {
+    "depth": 8,
+    "path": "Root Layer/holder/scaler/card/Transform Layer 1/manual flip/scale1/flip container 2/flip container",
+    "tag": "CATransformLayer",
+    "id": "#11",
+    "name": "flip container",
+    "bounds": "0 0 317.5277 192.132476806641",
+    "position": "158.763850000002 96.066238403321",
+    "transform": "rotate(-90deg, 0, 1, 0)"
+   },
+   {
+    "depth": 9,
+    "path": "Root Layer/holder/scaler/card/Transform Layer 1/manual flip/scale1/flip container 2/flip container/cardfront container",
+    "tag": "CALayer",
+    "name": "cardfront container",
+    "bounds": "0 0 317.5277 196.7798",
+    "position": "158.763849999996 93.7426",
+    "cornerRadius": "25",
+    "hidden": "0"
+   },
+   {
+    "depth": 10,
+    "path": "Root Layer/holder/scaler/card/Transform Layer 1/manual flip/scale1/flip container 2/flip container/cardfront container/cardfront",
+    "tag": "CALayer",
+    "id": "cardfront",
+    "name": "cardfront",
+    "bounds": "0 0 766 478",
+    "position": "157.2055 98.1078",
+    "transform": "scale(0.423, 0.423, 1)"
+   },
+   {
+    "depth": 11,
+    "path": "Root Layer/holder/scaler/card/Transform Layer 1/manual flip/scale1/flip container 2/flip container/cardfront container/cardfront/Backdrop Layer 1",
+    "tag": "CABackdropLayer",
+    "name": "Backdrop Layer 1",
+    "bounds": "0 0 766 478",
+    "position": "383 239"
+   },
+   {
+    "depth": 10,
+    "path": "Root Layer/holder/scaler/card/Transform Layer 1/manual flip/scale1/flip container 2/flip container/cardfront container/shine front",
+    "tag": "CALayer",
+    "id": "#4",
+    "name": "shine front",
+    "bounds": "0 0 358 225",
+    "position": "351.855197018795 131.63701358583",
+    "opacity": "0.364018",
+    "transform": "rotate(90deg) scale(3.86, 1.715, 1)"
+   },
+   {
+    "depth": 9,
+    "path": "Root Layer/holder/scaler/card/Transform Layer 1/manual flip/scale1/flip container 2/flip container/cardback",
+    "tag": "CALayer",
+    "id": "cardback",
+    "name": "cardback",
+    "bounds": "0 0 317.5277 192.132476806641",
+    "position": "158.763850000002 96.06623840332",
+    "cornerRadius": "30",
+    "hidden": "0"
+   },
+   {
+    "depth": 10,
+    "path": "Root Layer/holder/scaler/card/Transform Layer 1/manual flip/scale1/flip container 2/flip container/cardback/portal of cardfront",
+    "tag": "CAPortalLayer",
+    "name": "portal of cardfront",
+    "bounds": "0 0 317.5277 192.132476806641",
+    "position": "158.763850005383 96.06623840347",
+    "transform": "scale(1.81, 1.81, 1)"
+   },
+   {
+    "depth": 10,
+    "path": "Root Layer/holder/scaler/card/Transform Layer 1/manual flip/scale1/flip container 2/flip container/cardback/shine backside",
+    "tag": "CALayer",
+    "name": "shine backside",
+    "bounds": "0 0 358 225",
+    "position": "351.855197018795 131.63701358583",
+    "opacity": "0.181493",
+    "transform": "rotate(90deg) scale(3.86, 3.86, 1)"
+   },
+   {
+    "depth": 9,
+    "path": "Root Layer/holder/scaler/card/Transform Layer 1/manual flip/scale1/flip container 2/flip container/circle",
+    "tag": "CATransformLayer",
+    "id": "#7",
+    "name": "circle",
+    "bounds": "0 0 111 111",
+    "position": "190 -35",
+    "opacity": "0",
+    "hidden": "0",
+    "transform": "scale(0.9, 0.9, 1)"
+   },
+   {
+    "depth": 10,
+    "path": "Root Layer/holder/scaler/card/Transform Layer 1/manual flip/scale1/flip container 2/flip container/circle/shake1",
+    "tag": "CATransformLayer",
+    "id": "#17",
+    "name": "shake1",
+    "bounds": "0 0 111 111",
+    "position": "55.500000000001 55.5"
+   },
+   {
+    "depth": 11,
+    "path": "Root Layer/holder/scaler/card/Transform Layer 1/manual flip/scale1/flip container 2/flip container/circle/shake1/shake2",
+    "tag": "CATransformLayer",
+    "id": "#16",
+    "name": "shake2",
+    "bounds": "0 0 111 111",
+    "position": "55.5 55.5"
+   },
+   {
+    "depth": 12,
+    "path": "Root Layer/holder/scaler/card/Transform Layer 1/manual flip/scale1/flip container 2/flip container/circle/shake1/shake2/shadow",
+    "tag": "CALayer",
+    "id": "#13",
+    "name": "shadow",
+    "bounds": "0 0 382 381",
+    "position": "16 60",
+    "opacity": "0.16",
+    "transform": "scale(1.403, 1.403, 1)"
+   },
+   {
+    "depth": 12,
+    "path": "Root Layer/holder/scaler/card/Transform Layer 1/manual flip/scale1/flip container 2/flip container/circle/shake1/shake2/Circle Front",
+    "tag": "CAShapeLayer",
+    "id": "#12",
+    "name": "Circle Front",
+    "bounds": "0 0 239 239",
+    "position": "15.700000000001 60.312",
+    "opacity": "0",
+    "transform": "scale(0.3, 0.3, 1)"
+   },
+   {
+    "depth": 12,
+    "path": "Root Layer/holder/scaler/card/Transform Layer 1/manual flip/scale1/flip container 2/flip container/circle/shake1/shake2/Checkmark Holder",
+    "tag": "CALayer",
+    "id": "#14",
+    "name": "Checkmark Holder",
+    "bounds": "0 0 111 111",
+    "position": "16.193434434233 60.311996219921",
+    "hidden": "0"
+   },
+   {
+    "depth": 13,
+    "path": "Root Layer/holder/scaler/card/Transform Layer 1/manual flip/scale1/flip container 2/flip container/circle/shake1/shake2/Checkmark Holder/Checkmark",
+    "tag": "CAShapeLayer",
+    "id": "#8",
+    "name": "Checkmark",
+    "bounds": "0 0 433.099990844727 419.869720458984",
+    "position": "54.105263157894 57.655162767339",
+    "opacity": "0.6",
+    "hidden": "0",
+    "transform": "scale(0.34, 0.34, 1)"
+   },
+   {
+    "depth": 12,
+    "path": "Root Layer/holder/scaler/card/Transform Layer 1/manual flip/scale1/flip container 2/flip container/circle/shake1/shake2/Exclamation Holder",
+    "tag": "CALayer",
+    "id": "#15",
+    "name": "Exclamation Holder",
+    "bounds": "0 0 111 111",
+    "position": "16.1934 33.312",
+    "opacity": "0",
+    "hidden": "1",
+    "transform": "scale(0.53, 0.53, 1)"
+   }
+  ]
+ }
+}

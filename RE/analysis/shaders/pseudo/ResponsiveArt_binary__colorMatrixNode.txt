@@ -1,0 +1,35 @@
+
+// ===== FUNCTION colorMatrixNode =====
+// args: ptr addrspace(1) %0, ptr addrspace(1) %1, ptr addrspace(2) noundef readonly align 16 captures(none) dereferenceable(80) "air-buffer-no-alias" %2, <2 x i32> noundef %3
+  %5 = cast<air.convert.f.v2f32.u.v2i32>(%3)
+  %6 = %5 + splat (float 5.000000e-01)
+  %7 = get_width_texture_2d(readonly captures(none) %0, 0)
+  %8 = cast<air.convert.f.f32.u.i32>(%7)
+  %9 = ins(undef, [0]=%8)
+  %10 = get_height_texture_2d(readonly captures(none) %0, 0)
+  %11 = cast<air.convert.f.f32.u.i32>(%10)
+  %12 = ins(%9, [1]=%11)
+  %13 = %6 / %12
+  %14 = sample_texture_2d.v4f16(readonly captures(none) %1, readonly captures(none) @__air_sampler_state, %13, true, zeroinitializer, false, 0.000000e+00, 0.000000e+00, 0)
+  %15 = %14.f0
+  %17 = s_ColorMatrixNodeShaderArgument.col1To4  // <4 x float> @0
+  %19 = s_ColorMatrixNodeShaderArgument.col1To4  // <4 x float> @0
+  %21 = s_ColorMatrixNodeShaderArgument.col1To4  // <4 x float> @0
+  %23 = s_ColorMatrixNodeShaderArgument.col1To4  // <4 x float> @0
+  %25 = s_ColorMatrixNodeShaderArgument.col5  // <4 x float> @64
+  %26 = cast<air.convert.f.v4f16.f.v4f32>(%17)
+  %27 = cast<air.convert.f.v4f16.f.v4f32>(%19)
+  %28 = cast<air.convert.f.v4f16.f.v4f32>(%21)
+  %29 = cast<air.convert.f.v4f16.f.v4f32>(%23)
+  %30 = dot(%15, %26)
+  %31 = ins(undef, [0]=%30)
+  %32 = dot(%15, %27)
+  %33 = ins(%31, [1]=%32)
+  %34 = dot(%15, %28)
+  %35 = ins(%33, [2]=%34)
+  %36 = dot(%15, %29)
+  %37 = ins(%35, [3]=%36)
+  %38 = cast<air.convert.f.v4f16.f.v4f32>(%25)
+  %39 = %37 + %38
+  tail call void @air.write_texture_2d.v4f16(ptr addrspace(1) captures(none) %0, <2 x i32> %3, <4 x half> %39, i32 0, i32 2) #8, !alias.scope !24, !noalias !27
+  ret void

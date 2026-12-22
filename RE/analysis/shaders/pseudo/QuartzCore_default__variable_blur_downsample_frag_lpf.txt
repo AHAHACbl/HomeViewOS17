@@ -1,0 +1,88 @@
+
+// ===== FUNCTION variable_blur_downsample_frag_lpf =====
+// args: <4 x float> %0, <2 x float> %1, ptr addrspace(1) %2, ptr addrspace(2) %3, ptr addrspace(2) noundef align 16 dereferenceable(32) "air-buffer-no-alias" %4, ptr addrspace(2) noundef align 4 dereferenceable(4) "air-buffer-no-alias" %5
+  %7 = _Z29variable_blur_downsample_baseILb0EEDv4_f20VertexDownBlurOutputN5me...(%0, %1, [8 x i8] undef, %2, %3, noundef align 16 dereferenceable(32) %4, noundef align 4 dereferenceable(4) %5)
+  ret <4 x float> %7
+
+// ===== FUNCTION _Z29variable_blur_downsample_baseILb0EEDv4_f20VertexDownBlurOutputN5metal9texture2dIfLNS2_6accessE0ELNS2_16memory_coherenceE0EvEENS2_7samplerERU11MTLconstantK30VariableBlurDownsampleUniformsRU11MTLconstantKf =====
+// args: <4 x float> %0, <2 x float> %1, [8 x i8] %2, ptr addrspace(1) %3, ptr addrspace(2) %4, ptr addrspace(2) noundef align 16 dereferenceable(32) %5, ptr addrspace(2) noundef align 4 dereferenceable(4) %6
+  %9 = u.source_level  // float @0
+  %11 = u.dx  // float @4
+  %12 = %11 * -3.920676
+  %14 = ins(<2 x float> <float undef, float 0.000000e+00>, [0]=%12)
+  %15 = %14 + %1
+  %16 = sample_texture_2d.v4f32(readonly captures(none) %3, readonly captures(none) @__air_sampler_state.6, %15, true, zeroinitializer, true, %9, 0.000000e+00, 0)
+  %17 = %16.f0
+  %18 = %11 * -1.960085
+  %19 = ins(undef, [0]=%18)
+  %20 = u.dy  // float @8
+  %21 = %20 * -1.960085
+  %22 = ins(%19, [1]=%21)
+  %23 = %22 + %1
+  %24 = sample_texture_2d.v4f32(readonly captures(none) %3, readonly captures(none) @__air_sampler_state.6, %23, true, zeroinitializer, true, %9, 0.000000e+00, 0)
+  %25 = %24.f0
+  %26 = ins(<2 x float> <float undef, float 0.000000e+00>, [0]=%18)
+  %27 = %26 + %1
+  %28 = sample_texture_2d.v4f32(readonly captures(none) %3, readonly captures(none) @__air_sampler_state.6, %27, true, zeroinitializer, true, %9, 0.000000e+00, 0)
+  %29 = %28.f0
+  %30 = %20 * 1.960085
+  %31 = ins(%19, [1]=%30)
+  %32 = %31 + %1
+  %33 = sample_texture_2d.v4f32(readonly captures(none) %3, readonly captures(none) @__air_sampler_state.6, %32, true, zeroinitializer, true, %9, 0.000000e+00, 0)
+  %34 = %33.f0
+  %35 = %20 * -3.920676
+  %36 = ins(<2 x float> <float 0.000000e+00, float undef>, [1]=%35)
+  %37 = %36 + %1
+  %38 = sample_texture_2d.v4f32(readonly captures(none) %3, readonly captures(none) @__air_sampler_state.6, %37, true, zeroinitializer, true, %9, 0.000000e+00, 0)
+  %39 = %38.f0
+  %40 = ins(<2 x float> <float 0.000000e+00, float undef>, [1]=%21)
+  %41 = %40 + %1
+  %42 = sample_texture_2d.v4f32(readonly captures(none) %3, readonly captures(none) @__air_sampler_state.6, %41, true, zeroinitializer, true, %9, 0.000000e+00, 0)
+  %43 = %42.f0
+  %44 = sample_texture_2d.v4f32(readonly captures(none) %3, readonly captures(none) @__air_sampler_state.6, %1, true, zeroinitializer, true, %9, 0.000000e+00, 0)
+  %45 = %44.f0
+  %46 = %45 * splat (float 0.105497)
+  %47 = ins(<2 x float> <float 0.000000e+00, float undef>, [1]=%30)
+  %48 = %47 + %1
+  %49 = sample_texture_2d.v4f32(readonly captures(none) %3, readonly captures(none) @__air_sampler_state.6, %48, true, zeroinitializer, true, %9, 0.000000e+00, 0)
+  %50 = %49.f0
+  %51 = %20 * 3.920676
+  %52 = ins(<2 x float> <float 0.000000e+00, float undef>, [1]=%51)
+  %53 = %52 + %1
+  %54 = sample_texture_2d.v4f32(readonly captures(none) %3, readonly captures(none) @__air_sampler_state.6, %53, true, zeroinitializer, true, %9, 0.000000e+00, 0)
+  %55 = %54.f0
+  %56 = %11 * 1.960085
+  %57 = ins(undef, [0]=%56)
+  %58 = ins(%57, [1]=%21)
+  %59 = %58 + %1
+  %60 = sample_texture_2d.v4f32(readonly captures(none) %3, readonly captures(none) @__air_sampler_state.6, %59, true, zeroinitializer, true, %9, 0.000000e+00, 0)
+  %61 = %60.f0
+  %62 = ins(<2 x float> <float undef, float 0.000000e+00>, [0]=%56)
+  %63 = %62 + %1
+  %64 = sample_texture_2d.v4f32(readonly captures(none) %3, readonly captures(none) @__air_sampler_state.6, %63, true, zeroinitializer, true, %9, 0.000000e+00, 0)
+  %65 = %64.f0
+  %66 = ins(%57, [1]=%30)
+  %67 = %66 + %1
+  %68 = sample_texture_2d.v4f32(readonly captures(none) %3, readonly captures(none) @__air_sampler_state.6, %67, true, zeroinitializer, true, %9, 0.000000e+00, 0)
+  %69 = %68.f0
+  %70 = %11 * 3.920676
+  %71 = ins(<2 x float> <float undef, float 0.000000e+00>, [0]=%70)
+  %72 = %71 + %1
+  %73 = sample_texture_2d.v4f32(readonly captures(none) %3, readonly captures(none) @__air_sampler_state.6, %72, true, zeroinitializer, true, %9, 0.000000e+00, 0)
+  %74 = %73.f0
+  %75 = %43 + %29
+  %76 = %75 + %50
+  %77 = %76 + %65
+  %78 = %77 * splat (float 0.090186)
+  %79 = %34 + %25
+  %80 = %79 + %61
+  %81 = %80 + %69
+  %82 = %81 * splat (float 0.077098)
+  %83 = %39 + %17
+  %84 = %83 + %55
+  %85 = %84 + %74
+  %86 = %85 * splat (float 0.056341)
+  %87 = %78 + %46
+  %88 = %87 + %82
+  %89 = %88 + %86
+  ret <4 x float> %89

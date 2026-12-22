@@ -1,0 +1,21 @@
+# Bundle: System/Library/PrivateFrameworks/CalendarPoster.framework
+# Files: Localizable.strings
+# Keys: 18
+ = 
+Date = Date
+Day = Day
+Day and Month = Day and Month
+Day and Time = Day and Time
+Font = Font
+Month = Month
+Month and Day = Month and Day
+New York = New York
+Next Month = Next Month
+Previous Month = Previous Month
+Soft = Soft
+Stencil = Stencil
+Style = Style
+Time and Day = Time and Day
+Today = Today
+Widget = Widget
+Widget customization is not available for this style. = Widget customization is not available for this style.

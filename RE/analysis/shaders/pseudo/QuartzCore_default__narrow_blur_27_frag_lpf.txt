@@ -1,0 +1,214 @@
+
+// ===== FUNCTION narrow_blur_27_frag_lpf =====
+// args: <4 x float> %0, <2 x float> %1, ptr addrspace(1) %2, ptr addrspace(2) %3, ptr addrspace(2) noundef align 16 dereferenceable(112) "air-buffer-no-alias" %4, ptr addrspace(2) noundef readonly align 4 captures(none) dereferenceable(4) "air-buffer-no-alias" %5
+  %8 = u.divide  // float @96
+  %9 = %8 une 0.000000e+00
+  %12 = load float, ptr addrspace(2) %5, align 4
+  br i1 %9, label %13, label %15
+
+13:
+  %14 = _Z21narrow_blur_27_sampleIDv4_fLb1EES0_N5metal9texture2dIfLNS1_6access...(%2, noundef %10, noundef %11, %12, noundef %1, %3)
+  br label %17
+
+15:
+  %16 = _Z21narrow_blur_27_sampleIDv4_fLb0EES0_N5metal9texture2dIfLNS1_6access...(%2, noundef %10, noundef %11, %12, noundef %1, %3)
+  br label %17
+
+17:
+  %18 = phi(<4 x float> [ %14, %13 ], [ %16, %15 ])
+  ret <4 x float> %18
+
+// ===== FUNCTION _Z21narrow_blur_27_sampleIDv4_fLb0EES0_N5metal9texture2dIfLNS1_6accessE0ELNS1_16memory_coherenceE0EvEEPU11MTLconstantKDv2_fPU11MTLconstantKT_fS6_NS1_7samplerE =====
+// args: ptr addrspace(1) %0, ptr addrspace(2) noundef %1, ptr addrspace(2) noundef %2, float noundef %3, <2 x float> noundef %4, ptr addrspace(2) %5
+  %7 = getelementptr inbounds <2 x float>, ptr addrspace(2) %1, i64 6
+  %8 = load <2 x float>, ptr addrspace(2) %7, align 8
+  %9 = %4 - %8
+  %10 = sample_texture_2d.v4f32(readonly captures(none) %0, readonly captures(none) %5, %9, true, zeroinitializer, false, 0.000000e+00, 0.000000e+00, 0)
+  %11 = %10.f0
+  %12 = getelementptr inbounds <2 x float>, ptr addrspace(2) %1, i64 5
+  %13 = load <2 x float>, ptr addrspace(2) %12, align 8
+  %14 = %4 - %13
+  %15 = sample_texture_2d.v4f32(readonly captures(none) %0, readonly captures(none) %5, %14, true, zeroinitializer, false, 0.000000e+00, 0.000000e+00, 0)
+  %16 = %15.f0
+  %17 = getelementptr inbounds <2 x float>, ptr addrspace(2) %1, i64 4
+  %18 = load <2 x float>, ptr addrspace(2) %17, align 8
+  %19 = %4 - %18
+  %20 = sample_texture_2d.v4f32(readonly captures(none) %0, readonly captures(none) %5, %19, true, zeroinitializer, false, 0.000000e+00, 0.000000e+00, 0)
+  %21 = %20.f0
+  %22 = getelementptr inbounds <2 x float>, ptr addrspace(2) %1, i64 3
+  %23 = load <2 x float>, ptr addrspace(2) %22, align 8
+  %24 = %4 - %23
+  %25 = sample_texture_2d.v4f32(readonly captures(none) %0, readonly captures(none) %5, %24, true, zeroinitializer, false, 0.000000e+00, 0.000000e+00, 0)
+  %26 = %25.f0
+  %27 = getelementptr inbounds <2 x float>, ptr addrspace(2) %1, i64 2
+  %28 = load <2 x float>, ptr addrspace(2) %27, align 8
+  %29 = %4 - %28
+  %30 = sample_texture_2d.v4f32(readonly captures(none) %0, readonly captures(none) %5, %29, true, zeroinitializer, false, 0.000000e+00, 0.000000e+00, 0)
+  %31 = %30.f0
+  %32 = getelementptr inbounds <2 x float>, ptr addrspace(2) %1, i64 1
+  %33 = load <2 x float>, ptr addrspace(2) %32, align 8
+  %34 = %4 - %33
+  %35 = sample_texture_2d.v4f32(readonly captures(none) %0, readonly captures(none) %5, %34, true, zeroinitializer, false, 0.000000e+00, 0.000000e+00, 0)
+  %36 = %35.f0
+  %37 = load <2 x float>, ptr addrspace(2) %1, align 8
+  %38 = %4 - %37
+  %39 = sample_texture_2d.v4f32(readonly captures(none) %0, readonly captures(none) %5, %38, true, zeroinitializer, false, 0.000000e+00, 0.000000e+00, 0)
+  %40 = %39.f0
+  %41 = %37 + %4
+  %42 = sample_texture_2d.v4f32(readonly captures(none) %0, readonly captures(none) %5, %41, true, zeroinitializer, false, 0.000000e+00, 0.000000e+00, 0)
+  %43 = %42.f0
+  %44 = %33 + %4
+  %45 = sample_texture_2d.v4f32(readonly captures(none) %0, readonly captures(none) %5, %44, true, zeroinitializer, false, 0.000000e+00, 0.000000e+00, 0)
+  %46 = %45.f0
+  %47 = %28 + %4
+  %48 = sample_texture_2d.v4f32(readonly captures(none) %0, readonly captures(none) %5, %47, true, zeroinitializer, false, 0.000000e+00, 0.000000e+00, 0)
+  %49 = %48.f0
+  %50 = %23 + %4
+  %51 = sample_texture_2d.v4f32(readonly captures(none) %0, readonly captures(none) %5, %50, true, zeroinitializer, false, 0.000000e+00, 0.000000e+00, 0)
+  %52 = %51.f0
+  %53 = %18 + %4
+  %54 = sample_texture_2d.v4f32(readonly captures(none) %0, readonly captures(none) %5, %53, true, zeroinitializer, false, 0.000000e+00, 0.000000e+00, 0)
+  %55 = %54.f0
+  %56 = %13 + %4
+  %57 = sample_texture_2d.v4f32(readonly captures(none) %0, readonly captures(none) %5, %56, true, zeroinitializer, false, 0.000000e+00, 0.000000e+00, 0)
+  %58 = %57.f0
+  %59 = %8 + %4
+  %60 = sample_texture_2d.v4f32(readonly captures(none) %0, readonly captures(none) %5, %59, true, zeroinitializer, false, 0.000000e+00, 0.000000e+00, 0)
+  %61 = %60.f0
+  %62 = load <4 x float>, ptr addrspace(2) %2, align 16
+  %63 = shufflevector <4 x float> %62, <4 x float> undef, <4 x i32> zeroinitializer
+  %64 = %43 + %40
+  %65 = %63 * %64
+  %66 = shufflevector <4 x float> %62, <4 x float> undef, <4 x i32> <i32 1, i32 1, i32 1, i32 1>
+  %67 = shufflevector <4 x float> %62, <4 x float> undef, <4 x i32> <i32 2, i32 2, i32 2, i32 2>
+  %68 = shufflevector <4 x float> %62, <4 x float> undef, <4 x i32> <i32 3, i32 3, i32 3, i32 3>
+  %69 = getelementptr inbounds <4 x float>, ptr addrspace(2) %2, i64 1
+  %70 = load <4 x float>, ptr addrspace(2) %69, align 16
+  %71 = shufflevector <4 x float> %70, <4 x float> undef, <4 x i32> zeroinitializer
+  %72 = shufflevector <4 x float> %70, <4 x float> undef, <4 x i32> <i32 1, i32 1, i32 1, i32 1>
+  %73 = shufflevector <4 x float> %70, <4 x float> undef, <4 x i32> <i32 2, i32 2, i32 2, i32 2>
+  %74 = %61 + %11
+  %75 = %73 * %74
+  %76 = %58 + %16
+  %77 = %72 * %76
+  %78 = %55 + %21
+  %79 = %71 * %78
+  %80 = %52 + %26
+  %81 = %68 * %80
+  %82 = %49 + %31
+  %83 = %67 * %82
+  %84 = %46 + %36
+  %85 = %66 * %84
+  %86 = %81 + %65
+  %87 = %86 + %83
+  %88 = %87 + %85
+  %89 = %88 + %75
+  %90 = %89 + %77
+  %91 = %90 + %79
+  %92 = ins(undef, [0]=%3)
+  %93 = shufflevector <3 x float> %92, <3 x float> undef, <3 x i32> zeroinitializer
+  %94 = shufflevector <4 x float> %91, <4 x float> undef, <3 x i32> <i32 0, i32 1, i32 2>
+  %95 = %94 * %93
+  %96 = shufflevector <3 x float> %95, <3 x float> undef, <4 x i32> <i32 0, i32 1, i32 2, i32 undef>
+  %97 = shufflevector <4 x float> %96, <4 x float> %91, <4 x i32> <i32 0, i32 1, i32 2, i32 7>
+  ret <4 x float> %97
+
+// ===== FUNCTION _Z21narrow_blur_27_sampleIDv4_fLb1EES0_N5metal9texture2dIfLNS1_6accessE0ELNS1_16memory_coherenceE0EvEEPU11MTLconstantKDv2_fPU11MTLconstantKT_fS6_NS1_7samplerE =====
+// args: ptr addrspace(1) %0, ptr addrspace(2) noundef %1, ptr addrspace(2) noundef %2, float noundef %3, <2 x float> noundef %4, ptr addrspace(2) %5
+  %7 = getelementptr inbounds <2 x float>, ptr addrspace(2) %1, i64 6
+  %8 = load <2 x float>, ptr addrspace(2) %7, align 8
+  %9 = %4 - %8
+  %10 = sample_texture_2d.v4f32(readonly captures(none) %0, readonly captures(none) %5, %9, true, zeroinitializer, false, 0.000000e+00, 0.000000e+00, 0)
+  %11 = %10.f0
+  %12 = getelementptr inbounds <2 x float>, ptr addrspace(2) %1, i64 5
+  %13 = load <2 x float>, ptr addrspace(2) %12, align 8
+  %14 = %4 - %13
+  %15 = sample_texture_2d.v4f32(readonly captures(none) %0, readonly captures(none) %5, %14, true, zeroinitializer, false, 0.000000e+00, 0.000000e+00, 0)
+  %16 = %15.f0
+  %17 = getelementptr inbounds <2 x float>, ptr addrspace(2) %1, i64 4
+  %18 = load <2 x float>, ptr addrspace(2) %17, align 8
+  %19 = %4 - %18
+  %20 = sample_texture_2d.v4f32(readonly captures(none) %0, readonly captures(none) %5, %19, true, zeroinitializer, false, 0.000000e+00, 0.000000e+00, 0)
+  %21 = %20.f0
+  %22 = getelementptr inbounds <2 x float>, ptr addrspace(2) %1, i64 3
+  %23 = load <2 x float>, ptr addrspace(2) %22, align 8
+  %24 = %4 - %23
+  %25 = sample_texture_2d.v4f32(readonly captures(none) %0, readonly captures(none) %5, %24, true, zeroinitializer, false, 0.000000e+00, 0.000000e+00, 0)
+  %26 = %25.f0
+  %27 = getelementptr inbounds <2 x float>, ptr addrspace(2) %1, i64 2
+  %28 = load <2 x float>, ptr addrspace(2) %27, align 8
+  %29 = %4 - %28
+  %30 = sample_texture_2d.v4f32(readonly captures(none) %0, readonly captures(none) %5, %29, true, zeroinitializer, false, 0.000000e+00, 0.000000e+00, 0)
+  %31 = %30.f0
+  %32 = getelementptr inbounds <2 x float>, ptr addrspace(2) %1, i64 1
+  %33 = load <2 x float>, ptr addrspace(2) %32, align 8
+  %34 = %4 - %33
+  %35 = sample_texture_2d.v4f32(readonly captures(none) %0, readonly captures(none) %5, %34, true, zeroinitializer, false, 0.000000e+00, 0.000000e+00, 0)
+  %36 = %35.f0
+  %37 = load <2 x float>, ptr addrspace(2) %1, align 8
+  %38 = %4 - %37
+  %39 = sample_texture_2d.v4f32(readonly captures(none) %0, readonly captures(none) %5, %38, true, zeroinitializer, false, 0.000000e+00, 0.000000e+00, 0)
+  %40 = %39.f0
+  %41 = %37 + %4
+  %42 = sample_texture_2d.v4f32(readonly captures(none) %0, readonly captures(none) %5, %41, true, zeroinitializer, false, 0.000000e+00, 0.000000e+00, 0)
+  %43 = %42.f0
+  %44 = %33 + %4
+  %45 = sample_texture_2d.v4f32(readonly captures(none) %0, readonly captures(none) %5, %44, true, zeroinitializer, false, 0.000000e+00, 0.000000e+00, 0)
+  %46 = %45.f0
+  %47 = %28 + %4
+  %48 = sample_texture_2d.v4f32(readonly captures(none) %0, readonly captures(none) %5, %47, true, zeroinitializer, false, 0.000000e+00, 0.000000e+00, 0)
+  %49 = %48.f0
+  %50 = %23 + %4
+  %51 = sample_texture_2d.v4f32(readonly captures(none) %0, readonly captures(none) %5, %50, true, zeroinitializer, false, 0.000000e+00, 0.000000e+00, 0)
+  %52 = %51.f0
+  %53 = %18 + %4
+  %54 = sample_texture_2d.v4f32(readonly captures(none) %0, readonly captures(none) %5, %53, true, zeroinitializer, false, 0.000000e+00, 0.000000e+00, 0)
+  %55 = %54.f0
+  %56 = %13 + %4
+  %57 = sample_texture_2d.v4f32(readonly captures(none) %0, readonly captures(none) %5, %56, true, zeroinitializer, false, 0.000000e+00, 0.000000e+00, 0)
+  %58 = %57.f0
+  %59 = %8 + %4
+  %60 = sample_texture_2d.v4f32(readonly captures(none) %0, readonly captures(none) %5, %59, true, zeroinitializer, false, 0.000000e+00, 0.000000e+00, 0)
+  %61 = %60.f0
+  %62 = load <4 x float>, ptr addrspace(2) %2, align 16
+  %63 = shufflevector <4 x float> %62, <4 x float> undef, <4 x i32> zeroinitializer
+  %64 = %43 + %40
+  %65 = %63 * %64
+  %66 = shufflevector <4 x float> %62, <4 x float> undef, <4 x i32> <i32 1, i32 1, i32 1, i32 1>
+  %67 = shufflevector <4 x float> %62, <4 x float> undef, <4 x i32> <i32 2, i32 2, i32 2, i32 2>
+  %68 = shufflevector <4 x float> %62, <4 x float> undef, <4 x i32> <i32 3, i32 3, i32 3, i32 3>
+  %69 = getelementptr inbounds <4 x float>, ptr addrspace(2) %2, i64 1
+  %70 = load <4 x float>, ptr addrspace(2) %69, align 16
+  %71 = shufflevector <4 x float> %70, <4 x float> undef, <4 x i32> zeroinitializer
+  %72 = shufflevector <4 x float> %70, <4 x float> undef, <4 x i32> <i32 1, i32 1, i32 1, i32 1>
+  %73 = shufflevector <4 x float> %70, <4 x float> undef, <4 x i32> <i32 2, i32 2, i32 2, i32 2>
+  %74 = %61 + %11
+  %75 = %73 * %74
+  %76 = %58 + %16
+  %77 = %72 * %76
+  %78 = %55 + %21
+  %79 = %71 * %78
+  %80 = %52 + %26
+  %81 = %68 * %80
+  %82 = %49 + %31
+  %83 = %67 * %82
+  %84 = %46 + %36
+  %85 = %66 * %84
+  %86 = %81 + %65
+  %87 = %86 + %83
+  %88 = %87 + %85
+  %89 = %88 + %75
+  %90 = %89 + %77
+  %91 = %90 + %79
+  %92 = %91[3]
+  %93 = fmax(0.001, %92)
+  %94 = ins(undef, [0]=%93)
+  %95 = shufflevector <4 x float> %94, <4 x float> undef, <4 x i32> zeroinitializer
+  %96 = %91 / %95
+  %97 = ins(undef, [0]=%3)
+  %98 = shufflevector <3 x float> %97, <3 x float> undef, <3 x i32> zeroinitializer
+  %99 = shufflevector <4 x float> %96, <4 x float> undef, <3 x i32> <i32 0, i32 1, i32 2>
+  %100 = %99 * %98
+  %101 = shufflevector <3 x float> %100, <3 x float> undef, <4 x i32> <i32 0, i32 1, i32 2, i32 undef>
+  %102 = shufflevector <4 x float> %101, <4 x float> %96, <4 x i32> <i32 0, i32 1, i32 2, i32 7>
+  ret <4 x float> %102

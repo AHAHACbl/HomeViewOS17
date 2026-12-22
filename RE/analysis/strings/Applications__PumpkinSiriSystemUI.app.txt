@@ -1,0 +1,10 @@
+# Bundle: Applications/PumpkinSiriSystemUI.app
+# Files: Localizable.strings
+# Keys: 7
+%lld%% complete… = %lld%% complete…
+Bundle identifier of the app associated with the action = Bundle identifier of the app associated with the action
+Complete. = Complete.
+Downloading Support for Siri = Downloading Support for Siri
+Notice Label = Notice Label
+Restart HomeView to Finish Siri Setup = Restart HomeView to Finish Siri Setup
+Shows standard Siri system notice = Shows standard Siri system notice

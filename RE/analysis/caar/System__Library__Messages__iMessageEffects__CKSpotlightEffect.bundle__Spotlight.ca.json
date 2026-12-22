@@ -1,0 +1,667 @@
+{
+ "dir": "System/Library/Messages/iMessageEffects/CKSpotlightEffect.bundle/Spotlight.ca",
+ "index": {
+  "documentHeight": 667.0,
+  "documentResizesToView": false,
+  "documentWidth": 375.0,
+  "dynamicGuidesEnabled": true,
+  "geometryFlipped": false,
+  "guidesEnabled": false,
+  "loopEnd": Infinity,
+  "loopStart": 0.0,
+  "loopingEnabled": false,
+  "multitouchDisablesMouse": false,
+  "multitouchEnabled": true,
+  "plugins": [],
+  "publishedObjectNames": [
+   "3",
+   "2",
+   "1",
+   "0"
+  ],
+  "rootDocument": "main.caml",
+  "savesWindowFrame": false,
+  "showsTouches": false,
+  "snappingEnabled": true,
+  "timelineMarkers": "[{\"when\":5.996667}]",
+  "touchesColor": "1 1 0 0.8",
+  "unitsInPixelsInPlayer": false
+ },
+ "root": {
+  "_tag": "CALayer",
+  "attrs": {
+   "allowsEdgeAntialiasing": "1",
+   "allowsGroupOpacity": "1",
+   "bounds": "0 0 375 667",
+   "clearsContext": "1",
+   "contentsFormat": "RGBA8",
+   "hidden": "0",
+   "masksToBounds": "0",
+   "name": "root",
+   "opaque": "0",
+   "position": "187.5 333.5"
+  },
+  "props": {
+   "backgroundColor": {
+    "opacity": "0",
+    "value": "0 0 0"
+   }
+  },
+  "sublayers": [
+   {
+    "_tag": "CALayer",
+    "attrs": {
+     "id": "0",
+     "allowsEdgeAntialiasing": "1",
+     "allowsGroupOpacity": "1",
+     "bounds": "0 0 375 667",
+     "contentsFormat": "RGBA8",
+     "name": "0",
+     "position": "187.5 333.5"
+    },
+    "props": {
+     "backgroundColor": {
+      "opacity": "0",
+      "value": "1.011 0.1493 -0.009275"
+     }
+    },
+    "sublayers": [
+     {
+      "_tag": "CALayer",
+      "attrs": {
+       "allowsEdgeAntialiasing": "1",
+       "allowsGroupOpacity": "1",
+       "bounds": "0 0 0 0",
+       "contentsFormat": "RGBA8",
+       "name": "watchParent",
+       "position": "187.5 333.5"
+      },
+      "props": {},
+      "sublayers": [
+       {
+        "_tag": "CALayer",
+        "attrs": {
+         "allowsEdgeAntialiasing": "1",
+         "allowsGroupBlending": "1",
+         "allowsGroupOpacity": "1",
+         "bounds": "0 0 130 130",
+         "contentsFormat": "RGBA8",
+         "cornerRadius": "65",
+         "hidden": "0",
+         "invertsShadow": "0",
+         "name": "watchRing",
+         "opacity": "1",
+         "position": "0 0",
+         "shadowOffset": "0 0",
+         "shadowOpacity": "1",
+         "shadowPathIsBounds": "1",
+         "shadowRadius": "30"
+        },
+        "props": {
+         "backgroundColor": {
+          "opacity": "0",
+          "value": "0 0 0"
+         },
+         "shadowColor": {
+          "opacity": "0.4",
+          "value": "1 1 1"
+         }
+        }
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "_tag": "CALayer",
+    "attrs": {
+     "id": "3",
+     "allowsEdgeAntialiasing": "1",
+     "allowsGroupOpacity": "1",
+     "bounds": "0 0 375 667",
+     "contentsFormat": "RGBA8",
+     "hidden": "0",
+     "masksToBounds": "1",
+     "name": "3",
+     "position": "187.5 333.5"
+    },
+    "props": {
+     "backgroundColor": {
+      "opacity": "0",
+      "value": "0 0 0"
+     }
+    },
+    "sublayers": [
+     {
+      "_tag": "CALayer",
+      "attrs": {
+       "allowsEdgeAntialiasing": "1",
+       "allowsGroupBlending": "1",
+       "allowsGroupOpacity": "1",
+       "bounds": "0 0 375 667",
+       "contentsFormat": "RGBA8",
+       "hidden": "0",
+       "invertsShadow": "0",
+       "masksToBounds": "0",
+       "name": "darken",
+       "position": "187.5 333.5",
+       "shadowRadius": "0"
+      },
+      "props": {
+       "backgroundColor": {
+        "opacity": "0.9421",
+        "value": "0 0 0"
+       },
+       "shadowColor": {
+        "opacity": "0",
+        "value": "0 0 0"
+       }
+      },
+      "sublayers": [
+       {
+        "_tag": "CALayer",
+        "attrs": {
+         "allowsEdgeAntialiasing": "1",
+         "allowsGroupBlending": "0",
+         "allowsGroupOpacity": "0",
+         "bounds": "0 0 375 667",
+         "contentsFormat": "RGBA8",
+         "geometryFlipped": "0",
+         "hidden": "0",
+         "invertsShadow": "0",
+         "name": "circleParent",
+         "position": "187.5 333.5",
+         "shadowPathIsBounds": "0",
+         "shadowRadius": "0"
+        },
+        "props": {
+         "backgroundColor": {
+          "opacity": "0",
+          "value": "0 0 0"
+         },
+         "compositingFilter": {
+          "type": "CAFilter",
+          "filter": "destOut",
+          "name": "destOut"
+         },
+         "shadowColor": {
+          "opacity": "0",
+          "value": "1 0.1857 0.5734"
+         }
+        },
+        "sublayers": [
+         {
+          "_tag": "CALayer",
+          "attrs": {
+           "allowsEdgeAntialiasing": "1",
+           "allowsGroupOpacity": "1",
+           "bounds": "0 0 1 1",
+           "contentsFormat": "RGBA8",
+           "hidden": "0",
+           "name": "ringParent",
+           "position": "187.5 333.5"
+          },
+          "props": {},
+          "sublayers": [
+           {
+            "_tag": "CALayer",
+            "attrs": {
+             "allowsEdgeAntialiasing": "1",
+             "allowsGroupOpacity": "1",
+             "bounds": "0 0 1 1",
+             "contentsFormat": "RGBA8",
+             "name": "ring0Parent",
+             "position": "0 0"
+            },
+            "props": {},
+            "sublayers": [
+             {
+              "_tag": "CALayer",
+              "attrs": {
+               "allowsEdgeAntialiasing": "1",
+               "allowsGroupBlending": "1",
+               "allowsGroupOpacity": "1",
+               "bounds": "0 0 250 250",
+               "contentsFormat": "RGBA8",
+               "cornerRadius": "125",
+               "hidden": "0",
+               "invertsShadow": "0",
+               "name": "ring00",
+               "opacity": "0.9037559628487",
+               "position": "0 0",
+               "shadowOffset": "0 0",
+               "shadowOpacity": "1",
+               "shadowPathIsBounds": "1",
+               "shadowRadius": "5"
+              },
+              "props": {
+               "backgroundColor": {
+                "opacity": "0",
+                "value": "0 0 0"
+               }
+              }
+             }
+            ]
+           },
+           {
+            "_tag": "CALayer",
+            "attrs": {
+             "allowsEdgeAntialiasing": "1",
+             "allowsGroupBlending": "1",
+             "allowsGroupOpacity": "1",
+             "bounds": "0 0 520 520",
+             "contentsFormat": "RGBA8",
+             "cornerRadius": "260",
+             "hidden": "0",
+             "invertsShadow": "0",
+             "name": "ring01",
+             "position": "0 0",
+             "shadowOffset": "0 0",
+             "shadowOpacity": "1",
+             "shadowPathIsBounds": "1",
+             "shadowRadius": "150"
+            },
+            "props": {
+             "backgroundColor": {
+              "opacity": "0",
+              "value": "0 0 0"
+             }
+            }
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "_tag": "CAEmitterLayer",
+      "attrs": {
+       "emitterMode": "surface",
+       "emitterPath": "0.8428571428571 0.8619618762048 m 2.309523809524 2.036517455558 1.486666666667 0.6344391230585 1.5 0.6959083884258 c",
+       "emitterPosition": "187.5 333.5",
+       "emitterShape": "rectangle",
+       "emitterSize": "375 667",
+       "seed": "78",
+       "allowsEdgeAntialiasing": "1",
+       "allowsGroupOpacity": "1",
+       "bounds": "0 0 375 667",
+       "contentsFormat": "RGBA8",
+       "hidden": "0",
+       "name": "dustEmitter",
+       "position": "187.5 333.5"
+      },
+      "props": {
+       "emitterCells": [
+        [
+         "CAEmitterCell",
+         {
+          "alphaRange": "0",
+          "alphaSpeed": "0",
+          "autoreverses": "0",
+          "beginTime": "0",
+          "birthRate": "140",
+          "blueRange": "0",
+          "blueSpeed": "0",
+          "color": "1 1 1",
+          "contentsFrameCount": "0",
+          "contentsFramesPerRow": "0",
+          "contentsRect": "0 0 1 1",
+          "contentsScale": "10",
+          "duration": "Inf",
+          "emissionLatitude": "0",
+          "emissionLongitude": "1.570796370506",
+          "emissionRange": "0",
+          "enabled": "1",
+          "fillMode": "removed",
+          "greenRange": "0",
+          "greenSpeed": "0",
+          "lifetime": "2",
+          "lifetimeRange": "0.8000000119209",
+          "mass": "10",
+          "massRange": "12",
+          "name": "dustCell",
+          "orientationLatitude": "0",
+          "orientationLongitude": "0",
+          "orientationRange": "0",
+          "particleType": "sprite",
+          "redRange": "0",
+          "redSpeed": "0",
+          "repeatCount": "0",
+          "repeatDuration": "0",
+          "rotation": "0",
+          "rotationRange": "0",
+          "scale": "1",
+          "scaleRange": "0.2932692307692",
+          "scaleSpeed": "0",
+          "speed": "1",
+          "spin": "0",
+          "spinRange": "0",
+          "timeOffset": "0",
+          "velocity": "6",
+          "velocityRange": "6",
+          "xAcceleration": "0",
+          "yAcceleration": "0"
+         }
+        ]
+       ]
+      },
+      "sublayers": [
+       {
+        "_tag": "CALayer",
+        "attrs": {
+         "allowsEdgeAntialiasing": "1",
+         "allowsGroupBlending": "1",
+         "allowsGroupOpacity": "1",
+         "bounds": "0 0 1 1",
+         "contentsFormat": "RGBA8",
+         "hidden": "0",
+         "name": "beamParent1",
+         "position": "187.5 333.5",
+         "shadowPathIsBounds": "0"
+        },
+        "props": {
+         "compositingFilter": {
+          "type": "CAFilter",
+          "filter": "destIn",
+          "name": "destIn"
+         }
+        },
+        "sublayers": [
+         {
+          "_tag": "CALayer",
+          "attrs": {
+           "allowsEdgeAntialiasing": "1",
+           "allowsGroupOpacity": "1",
+           "bounds": "0 0 1 1",
+           "contentsFormat": "RGBA8",
+           "name": "beamPos1",
+           "position": "0 0"
+          },
+          "props": {},
+          "sublayers": [
+           {
+            "_tag": "CALayer",
+            "attrs": {
+             "allowsEdgeAntialiasing": "1",
+             "allowsGroupOpacity": "1",
+             "anchorPoint": "0.4499999880791 0.8000000119209",
+             "bounds": "0 0 580 1800",
+             "contentsFormat": "RGBA8",
+             "hidden": "0",
+             "name": "beam1",
+             "position": "0 0",
+             "transform": "rotate(150deg) scale(0.56, 0.56, 1)"
+            },
+            "props": {
+             "contents": {
+              "type": "CGImage",
+              "src": "assets/spotlightMask.png"
+             }
+            }
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "_tag": "CALayer",
+      "attrs": {
+       "allowsEdgeAntialiasing": "1",
+       "allowsGroupOpacity": "1",
+       "bounds": "0 0 1 1",
+       "contentsFormat": "RGBA8",
+       "hidden": "0",
+       "name": "beamParent0",
+       "position": "187.5 333.5"
+      },
+      "props": {},
+      "sublayers": [
+       {
+        "_tag": "CALayer",
+        "attrs": {
+         "allowsEdgeAntialiasing": "1",
+         "allowsGroupOpacity": "1",
+         "bounds": "0 0 1 1",
+         "contentsFormat": "RGBA8",
+         "name": "beamPos0",
+         "position": "0 0"
+        },
+        "props": {},
+        "sublayers": [
+         {
+          "_tag": "CALayer",
+          "attrs": {
+           "allowsEdgeAntialiasing": "1",
+           "allowsGroupOpacity": "1",
+           "anchorPoint": "0.4499999880791 0.8000000119209",
+           "bounds": "0 0 580 1800",
+           "contentsFormat": "RGBA8",
+           "contentsMultiplyColor": "0.7725 0.8843 0.9961",
+           "hidden": "0",
+           "name": "beam0",
+           "position": "0 0",
+           "transform": "rotate(150deg) scale(0.56, 0.56, 1)"
+          },
+          "props": {
+           "contents": {
+            "type": "CGImage",
+            "src": "assets/spotlight.png"
+           }
+          }
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "summary": {
+  "documentWidth": 375.0,
+  "documentHeight": 667.0,
+  "layers": [
+   {
+    "depth": 0,
+    "path": "root",
+    "tag": "CALayer",
+    "name": "root",
+    "bounds": "0 0 375 667",
+    "position": "187.5 333.5",
+    "backgroundColor": {
+     "opacity": "0",
+     "value": "0 0 0"
+    },
+    "hidden": "0"
+   },
+   {
+    "depth": 1,
+    "path": "root/0",
+    "tag": "CALayer",
+    "id": "0",
+    "name": "0",
+    "bounds": "0 0 375 667",
+    "position": "187.5 333.5",
+    "backgroundColor": {
+     "opacity": "0",
+     "value": "1.011 0.1493 -0.009275"
+    }
+   },
+   {
+    "depth": 2,
+    "path": "root/0/watchParent",
+    "tag": "CALayer",
+    "name": "watchParent",
+    "bounds": "0 0 0 0",
+    "position": "187.5 333.5"
+   },
+   {
+    "depth": 3,
+    "path": "root/0/watchParent/watchRing",
+    "tag": "CALayer",
+    "name": "watchRing",
+    "bounds": "0 0 130 130",
+    "position": "0 0",
+    "cornerRadius": "65",
+    "backgroundColor": {
+     "opacity": "0",
+     "value": "0 0 0"
+    },
+    "opacity": "1",
+    "hidden": "0"
+   },
+   {
+    "depth": 1,
+    "path": "root/3",
+    "tag": "CALayer",
+    "id": "3",
+    "name": "3",
+    "bounds": "0 0 375 667",
+    "position": "187.5 333.5",
+    "backgroundColor": {
+     "opacity": "0",
+     "value": "0 0 0"
+    },
+    "hidden": "0"
+   },
+   {
+    "depth": 2,
+    "path": "root/3/darken",
+    "tag": "CALayer",
+    "name": "darken",
+    "bounds": "0 0 375 667",
+    "position": "187.5 333.5",
+    "backgroundColor": {
+     "opacity": "0.9421",
+     "value": "0 0 0"
+    },
+    "hidden": "0"
+   },
+   {
+    "depth": 3,
+    "path": "root/3/darken/circleParent",
+    "tag": "CALayer",
+    "name": "circleParent",
+    "bounds": "0 0 375 667",
+    "position": "187.5 333.5",
+    "backgroundColor": {
+     "opacity": "0",
+     "value": "0 0 0"
+    },
+    "hidden": "0"
+   },
+   {
+    "depth": 4,
+    "path": "root/3/darken/circleParent/ringParent",
+    "tag": "CALayer",
+    "name": "ringParent",
+    "bounds": "0 0 1 1",
+    "position": "187.5 333.5",
+    "hidden": "0"
+   },
+   {
+    "depth": 5,
+    "path": "root/3/darken/circleParent/ringParent/ring0Parent",
+    "tag": "CALayer",
+    "name": "ring0Parent",
+    "bounds": "0 0 1 1",
+    "position": "0 0"
+   },
+   {
+    "depth": 6,
+    "path": "root/3/darken/circleParent/ringParent/ring0Parent/ring00",
+    "tag": "CALayer",
+    "name": "ring00",
+    "bounds": "0 0 250 250",
+    "position": "0 0",
+    "cornerRadius": "125",
+    "backgroundColor": {
+     "opacity": "0",
+     "value": "0 0 0"
+    },
+    "opacity": "0.9037559628487",
+    "hidden": "0"
+   },
+   {
+    "depth": 5,
+    "path": "root/3/darken/circleParent/ringParent/ring01",
+    "tag": "CALayer",
+    "name": "ring01",
+    "bounds": "0 0 520 520",
+    "position": "0 0",
+    "cornerRadius": "260",
+    "backgroundColor": {
+     "opacity": "0",
+     "value": "0 0 0"
+    },
+    "hidden": "0"
+   },
+   {
+    "depth": 2,
+    "path": "root/3/dustEmitter",
+    "tag": "CAEmitterLayer",
+    "name": "dustEmitter",
+    "bounds": "0 0 375 667",
+    "position": "187.5 333.5",
+    "hidden": "0"
+   },
+   {
+    "depth": 3,
+    "path": "root/3/dustEmitter/beamParent1",
+    "tag": "CALayer",
+    "name": "beamParent1",
+    "bounds": "0 0 1 1",
+    "position": "187.5 333.5",
+    "hidden": "0"
+   },
+   {
+    "depth": 4,
+    "path": "root/3/dustEmitter/beamParent1/beamPos1",
+    "tag": "CALayer",
+    "name": "beamPos1",
+    "bounds": "0 0 1 1",
+    "position": "0 0"
+   },
+   {
+    "depth": 5,
+    "path": "root/3/dustEmitter/beamParent1/beamPos1/beam1",
+    "tag": "CALayer",
+    "name": "beam1",
+    "bounds": "0 0 580 1800",
+    "position": "0 0",
+    "hidden": "0",
+    "transform": "rotate(150deg) scale(0.56, 0.56, 1)"
+   },
+   {
+    "depth": 2,
+    "path": "root/3/beamParent0",
+    "tag": "CALayer",
+    "name": "beamParent0",
+    "bounds": "0 0 1 1",
+    "position": "187.5 333.5",
+    "hidden": "0"
+   },
+   {
+    "depth": 3,
+    "path": "root/3/beamParent0/beamPos0",
+    "tag": "CALayer",
+    "name": "beamPos0",
+    "bounds": "0 0 1 1",
+    "position": "0 0"
+   },
+   {
+    "depth": 4,
+    "path": "root/3/beamParent0/beamPos0/beam0",
+    "tag": "CALayer",
+    "name": "beam0",
+    "bounds": "0 0 580 1800",
+    "position": "0 0",
+    "hidden": "0",
+    "transform": "rotate(150deg) scale(0.56, 0.56, 1)"
+   }
+  ]
+ }
+}

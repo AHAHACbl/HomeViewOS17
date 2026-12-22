@@ -1,0 +1,208 @@
+{
+ "dir": "System/Library/ExtensionKit/Extensions/PhotosPosterProvider.appex/CreateAFacePhotos.ca",
+ "index": {
+  "assetManifest": "assetManifest.caml",
+  "documentHeight": 60.0,
+  "documentResizesToView": false,
+  "documentWidth": 60.0,
+  "dynamicGuidesEnabled": true,
+  "geometryFlipped": false,
+  "guidesEnabled": true,
+  "interactiveMouseEventsEnabled": true,
+  "interactiveTouchEventsEnabled": true,
+  "loopEnd": Infinity,
+  "loopStart": 0.0,
+  "loopingEnabled": true,
+  "multitouchDisablesMouse": false,
+  "multitouchEnabled": true,
+  "plugins": [],
+  "presentationMouseEventsEnabled": true,
+  "presentationTouchEventsEnabled": true,
+  "publishedObjectNames": [
+   "Root Layer"
+  ],
+  "rootDocument": "main.caml",
+  "savesWindowFrame": false,
+  "scalesToFitInPlayer": true,
+  "showsTouches": false,
+  "snappingEnabled": true,
+  "timelineMarkers": "[(null)]",
+  "touchesColor": "1 1 0 0.8",
+  "unitsInPixelsInPlayer": true
+ },
+ "root": {
+  "_tag": "CALayer",
+  "attrs": {
+   "id": "Root Layer",
+   "allowsEdgeAntialiasing": "1",
+   "allowsGroupOpacity": "1",
+   "bounds": "0 0 60 60",
+   "clearsContext": "1",
+   "contentsFormat": "RGBA8",
+   "contentsRect": "0.5 0.4736842105263 1 1",
+   "cornerCurve": "circular",
+   "hidden": "0",
+   "masksToBounds": "0",
+   "name": "Root Layer",
+   "opaque": "0",
+   "position": "30 30"
+  },
+  "props": {
+   "backgroundColor": {
+    "opacity": "0",
+    "value": "0 0 0"
+   },
+   "remoteEffects": {},
+   "scriptComponents": {}
+  },
+  "sublayers": [
+   {
+    "_tag": "CALayer",
+    "attrs": {
+     "allowsEdgeAntialiasing": "1",
+     "allowsGroupOpacity": "1",
+     "bounds": "0 0 0 0",
+     "contentsFormat": "RGBA8",
+     "cornerCurve": "circular",
+     "hidden": "0",
+     "name": "origin",
+     "position": "30 30",
+     "transform": "scale(0.33333, 0.33333, 1)"
+    },
+    "props": {},
+    "sublayers": [
+     {
+      "_tag": "CATransformLayer",
+      "attrs": {
+       "allowsEdgeAntialiasing": "1",
+       "allowsGroupOpacity": "1",
+       "bounds": "0 0 0 0",
+       "contentsFormat": "RGBA8",
+       "cornerCurve": "circular",
+       "hidden": "0",
+       "name": "app9",
+       "position": "0 0",
+       "transform": "scale(0.9, 0.9, 1)",
+       "zPosition": "20"
+      },
+      "props": {},
+      "sublayers": [
+       {
+        "_tag": "CALayer",
+        "attrs": {
+         "allowsEdgeAntialiasing": "1",
+         "allowsGroupOpacity": "1",
+         "bounds": "0 0 180 180",
+         "contentsFormat": "RGBA8",
+         "cornerCurve": "circular",
+         "hidden": "0",
+         "name": "Artboard Copy 2.png 1",
+         "opacity": "0.614829",
+         "position": "0 0"
+        },
+        "props": {
+         "contents": {
+          "type": "CGImage",
+          "src": "assets/Artboard%20Copy%203.png"
+         }
+        }
+       },
+       {
+        "_tag": "CALayer",
+        "attrs": {
+         "allowsEdgeAntialiasing": "1",
+         "allowsGroupOpacity": "1",
+         "bounds": "0 0 180 180",
+         "contentsFormat": "RGBA8",
+         "cornerCurve": "circular",
+         "hidden": "0",
+         "name": "Artboard Copy 2.png 2",
+         "opacity": "0.5",
+         "position": "0 0"
+        },
+        "props": {
+         "compositingFilter": {
+          "type": "CAFilter",
+          "filter": "plusL",
+          "name": "plusL"
+         },
+         "contents": {
+          "type": "CGImage",
+          "src": "assets/Artboard%20Copy%202.png"
+         }
+        }
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "states": [],
+  "stateTransitions": []
+ },
+ "summary": {
+  "documentWidth": 60.0,
+  "documentHeight": 60.0,
+  "layers": [
+   {
+    "depth": 0,
+    "path": "Root Layer",
+    "tag": "CALayer",
+    "id": "Root Layer",
+    "name": "Root Layer",
+    "bounds": "0 0 60 60",
+    "position": "30 30",
+    "cornerCurve": "circular",
+    "backgroundColor": {
+     "opacity": "0",
+     "value": "0 0 0"
+    },
+    "hidden": "0"
+   },
+   {
+    "depth": 1,
+    "path": "Root Layer/origin",
+    "tag": "CALayer",
+    "name": "origin",
+    "bounds": "0 0 0 0",
+    "position": "30 30",
+    "cornerCurve": "circular",
+    "hidden": "0",
+    "transform": "scale(0.33333, 0.33333, 1)"
+   },
+   {
+    "depth": 2,
+    "path": "Root Layer/origin/app9",
+    "tag": "CATransformLayer",
+    "name": "app9",
+    "bounds": "0 0 0 0",
+    "position": "0 0",
+    "cornerCurve": "circular",
+    "hidden": "0",
+    "transform": "scale(0.9, 0.9, 1)"
+   },
+   {
+    "depth": 3,
+    "path": "Root Layer/origin/app9/Artboard Copy 2.png 1",
+    "tag": "CALayer",
+    "name": "Artboard Copy 2.png 1",
+    "bounds": "0 0 180 180",
+    "position": "0 0",
+    "cornerCurve": "circular",
+    "opacity": "0.614829",
+    "hidden": "0"
+   },
+   {
+    "depth": 3,
+    "path": "Root Layer/origin/app9/Artboard Copy 2.png 2",
+    "tag": "CALayer",
+    "name": "Artboard Copy 2.png 2",
+    "bounds": "0 0 180 180",
+    "position": "0 0",
+    "cornerCurve": "circular",
+    "opacity": "0.5",
+    "hidden": "0"
+   }
+  ]
+ }
+}

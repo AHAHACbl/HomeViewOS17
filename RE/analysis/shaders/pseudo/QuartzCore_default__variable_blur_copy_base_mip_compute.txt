@@ -1,0 +1,328 @@
+
+// ===== FUNCTION variable_blur_copy_base_mip_compute =====
+// args: %"struct.metal::_imageblock_base.355" %0, <2 x i16> noundef %1, <2 x i16> noundef %2, ptr addrspace(1) %3, ptr addrspace(1) %4, ptr addrspace(2) noundef readonly align 8 captures(none) dereferenceable(32) "air-buffer-no-alias" %5
+  %7 = %1[0]
+  %8 = %7 shl 1
+  %9 = ins(undef, [0]=%8)
+  %10 = %1[1]
+  %11 = %10 shl 1
+  %12 = ins(%9, [1]=%11)
+  %13 = %12 + splat (i16 -4)
+  %14 = getelementptr inbounds %"struct.CA::OGL::Metal::VarBlurCopyBaseMipUniforms", ptr addrspace(2) %5, i64 0, i32 0
+  %15 = load <2 x i16>, ptr addrspace(2) %14, align 8
+  %16 = %2 shl splat (i16 5)
+  %17 = %13[0]
+  %18 = %13[1]
+  %19 = %13 + %16
+  %20 = %19 + %15
+  %21 = %20 + <i16 1, i16 0>
+  %22 = %20 + <i16 0, i16 1>
+  %23 = %20 + splat (i16 1)
+  %24 = getelementptr inbounds %"struct.CA::OGL::Metal::VarBlurCopyBaseMipUniforms", ptr addrspace(2) %5, i64 0, i32 1
+  %25 = load <4 x i16>, ptr addrspace(2) %24, align 8
+  %26 = shufflevector <4 x i16> %25, <4 x i16> undef, <2 x i32> <i32 0, i32 1>
+  %27 = shufflevector <4 x i16> %25, <4 x i16> undef, <2 x i32> <i32 2, i32 3>
+  %28 = getelementptr inbounds %"struct.CA::OGL::Metal::VarBlurCopyBaseMipUniforms", ptr addrspace(2) %5, i64 0, i32 6
+  %29 = load i8, ptr addrspace(2) %28, align 1
+  switch i8 %29, label %116 [
+  i8 0, label %30
+  i8 2, label %76
+  ]
+
+30:
+  %31 = %20 sge %26
+  %32 = all.v2i1(%31)
+  br i1 %32, label %33, label %36
+
+33:
+  %34 = %20 sle %27
+  %35 = all.v2i1(%34)
+  br label %36
+
+36:
+  %37 = phi(i1 [ false, %30 ], [ %35, %33 ])
+  %38 = %21 sge %26
+  %39 = all.v2i1(%38)
+  br i1 %39, label %40, label %43
+
+40:
+  %41 = %21 sle %27
+  %42 = all.v2i1(%41)
+  br label %43
+
+43:
+  %44 = phi(i1 [ false, %36 ], [ %42, %40 ])
+  %45 = %22 sge %26
+  %46 = all.v2i1(%45)
+  br i1 %46, label %47, label %50
+
+47:
+  %48 = %22 sle %27
+  %49 = all.v2i1(%48)
+  br label %50
+
+50:
+  %51 = phi(i1 [ false, %43 ], [ %49, %47 ])
+  %52 = %23 sge %26
+  %53 = all.v2i1(%52)
+  br i1 %53, label %54, label %57
+
+54:
+  %55 = %23 sle %27
+  %56 = all.v2i1(%55)
+  br label %57
+
+57:
+  %58 = phi(i1 [ false, %50 ], [ %56, %54 ])
+  %59 = clamp.s.v2i16(%20, %26, %27)
+  %60 = clamp.s.v2i16(%21, %26, %27)
+  %61 = clamp.s.v2i16(%22, %26, %27)
+  %62 = clamp.s.v2i16(%23, %26, %27)
+  %63 = get_read_sampler()
+  %64 = read_texture_2d.i16.v4f16(readonly captures(none) %3, %63, %59, zeroinitializer, 0, 0)
+  %65 = %64.f0
+  %66 = read_texture_2d.i16.v4f16(readonly captures(none) %3, %63, %60, zeroinitializer, 0, 0)
+  %67 = %66.f0
+  %68 = read_texture_2d.i16.v4f16(readonly captures(none) %3, %63, %61, zeroinitializer, 0, 0)
+  %69 = %68.f0
+  %70 = read_texture_2d.i16.v4f16(readonly captures(none) %3, %63, %62, zeroinitializer, 0, 0)
+  %71 = %70.f0
+  %72 = %37 ? %65 : zeroinitializer
+  %73 = %44 ? %67 : zeroinitializer
+  %74 = %51 ? %69 : zeroinitializer
+  %75 = %58 ? %71 : zeroinitializer
+  br label %130
+
+76:
+  %77 = %26 shl splat (i16 1)
+  %78 = %77 - %20
+  %79 = %20 slt %26
+  %80 = select <2 x i1> %79, <2 x i16> %78, <2 x i16> %20
+  %81 = %27 shl splat (i16 1)
+  %82 = %81 - %80
+  %83 = %80 sgt %27
+  %84 = select <2 x i1> %83, <2 x i16> %82, <2 x i16> %80
+  %85 = clamp.s.v2i16(%84, %26, %27)
+  %86 = %77 - %21
+  %87 = %21 slt %26
+  %88 = select <2 x i1> %87, <2 x i16> %86, <2 x i16> %21
+  %89 = %81 - %88
+  %90 = %88 sgt %27
+  %91 = select <2 x i1> %90, <2 x i16> %89, <2 x i16> %88
+  %92 = clamp.s.v2i16(%91, %26, %27)
+  %93 = %77 - %22
+  %94 = %22 slt %26
+  %95 = select <2 x i1> %94, <2 x i16> %93, <2 x i16> %22
+  %96 = %81 - %95
+  %97 = %95 sgt %27
+  %98 = select <2 x i1> %97, <2 x i16> %96, <2 x i16> %95
+  %99 = clamp.s.v2i16(%98, %26, %27)
+  %100 = %77 - %23
+  %101 = %23 slt %26
+  %102 = select <2 x i1> %101, <2 x i16> %100, <2 x i16> %23
+  %103 = %81 - %102
+  %104 = %102 sgt %27
+  %105 = select <2 x i1> %104, <2 x i16> %103, <2 x i16> %102
+  %106 = clamp.s.v2i16(%105, %26, %27)
+  %107 = get_read_sampler()
+  %108 = read_texture_2d.i16.v4f16(readonly captures(none) %3, %107, %85, zeroinitializer, 0, 0)
+  %109 = %108.f0
+  %110 = read_texture_2d.i16.v4f16(readonly captures(none) %3, %107, %92, zeroinitializer, 0, 0)
+  %111 = %110.f0
+  %112 = read_texture_2d.i16.v4f16(readonly captures(none) %3, %107, %99, zeroinitializer, 0, 0)
+  %113 = %112.f0
+  %114 = read_texture_2d.i16.v4f16(readonly captures(none) %3, %107, %106, zeroinitializer, 0, 0)
+  %115 = %114.f0
+  br label %130
+
+116:
+  %117 = clamp.s.v2i16(%20, %26, %27)
+  %118 = clamp.s.v2i16(%21, %26, %27)
+  %119 = clamp.s.v2i16(%22, %26, %27)
+  %120 = clamp.s.v2i16(%23, %26, %27)
+  %121 = get_read_sampler()
+  %122 = read_texture_2d.i16.v4f16(readonly captures(none) %3, %121, %117, zeroinitializer, 0, 0)
+  %123 = %122.f0
+  %124 = read_texture_2d.i16.v4f16(readonly captures(none) %3, %121, %118, zeroinitializer, 0, 0)
+  %125 = %124.f0
+  %126 = read_texture_2d.i16.v4f16(readonly captures(none) %3, %121, %119, zeroinitializer, 0, 0)
+  %127 = %126.f0
+  %128 = read_texture_2d.i16.v4f16(readonly captures(none) %3, %121, %120, zeroinitializer, 0, 0)
+  %129 = %128.f0
+  br label %130
+
+130:
+  %131 = phi(<4 x half> [ %75, %57 ], [ %115, %76 ], [ %129, %116 ])
+  %132 = phi(<4 x half> [ %74, %57 ], [ %113, %76 ], [ %127, %116 ])
+  %133 = phi(<4 x half> [ %73, %57 ], [ %111, %76 ], [ %125, %116 ])
+  %134 = phi(<4 x half> [ %72, %57 ], [ %109, %76 ], [ %123, %116 ])
+  %135 = %10 * 20
+  %136 = %135 + %7
+  %137 = %132 + %131
+  %138 = %137 + %133
+  %139 = %138 + %134
+  %140 = %139 * splat (half 0.25)
+  %141 = zext i16 %136 to i64
+  %142 = getelementptr inbounds [400 x <4 x half>], ptr addrspace(3) @_ZZ35variable_blur_copy_base_mip_computeN5metal10imageblockI18VarBlurTextureDataNS_26imageblock_layout_explicitEvEEDv2_tS4_NS_9texture2dIDhLNS_6accessE0ELNS_16memory_coherenceE0EvEENS5_IDhLS6_2ELS7_0EvEERU11MTLconstantKN2CA3OGL5Metal26VarBlurCopyBaseMipUniformsEE12sample_cache, i64 0, i64 %141
+  store <4 x half> %140, ptr addrspace(3) %142, align 8, !tbaa !38
+  %143 = getelementptr inbounds %"struct.CA::OGL::Metal::VarBlurCopyBaseMipUniforms", ptr addrspace(2) %5, i64 0, i32 2
+  %144 = load <2 x i16>, ptr addrspace(2) %143, align 8
+  %145 = %144 - %16
+  %146 = min.u.v2i16(splat (i16 32), %145)
+  %147 = getelementptr inbounds %"struct.CA::OGL::Metal::VarBlurCopyBaseMipUniforms", ptr addrspace(2) %5, i64 0, i32 5
+  %148 = load i8, ptr addrspace(2) %147, align 2
+  %149 = %148 eq 0
+  br i1 %149, label %150, label %179
+
+150:
+  %151 = %146[0]
+  %152 = %17 ult %151
+  %153 = %146[1]
+  %154 = %18 ult %153
+  %155 = %152 ? %154 : false
+  br i1 %155, label %156, label %171
+
+156:
+  %157 = imageblock_data(%13, 0, 0)
+  %158 = bitcast ptr addrspace(4) %157 to ptr addrspace(4)
+  store <4 x half> %134, ptr addrspace(4) %158, align 8, !tbaa !40
+  %159 = %17 | 1
+  %160 = ins(undef, [0]=%159)
+  %161 = ins(%13, [0]=%159)
+  %162 = imageblock_data(%161, 0, 0)
+  %163 = bitcast ptr addrspace(4) %162 to ptr addrspace(4)
+  store <4 x half> %133, ptr addrspace(4) %163, align 8, !tbaa !40
+  %164 = %18 | 1
+  %165 = ins(%13, [1]=%164)
+  %166 = imageblock_data(%165, 0, 0)
+  %167 = bitcast ptr addrspace(4) %166 to ptr addrspace(4)
+  store <4 x half> %132, ptr addrspace(4) %167, align 8, !tbaa !40
+  %168 = ins(%160, [1]=%164)
+  %169 = imageblock_data(%168, 0, 0)
+  %170 = bitcast ptr addrspace(4) %169 to ptr addrspace(4)
+  store <4 x half> %131, ptr addrspace(4) %170, align 8, !tbaa !40
+  br label %171
+
+171:
+  tail call void @air.wg.barrier(i32 8, i32 5, i32 1) #11
+  %172 = %136 eq 0
+  br i1 %172, label %173, label %178
+
+173:
+  %174 = imageblock_data(zeroinitializer, 0, 0)
+  %175 = getelementptr inbounds %"struct.CA::OGL::Metal::VarBlurCopyBaseMipUniforms", ptr addrspace(2) %5, i64 0, i32 4
+  %176 = load i16, ptr addrspace(2) %175, align 8
+  %177 = %176 + -1
+  tail call void @air.write_imageblock_slice_to_texture_2d.i16.v4f16(ptr addrspace(1) captures(none) %4, ptr addrspace(4) captures(none) %174, i1 true, <2 x i16> zeroinitializer, <2 x i16> splat (i16 32), <2 x i16> %16, i16 %177, i1 false, i32 2) #12
+  br label %178
+
+178:
+  tail call void @air.wg.barrier(i32 8, i32 5, i32 1) #11
+  br label %179
+
+179:
+  tail call void @air.wg.barrier(i32 2, i32 5, i32 1) #11
+  %180 = %146 lshr splat (i16 1)
+  %181 = %180[0]
+  %182 = %7 ult %181
+  %183 = %180[1]
+  %184 = %10 ult %183
+  %185 = %182 ? %184 : false
+  br i1 %185, label %186, label %264
+
+186:
+  %187 = zext i16 %136 to i32
+  %188 = %187 + 2
+  %189 = zext i32 %188 to i64
+  %190 = getelementptr inbounds [400 x <4 x half>], ptr addrspace(3) @_ZZ35variable_blur_copy_base_mip_computeN5metal10imageblockI18VarBlurTextureDataNS_26imageblock_layout_explicitEvEEDv2_tS4_NS_9texture2dIDhLNS_6accessE0ELNS_16memory_coherenceE0EvEENS5_IDhLS6_2ELS7_0EvEERU11MTLconstantKN2CA3OGL5Metal26VarBlurCopyBaseMipUniformsEE12sample_cache, i64 0, i64 %189
+  %191 = load <4 x half>, ptr addrspace(3) %190, align 8
+  %192 = %187 + 21
+  %193 = zext i32 %192 to i64
+  %194 = getelementptr inbounds [400 x <4 x half>], ptr addrspace(3) @_ZZ35variable_blur_copy_base_mip_computeN5metal10imageblockI18VarBlurTextureDataNS_26imageblock_layout_explicitEvEEDv2_tS4_NS_9texture2dIDhLNS_6accessE0ELNS_16memory_coherenceE0EvEENS5_IDhLS6_2ELS7_0EvEERU11MTLconstantKN2CA3OGL5Metal26VarBlurCopyBaseMipUniformsEE12sample_cache, i64 0, i64 %193
+  %195 = load <4 x half>, ptr addrspace(3) %194, align 8
+  %196 = %187 + 23
+  %197 = zext i32 %196 to i64
+  %198 = getelementptr inbounds [400 x <4 x half>], ptr addrspace(3) @_ZZ35variable_blur_copy_base_mip_computeN5metal10imageblockI18VarBlurTextureDataNS_26imageblock_layout_explicitEvEEDv2_tS4_NS_9texture2dIDhLNS_6accessE0ELNS_16memory_coherenceE0EvEENS5_IDhLS6_2ELS7_0EvEERU11MTLconstantKN2CA3OGL5Metal26VarBlurCopyBaseMipUniformsEE12sample_cache, i64 0, i64 %197
+  %199 = load <4 x half>, ptr addrspace(3) %198, align 8
+  %200 = %187 + 22
+  %201 = zext i32 %200 to i64
+  %202 = getelementptr inbounds [400 x <4 x half>], ptr addrspace(3) @_ZZ35variable_blur_copy_base_mip_computeN5metal10imageblockI18VarBlurTextureDataNS_26imageblock_layout_explicitEvEEDv2_tS4_NS_9texture2dIDhLNS_6accessE0ELNS_16memory_coherenceE0EvEENS5_IDhLS6_2ELS7_0EvEERU11MTLconstantKN2CA3OGL5Metal26VarBlurCopyBaseMipUniformsEE12sample_cache, i64 0, i64 %201
+  %203 = load <4 x half>, ptr addrspace(3) %202, align 8
+  %204 = %187 + 40
+  %205 = zext i32 %204 to i64
+  %206 = getelementptr inbounds [400 x <4 x half>], ptr addrspace(3) @_ZZ35variable_blur_copy_base_mip_computeN5metal10imageblockI18VarBlurTextureDataNS_26imageblock_layout_explicitEvEEDv2_tS4_NS_9texture2dIDhLNS_6accessE0ELNS_16memory_coherenceE0EvEENS5_IDhLS6_2ELS7_0EvEERU11MTLconstantKN2CA3OGL5Metal26VarBlurCopyBaseMipUniformsEE12sample_cache, i64 0, i64 %205
+  %207 = load <4 x half>, ptr addrspace(3) %206, align 8
+  %208 = %187 + 44
+  %209 = zext i32 %208 to i64
+  %210 = getelementptr inbounds [400 x <4 x half>], ptr addrspace(3) @_ZZ35variable_blur_copy_base_mip_computeN5metal10imageblockI18VarBlurTextureDataNS_26imageblock_layout_explicitEvEEDv2_tS4_NS_9texture2dIDhLNS_6accessE0ELNS_16memory_coherenceE0EvEENS5_IDhLS6_2ELS7_0EvEERU11MTLconstantKN2CA3OGL5Metal26VarBlurCopyBaseMipUniformsEE12sample_cache, i64 0, i64 %209
+  %211 = load <4 x half>, ptr addrspace(3) %210, align 8
+  %212 = %187 + 41
+  %213 = zext i32 %212 to i64
+  %214 = getelementptr inbounds [400 x <4 x half>], ptr addrspace(3) @_ZZ35variable_blur_copy_base_mip_computeN5metal10imageblockI18VarBlurTextureDataNS_26imageblock_layout_explicitEvEEDv2_tS4_NS_9texture2dIDhLNS_6accessE0ELNS_16memory_coherenceE0EvEENS5_IDhLS6_2ELS7_0EvEERU11MTLconstantKN2CA3OGL5Metal26VarBlurCopyBaseMipUniformsEE12sample_cache, i64 0, i64 %213
+  %215 = load <4 x half>, ptr addrspace(3) %214, align 8
+  %216 = %187 + 43
+  %217 = zext i32 %216 to i64
+  %218 = getelementptr inbounds [400 x <4 x half>], ptr addrspace(3) @_ZZ35variable_blur_copy_base_mip_computeN5metal10imageblockI18VarBlurTextureDataNS_26imageblock_layout_explicitEvEEDv2_tS4_NS_9texture2dIDhLNS_6accessE0ELNS_16memory_coherenceE0EvEENS5_IDhLS6_2ELS7_0EvEERU11MTLconstantKN2CA3OGL5Metal26VarBlurCopyBaseMipUniformsEE12sample_cache, i64 0, i64 %217
+  %219 = load <4 x half>, ptr addrspace(3) %218, align 8
+  %220 = %187 + 42
+  %221 = zext i32 %220 to i64
+  %222 = getelementptr inbounds [400 x <4 x half>], ptr addrspace(3) @_ZZ35variable_blur_copy_base_mip_computeN5metal10imageblockI18VarBlurTextureDataNS_26imageblock_layout_explicitEvEEDv2_tS4_NS_9texture2dIDhLNS_6accessE0ELNS_16memory_coherenceE0EvEENS5_IDhLS6_2ELS7_0EvEERU11MTLconstantKN2CA3OGL5Metal26VarBlurCopyBaseMipUniformsEE12sample_cache, i64 0, i64 %221
+  %223 = load <4 x half>, ptr addrspace(3) %222, align 8
+  %224 = %187 + 61
+  %225 = zext i32 %224 to i64
+  %226 = getelementptr inbounds [400 x <4 x half>], ptr addrspace(3) @_ZZ35variable_blur_copy_base_mip_computeN5metal10imageblockI18VarBlurTextureDataNS_26imageblock_layout_explicitEvEEDv2_tS4_NS_9texture2dIDhLNS_6accessE0ELNS_16memory_coherenceE0EvEENS5_IDhLS6_2ELS7_0EvEERU11MTLconstantKN2CA3OGL5Metal26VarBlurCopyBaseMipUniformsEE12sample_cache, i64 0, i64 %225
+  %227 = load <4 x half>, ptr addrspace(3) %226, align 8
+  %228 = %187 + 63
+  %229 = zext i32 %228 to i64
+  %230 = getelementptr inbounds [400 x <4 x half>], ptr addrspace(3) @_ZZ35variable_blur_copy_base_mip_computeN5metal10imageblockI18VarBlurTextureDataNS_26imageblock_layout_explicitEvEEDv2_tS4_NS_9texture2dIDhLNS_6accessE0ELNS_16memory_coherenceE0EvEENS5_IDhLS6_2ELS7_0EvEERU11MTLconstantKN2CA3OGL5Metal26VarBlurCopyBaseMipUniformsEE12sample_cache, i64 0, i64 %229
+  %231 = load <4 x half>, ptr addrspace(3) %230, align 8
+  %232 = %199 + %195
+  %233 = %232 + %227
+  %234 = %233 + %231
+  %235 = %187 + 62
+  %236 = zext i32 %235 to i64
+  %237 = getelementptr inbounds [400 x <4 x half>], ptr addrspace(3) @_ZZ35variable_blur_copy_base_mip_computeN5metal10imageblockI18VarBlurTextureDataNS_26imageblock_layout_explicitEvEEDv2_tS4_NS_9texture2dIDhLNS_6accessE0ELNS_16memory_coherenceE0EvEENS5_IDhLS6_2ELS7_0EvEERU11MTLconstantKN2CA3OGL5Metal26VarBlurCopyBaseMipUniformsEE12sample_cache, i64 0, i64 %236
+  %238 = load <4 x half>, ptr addrspace(3) %237, align 8
+  %239 = %215 + %203
+  %240 = %239 + %219
+  %241 = %240 + %238
+  %242 = %187 + 82
+  %243 = zext i32 %242 to i64
+  %244 = getelementptr inbounds [400 x <4 x half>], ptr addrspace(3) @_ZZ35variable_blur_copy_base_mip_computeN5metal10imageblockI18VarBlurTextureDataNS_26imageblock_layout_explicitEvEEDv2_tS4_NS_9texture2dIDhLNS_6accessE0ELNS_16memory_coherenceE0EvEENS5_IDhLS6_2ELS7_0EvEERU11MTLconstantKN2CA3OGL5Metal26VarBlurCopyBaseMipUniformsEE12sample_cache, i64 0, i64 %243
+  %245 = load <4 x half>, ptr addrspace(3) %244, align 8
+  %246 = %207 + %191
+  %247 = %246 + %211
+  %248 = %247 + %245
+  %249 = %248 * splat (half 0.05633545)
+  %250 = %234 * splat (half 0.0770874)
+  %251 = %241 * splat (half 0.09020996)
+  %252 = %223 * splat (half 0.1054688)
+  %253 = %250 + %252
+  %254 = %253 + %251
+  %255 = %254 + %249
+  %256 = shufflevector <4 x half> %255, <4 x half> undef, <3 x i32> <i32 0, i32 1, i32 2>
+  %257 = fabs(%256)
+  %258 = %257 olt splat (half 0.0001000166)
+  %259 = select fast <3 x i1> %258, <3 x half> zeroinitializer, <3 x half> %256
+  %260 = shufflevector <3 x half> %259, <3 x half> undef, <4 x i32> <i32 0, i32 1, i32 2, i32 undef>
+  %261 = shufflevector <4 x half> %260, <4 x half> %255, <4 x i32> <i32 0, i32 1, i32 2, i32 7>
+  %262 = imageblock_data(%1, 0, 0)
+  %263 = bitcast ptr addrspace(4) %262 to ptr addrspace(4)
+  store <4 x half> %261, ptr addrspace(4) %263, align 8, !tbaa !40
+  br label %264
+
+264:
+  tail call void @air.wg.barrier(i32 8, i32 5, i32 1) #11
+  %265 = %136 eq 0
+  br i1 %265, label %266, label %271
+
+266:
+  %267 = getelementptr inbounds %"struct.CA::OGL::Metal::VarBlurCopyBaseMipUniforms", ptr addrspace(2) %5, i64 0, i32 4
+  %268 = %2 shl splat (i16 4)
+  %269 = imageblock_data(zeroinitializer, 0, 0)
+  %270 = load i16, ptr addrspace(2) %267, align 8
+  tail call void @air.write_imageblock_slice_to_texture_2d.i16.v4f16(ptr addrspace(1) captures(none) %4, ptr addrspace(4) captures(none) %269, i1 true, <2 x i16> zeroinitializer, <2 x i16> splat (i16 16), <2 x i16> %268, i16 %270, i1 false, i32 2) #12
+  br label %271
+
+271:
+  ret void

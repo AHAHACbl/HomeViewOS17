@@ -1,0 +1,3697 @@
+{
+ "file": "System/Library/PrivateFrameworks/PhotosPosterUI.framework/PinchToCrop.caar",
+ "archiver": "NSKeyedArchiver",
+ "version": 100000,
+ "rootLayer": {
+  "uid": 39,
+  "class": "CALayer",
+  "allowsEdgeAntialiasing": true,
+  "allowsGroupOpacity": true,
+  "bounds": {
+   "type": "CGRect",
+   "x": 0.0,
+   "y": 0.0,
+   "width": 40.0,
+   "height": 40.0
+  },
+  "contentsFormat": "RGBA8",
+  "cornerCurve": "circular",
+  "name": "Root Layer",
+  "position": {
+   "type": "CGPoint",
+   "x": 20.0,
+   "y": 20.0
+  },
+  "_frame": {
+   "x": 0.0,
+   "y": 0.0,
+   "width": 40.0,
+   "height": 40.0
+  },
+  "_name": "Root Layer",
+  "sublayers": [
+   {
+    "uid": 48,
+    "class": "CALayer",
+    "allowsEdgeAntialiasing": true,
+    "allowsGroupOpacity": true,
+    "bounds": {
+     "type": "CGRect",
+     "x": 0.0,
+     "y": 0.0,
+     "width": 0.0,
+     "height": 0.0
+    },
+    "contentsFormat": "RGBA8",
+    "cornerCurve": "circular",
+    "name": "scaler",
+    "position": {
+     "type": "CGPoint",
+     "x": 20.0,
+     "y": 20.0
+    },
+    "transform": {
+     "type": "CATransform3D",
+     "m11": 0.3333300054073334,
+     "m12": 0.0,
+     "m13": 0.0,
+     "m14": 0.0,
+     "m21": 0.0,
+     "m22": 0.3333300054073334,
+     "m23": 0.0,
+     "m24": 0.0,
+     "m31": 0.0,
+     "m32": 0.0,
+     "m33": 1.0,
+     "m34": 0.0,
+     "m41": 0.0,
+     "m42": 0.0,
+     "m43": 0.0,
+     "m44": 1.0
+    },
+    "_frame": {
+     "x": 20.0,
+     "y": 20.0,
+     "width": 0.0,
+     "height": 0.0
+    },
+    "_name": "scaler",
+    "sublayers": [
+     {
+      "uid": 54,
+      "class": "CALayer",
+      "allowsEdgeAntialiasing": true,
+      "allowsGroupOpacity": true,
+      "bounds": {
+       "type": "CGRect",
+       "x": 0.0,
+       "y": 0.0,
+       "width": 0.0,
+       "height": 0.0
+      },
+      "contentsFormat": "RGBA8",
+      "cornerCurve": "circular",
+      "name": "origin",
+      "position": {
+       "type": "CGPoint",
+       "x": 0.0,
+       "y": 0.0
+      },
+      "transform": {
+       "type": "CATransform3D",
+       "m11": 1.17213773727417,
+       "m12": 0.08196385949850082,
+       "m13": 0.0,
+       "m14": 0.0,
+       "m21": -0.08196385949850082,
+       "m22": 1.17213773727417,
+       "m23": 0.0,
+       "m24": 0.0,
+       "m31": 0.0,
+       "m32": 0.0,
+       "m33": 1.0,
+       "m34": 0.0,
+       "m41": 0.0,
+       "m42": 0.0,
+       "m43": 0.0,
+       "m44": 1.0
+      },
+      "_frame": {
+       "x": 0.0,
+       "y": 0.0,
+       "width": 0.0,
+       "height": 0.0
+      },
+      "_name": "origin",
+      "sublayers": [
+       {
+        "uid": 60,
+        "class": "CAShapeLayer",
+        "allowsEdgeAntialiasing": true,
+        "allowsGroupOpacity": true,
+        "bounds": {
+         "type": "CGRect",
+         "x": 0.0,
+         "y": 0.0,
+         "width": 55.83713150024414,
+         "height": 54.6826171875
+        },
+        "contentsFormat": "RGBA8",
+        "cornerCurve": "circular",
+        "fillColor": {
+         "r": 1.0,
+         "g": 1.0,
+         "b": 1.0,
+         "a": 1.0,
+         "hex": "#FFFFFF",
+         "rgba255": [
+          255,
+          255,
+          255,
+          255
+         ]
+        },
+        "name": "Hand",
+        "path": {
+         "$class": "CACGPathCodingProxy",
+         "LKCGPathSegments": [
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 42.3898654,
+           "LKCGPathPoint0_y": 1.8115230000000002,
+           "LKCGPathType": 0
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 46.3742404,
+           "LKCGPathPoint0_y": 3.256836,
+           "LKCGPathPoint1_x": 49.4650614,
+           "LKCGPathPoint1_y": 5.288086,
+           "LKCGPathPoint2_x": 51.6623264,
+           "LKCGPathPoint2_y": 7.905273,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 53.8595924,
+           "LKCGPathPoint0_y": 10.522461,
+           "LKCGPathPoint1_x": 55.1340064,
+           "LKCGPathPoint1_y": 13.603516,
+           "LKCGPathPoint2_x": 55.4855694,
+           "LKCGPathPoint2_y": 17.148438,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 55.8371314,
+           "LKCGPathPoint0_y": 20.693359,
+           "LKCGPathPoint1_x": 55.2316624,
+           "LKCGPathPoint1_y": 24.6044923,
+           "LKCGPathPoint2_x": 53.6691624,
+           "LKCGPathPoint2_y": 28.881836,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 51.7648654,
+           "LKCGPathPoint0_y": 34.1552735,
+           "LKCGPathType": 1
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 51.1789284,
+           "LKCGPathPoint0_y": 35.7763672,
+           "LKCGPathPoint1_x": 50.4416234,
+           "LKCGPathPoint1_y": 37.084961,
+           "LKCGPathPoint2_x": 49.5529514,
+           "LKCGPathPoint2_y": 38.0810548,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 48.6642794,
+           "LKCGPathPoint0_y": 39.0771485,
+           "LKCGPathPoint1_x": 47.7316624,
+           "LKCGPathPoint1_y": 39.7509766,
+           "LKCGPathPoint2_x": 46.7551004,
+           "LKCGPathPoint2_y": 40.1025391,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 45.7785374,
+           "LKCGPathPoint0_y": 40.4541016,
+           "LKCGPathPoint1_x": 44.8508034,
+           "LKCGPathPoint1_y": 40.4736329,
+           "LKCGPathPoint2_x": 43.9718974,
+           "LKCGPathPoint2_y": 40.1611329,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 43.6593974,
+           "LKCGPathPoint0_y": 40.0439454,
+           "LKCGPathPoint1_x": 43.4543194,
+           "LKCGPathPoint1_y": 39.8828126,
+           "LKCGPathPoint2_x": 43.3566624,
+           "LKCGPathPoint2_y": 39.6777344,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 43.2590064,
+           "LKCGPathPoint0_y": 39.4726563,
+           "LKCGPathPoint1_x": 43.2590064,
+           "LKCGPathPoint1_y": 39.2236329,
+           "LKCGPathPoint2_x": 43.3566624,
+           "LKCGPathPoint2_y": 38.9306641,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 44.2355694,
+           "LKCGPathPoint0_y": 36.5869141,
+           "LKCGPathType": 1
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 44.4308814,
+           "LKCGPathPoint0_y": 36.0400391,
+           "LKCGPathPoint1_x": 44.4552954,
+           "LKCGPathPoint1_y": 35.5859376,
+           "LKCGPathPoint2_x": 44.3088114,
+           "LKCGPathPoint2_y": 35.2246094,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 44.1623264,
+           "LKCGPathPoint0_y": 34.8632813,
+           "LKCGPathPoint1_x": 43.9230694,
+           "LKCGPathPoint1_y": 34.6142579,
+           "LKCGPathPoint2_x": 43.5910374,
+           "LKCGPathPoint2_y": 34.4775391,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 43.2394754,
+           "LKCGPathPoint0_y": 34.3603516,
+           "LKCGPathPoint1_x": 42.8879124,
+           "LKCGPathPoint1_y": 34.3945313,
+           "LKCGPathPoint2_x": 42.5363504,
+           "LKCGPathPoint2_y": 34.5800782,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 42.1847874,
+           "LKCGPathPoint0_y": 34.7656251,
+           "LKCGPathPoint1_x": 41.9113504,
+           "LKCGPathPoint1_y": 35.131836,
+           "LKCGPathPoint2_x": 41.7160374,
+           "LKCGPathPoint2_y": 35.678711,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 41.1593974,
+           "LKCGPathPoint0_y": 37.2021485,
+           "LKCGPathType": 1
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 40.6320534,
+           "LKCGPathPoint0_y": 38.6279298,
+           "LKCGPathPoint1_x": 39.8068584,
+           "LKCGPathPoint1_y": 39.6240235,
+           "LKCGPathPoint2_x": 38.6838114,
+           "LKCGPathPoint2_y": 40.1904298,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 37.5607644,
+           "LKCGPathPoint0_y": 40.756836,
+           "LKCGPathPoint1_x": 36.3840064,
+           "LKCGPathPoint1_y": 40.8154298,
+           "LKCGPathPoint2_x": 35.1535374,
+           "LKCGPathPoint2_y": 40.366211,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 34.0793194,
+           "LKCGPathPoint0_y": 39.975586,
+           "LKCGPathPoint1_x": 33.7082254,
+           "LKCGPathPoint1_y": 39.3115235,
+           "LKCGPathPoint2_x": 34.0402564,
+           "LKCGPathPoint2_y": 38.3740235,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 35.2121314,
+           "LKCGPathPoint0_y": 35.1806641,
+           "LKCGPathType": 1
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 35.4074444,
+           "LKCGPathPoint0_y": 34.6337891,
+           "LKCGPathPoint1_x": 35.4367404,
+           "LKCGPathPoint1_y": 34.1796876,
+           "LKCGPathPoint2_x": 35.3000224,
+           "LKCGPathPoint2_y": 33.8183594,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 35.1633034,
+           "LKCGPathPoint0_y": 33.4570313,
+           "LKCGPathPoint1_x": 34.9289284,
+           "LKCGPathPoint1_y": 33.2080079,
+           "LKCGPathPoint2_x": 34.5968974,
+           "LKCGPathPoint2_y": 33.0712891,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 34.2258034,
+           "LKCGPathPoint0_y": 32.9541016,
+           "LKCGPathPoint1_x": 33.8693584,
+           "LKCGPathPoint1_y": 32.9833985,
+           "LKCGPathPoint2_x": 33.5275614,
+           "LKCGPathPoint2_y": 33.1591797,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 33.1857644,
+           "LKCGPathPoint0_y": 33.334961,
+           "LKCGPathPoint1_x": 32.9074444,
+           "LKCGPathPoint1_y": 33.7060547,
+           "LKCGPathPoint2_x": 32.6926004,
+           "LKCGPathPoint2_y": 34.272461,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 31.6379127,
+           "LKCGPathPoint0_y": 37.2021485,
+           "LKCGPathType": 1
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 31.0519752,
+           "LKCGPathPoint0_y": 38.803711,
+           "LKCGPathPoint1_x": 30.2072486,
+           "LKCGPathPoint1_y": 39.8437501,
+           "LKCGPathPoint2_x": 29.103733,
+           "LKCGPathPoint2_y": 40.3222657,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 28.0002173,
+           "LKCGPathPoint0_y": 40.8007813,
+           "LKCGPathPoint1_x": 26.8527564,
+           "LKCGPathPoint1_y": 40.8154298,
+           "LKCGPathPoint2_x": 25.6613502,
+           "LKCGPathPoint2_y": 40.366211,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 25.1340064,
+           "LKCGPathPoint0_y": 40.1708985,
+           "LKCGPathPoint1_x": 24.7775611,
+           "LKCGPathPoint1_y": 39.9072266,
+           "LKCGPathPoint2_x": 24.5920142,
+           "LKCGPathPoint2_y": 39.5751954,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 24.4064673,
+           "LKCGPathPoint0_y": 39.2431641,
+           "LKCGPathPoint1_x": 24.4015845,
+           "LKCGPathPoint1_y": 38.8427735,
+           "LKCGPathPoint2_x": 24.5773658,
+           "LKCGPathPoint2_y": 38.3740235,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 26.8332252,
+           "LKCGPathPoint0_y": 32.1337891,
+           "LKCGPathType": 1
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 27.0285377,
+           "LKCGPathPoint0_y": 31.5869141,
+           "LKCGPathPoint1_x": 27.0578345,
+           "LKCGPathPoint1_y": 31.1279297,
+           "LKCGPathPoint2_x": 26.9211158,
+           "LKCGPathPoint2_y": 30.756836,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 26.784397,
+           "LKCGPathPoint0_y": 30.3857422,
+           "LKCGPathPoint1_x": 26.550022,
+           "LKCGPathPoint1_y": 30.1416016,
+           "LKCGPathPoint2_x": 26.2179908,
+           "LKCGPathPoint2_y": 30.0244141,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 25.846897,
+           "LKCGPathPoint0_y": 29.9072266,
+           "LKCGPathPoint1_x": 25.160579967452,
+           "LKCGPathPoint1_y": 29.800600815902,
+           "LKCGPathPoint2_x": 24.818783067452,
+           "LKCGPathPoint2_y": 29.976382015902,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 24.476986267452,
+           "LKCGPathPoint0_y": 30.152163315902,
+           "LKCGPathPoint1_x": 24.147236954245,
+           "LKCGPathPoint1_y": 30.575754321738,
+           "LKCGPathPoint2_x": 23.65892472082,
+           "LKCGPathPoint2_y": 31.220669663692,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 23.170612487394,
+           "LKCGPathPoint0_y": 31.865585005646,
+           "LKCGPathPoint1_x": 20.93982640888,
+           "LKCGPathPoint1_y": 36.730690243045,
+           "LKCGPathPoint2_x": 20.93982640888,
+           "LKCGPathPoint2_y": 36.730690243045,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 20.088773927611,
+           "LKCGPathPoint0_y": 38.689850267751,
+           "LKCGPathPoint1_x": 18.307462173587,
+           "LKCGPathPoint1_y": 41.198051249275,
+           "LKCGPathPoint2_x": 16.923852136914,
+           "LKCGPathPoint2_y": 42.707416549873,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 15.54024210024,
+           "LKCGPathPoint0_y": 44.21678185047,
+           "LKCGPathPoint1_x": 13.173982580184,
+           "LKCGPathPoint1_y": 45.501308524331,
+           "LKCGPathPoint2_x": 11.600758580561,
+           "LKCGPathPoint2_y": 43.988705738963,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 10.027534580938,
+           "LKCGPathPoint0_y": 42.476102953596,
+           "LKCGPathPoint1_x": 10.811143722118,
+           "LKCGPathPoint1_y": 40.951351347147,
+           "LKCGPathPoint2_x": 12.145265394583,
+           "LKCGPathPoint2_y": 39.087185764612,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 13.479387067049,
+           "LKCGPathPoint0_y": 37.223020182077,
+           "LKCGPathPoint1_x": 14.574801617686,
+           "LKCGPathPoint1_y": 34.972618156502,
+           "LKCGPathPoint2_x": 15.949035947665,
+           "LKCGPathPoint2_y": 32.353023593718,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 17.323270277645,
+           "LKCGPathPoint0_y": 29.733429030934,
+           "LKCGPathPoint1_x": 21.6769752,
+           "LKCGPathPoint1_y": 19.272461,
+           "LKCGPathPoint2_x": 21.6769752,
+           "LKCGPathPoint2_y": 19.272461,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 21.8136939,
+           "LKCGPathPoint0_y": 18.901367,
+           "LKCGPathPoint1_x": 21.8185767,
+           "LKCGPathPoint1_y": 18.579102,
+           "LKCGPathPoint2_x": 21.6916236,
+           "LKCGPathPoint2_y": 18.305664,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 21.5646705,
+           "LKCGPathPoint0_y": 18.032227,
+           "LKCGPathPoint1_x": 21.3840064,
+           "LKCGPathPoint1_y": 17.856445,
+           "LKCGPathPoint2_x": 21.1496314,
+           "LKCGPathPoint2_y": 17.77832,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 19.0229335,
+           "LKCGPathPoint0_y": 16.670898,
+           "LKCGPathPoint1_x": 19.132266309862,
+           "LKCGPathPoint1_y": 18.972876408072,
+           "LKCGPathPoint2_x": 15.758668820883,
+           "LKCGPathPoint2_y": 22.020937185128,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 12.385071331904,
+           "LKCGPathPoint0_y": 25.068997962184,
+           "LKCGPathPoint1_x": 7.536551035815,
+           "LKCGPathPoint1_y": 27.821131191133,
+           "LKCGPathPoint2_x": 4.871666429595,
+           "LKCGPathPoint2_y": 25.132945457366,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 2.206781823375,
+           "LKCGPathPoint0_y": 22.444759723598,
+           "LKCGPathPoint1_x": 7.527324849149,
+           "LKCGPathPoint1_y": 19.888103282352,
+           "LKCGPathPoint2_x": 11.085506340764,
+           "LKCGPathPoint2_y": 15.865125356123,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 14.643687832379,
+           "LKCGPathPoint0_y": 11.842147429893,
+           "LKCGPathPoint1_x": 15.1779829,
+           "LKCGPathPoint1_y": 10.516524,
+           "LKCGPathPoint2_x": 18.1638072,
+           "LKCGPathPoint2_y": 7.481676,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 21.1496314,
+           "LKCGPathPoint0_y": 4.446829,
+           "LKCGPathPoint1_x": 24.7629127,
+           "LKCGPathPoint1_y": 2.363281,
+           "LKCGPathPoint2_x": 29.1769752,
+           "LKCGPathPoint2_y": 1.181641,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 33.5910374,
+           "LKCGPathPoint0_y": 0.0,
+           "LKCGPathPoint1_x": 37.9953344,
+           "LKCGPathPoint1_y": 0.20996100000000004,
+           "LKCGPathPoint2_x": 42.3898654,
+           "LKCGPathPoint2_y": 1.8115230000000002,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathType": 4
+          }
+         ]
+        },
+        "position": {
+         "type": "CGPoint",
+         "x": 0.5111092925071716,
+         "y": 0.0532226487994194
+        },
+        "strokeColor": {
+         "r": 0.0,
+         "g": 0.0,
+         "b": 0.0,
+         "a": 0.0,
+         "hex": "#000000",
+         "rgba255": [
+          0,
+          0,
+          0,
+          0
+         ]
+        },
+        "_frame": {
+         "x": -27.4075,
+         "y": -27.2881,
+         "width": 55.83713150024414,
+         "height": 54.6826171875
+        },
+        "_name": "Hand",
+        "_path": "Root Layer/scaler/origin/Hand"
+       }
+      ],
+      "_path": "Root Layer/scaler/origin"
+     }
+    ],
+    "_path": "Root Layer/scaler"
+   }
+  ],
+  "states": [
+   {
+    "type": "LKState",
+    "uid": 143,
+    "elements": [
+     {
+      "type": "LKStateSetValue",
+      "keyPath": "path",
+      "target": {
+       "uid": 60,
+       "name": "Hand",
+       "path": "Root Layer/scaler/origin/Hand"
+      },
+      "value": {
+       "$class": "CACGPathCodingProxy",
+       "LKCGPathSegments": [
+        {
+         "$class": "CACGPathCodingSegment",
+         "LKCGPathPoint0_x": 42.3898654,
+         "LKCGPathPoint0_y": 1.8115230000000002,
+         "LKCGPathType": 0
+        },
+        {
+         "$class": "CACGPathCodingSegment",
+         "LKCGPathPoint0_x": 46.3742404,
+         "LKCGPathPoint0_y": 3.256836,
+         "LKCGPathPoint1_x": 49.4650614,
+         "LKCGPathPoint1_y": 5.288086,
+         "LKCGPathPoint2_x": 51.6623264,
+         "LKCGPathPoint2_y": 7.905273,
+         "LKCGPathType": 3
+        },
+        {
+         "$class": "CACGPathCodingSegment",
+         "LKCGPathPoint0_x": 53.8595924,
+         "LKCGPathPoint0_y": 10.522461,
+         "LKCGPathPoint1_x": 55.1340064,
+         "LKCGPathPoint1_y": 13.603516,
+         "LKCGPathPoint2_x": 55.4855694,
+         "LKCGPathPoint2_y": 17.148438,
+         "LKCGPathType": 3
+        },
+        {
+         "$class": "CACGPathCodingSegment",
+         "LKCGPathPoint0_x": 55.8371314,
+         "LKCGPathPoint0_y": 20.693359,
+         "LKCGPathPoint1_x": 55.2316624,
+         "LKCGPathPoint1_y": 24.6044923,
+         "LKCGPathPoint2_x": 53.6691624,
+         "LKCGPathPoint2_y": 28.881836,
+         "LKCGPathType": 3
+        },
+        {
+         "$class": "CACGPathCodingSegment",
+         "LKCGPathPoint0_x": 51.7648654,
+         "LKCGPathPoint0_y": 34.1552735,
+         "LKCGPathType": 1
+        },
+        {
+         "$class": "CACGPathCodingSegment",
+         "LKCGPathPoint0_x": 51.1789284,
+         "LKCGPathPoint0_y": 35.7763672,
+         "LKCGPathPoint1_x": 50.4416234,
+         "LKCGPathPoint1_y": 37.084961,
+         "LKCGPathPoint2_x": 49.5529514,
+         "LKCGPathPoint2_y": 38.0810548,
+         "LKCGPathType": 3
+        },
+        {
+         "$class": "CACGPathCodingSegment",
+         "LKCGPathPoint0_x": 48.6642794,
+         "LKCGPathPoint0_y": 39.0771485,
+         "LKCGPathPoint1_x": 47.7316624,
+         "LKCGPathPoint1_y": 39.7509766,
+         "LKCGPathPoint2_x": 46.7551004,
+         "LKCGPathPoint2_y": 40.1025391,
+         "LKCGPathType": 3
+        },
+        {
+         "$class": "CACGPathCodingSegment",
+         "LKCGPathPoint0_x": 45.7785374,
+         "LKCGPathPoint0_y": 40.4541016,
+         "LKCGPathPoint1_x": 44.8508034,
+         "LKCGPathPoint1_y": 40.4736329,
+         "LKCGPathPoint2_x": 43.9718974,
+         "LKCGPathPoint2_y": 40.1611329,
+         "LKCGPathType": 3
+        },
+        {
+         "$class": "CACGPathCodingSegment",
+         "LKCGPathPoint0_x": 43.6593974,
+         "LKCGPathPoint0_y": 40.0439454,
+         "LKCGPathPoint1_x": 43.4543194,
+         "LKCGPathPoint1_y": 39.8828126,
+         "LKCGPathPoint2_x": 43.3566624,
+         "LKCGPathPoint2_y": 39.6777344,
+         "LKCGPathType": 3
+        },
+        {
+         "$class": "CACGPathCodingSegment",
+         "LKCGPathPoint0_x": 43.2590064,
+         "LKCGPathPoint0_y": 39.4726563,
+         "LKCGPathPoint1_x": 43.2590064,
+         "LKCGPathPoint1_y": 39.2236329,
+         "LKCGPathPoint2_x": 43.3566624,
+         "LKCGPathPoint2_y": 38.9306641,
+         "LKCGPathType": 3
+        },
+        {
+         "$class": "CACGPathCodingSegment",
+         "LKCGPathPoint0_x": 44.2355694,
+         "LKCGPathPoint0_y": 36.5869141,
+         "LKCGPathType": 1
+        },
+        {
+         "$class": "CACGPathCodingSegment",
+         "LKCGPathPoint0_x": 44.4308814,
+         "LKCGPathPoint0_y": 36.0400391,
+         "LKCGPathPoint1_x": 44.4552954,
+         "LKCGPathPoint1_y": 35.5859376,
+         "LKCGPathPoint2_x": 44.3088114,
+         "LKCGPathPoint2_y": 35.2246094,
+         "LKCGPathType": 3
+        },
+        {
+         "$class": "CACGPathCodingSegment",
+         "LKCGPathPoint0_x": 44.1623264,
+         "LKCGPathPoint0_y": 34.8632813,
+         "LKCGPathPoint1_x": 43.9230694,
+         "LKCGPathPoint1_y": 34.6142579,
+         "LKCGPathPoint2_x": 43.5910374,
+         "LKCGPathPoint2_y": 34.4775391,
+         "LKCGPathType": 3
+        },
+        {
+         "$class": "CACGPathCodingSegment",
+         "LKCGPathPoint0_x": 43.2394754,
+         "LKCGPathPoint0_y": 34.3603516,
+         "LKCGPathPoint1_x": 42.8879124,
+         "LKCGPathPoint1_y": 34.3945313,
+         "LKCGPathPoint2_x": 42.5363504,
+         "LKCGPathPoint2_y": 34.5800782,
+         "LKCGPathType": 3
+        },
+        {
+         "$class": "CACGPathCodingSegment",
+         "LKCGPathPoint0_x": 42.1847874,
+         "LKCGPathPoint0_y": 34.7656251,
+         "LKCGPathPoint1_x": 41.9113504,
+         "LKCGPathPoint1_y": 35.131836,
+         "LKCGPathPoint2_x": 41.7160374,
+         "LKCGPathPoint2_y": 35.678711,
+         "LKCGPathType": 3
+        },
+        {
+         "$class": "CACGPathCodingSegment",
+         "LKCGPathPoint0_x": 41.1593974,
+         "LKCGPathPoint0_y": 37.2021485,
+         "LKCGPathType": 1
+        },
+        {
+         "$class": "CACGPathCodingSegment",
+         "LKCGPathPoint0_x": 40.6320534,
+         "LKCGPathPoint0_y": 38.6279298,
+         "LKCGPathPoint1_x": 39.8068584,
+         "LKCGPathPoint1_y": 39.6240235,
+         "LKCGPathPoint2_x": 38.6838114,
+         "LKCGPathPoint2_y": 40.1904298,
+         "LKCGPathType": 3
+        },
+        {
+         "$class": "CACGPathCodingSegment",
+         "LKCGPathPoint0_x": 37.5607644,
+         "LKCGPathPoint0_y": 40.756836,
+         "LKCGPathPoint1_x": 36.3840064,
+         "LKCGPathPoint1_y": 40.8154298,
+         "LKCGPathPoint2_x": 35.1535374,
+         "LKCGPathPoint2_y": 40.366211,
+         "LKCGPathType": 3
+        },
+        {
+         "$class": "CACGPathCodingSegment",
+         "LKCGPathPoint0_x": 34.0793194,
+         "LKCGPathPoint0_y": 39.975586,
+         "LKCGPathPoint1_x": 33.7082254,
+         "LKCGPathPoint1_y": 39.3115235,
+         "LKCGPathPoint2_x": 34.0402564,
+         "LKCGPathPoint2_y": 38.3740235,
+         "LKCGPathType": 3
+        },
+        {
+         "$class": "CACGPathCodingSegment",
+         "LKCGPathPoint0_x": 35.2121314,
+         "LKCGPathPoint0_y": 35.1806641,
+         "LKCGPathType": 1
+        },
+        {
+         "$class": "CACGPathCodingSegment",
+         "LKCGPathPoint0_x": 35.4074444,
+         "LKCGPathPoint0_y": 34.6337891,
+         "LKCGPathPoint1_x": 35.4367404,
+         "LKCGPathPoint1_y": 34.1796876,
+         "LKCGPathPoint2_x": 35.3000224,
+         "LKCGPathPoint2_y": 33.8183594,
+         "LKCGPathType": 3
+        },
+        {
+         "$class": "CACGPathCodingSegment",
+         "LKCGPathPoint0_x": 35.1633034,
+         "LKCGPathPoint0_y": 33.4570313,
+         "LKCGPathPoint1_x": 34.9289284,
+         "LKCGPathPoint1_y": 33.2080079,
+         "LKCGPathPoint2_x": 34.5968974,
+         "LKCGPathPoint2_y": 33.0712891,
+         "LKCGPathType": 3
+        },
+        {
+         "$class": "CACGPathCodingSegment",
+         "LKCGPathPoint0_x": 34.2258034,
+         "LKCGPathPoint0_y": 32.9541016,
+         "LKCGPathPoint1_x": 33.8693584,
+         "LKCGPathPoint1_y": 32.9833985,
+         "LKCGPathPoint2_x": 33.5275614,
+         "LKCGPathPoint2_y": 33.1591797,
+         "LKCGPathType": 3
+        },
+        {
+         "$class": "CACGPathCodingSegment",
+         "LKCGPathPoint0_x": 33.1857644,
+         "LKCGPathPoint0_y": 33.334961,
+         "LKCGPathPoint1_x": 32.9074444,
+         "LKCGPathPoint1_y": 33.7060547,
+         "LKCGPathPoint2_x": 32.6926004,
+         "LKCGPathPoint2_y": 34.272461,
+         "LKCGPathType": 3
+        },
+        {
+         "$class": "CACGPathCodingSegment",
+         "LKCGPathPoint0_x": 31.6379127,
+         "LKCGPathPoint0_y": 37.2021485,
+         "LKCGPathType": 1
+        },
+        {
+         "$class": "CACGPathCodingSegment",
+         "LKCGPathPoint0_x": 31.0519752,
+         "LKCGPathPoint0_y": 38.803711,
+         "LKCGPathPoint1_x": 30.2072486,
+         "LKCGPathPoint1_y": 39.8437501,
+         "LKCGPathPoint2_x": 29.103733,
+         "LKCGPathPoint2_y": 40.3222657,
+         "LKCGPathType": 3
+        },
+        {
+         "$class": "CACGPathCodingSegment",
+         "LKCGPathPoint0_x": 28.0002173,
+         "LKCGPathPoint0_y": 40.8007813,
+         "LKCGPathPoint1_x": 26.8527564,
+         "LKCGPathPoint1_y": 40.8154298,
+         "LKCGPathPoint2_x": 25.6613502,
+         "LKCGPathPoint2_y": 40.366211,
+         "LKCGPathType": 3
+        },
+        {
+         "$class": "CACGPathCodingSegment",
+         "LKCGPathPoint0_x": 25.1340064,
+         "LKCGPathPoint0_y": 40.1708985,
+         "LKCGPathPoint1_x": 24.7775611,
+         "LKCGPathPoint1_y": 39.9072266,
+         "LKCGPathPoint2_x": 24.5920142,
+         "LKCGPathPoint2_y": 39.5751954,
+         "LKCGPathType": 3
+        },
+        {
+         "$class": "CACGPathCodingSegment",
+         "LKCGPathPoint0_x": 24.4064673,
+         "LKCGPathPoint0_y": 39.2431641,
+         "LKCGPathPoint1_x": 24.4015845,
+         "LKCGPathPoint1_y": 38.8427735,
+         "LKCGPathPoint2_x": 24.5773658,
+         "LKCGPathPoint2_y": 38.3740235,
+         "LKCGPathType": 3
+        },
+        {
+         "$class": "CACGPathCodingSegment",
+         "LKCGPathPoint0_x": 26.8332252,
+         "LKCGPathPoint0_y": 32.1337891,
+         "LKCGPathType": 1
+        },
+        {
+         "$class": "CACGPathCodingSegment",
+         "LKCGPathPoint0_x": 27.0285377,
+         "LKCGPathPoint0_y": 31.5869141,
+         "LKCGPathPoint1_x": 27.0578345,
+         "LKCGPathPoint1_y": 31.1279297,
+         "LKCGPathPoint2_x": 26.9211158,
+         "LKCGPathPoint2_y": 30.756836,
+         "LKCGPathType": 3
+        },
+        {
+         "$class": "CACGPathCodingSegment",
+         "LKCGPathPoint0_x": 26.784397,
+         "LKCGPathPoint0_y": 30.3857422,
+         "LKCGPathPoint1_x": 26.550022,
+         "LKCGPathPoint1_y": 30.1416016,
+         "LKCGPathPoint2_x": 26.2179908,
+         "LKCGPathPoint2_y": 30.0244141,
+         "LKCGPathType": 3
+        },
+        {
+         "$class": "CACGPathCodingSegment",
+         "LKCGPathPoint0_x": 25.846897,
+         "LKCGPathPoint0_y": 29.9072266,
+         "LKCGPathPoint1_x": 25.4904517,
+         "LKCGPathPoint1_y": 29.9365235,
+         "LKCGPathPoint2_x": 25.1486548,
+         "LKCGPathPoint2_y": 30.1123047,
+         "LKCGPathType": 3
+        },
+        {
+         "$class": "CACGPathCodingSegment",
+         "LKCGPathPoint0_x": 24.806858,
+         "LKCGPathPoint0_y": 30.288086,
+         "LKCGPathPoint1_x": 24.5383033,
+         "LKCGPathPoint1_y": 30.6591797,
+         "LKCGPathPoint2_x": 24.3429908,
+         "LKCGPathPoint2_y": 31.225586,
+         "LKCGPathType": 3
+        },
+        {
+         "$class": "CACGPathCodingSegment",
+         "LKCGPathPoint0_x": 16.7258033,
+         "LKCGPathPoint0_y": 52.1142579,
+         "LKCGPathType": 1
+        },
+        {
+         "$class": "CACGPathCodingSegment",
+         "LKCGPathPoint0_x": 16.3547095,
+         "LKCGPathPoint0_y": 53.1298829,
+         "LKCGPathPoint1_x": 15.7638892,
+         "LKCGPathPoint1_y": 53.8378907,
+         "LKCGPathPoint2_x": 14.9533423,
+         "LKCGPathPoint2_y": 54.2382813,
+         "LKCGPathType": 3
+        },
+        {
+         "$class": "CACGPathCodingSegment",
+         "LKCGPathPoint0_x": 14.1427955,
+         "LKCGPathPoint0_y": 54.6386719,
+         "LKCGPathPoint1_x": 13.3078345,
+         "LKCGPathPoint1_y": 54.6826173,
+         "LKCGPathPoint2_x": 12.4484595,
+         "LKCGPathPoint2_y": 54.3701173,
+         "LKCGPathType": 3
+        },
+        {
+         "$class": "CACGPathCodingSegment",
+         "LKCGPathPoint0_x": 11.5109595,
+         "LKCGPathPoint0_y": 54.038086,
+         "LKCGPathPoint1_x": 10.866428299999999,
+         "LKCGPathPoint1_y": 53.4570313,
+         "LKCGPathPoint2_x": 10.5148658,
+         "LKCGPathPoint2_y": 52.6269532,
+         "LKCGPathType": 3
+        },
+        {
+         "$class": "CACGPathCodingSegment",
+         "LKCGPathPoint0_x": 10.1633033,
+         "LKCGPathPoint0_y": 51.7968751,
+         "LKCGPathPoint1_x": 10.1730689,
+         "LKCGPathPoint1_y": 50.8740235,
+         "LKCGPathPoint2_x": 10.5441627,
+         "LKCGPathPoint2_y": 49.8583985,
+         "LKCGPathType": 3
+        },
+        {
+         "$class": "CACGPathCodingSegment",
+         "LKCGPathPoint0_x": 21.638115286681,
+         "LKCGPathPoint0_y": 20.671417879478,
+         "LKCGPathType": 1
+        },
+        {
+         "$class": "CACGPathCodingSegment",
+         "LKCGPathPoint0_x": 21.774833986681,
+         "LKCGPathPoint0_y": 20.300323879478,
+         "LKCGPathPoint1_x": 21.851081175803,
+         "LKCGPathPoint1_y": 18.655976962881,
+         "LKCGPathPoint2_x": 21.466051805882,
+         "LKCGPathPoint2_y": 17.866386423039,
+         "LKCGPathType": 3
+        },
+        {
+         "$class": "CACGPathCodingSegment",
+         "LKCGPathPoint0_x": 21.081022435961,
+         "LKCGPathPoint0_y": 17.076795883197,
+         "LKCGPathPoint1_x": 20.391098598582,
+         "LKCGPathPoint1_y": 16.650771241135,
+         "LKCGPathPoint2_x": 20.156723598582,
+         "LKCGPathPoint2_y": 16.572646241135,
+         "LKCGPathType": 3
+        },
+        {
+         "$class": "CACGPathCodingSegment",
+         "LKCGPathPoint0_x": 18.030025698582,
+         "LKCGPathPoint0_y": 15.465224241135,
+         "LKCGPathPoint1_x": 15.637134485671,
+         "LKCGPathPoint1_y": 15.786716663665,
+         "LKCGPathPoint2_x": 12.00624954658,
+         "LKCGPathPoint2_y": 17.398189967836,
+         "LKCGPathType": 3
+        },
+        {
+         "$class": "CACGPathCodingSegment",
+         "LKCGPathPoint0_x": 8.375364607489,
+         "LKCGPathPoint0_y": 19.009663272007,
+         "LKCGPathPoint1_x": 1.392018160725,
+         "LKCGPathPoint1_y": 19.067627161052,
+         "LKCGPathPoint2_x": 0.5016597974015,
+         "LKCGPathPoint2_y": 15.68000089212,
+         "LKCGPathType": 3
+        },
+        {
+         "$class": "CACGPathCodingSegment",
+         "LKCGPathPoint0_x": -0.38869856592170005,
+         "LKCGPathPoint0_y": 12.292374623188,
+         "LKCGPathPoint1_x": 3.969699921834,
+         "LKCGPathPoint1_y": 12.422126690053,
+         "LKCGPathPoint2_x": 6.821876951621,
+         "LKCGPathPoint2_y": 11.413204633315,
+         "LKCGPathType": 3
+        },
+        {
+         "$class": "CACGPathCodingSegment",
+         "LKCGPathPoint0_x": 9.674053981409,
+         "LKCGPathPoint0_y": 10.404282576578,
+         "LKCGPathPoint1_x": 12.330965105958,
+         "LKCGPathPoint1_y": 9.550536590707999,
+         "LKCGPathPoint2_x": 17.302604908795,
+         "LKCGPathPoint2_y": 7.4376754063109995,
+         "LKCGPathType": 3
+        },
+        {
+         "$class": "CACGPathCodingSegment",
+         "LKCGPathPoint0_x": 22.274244711632,
+         "LKCGPathPoint0_y": 5.324814221914,
+         "LKCGPathPoint1_x": 24.109459425187,
+         "LKCGPathPoint1_y": 2.291537467803,
+         "LKCGPathPoint2_x": 29.391825094332,
+         "LKCGPathPoint2_y": 0.8378092955402,
+         "LKCGPathType": 3
+        },
+        {
+         "$class": "CACGPathCodingSegment",
+         "LKCGPathPoint0_x": 34.674190763476,
+         "LKCGPathPoint0_y": -0.6159188767227,
+         "LKCGPathPoint1_x": 37.9953344,
+         "LKCGPathPoint1_y": 0.20996100000000004,
+         "LKCGPathPoint2_x": 42.3898654,
+         "LKCGPathPoint2_y": 1.8115230000000002,
+         "LKCGPathType": 3
+        },
+        {
+         "$class": "CACGPathCodingSegment",
+         "LKCGPathType": 4
+        }
+       ]
+      }
+     },
+     {
+      "type": "LKStateSetValue",
+      "keyPath": "transform.rotation.z",
+      "target": {
+       "uid": 54,
+       "name": "origin",
+       "path": "Root Layer/scaler/origin"
+      },
+      "value": -0.0349066
+     },
+     {
+      "type": "LKStateSetValue",
+      "keyPath": "position.x",
+      "target": {
+       "uid": 60,
+       "name": "Hand",
+       "path": "Root Layer/scaler/origin/Hand"
+      },
+      "value": 4.1311
+     },
+     {
+      "type": "LKStateSetValue",
+      "keyPath": "position.y",
+      "target": {
+       "uid": 60,
+       "name": "Hand",
+       "path": "Root Layer/scaler/origin/Hand"
+      },
+      "value": -0.6468
+     }
+    ],
+    "name": "State 1"
+   }
+  ],
+  "stateTransitions": [
+   {
+    "type": "LKStateTransition",
+    "uid": 211,
+    "elements": [
+     {
+      "type": "LKStateTransitionElement",
+      "target": {
+       "uid": 60,
+       "name": "Hand",
+       "path": "Root Layer/scaler/origin/Hand"
+      },
+      "key": "path",
+      "animation": {
+       "type": "CASpringAnimation",
+       "uid": 215,
+       "damping": 18.5596,
+       "duration": 0.995,
+       "fillMode": "backwards",
+       "keyPath": "path",
+       "mass": 1.0,
+       "mica_autorecalculatesDuration": true,
+       "stiffness": 86.1149,
+       "velocity": 0.0,
+       "derived": {
+        "omega0": 9.27981,
+        "dampingRatio": 1.0,
+        "criticalDamping": 18.55962,
+        "dampingRatioNote": "1=critically damped, <1 underdamped, >1 overdamped"
+       }
+      }
+     },
+     {
+      "type": "LKStateTransitionElement",
+      "target": {
+       "uid": 54,
+       "name": "origin",
+       "path": "Root Layer/scaler/origin"
+      },
+      "key": "transform.rotation.z",
+      "animation": {
+       "type": "CASpringAnimation",
+       "uid": 233,
+       "damping": 18.5596,
+       "duration": 0.995,
+       "fillMode": "backwards",
+       "keyPath": "transform.rotation.z",
+       "mass": 1.0,
+       "mica_autorecalculatesDuration": true,
+       "stiffness": 86.1149,
+       "velocity": 0.0,
+       "derived": {
+        "omega0": 9.27981,
+        "dampingRatio": 1.0,
+        "criticalDamping": 18.55962,
+        "dampingRatioNote": "1=critically damped, <1 underdamped, >1 overdamped"
+       }
+      }
+     },
+     {
+      "type": "LKStateTransitionElement",
+      "target": {
+       "uid": 60,
+       "name": "Hand",
+       "path": "Root Layer/scaler/origin/Hand"
+      },
+      "key": "position.y",
+      "animation": {
+       "type": "CASpringAnimation",
+       "uid": 241,
+       "damping": 18.5596,
+       "duration": 0.995,
+       "fillMode": "backwards",
+       "keyPath": "position.y",
+       "mass": 1.0,
+       "mica_autorecalculatesDuration": true,
+       "stiffness": 86.1149,
+       "velocity": 0.0,
+       "derived": {
+        "omega0": 9.27981,
+        "dampingRatio": 1.0,
+        "criticalDamping": 18.55962,
+        "dampingRatioNote": "1=critically damped, <1 underdamped, >1 overdamped"
+       }
+      }
+     },
+     {
+      "type": "LKStateTransitionElement",
+      "target": {
+       "uid": 60,
+       "name": "Hand",
+       "path": "Root Layer/scaler/origin/Hand"
+      },
+      "key": "position.x",
+      "animation": {
+       "type": "CASpringAnimation",
+       "uid": 249,
+       "damping": 18.5596,
+       "duration": 0.995,
+       "fillMode": "backwards",
+       "keyPath": "position.x",
+       "mass": 1.0,
+       "mica_autorecalculatesDuration": true,
+       "stiffness": 86.1149,
+       "velocity": 0.0,
+       "derived": {
+        "omega0": 9.27981,
+        "dampingRatio": 1.0,
+        "criticalDamping": 18.55962,
+        "dampingRatioNote": "1=critically damped, <1 underdamped, >1 overdamped"
+       }
+      }
+     }
+    ],
+    "fromState": "*",
+    "toState": "State 1"
+   },
+   {
+    "type": "LKStateTransition",
+    "uid": 255,
+    "elements": [
+     {
+      "type": "LKStateTransitionElement",
+      "target": {
+       "uid": 60,
+       "name": "Hand",
+       "path": "Root Layer/scaler/origin/Hand"
+      },
+      "key": "path",
+      "animation": {
+       "type": "CASpringAnimation",
+       "uid": 258,
+       "damping": 18.5596,
+       "duration": 0.995,
+       "fillMode": "backwards",
+       "keyPath": "path",
+       "mass": 1.0,
+       "mica_autorecalculatesDuration": true,
+       "stiffness": 86.1149,
+       "velocity": 0.0,
+       "derived": {
+        "omega0": 9.27981,
+        "dampingRatio": 1.0,
+        "criticalDamping": 18.55962,
+        "dampingRatioNote": "1=critically damped, <1 underdamped, >1 overdamped"
+       }
+      }
+     },
+     {
+      "type": "LKStateTransitionElement",
+      "target": {
+       "uid": 54,
+       "name": "origin",
+       "path": "Root Layer/scaler/origin"
+      },
+      "key": "transform.rotation.z",
+      "animation": {
+       "type": "CASpringAnimation",
+       "uid": 264,
+       "damping": 18.5596,
+       "duration": 0.995,
+       "fillMode": "backwards",
+       "keyPath": "transform.rotation.z",
+       "mass": 1.0,
+       "mica_autorecalculatesDuration": true,
+       "stiffness": 86.1149,
+       "velocity": 0.0,
+       "derived": {
+        "omega0": 9.27981,
+        "dampingRatio": 1.0,
+        "criticalDamping": 18.55962,
+        "dampingRatioNote": "1=critically damped, <1 underdamped, >1 overdamped"
+       }
+      }
+     },
+     {
+      "type": "LKStateTransitionElement",
+      "target": {
+       "uid": 60,
+       "name": "Hand",
+       "path": "Root Layer/scaler/origin/Hand"
+      },
+      "key": "position.y",
+      "animation": {
+       "type": "CASpringAnimation",
+       "uid": 272,
+       "damping": 18.5596,
+       "duration": 0.995,
+       "fillMode": "backwards",
+       "keyPath": "position.y",
+       "mass": 1.0,
+       "mica_autorecalculatesDuration": true,
+       "stiffness": 86.1149,
+       "velocity": 0.0,
+       "derived": {
+        "omega0": 9.27981,
+        "dampingRatio": 1.0,
+        "criticalDamping": 18.55962,
+        "dampingRatioNote": "1=critically damped, <1 underdamped, >1 overdamped"
+       }
+      }
+     },
+     {
+      "type": "LKStateTransitionElement",
+      "target": {
+       "uid": 60,
+       "name": "Hand",
+       "path": "Root Layer/scaler/origin/Hand"
+      },
+      "key": "position.x",
+      "animation": {
+       "type": "CASpringAnimation",
+       "uid": 280,
+       "damping": 18.5596,
+       "duration": 0.995,
+       "fillMode": "backwards",
+       "keyPath": "position.x",
+       "mass": 1.0,
+       "mica_autorecalculatesDuration": true,
+       "stiffness": 86.1149,
+       "velocity": 0.0,
+       "derived": {
+        "omega0": 9.27981,
+        "dampingRatio": 1.0,
+        "criticalDamping": 18.55962,
+        "dampingRatioNote": "1=critically damped, <1 underdamped, >1 overdamped"
+       }
+      }
+     }
+    ],
+    "fromState": "State 1",
+    "toState": "*"
+   }
+  ],
+  "_path": "Root Layer"
+ },
+ "document": {
+  "dynamicGuidesEnabled": true,
+  "multitouchEnabled": false,
+  "showsTouches": true,
+  "plugins": [],
+  "loopStart": 0.0,
+  "presentationMouseEventsEnabled": true,
+  "presentationTouchEventsEnabled": false,
+  "interactiveShowsCursor": true,
+  "interactiveMouseEventsEnabled": true,
+  "unitsInPixelsInPlayer": true,
+  "geometryFlipped": false,
+  "touchesColor": "1 1 0 0.8",
+  "assetManifest": "assetManifest.caml",
+  "guidesEnabled": true,
+  "presentationShowsCursor": true,
+  "documentWidth": 40.0,
+  "multitouchDisablesMouse": false,
+  "loopingEnabled": true,
+  "rootDocument": "main.caml",
+  "documentHeight": 40.0,
+  "interactiveTouchEventsEnabled": false,
+  "savesWindowFrame": false,
+  "publishedObjects": {
+   "Root Layer": {
+    "uid": 39,
+    "class": "CALayer",
+    "allowsEdgeAntialiasing": true,
+    "allowsGroupOpacity": true,
+    "bounds": {
+     "type": "CGRect",
+     "x": 0.0,
+     "y": 0.0,
+     "width": 40.0,
+     "height": 40.0
+    },
+    "contentsFormat": "RGBA8",
+    "cornerCurve": "circular",
+    "name": "Root Layer",
+    "position": {
+     "type": "CGPoint",
+     "x": 20.0,
+     "y": 20.0
+    },
+    "_frame": {
+     "x": 0.0,
+     "y": 0.0,
+     "width": 40.0,
+     "height": 40.0
+    },
+    "_name": "Root Layer",
+    "sublayers": [
+     {
+      "uid": 48,
+      "class": "CALayer",
+      "allowsEdgeAntialiasing": true,
+      "allowsGroupOpacity": true,
+      "bounds": {
+       "type": "CGRect",
+       "x": 0.0,
+       "y": 0.0,
+       "width": 0.0,
+       "height": 0.0
+      },
+      "contentsFormat": "RGBA8",
+      "cornerCurve": "circular",
+      "name": "scaler",
+      "position": {
+       "type": "CGPoint",
+       "x": 20.0,
+       "y": 20.0
+      },
+      "transform": {
+       "type": "CATransform3D",
+       "m11": 0.3333300054073334,
+       "m12": 0.0,
+       "m13": 0.0,
+       "m14": 0.0,
+       "m21": 0.0,
+       "m22": 0.3333300054073334,
+       "m23": 0.0,
+       "m24": 0.0,
+       "m31": 0.0,
+       "m32": 0.0,
+       "m33": 1.0,
+       "m34": 0.0,
+       "m41": 0.0,
+       "m42": 0.0,
+       "m43": 0.0,
+       "m44": 1.0
+      },
+      "_frame": {
+       "x": 20.0,
+       "y": 20.0,
+       "width": 0.0,
+       "height": 0.0
+      },
+      "_name": "scaler",
+      "sublayers": [
+       {
+        "uid": 54,
+        "class": "CALayer",
+        "allowsEdgeAntialiasing": true,
+        "allowsGroupOpacity": true,
+        "bounds": {
+         "type": "CGRect",
+         "x": 0.0,
+         "y": 0.0,
+         "width": 0.0,
+         "height": 0.0
+        },
+        "contentsFormat": "RGBA8",
+        "cornerCurve": "circular",
+        "name": "origin",
+        "position": {
+         "type": "CGPoint",
+         "x": 0.0,
+         "y": 0.0
+        },
+        "transform": {
+         "type": "CATransform3D",
+         "m11": 1.17213773727417,
+         "m12": 0.08196385949850082,
+         "m13": 0.0,
+         "m14": 0.0,
+         "m21": -0.08196385949850082,
+         "m22": 1.17213773727417,
+         "m23": 0.0,
+         "m24": 0.0,
+         "m31": 0.0,
+         "m32": 0.0,
+         "m33": 1.0,
+         "m34": 0.0,
+         "m41": 0.0,
+         "m42": 0.0,
+         "m43": 0.0,
+         "m44": 1.0
+        },
+        "_frame": {
+         "x": 0.0,
+         "y": 0.0,
+         "width": 0.0,
+         "height": 0.0
+        },
+        "_name": "origin",
+        "sublayers": [
+         {
+          "uid": 60,
+          "class": "CAShapeLayer",
+          "allowsEdgeAntialiasing": true,
+          "allowsGroupOpacity": true,
+          "bounds": {
+           "type": "CGRect",
+           "x": 0.0,
+           "y": 0.0,
+           "width": 55.83713150024414,
+           "height": 54.6826171875
+          },
+          "contentsFormat": "RGBA8",
+          "cornerCurve": "circular",
+          "fillColor": {
+           "r": 1.0,
+           "g": 1.0,
+           "b": 1.0,
+           "a": 1.0,
+           "hex": "#FFFFFF",
+           "rgba255": [
+            255,
+            255,
+            255,
+            255
+           ]
+          },
+          "name": "Hand",
+          "path": {
+           "$class": "CACGPathCodingProxy",
+           "LKCGPathSegments": [
+            {
+             "$class": "CACGPathCodingSegment",
+             "LKCGPathPoint0_x": 42.3898654,
+             "LKCGPathPoint0_y": 1.8115230000000002,
+             "LKCGPathType": 0
+            },
+            {
+             "$class": "CACGPathCodingSegment",
+             "LKCGPathPoint0_x": 46.3742404,
+             "LKCGPathPoint0_y": 3.256836,
+             "LKCGPathPoint1_x": 49.4650614,
+             "LKCGPathPoint1_y": 5.288086,
+             "LKCGPathPoint2_x": 51.6623264,
+             "LKCGPathPoint2_y": 7.905273,
+             "LKCGPathType": 3
+            },
+            {
+             "$class": "CACGPathCodingSegment",
+             "LKCGPathPoint0_x": 53.8595924,
+             "LKCGPathPoint0_y": 10.522461,
+             "LKCGPathPoint1_x": 55.1340064,
+             "LKCGPathPoint1_y": 13.603516,
+             "LKCGPathPoint2_x": 55.4855694,
+             "LKCGPathPoint2_y": 17.148438,
+             "LKCGPathType": 3
+            },
+            {
+             "$class": "CACGPathCodingSegment",
+             "LKCGPathPoint0_x": 55.8371314,
+             "LKCGPathPoint0_y": 20.693359,
+             "LKCGPathPoint1_x": 55.2316624,
+             "LKCGPathPoint1_y": 24.6044923,
+             "LKCGPathPoint2_x": 53.6691624,
+             "LKCGPathPoint2_y": 28.881836,
+             "LKCGPathType": 3
+            },
+            {
+             "$class": "CACGPathCodingSegment",
+             "LKCGPathPoint0_x": 51.7648654,
+             "LKCGPathPoint0_y": 34.1552735,
+             "LKCGPathType": 1
+            },
+            {
+             "$class": "CACGPathCodingSegment",
+             "LKCGPathPoint0_x": 51.1789284,
+             "LKCGPathPoint0_y": 35.7763672,
+             "LKCGPathPoint1_x": 50.4416234,
+             "LKCGPathPoint1_y": 37.084961,
+             "LKCGPathPoint2_x": 49.5529514,
+             "LKCGPathPoint2_y": 38.0810548,
+             "LKCGPathType": 3
+            },
+            {
+             "$class": "CACGPathCodingSegment",
+             "LKCGPathPoint0_x": 48.6642794,
+             "LKCGPathPoint0_y": 39.0771485,
+             "LKCGPathPoint1_x": 47.7316624,
+             "LKCGPathPoint1_y": 39.7509766,
+             "LKCGPathPoint2_x": 46.7551004,
+             "LKCGPathPoint2_y": 40.1025391,
+             "LKCGPathType": 3
+            },
+            {
+             "$class": "CACGPathCodingSegment",
+             "LKCGPathPoint0_x": 45.7785374,
+             "LKCGPathPoint0_y": 40.4541016,
+             "LKCGPathPoint1_x": 44.8508034,
+             "LKCGPathPoint1_y": 40.4736329,
+             "LKCGPathPoint2_x": 43.9718974,
+             "LKCGPathPoint2_y": 40.1611329,
+             "LKCGPathType": 3
+            },
+            {
+             "$class": "CACGPathCodingSegment",
+             "LKCGPathPoint0_x": 43.6593974,
+             "LKCGPathPoint0_y": 40.0439454,
+             "LKCGPathPoint1_x": 43.4543194,
+             "LKCGPathPoint1_y": 39.8828126,
+             "LKCGPathPoint2_x": 43.3566624,
+             "LKCGPathPoint2_y": 39.6777344,
+             "LKCGPathType": 3
+            },
+            {
+             "$class": "CACGPathCodingSegment",
+             "LKCGPathPoint0_x": 43.2590064,
+             "LKCGPathPoint0_y": 39.4726563,
+             "LKCGPathPoint1_x": 43.2590064,
+             "LKCGPathPoint1_y": 39.2236329,
+             "LKCGPathPoint2_x": 43.3566624,
+             "LKCGPathPoint2_y": 38.9306641,
+             "LKCGPathType": 3
+            },
+            {
+             "$class": "CACGPathCodingSegment",
+             "LKCGPathPoint0_x": 44.2355694,
+             "LKCGPathPoint0_y": 36.5869141,
+             "LKCGPathType": 1
+            },
+            {
+             "$class": "CACGPathCodingSegment",
+             "LKCGPathPoint0_x": 44.4308814,
+             "LKCGPathPoint0_y": 36.0400391,
+             "LKCGPathPoint1_x": 44.4552954,
+             "LKCGPathPoint1_y": 35.5859376,
+             "LKCGPathPoint2_x": 44.3088114,
+             "LKCGPathPoint2_y": 35.2246094,
+             "LKCGPathType": 3
+            },
+            {
+             "$class": "CACGPathCodingSegment",
+             "LKCGPathPoint0_x": 44.1623264,
+             "LKCGPathPoint0_y": 34.8632813,
+             "LKCGPathPoint1_x": 43.9230694,
+             "LKCGPathPoint1_y": 34.6142579,
+             "LKCGPathPoint2_x": 43.5910374,
+             "LKCGPathPoint2_y": 34.4775391,
+             "LKCGPathType": 3
+            },
+            {
+             "$class": "CACGPathCodingSegment",
+             "LKCGPathPoint0_x": 43.2394754,
+             "LKCGPathPoint0_y": 34.3603516,
+             "LKCGPathPoint1_x": 42.8879124,
+             "LKCGPathPoint1_y": 34.3945313,
+             "LKCGPathPoint2_x": 42.5363504,
+             "LKCGPathPoint2_y": 34.5800782,
+             "LKCGPathType": 3
+            },
+            {
+             "$class": "CACGPathCodingSegment",
+             "LKCGPathPoint0_x": 42.1847874,
+             "LKCGPathPoint0_y": 34.7656251,
+             "LKCGPathPoint1_x": 41.9113504,
+             "LKCGPathPoint1_y": 35.131836,
+             "LKCGPathPoint2_x": 41.7160374,
+             "LKCGPathPoint2_y": 35.678711,
+             "LKCGPathType": 3
+            },
+            {
+             "$class": "CACGPathCodingSegment",
+             "LKCGPathPoint0_x": 41.1593974,
+             "LKCGPathPoint0_y": 37.2021485,
+             "LKCGPathType": 1
+            },
+            {
+             "$class": "CACGPathCodingSegment",
+             "LKCGPathPoint0_x": 40.6320534,
+             "LKCGPathPoint0_y": 38.6279298,
+             "LKCGPathPoint1_x": 39.8068584,
+             "LKCGPathPoint1_y": 39.6240235,
+             "LKCGPathPoint2_x": 38.6838114,
+             "LKCGPathPoint2_y": 40.1904298,
+             "LKCGPathType": 3
+            },
+            {
+             "$class": "CACGPathCodingSegment",
+             "LKCGPathPoint0_x": 37.5607644,
+             "LKCGPathPoint0_y": 40.756836,
+             "LKCGPathPoint1_x": 36.3840064,
+             "LKCGPathPoint1_y": 40.8154298,
+             "LKCGPathPoint2_x": 35.1535374,
+             "LKCGPathPoint2_y": 40.366211,
+             "LKCGPathType": 3
+            },
+            {
+             "$class": "CACGPathCodingSegment",
+             "LKCGPathPoint0_x": 34.0793194,
+             "LKCGPathPoint0_y": 39.975586,
+             "LKCGPathPoint1_x": 33.7082254,
+             "LKCGPathPoint1_y": 39.3115235,
+             "LKCGPathPoint2_x": 34.0402564,
+             "LKCGPathPoint2_y": 38.3740235,
+             "LKCGPathType": 3
+            },
+            {
+             "$class": "CACGPathCodingSegment",
+             "LKCGPathPoint0_x": 35.2121314,
+             "LKCGPathPoint0_y": 35.1806641,
+             "LKCGPathType": 1
+            },
+            {
+             "$class": "CACGPathCodingSegment",
+             "LKCGPathPoint0_x": 35.4074444,
+             "LKCGPathPoint0_y": 34.6337891,
+             "LKCGPathPoint1_x": 35.4367404,
+             "LKCGPathPoint1_y": 34.1796876,
+             "LKCGPathPoint2_x": 35.3000224,
+             "LKCGPathPoint2_y": 33.8183594,
+             "LKCGPathType": 3
+            },
+            {
+             "$class": "CACGPathCodingSegment",
+             "LKCGPathPoint0_x": 35.1633034,
+             "LKCGPathPoint0_y": 33.4570313,
+             "LKCGPathPoint1_x": 34.9289284,
+             "LKCGPathPoint1_y": 33.2080079,
+             "LKCGPathPoint2_x": 34.5968974,
+             "LKCGPathPoint2_y": 33.0712891,
+             "LKCGPathType": 3
+            },
+            {
+             "$class": "CACGPathCodingSegment",
+             "LKCGPathPoint0_x": 34.2258034,
+             "LKCGPathPoint0_y": 32.9541016,
+             "LKCGPathPoint1_x": 33.8693584,
+             "LKCGPathPoint1_y": 32.9833985,
+             "LKCGPathPoint2_x": 33.5275614,
+             "LKCGPathPoint2_y": 33.1591797,
+             "LKCGPathType": 3
+            },
+            {
+             "$class": "CACGPathCodingSegment",
+             "LKCGPathPoint0_x": 33.1857644,
+             "LKCGPathPoint0_y": 33.334961,
+             "LKCGPathPoint1_x": 32.9074444,
+             "LKCGPathPoint1_y": 33.7060547,
+             "LKCGPathPoint2_x": 32.6926004,
+             "LKCGPathPoint2_y": 34.272461,
+             "LKCGPathType": 3
+            },
+            {
+             "$class": "CACGPathCodingSegment",
+             "LKCGPathPoint0_x": 31.6379127,
+             "LKCGPathPoint0_y": 37.2021485,
+             "LKCGPathType": 1
+            },
+            {
+             "$class": "CACGPathCodingSegment",
+             "LKCGPathPoint0_x": 31.0519752,
+             "LKCGPathPoint0_y": 38.803711,
+             "LKCGPathPoint1_x": 30.2072486,
+             "LKCGPathPoint1_y": 39.8437501,
+             "LKCGPathPoint2_x": 29.103733,
+             "LKCGPathPoint2_y": 40.3222657,
+             "LKCGPathType": 3
+            },
+            {
+             "$class": "CACGPathCodingSegment",
+             "LKCGPathPoint0_x": 28.0002173,
+             "LKCGPathPoint0_y": 40.8007813,
+             "LKCGPathPoint1_x": 26.8527564,
+             "LKCGPathPoint1_y": 40.8154298,
+             "LKCGPathPoint2_x": 25.6613502,
+             "LKCGPathPoint2_y": 40.366211,
+             "LKCGPathType": 3
+            },
+            {
+             "$class": "CACGPathCodingSegment",
+             "LKCGPathPoint0_x": 25.1340064,
+             "LKCGPathPoint0_y": 40.1708985,
+             "LKCGPathPoint1_x": 24.7775611,
+             "LKCGPathPoint1_y": 39.9072266,
+             "LKCGPathPoint2_x": 24.5920142,
+             "LKCGPathPoint2_y": 39.5751954,
+             "LKCGPathType": 3
+            },
+            {
+             "$class": "CACGPathCodingSegment",
+             "LKCGPathPoint0_x": 24.4064673,
+             "LKCGPathPoint0_y": 39.2431641,
+             "LKCGPathPoint1_x": 24.4015845,
+             "LKCGPathPoint1_y": 38.8427735,
+             "LKCGPathPoint2_x": 24.5773658,
+             "LKCGPathPoint2_y": 38.3740235,
+             "LKCGPathType": 3
+            },
+            {
+             "$class": "CACGPathCodingSegment",
+             "LKCGPathPoint0_x": 26.8332252,
+             "LKCGPathPoint0_y": 32.1337891,
+             "LKCGPathType": 1
+            },
+            {
+             "$class": "CACGPathCodingSegment",
+             "LKCGPathPoint0_x": 27.0285377,
+             "LKCGPathPoint0_y": 31.5869141,
+             "LKCGPathPoint1_x": 27.0578345,
+             "LKCGPathPoint1_y": 31.1279297,
+             "LKCGPathPoint2_x": 26.9211158,
+             "LKCGPathPoint2_y": 30.756836,
+             "LKCGPathType": 3
+            },
+            {
+             "$class": "CACGPathCodingSegment",
+             "LKCGPathPoint0_x": 26.784397,
+             "LKCGPathPoint0_y": 30.3857422,
+             "LKCGPathPoint1_x": 26.550022,
+             "LKCGPathPoint1_y": 30.1416016,
+             "LKCGPathPoint2_x": 26.2179908,
+             "LKCGPathPoint2_y": 30.0244141,
+             "LKCGPathType": 3
+            },
+            {
+             "$class": "CACGPathCodingSegment",
+             "LKCGPathPoint0_x": 25.846897,
+             "LKCGPathPoint0_y": 29.9072266,
+             "LKCGPathPoint1_x": 25.160579967452,
+             "LKCGPathPoint1_y": 29.800600815902,
+             "LKCGPathPoint2_x": 24.818783067452,
+             "LKCGPathPoint2_y": 29.976382015902,
+             "LKCGPathType": 3
+            },
+            {
+             "$class": "CACGPathCodingSegment",
+             "LKCGPathPoint0_x": 24.476986267452,
+             "LKCGPathPoint0_y": 30.152163315902,
+             "LKCGPathPoint1_x": 24.147236954245,
+             "LKCGPathPoint1_y": 30.575754321738,
+             "LKCGPathPoint2_x": 23.65892472082,
+             "LKCGPathPoint2_y": 31.220669663692,
+             "LKCGPathType": 3
+            },
+            {
+             "$class": "CACGPathCodingSegment",
+             "LKCGPathPoint0_x": 23.170612487394,
+             "LKCGPathPoint0_y": 31.865585005646,
+             "LKCGPathPoint1_x": 20.93982640888,
+             "LKCGPathPoint1_y": 36.730690243045,
+             "LKCGPathPoint2_x": 20.93982640888,
+             "LKCGPathPoint2_y": 36.730690243045,
+             "LKCGPathType": 3
+            },
+            {
+             "$class": "CACGPathCodingSegment",
+             "LKCGPathPoint0_x": 20.088773927611,
+             "LKCGPathPoint0_y": 38.689850267751,
+             "LKCGPathPoint1_x": 18.307462173587,
+             "LKCGPathPoint1_y": 41.198051249275,
+             "LKCGPathPoint2_x": 16.923852136914,
+             "LKCGPathPoint2_y": 42.707416549873,
+             "LKCGPathType": 3
+            },
+            {
+             "$class": "CACGPathCodingSegment",
+             "LKCGPathPoint0_x": 15.54024210024,
+             "LKCGPathPoint0_y": 44.21678185047,
+             "LKCGPathPoint1_x": 13.173982580184,
+             "LKCGPathPoint1_y": 45.501308524331,
+             "LKCGPathPoint2_x": 11.600758580561,
+             "LKCGPathPoint2_y": 43.988705738963,
+             "LKCGPathType": 3
+            },
+            {
+             "$class": "CACGPathCodingSegment",
+             "LKCGPathPoint0_x": 10.027534580938,
+             "LKCGPathPoint0_y": 42.476102953596,
+             "LKCGPathPoint1_x": 10.811143722118,
+             "LKCGPathPoint1_y": 40.951351347147,
+             "LKCGPathPoint2_x": 12.145265394583,
+             "LKCGPathPoint2_y": 39.087185764612,
+             "LKCGPathType": 3
+            },
+            {
+             "$class": "CACGPathCodingSegment",
+             "LKCGPathPoint0_x": 13.479387067049,
+             "LKCGPathPoint0_y": 37.223020182077,
+             "LKCGPathPoint1_x": 14.574801617686,
+             "LKCGPathPoint1_y": 34.972618156502,
+             "LKCGPathPoint2_x": 15.949035947665,
+             "LKCGPathPoint2_y": 32.353023593718,
+             "LKCGPathType": 3
+            },
+            {
+             "$class": "CACGPathCodingSegment",
+             "LKCGPathPoint0_x": 17.323270277645,
+             "LKCGPathPoint0_y": 29.733429030934,
+             "LKCGPathPoint1_x": 21.6769752,
+             "LKCGPathPoint1_y": 19.272461,
+             "LKCGPathPoint2_x": 21.6769752,
+             "LKCGPathPoint2_y": 19.272461,
+             "LKCGPathType": 3
+            },
+            {
+             "$class": "CACGPathCodingSegment",
+             "LKCGPathPoint0_x": 21.8136939,
+             "LKCGPathPoint0_y": 18.901367,
+             "LKCGPathPoint1_x": 21.8185767,
+             "LKCGPathPoint1_y": 18.579102,
+             "LKCGPathPoint2_x": 21.6916236,
+             "LKCGPathPoint2_y": 18.305664,
+             "LKCGPathType": 3
+            },
+            {
+             "$class": "CACGPathCodingSegment",
+             "LKCGPathPoint0_x": 21.5646705,
+             "LKCGPathPoint0_y": 18.032227,
+             "LKCGPathPoint1_x": 21.3840064,
+             "LKCGPathPoint1_y": 17.856445,
+             "LKCGPathPoint2_x": 21.1496314,
+             "LKCGPathPoint2_y": 17.77832,
+             "LKCGPathType": 3
+            },
+            {
+             "$class": "CACGPathCodingSegment",
+             "LKCGPathPoint0_x": 19.0229335,
+             "LKCGPathPoint0_y": 16.670898,
+             "LKCGPathPoint1_x": 19.132266309862,
+             "LKCGPathPoint1_y": 18.972876408072,
+             "LKCGPathPoint2_x": 15.758668820883,
+             "LKCGPathPoint2_y": 22.020937185128,
+             "LKCGPathType": 3
+            },
+            {
+             "$class": "CACGPathCodingSegment",
+             "LKCGPathPoint0_x": 12.385071331904,
+             "LKCGPathPoint0_y": 25.068997962184,
+             "LKCGPathPoint1_x": 7.536551035815,
+             "LKCGPathPoint1_y": 27.821131191133,
+             "LKCGPathPoint2_x": 4.871666429595,
+             "LKCGPathPoint2_y": 25.132945457366,
+             "LKCGPathType": 3
+            },
+            {
+             "$class": "CACGPathCodingSegment",
+             "LKCGPathPoint0_x": 2.206781823375,
+             "LKCGPathPoint0_y": 22.444759723598,
+             "LKCGPathPoint1_x": 7.527324849149,
+             "LKCGPathPoint1_y": 19.888103282352,
+             "LKCGPathPoint2_x": 11.085506340764,
+             "LKCGPathPoint2_y": 15.865125356123,
+             "LKCGPathType": 3
+            },
+            {
+             "$class": "CACGPathCodingSegment",
+             "LKCGPathPoint0_x": 14.643687832379,
+             "LKCGPathPoint0_y": 11.842147429893,
+             "LKCGPathPoint1_x": 15.1779829,
+             "LKCGPathPoint1_y": 10.516524,
+             "LKCGPathPoint2_x": 18.1638072,
+             "LKCGPathPoint2_y": 7.481676,
+             "LKCGPathType": 3
+            },
+            {
+             "$class": "CACGPathCodingSegment",
+             "LKCGPathPoint0_x": 21.1496314,
+             "LKCGPathPoint0_y": 4.446829,
+             "LKCGPathPoint1_x": 24.7629127,
+             "LKCGPathPoint1_y": 2.363281,
+             "LKCGPathPoint2_x": 29.1769752,
+             "LKCGPathPoint2_y": 1.181641,
+             "LKCGPathType": 3
+            },
+            {
+             "$class": "CACGPathCodingSegment",
+             "LKCGPathPoint0_x": 33.5910374,
+             "LKCGPathPoint0_y": 0.0,
+             "LKCGPathPoint1_x": 37.9953344,
+             "LKCGPathPoint1_y": 0.20996100000000004,
+             "LKCGPathPoint2_x": 42.3898654,
+             "LKCGPathPoint2_y": 1.8115230000000002,
+             "LKCGPathType": 3
+            },
+            {
+             "$class": "CACGPathCodingSegment",
+             "LKCGPathType": 4
+            }
+           ]
+          },
+          "position": {
+           "type": "CGPoint",
+           "x": 0.5111092925071716,
+           "y": 0.0532226487994194
+          },
+          "strokeColor": {
+           "r": 0.0,
+           "g": 0.0,
+           "b": 0.0,
+           "a": 0.0,
+           "hex": "#000000",
+           "rgba255": [
+            0,
+            0,
+            0,
+            0
+           ]
+          },
+          "_frame": {
+           "x": -27.4075,
+           "y": -27.2881,
+           "width": 55.83713150024414,
+           "height": 54.6826171875
+          },
+          "_name": "Hand",
+          "_path": "origin/Hand"
+         }
+        ],
+        "_path": "scaler/origin"
+       }
+      ],
+      "_path": "Root Layer/scaler"
+     }
+    ],
+    "states": [
+     {
+      "type": "LKState",
+      "uid": 143,
+      "elements": [
+       {
+        "type": "LKStateSetValue",
+        "keyPath": "path",
+        "target": {
+         "uid": 60,
+         "name": "Hand",
+         "path": "origin/Hand"
+        },
+        "value": {
+         "$class": "CACGPathCodingProxy",
+         "LKCGPathSegments": [
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 42.3898654,
+           "LKCGPathPoint0_y": 1.8115230000000002,
+           "LKCGPathType": 0
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 46.3742404,
+           "LKCGPathPoint0_y": 3.256836,
+           "LKCGPathPoint1_x": 49.4650614,
+           "LKCGPathPoint1_y": 5.288086,
+           "LKCGPathPoint2_x": 51.6623264,
+           "LKCGPathPoint2_y": 7.905273,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 53.8595924,
+           "LKCGPathPoint0_y": 10.522461,
+           "LKCGPathPoint1_x": 55.1340064,
+           "LKCGPathPoint1_y": 13.603516,
+           "LKCGPathPoint2_x": 55.4855694,
+           "LKCGPathPoint2_y": 17.148438,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 55.8371314,
+           "LKCGPathPoint0_y": 20.693359,
+           "LKCGPathPoint1_x": 55.2316624,
+           "LKCGPathPoint1_y": 24.6044923,
+           "LKCGPathPoint2_x": 53.6691624,
+           "LKCGPathPoint2_y": 28.881836,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 51.7648654,
+           "LKCGPathPoint0_y": 34.1552735,
+           "LKCGPathType": 1
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 51.1789284,
+           "LKCGPathPoint0_y": 35.7763672,
+           "LKCGPathPoint1_x": 50.4416234,
+           "LKCGPathPoint1_y": 37.084961,
+           "LKCGPathPoint2_x": 49.5529514,
+           "LKCGPathPoint2_y": 38.0810548,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 48.6642794,
+           "LKCGPathPoint0_y": 39.0771485,
+           "LKCGPathPoint1_x": 47.7316624,
+           "LKCGPathPoint1_y": 39.7509766,
+           "LKCGPathPoint2_x": 46.7551004,
+           "LKCGPathPoint2_y": 40.1025391,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 45.7785374,
+           "LKCGPathPoint0_y": 40.4541016,
+           "LKCGPathPoint1_x": 44.8508034,
+           "LKCGPathPoint1_y": 40.4736329,
+           "LKCGPathPoint2_x": 43.9718974,
+           "LKCGPathPoint2_y": 40.1611329,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 43.6593974,
+           "LKCGPathPoint0_y": 40.0439454,
+           "LKCGPathPoint1_x": 43.4543194,
+           "LKCGPathPoint1_y": 39.8828126,
+           "LKCGPathPoint2_x": 43.3566624,
+           "LKCGPathPoint2_y": 39.6777344,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 43.2590064,
+           "LKCGPathPoint0_y": 39.4726563,
+           "LKCGPathPoint1_x": 43.2590064,
+           "LKCGPathPoint1_y": 39.2236329,
+           "LKCGPathPoint2_x": 43.3566624,
+           "LKCGPathPoint2_y": 38.9306641,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 44.2355694,
+           "LKCGPathPoint0_y": 36.5869141,
+           "LKCGPathType": 1
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 44.4308814,
+           "LKCGPathPoint0_y": 36.0400391,
+           "LKCGPathPoint1_x": 44.4552954,
+           "LKCGPathPoint1_y": 35.5859376,
+           "LKCGPathPoint2_x": 44.3088114,
+           "LKCGPathPoint2_y": 35.2246094,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 44.1623264,
+           "LKCGPathPoint0_y": 34.8632813,
+           "LKCGPathPoint1_x": 43.9230694,
+           "LKCGPathPoint1_y": 34.6142579,
+           "LKCGPathPoint2_x": 43.5910374,
+           "LKCGPathPoint2_y": 34.4775391,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 43.2394754,
+           "LKCGPathPoint0_y": 34.3603516,
+           "LKCGPathPoint1_x": 42.8879124,
+           "LKCGPathPoint1_y": 34.3945313,
+           "LKCGPathPoint2_x": 42.5363504,
+           "LKCGPathPoint2_y": 34.5800782,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 42.1847874,
+           "LKCGPathPoint0_y": 34.7656251,
+           "LKCGPathPoint1_x": 41.9113504,
+           "LKCGPathPoint1_y": 35.131836,
+           "LKCGPathPoint2_x": 41.7160374,
+           "LKCGPathPoint2_y": 35.678711,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 41.1593974,
+           "LKCGPathPoint0_y": 37.2021485,
+           "LKCGPathType": 1
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 40.6320534,
+           "LKCGPathPoint0_y": 38.6279298,
+           "LKCGPathPoint1_x": 39.8068584,
+           "LKCGPathPoint1_y": 39.6240235,
+           "LKCGPathPoint2_x": 38.6838114,
+           "LKCGPathPoint2_y": 40.1904298,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 37.5607644,
+           "LKCGPathPoint0_y": 40.756836,
+           "LKCGPathPoint1_x": 36.3840064,
+           "LKCGPathPoint1_y": 40.8154298,
+           "LKCGPathPoint2_x": 35.1535374,
+           "LKCGPathPoint2_y": 40.366211,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 34.0793194,
+           "LKCGPathPoint0_y": 39.975586,
+           "LKCGPathPoint1_x": 33.7082254,
+           "LKCGPathPoint1_y": 39.3115235,
+           "LKCGPathPoint2_x": 34.0402564,
+           "LKCGPathPoint2_y": 38.3740235,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 35.2121314,
+           "LKCGPathPoint0_y": 35.1806641,
+           "LKCGPathType": 1
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 35.4074444,
+           "LKCGPathPoint0_y": 34.6337891,
+           "LKCGPathPoint1_x": 35.4367404,
+           "LKCGPathPoint1_y": 34.1796876,
+           "LKCGPathPoint2_x": 35.3000224,
+           "LKCGPathPoint2_y": 33.8183594,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 35.1633034,
+           "LKCGPathPoint0_y": 33.4570313,
+           "LKCGPathPoint1_x": 34.9289284,
+           "LKCGPathPoint1_y": 33.2080079,
+           "LKCGPathPoint2_x": 34.5968974,
+           "LKCGPathPoint2_y": 33.0712891,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 34.2258034,
+           "LKCGPathPoint0_y": 32.9541016,
+           "LKCGPathPoint1_x": 33.8693584,
+           "LKCGPathPoint1_y": 32.9833985,
+           "LKCGPathPoint2_x": 33.5275614,
+           "LKCGPathPoint2_y": 33.1591797,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 33.1857644,
+           "LKCGPathPoint0_y": 33.334961,
+           "LKCGPathPoint1_x": 32.9074444,
+           "LKCGPathPoint1_y": 33.7060547,
+           "LKCGPathPoint2_x": 32.6926004,
+           "LKCGPathPoint2_y": 34.272461,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 31.6379127,
+           "LKCGPathPoint0_y": 37.2021485,
+           "LKCGPathType": 1
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 31.0519752,
+           "LKCGPathPoint0_y": 38.803711,
+           "LKCGPathPoint1_x": 30.2072486,
+           "LKCGPathPoint1_y": 39.8437501,
+           "LKCGPathPoint2_x": 29.103733,
+           "LKCGPathPoint2_y": 40.3222657,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 28.0002173,
+           "LKCGPathPoint0_y": 40.8007813,
+           "LKCGPathPoint1_x": 26.8527564,
+           "LKCGPathPoint1_y": 40.8154298,
+           "LKCGPathPoint2_x": 25.6613502,
+           "LKCGPathPoint2_y": 40.366211,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 25.1340064,
+           "LKCGPathPoint0_y": 40.1708985,
+           "LKCGPathPoint1_x": 24.7775611,
+           "LKCGPathPoint1_y": 39.9072266,
+           "LKCGPathPoint2_x": 24.5920142,
+           "LKCGPathPoint2_y": 39.5751954,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 24.4064673,
+           "LKCGPathPoint0_y": 39.2431641,
+           "LKCGPathPoint1_x": 24.4015845,
+           "LKCGPathPoint1_y": 38.8427735,
+           "LKCGPathPoint2_x": 24.5773658,
+           "LKCGPathPoint2_y": 38.3740235,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 26.8332252,
+           "LKCGPathPoint0_y": 32.1337891,
+           "LKCGPathType": 1
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 27.0285377,
+           "LKCGPathPoint0_y": 31.5869141,
+           "LKCGPathPoint1_x": 27.0578345,
+           "LKCGPathPoint1_y": 31.1279297,
+           "LKCGPathPoint2_x": 26.9211158,
+           "LKCGPathPoint2_y": 30.756836,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 26.784397,
+           "LKCGPathPoint0_y": 30.3857422,
+           "LKCGPathPoint1_x": 26.550022,
+           "LKCGPathPoint1_y": 30.1416016,
+           "LKCGPathPoint2_x": 26.2179908,
+           "LKCGPathPoint2_y": 30.0244141,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 25.846897,
+           "LKCGPathPoint0_y": 29.9072266,
+           "LKCGPathPoint1_x": 25.4904517,
+           "LKCGPathPoint1_y": 29.9365235,
+           "LKCGPathPoint2_x": 25.1486548,
+           "LKCGPathPoint2_y": 30.1123047,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 24.806858,
+           "LKCGPathPoint0_y": 30.288086,
+           "LKCGPathPoint1_x": 24.5383033,
+           "LKCGPathPoint1_y": 30.6591797,
+           "LKCGPathPoint2_x": 24.3429908,
+           "LKCGPathPoint2_y": 31.225586,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 16.7258033,
+           "LKCGPathPoint0_y": 52.1142579,
+           "LKCGPathType": 1
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 16.3547095,
+           "LKCGPathPoint0_y": 53.1298829,
+           "LKCGPathPoint1_x": 15.7638892,
+           "LKCGPathPoint1_y": 53.8378907,
+           "LKCGPathPoint2_x": 14.9533423,
+           "LKCGPathPoint2_y": 54.2382813,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 14.1427955,
+           "LKCGPathPoint0_y": 54.6386719,
+           "LKCGPathPoint1_x": 13.3078345,
+           "LKCGPathPoint1_y": 54.6826173,
+           "LKCGPathPoint2_x": 12.4484595,
+           "LKCGPathPoint2_y": 54.3701173,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 11.5109595,
+           "LKCGPathPoint0_y": 54.038086,
+           "LKCGPathPoint1_x": 10.866428299999999,
+           "LKCGPathPoint1_y": 53.4570313,
+           "LKCGPathPoint2_x": 10.5148658,
+           "LKCGPathPoint2_y": 52.6269532,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 10.1633033,
+           "LKCGPathPoint0_y": 51.7968751,
+           "LKCGPathPoint1_x": 10.1730689,
+           "LKCGPathPoint1_y": 50.8740235,
+           "LKCGPathPoint2_x": 10.5441627,
+           "LKCGPathPoint2_y": 49.8583985,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 21.638115286681,
+           "LKCGPathPoint0_y": 20.671417879478,
+           "LKCGPathType": 1
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 21.774833986681,
+           "LKCGPathPoint0_y": 20.300323879478,
+           "LKCGPathPoint1_x": 21.851081175803,
+           "LKCGPathPoint1_y": 18.655976962881,
+           "LKCGPathPoint2_x": 21.466051805882,
+           "LKCGPathPoint2_y": 17.866386423039,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 21.081022435961,
+           "LKCGPathPoint0_y": 17.076795883197,
+           "LKCGPathPoint1_x": 20.391098598582,
+           "LKCGPathPoint1_y": 16.650771241135,
+           "LKCGPathPoint2_x": 20.156723598582,
+           "LKCGPathPoint2_y": 16.572646241135,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 18.030025698582,
+           "LKCGPathPoint0_y": 15.465224241135,
+           "LKCGPathPoint1_x": 15.637134485671,
+           "LKCGPathPoint1_y": 15.786716663665,
+           "LKCGPathPoint2_x": 12.00624954658,
+           "LKCGPathPoint2_y": 17.398189967836,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 8.375364607489,
+           "LKCGPathPoint0_y": 19.009663272007,
+           "LKCGPathPoint1_x": 1.392018160725,
+           "LKCGPathPoint1_y": 19.067627161052,
+           "LKCGPathPoint2_x": 0.5016597974015,
+           "LKCGPathPoint2_y": 15.68000089212,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": -0.38869856592170005,
+           "LKCGPathPoint0_y": 12.292374623188,
+           "LKCGPathPoint1_x": 3.969699921834,
+           "LKCGPathPoint1_y": 12.422126690053,
+           "LKCGPathPoint2_x": 6.821876951621,
+           "LKCGPathPoint2_y": 11.413204633315,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 9.674053981409,
+           "LKCGPathPoint0_y": 10.404282576578,
+           "LKCGPathPoint1_x": 12.330965105958,
+           "LKCGPathPoint1_y": 9.550536590707999,
+           "LKCGPathPoint2_x": 17.302604908795,
+           "LKCGPathPoint2_y": 7.4376754063109995,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 22.274244711632,
+           "LKCGPathPoint0_y": 5.324814221914,
+           "LKCGPathPoint1_x": 24.109459425187,
+           "LKCGPathPoint1_y": 2.291537467803,
+           "LKCGPathPoint2_x": 29.391825094332,
+           "LKCGPathPoint2_y": 0.8378092955402,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 34.674190763476,
+           "LKCGPathPoint0_y": -0.6159188767227,
+           "LKCGPathPoint1_x": 37.9953344,
+           "LKCGPathPoint1_y": 0.20996100000000004,
+           "LKCGPathPoint2_x": 42.3898654,
+           "LKCGPathPoint2_y": 1.8115230000000002,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathType": 4
+          }
+         ]
+        }
+       },
+       {
+        "type": "LKStateSetValue",
+        "keyPath": "transform.rotation.z",
+        "target": {
+         "uid": 54,
+         "name": "origin",
+         "path": "scaler/origin"
+        },
+        "value": -0.0349066
+       },
+       {
+        "type": "LKStateSetValue",
+        "keyPath": "position.x",
+        "target": {
+         "uid": 60,
+         "name": "Hand",
+         "path": "origin/Hand"
+        },
+        "value": 4.1311
+       },
+       {
+        "type": "LKStateSetValue",
+        "keyPath": "position.y",
+        "target": {
+         "uid": 60,
+         "name": "Hand",
+         "path": "origin/Hand"
+        },
+        "value": -0.6468
+       }
+      ],
+      "name": "State 1"
+     }
+    ],
+    "stateTransitions": [
+     {
+      "type": "LKStateTransition",
+      "uid": 211,
+      "elements": [
+       {
+        "type": "LKStateTransitionElement",
+        "target": {
+         "uid": 60,
+         "name": "Hand",
+         "path": "origin/Hand"
+        },
+        "key": "path",
+        "animation": {
+         "type": "CASpringAnimation",
+         "uid": 215,
+         "damping": 18.5596,
+         "duration": 0.995,
+         "fillMode": "backwards",
+         "keyPath": "path",
+         "mass": 1.0,
+         "mica_autorecalculatesDuration": true,
+         "stiffness": 86.1149,
+         "velocity": 0.0,
+         "derived": {
+          "omega0": 9.27981,
+          "dampingRatio": 1.0,
+          "criticalDamping": 18.55962,
+          "dampingRatioNote": "1=critically damped, <1 underdamped, >1 overdamped"
+         }
+        }
+       },
+       {
+        "type": "LKStateTransitionElement",
+        "target": {
+         "uid": 54,
+         "name": "origin",
+         "path": "scaler/origin"
+        },
+        "key": "transform.rotation.z",
+        "animation": {
+         "type": "CASpringAnimation",
+         "uid": 233,
+         "damping": 18.5596,
+         "duration": 0.995,
+         "fillMode": "backwards",
+         "keyPath": "transform.rotation.z",
+         "mass": 1.0,
+         "mica_autorecalculatesDuration": true,
+         "stiffness": 86.1149,
+         "velocity": 0.0,
+         "derived": {
+          "omega0": 9.27981,
+          "dampingRatio": 1.0,
+          "criticalDamping": 18.55962,
+          "dampingRatioNote": "1=critically damped, <1 underdamped, >1 overdamped"
+         }
+        }
+       },
+       {
+        "type": "LKStateTransitionElement",
+        "target": {
+         "uid": 60,
+         "name": "Hand",
+         "path": "origin/Hand"
+        },
+        "key": "position.y",
+        "animation": {
+         "type": "CASpringAnimation",
+         "uid": 241,
+         "damping": 18.5596,
+         "duration": 0.995,
+         "fillMode": "backwards",
+         "keyPath": "position.y",
+         "mass": 1.0,
+         "mica_autorecalculatesDuration": true,
+         "stiffness": 86.1149,
+         "velocity": 0.0,
+         "derived": {
+          "omega0": 9.27981,
+          "dampingRatio": 1.0,
+          "criticalDamping": 18.55962,
+          "dampingRatioNote": "1=critically damped, <1 underdamped, >1 overdamped"
+         }
+        }
+       },
+       {
+        "type": "LKStateTransitionElement",
+        "target": {
+         "uid": 60,
+         "name": "Hand",
+         "path": "origin/Hand"
+        },
+        "key": "position.x",
+        "animation": {
+         "type": "CASpringAnimation",
+         "uid": 249,
+         "damping": 18.5596,
+         "duration": 0.995,
+         "fillMode": "backwards",
+         "keyPath": "position.x",
+         "mass": 1.0,
+         "mica_autorecalculatesDuration": true,
+         "stiffness": 86.1149,
+         "velocity": 0.0,
+         "derived": {
+          "omega0": 9.27981,
+          "dampingRatio": 1.0,
+          "criticalDamping": 18.55962,
+          "dampingRatioNote": "1=critically damped, <1 underdamped, >1 overdamped"
+         }
+        }
+       }
+      ],
+      "fromState": "*",
+      "toState": "State 1"
+     },
+     {
+      "type": "LKStateTransition",
+      "uid": 255,
+      "elements": [
+       {
+        "type": "LKStateTransitionElement",
+        "target": {
+         "uid": 60,
+         "name": "Hand",
+         "path": "origin/Hand"
+        },
+        "key": "path",
+        "animation": {
+         "type": "CASpringAnimation",
+         "uid": 258,
+         "damping": 18.5596,
+         "duration": 0.995,
+         "fillMode": "backwards",
+         "keyPath": "path",
+         "mass": 1.0,
+         "mica_autorecalculatesDuration": true,
+         "stiffness": 86.1149,
+         "velocity": 0.0,
+         "derived": {
+          "omega0": 9.27981,
+          "dampingRatio": 1.0,
+          "criticalDamping": 18.55962,
+          "dampingRatioNote": "1=critically damped, <1 underdamped, >1 overdamped"
+         }
+        }
+       },
+       {
+        "type": "LKStateTransitionElement",
+        "target": {
+         "uid": 54,
+         "name": "origin",
+         "path": "scaler/origin"
+        },
+        "key": "transform.rotation.z",
+        "animation": {
+         "type": "CASpringAnimation",
+         "uid": 264,
+         "damping": 18.5596,
+         "duration": 0.995,
+         "fillMode": "backwards",
+         "keyPath": "transform.rotation.z",
+         "mass": 1.0,
+         "mica_autorecalculatesDuration": true,
+         "stiffness": 86.1149,
+         "velocity": 0.0,
+         "derived": {
+          "omega0": 9.27981,
+          "dampingRatio": 1.0,
+          "criticalDamping": 18.55962,
+          "dampingRatioNote": "1=critically damped, <1 underdamped, >1 overdamped"
+         }
+        }
+       },
+       {
+        "type": "LKStateTransitionElement",
+        "target": {
+         "uid": 60,
+         "name": "Hand",
+         "path": "origin/Hand"
+        },
+        "key": "position.y",
+        "animation": {
+         "type": "CASpringAnimation",
+         "uid": 272,
+         "damping": 18.5596,
+         "duration": 0.995,
+         "fillMode": "backwards",
+         "keyPath": "position.y",
+         "mass": 1.0,
+         "mica_autorecalculatesDuration": true,
+         "stiffness": 86.1149,
+         "velocity": 0.0,
+         "derived": {
+          "omega0": 9.27981,
+          "dampingRatio": 1.0,
+          "criticalDamping": 18.55962,
+          "dampingRatioNote": "1=critically damped, <1 underdamped, >1 overdamped"
+         }
+        }
+       },
+       {
+        "type": "LKStateTransitionElement",
+        "target": {
+         "uid": 60,
+         "name": "Hand",
+         "path": "origin/Hand"
+        },
+        "key": "position.x",
+        "animation": {
+         "type": "CASpringAnimation",
+         "uid": 280,
+         "damping": 18.5596,
+         "duration": 0.995,
+         "fillMode": "backwards",
+         "keyPath": "position.x",
+         "mass": 1.0,
+         "mica_autorecalculatesDuration": true,
+         "stiffness": 86.1149,
+         "velocity": 0.0,
+         "derived": {
+          "omega0": 9.27981,
+          "dampingRatio": 1.0,
+          "criticalDamping": 18.55962,
+          "dampingRatioNote": "1=critically damped, <1 underdamped, >1 overdamped"
+         }
+        }
+       }
+      ],
+      "fromState": "State 1",
+      "toState": "*"
+     }
+    ]
+   }
+  },
+  "scalesToFitInPlayer": false,
+  "documentResizesToView": false,
+  "snappingEnabled": true,
+  "loopEnd": "inf",
+  "timelineMarkers": "[]"
+ },
+ "states": [
+  {
+   "type": "LKState",
+   "uid": 143,
+   "elements": [
+    {
+     "type": "LKStateSetValue",
+     "keyPath": "path",
+     "target": {
+      "uid": 60,
+      "name": "Hand",
+      "path": "Root Layer/scaler/origin/Hand"
+     },
+     "value": {
+      "$class": "CACGPathCodingProxy",
+      "LKCGPathSegments": [
+       {
+        "$class": "CACGPathCodingSegment",
+        "LKCGPathPoint0_x": 42.3898654,
+        "LKCGPathPoint0_y": 1.8115230000000002,
+        "LKCGPathType": 0
+       },
+       {
+        "$class": "CACGPathCodingSegment",
+        "LKCGPathPoint0_x": 46.3742404,
+        "LKCGPathPoint0_y": 3.256836,
+        "LKCGPathPoint1_x": 49.4650614,
+        "LKCGPathPoint1_y": 5.288086,
+        "LKCGPathPoint2_x": 51.6623264,
+        "LKCGPathPoint2_y": 7.905273,
+        "LKCGPathType": 3
+       },
+       {
+        "$class": "CACGPathCodingSegment",
+        "LKCGPathPoint0_x": 53.8595924,
+        "LKCGPathPoint0_y": 10.522461,
+        "LKCGPathPoint1_x": 55.1340064,
+        "LKCGPathPoint1_y": 13.603516,
+        "LKCGPathPoint2_x": 55.4855694,
+        "LKCGPathPoint2_y": 17.148438,
+        "LKCGPathType": 3
+       },
+       {
+        "$class": "CACGPathCodingSegment",
+        "LKCGPathPoint0_x": 55.8371314,
+        "LKCGPathPoint0_y": 20.693359,
+        "LKCGPathPoint1_x": 55.2316624,
+        "LKCGPathPoint1_y": 24.6044923,
+        "LKCGPathPoint2_x": 53.6691624,
+        "LKCGPathPoint2_y": 28.881836,
+        "LKCGPathType": 3
+       },
+       {
+        "$class": "CACGPathCodingSegment",
+        "LKCGPathPoint0_x": 51.7648654,
+        "LKCGPathPoint0_y": 34.1552735,
+        "LKCGPathType": 1
+       },
+       {
+        "$class": "CACGPathCodingSegment",
+        "LKCGPathPoint0_x": 51.1789284,
+        "LKCGPathPoint0_y": 35.7763672,
+        "LKCGPathPoint1_x": 50.4416234,
+        "LKCGPathPoint1_y": 37.084961,
+        "LKCGPathPoint2_x": 49.5529514,
+        "LKCGPathPoint2_y": 38.0810548,
+        "LKCGPathType": 3
+       },
+       {
+        "$class": "CACGPathCodingSegment",
+        "LKCGPathPoint0_x": 48.6642794,
+        "LKCGPathPoint0_y": 39.0771485,
+        "LKCGPathPoint1_x": 47.7316624,
+        "LKCGPathPoint1_y": 39.7509766,
+        "LKCGPathPoint2_x": 46.7551004,
+        "LKCGPathPoint2_y": 40.1025391,
+        "LKCGPathType": 3
+       },
+       {
+        "$class": "CACGPathCodingSegment",
+        "LKCGPathPoint0_x": 45.7785374,
+        "LKCGPathPoint0_y": 40.4541016,
+        "LKCGPathPoint1_x": 44.8508034,
+        "LKCGPathPoint1_y": 40.4736329,
+        "LKCGPathPoint2_x": 43.9718974,
+        "LKCGPathPoint2_y": 40.1611329,
+        "LKCGPathType": 3
+       },
+       {
+        "$class": "CACGPathCodingSegment",
+        "LKCGPathPoint0_x": 43.6593974,
+        "LKCGPathPoint0_y": 40.0439454,
+        "LKCGPathPoint1_x": 43.4543194,
+        "LKCGPathPoint1_y": 39.8828126,
+        "LKCGPathPoint2_x": 43.3566624,
+        "LKCGPathPoint2_y": 39.6777344,
+        "LKCGPathType": 3
+       },
+       {
+        "$class": "CACGPathCodingSegment",
+        "LKCGPathPoint0_x": 43.2590064,
+        "LKCGPathPoint0_y": 39.4726563,
+        "LKCGPathPoint1_x": 43.2590064,
+        "LKCGPathPoint1_y": 39.2236329,
+        "LKCGPathPoint2_x": 43.3566624,
+        "LKCGPathPoint2_y": 38.9306641,
+        "LKCGPathType": 3
+       },
+       {
+        "$class": "CACGPathCodingSegment",
+        "LKCGPathPoint0_x": 44.2355694,
+        "LKCGPathPoint0_y": 36.5869141,
+        "LKCGPathType": 1
+       },
+       {
+        "$class": "CACGPathCodingSegment",
+        "LKCGPathPoint0_x": 44.4308814,
+        "LKCGPathPoint0_y": 36.0400391,
+        "LKCGPathPoint1_x": 44.4552954,
+        "LKCGPathPoint1_y": 35.5859376,
+        "LKCGPathPoint2_x": 44.3088114,
+        "LKCGPathPoint2_y": 35.2246094,
+        "LKCGPathType": 3
+       },
+       {
+        "$class": "CACGPathCodingSegment",
+        "LKCGPathPoint0_x": 44.1623264,
+        "LKCGPathPoint0_y": 34.8632813,
+        "LKCGPathPoint1_x": 43.9230694,
+        "LKCGPathPoint1_y": 34.6142579,
+        "LKCGPathPoint2_x": 43.5910374,
+        "LKCGPathPoint2_y": 34.4775391,
+        "LKCGPathType": 3
+       },
+       {
+        "$class": "CACGPathCodingSegment",
+        "LKCGPathPoint0_x": 43.2394754,
+        "LKCGPathPoint0_y": 34.3603516,
+        "LKCGPathPoint1_x": 42.8879124,
+        "LKCGPathPoint1_y": 34.3945313,
+        "LKCGPathPoint2_x": 42.5363504,
+        "LKCGPathPoint2_y": 34.5800782,
+        "LKCGPathType": 3
+       },
+       {
+        "$class": "CACGPathCodingSegment",
+        "LKCGPathPoint0_x": 42.1847874,
+        "LKCGPathPoint0_y": 34.7656251,
+        "LKCGPathPoint1_x": 41.9113504,
+        "LKCGPathPoint1_y": 35.131836,
+        "LKCGPathPoint2_x": 41.7160374,
+        "LKCGPathPoint2_y": 35.678711,
+        "LKCGPathType": 3
+       },
+       {
+        "$class": "CACGPathCodingSegment",
+        "LKCGPathPoint0_x": 41.1593974,
+        "LKCGPathPoint0_y": 37.2021485,
+        "LKCGPathType": 1
+       },
+       {
+        "$class": "CACGPathCodingSegment",
+        "LKCGPathPoint0_x": 40.6320534,
+        "LKCGPathPoint0_y": 38.6279298,
+        "LKCGPathPoint1_x": 39.8068584,
+        "LKCGPathPoint1_y": 39.6240235,
+        "LKCGPathPoint2_x": 38.6838114,
+        "LKCGPathPoint2_y": 40.1904298,
+        "LKCGPathType": 3
+       },
+       {
+        "$class": "CACGPathCodingSegment",
+        "LKCGPathPoint0_x": 37.5607644,
+        "LKCGPathPoint0_y": 40.756836,
+        "LKCGPathPoint1_x": 36.3840064,
+        "LKCGPathPoint1_y": 40.8154298,
+        "LKCGPathPoint2_x": 35.1535374,
+        "LKCGPathPoint2_y": 40.366211,
+        "LKCGPathType": 3
+       },
+       {
+        "$class": "CACGPathCodingSegment",
+        "LKCGPathPoint0_x": 34.0793194,
+        "LKCGPathPoint0_y": 39.975586,
+        "LKCGPathPoint1_x": 33.7082254,
+        "LKCGPathPoint1_y": 39.3115235,
+        "LKCGPathPoint2_x": 34.0402564,
+        "LKCGPathPoint2_y": 38.3740235,
+        "LKCGPathType": 3
+       },
+       {
+        "$class": "CACGPathCodingSegment",
+        "LKCGPathPoint0_x": 35.2121314,
+        "LKCGPathPoint0_y": 35.1806641,
+        "LKCGPathType": 1
+       },
+       {
+        "$class": "CACGPathCodingSegment",
+        "LKCGPathPoint0_x": 35.4074444,
+        "LKCGPathPoint0_y": 34.6337891,
+        "LKCGPathPoint1_x": 35.4367404,
+        "LKCGPathPoint1_y": 34.1796876,
+        "LKCGPathPoint2_x": 35.3000224,
+        "LKCGPathPoint2_y": 33.8183594,
+        "LKCGPathType": 3
+       },
+       {
+        "$class": "CACGPathCodingSegment",
+        "LKCGPathPoint0_x": 35.1633034,
+        "LKCGPathPoint0_y": 33.4570313,
+        "LKCGPathPoint1_x": 34.9289284,
+        "LKCGPathPoint1_y": 33.2080079,
+        "LKCGPathPoint2_x": 34.5968974,
+        "LKCGPathPoint2_y": 33.0712891,
+        "LKCGPathType": 3
+       },
+       {
+        "$class": "CACGPathCodingSegment",
+        "LKCGPathPoint0_x": 34.2258034,
+        "LKCGPathPoint0_y": 32.9541016,
+        "LKCGPathPoint1_x": 33.8693584,
+        "LKCGPathPoint1_y": 32.9833985,
+        "LKCGPathPoint2_x": 33.5275614,
+        "LKCGPathPoint2_y": 33.1591797,
+        "LKCGPathType": 3
+       },
+       {
+        "$class": "CACGPathCodingSegment",
+        "LKCGPathPoint0_x": 33.1857644,
+        "LKCGPathPoint0_y": 33.334961,
+        "LKCGPathPoint1_x": 32.9074444,
+        "LKCGPathPoint1_y": 33.7060547,
+        "LKCGPathPoint2_x": 32.6926004,
+        "LKCGPathPoint2_y": 34.272461,
+        "LKCGPathType": 3
+       },
+       {
+        "$class": "CACGPathCodingSegment",
+        "LKCGPathPoint0_x": 31.6379127,
+        "LKCGPathPoint0_y": 37.2021485,
+        "LKCGPathType": 1
+       },
+       {
+        "$class": "CACGPathCodingSegment",
+        "LKCGPathPoint0_x": 31.0519752,
+        "LKCGPathPoint0_y": 38.803711,
+        "LKCGPathPoint1_x": 30.2072486,
+        "LKCGPathPoint1_y": 39.8437501,
+        "LKCGPathPoint2_x": 29.103733,
+        "LKCGPathPoint2_y": 40.3222657,
+        "LKCGPathType": 3
+       },
+       {
+        "$class": "CACGPathCodingSegment",
+        "LKCGPathPoint0_x": 28.0002173,
+        "LKCGPathPoint0_y": 40.8007813,
+        "LKCGPathPoint1_x": 26.8527564,
+        "LKCGPathPoint1_y": 40.8154298,
+        "LKCGPathPoint2_x": 25.6613502,
+        "LKCGPathPoint2_y": 40.366211,
+        "LKCGPathType": 3
+       },
+       {
+        "$class": "CACGPathCodingSegment",
+        "LKCGPathPoint0_x": 25.1340064,
+        "LKCGPathPoint0_y": 40.1708985,
+        "LKCGPathPoint1_x": 24.7775611,
+        "LKCGPathPoint1_y": 39.9072266,
+        "LKCGPathPoint2_x": 24.5920142,
+        "LKCGPathPoint2_y": 39.5751954,
+        "LKCGPathType": 3
+       },
+       {
+        "$class": "CACGPathCodingSegment",
+        "LKCGPathPoint0_x": 24.4064673,
+        "LKCGPathPoint0_y": 39.2431641,
+        "LKCGPathPoint1_x": 24.4015845,
+        "LKCGPathPoint1_y": 38.8427735,
+        "LKCGPathPoint2_x": 24.5773658,
+        "LKCGPathPoint2_y": 38.3740235,
+        "LKCGPathType": 3
+       },
+       {
+        "$class": "CACGPathCodingSegment",
+        "LKCGPathPoint0_x": 26.8332252,
+        "LKCGPathPoint0_y": 32.1337891,
+        "LKCGPathType": 1
+       },
+       {
+        "$class": "CACGPathCodingSegment",
+        "LKCGPathPoint0_x": 27.0285377,
+        "LKCGPathPoint0_y": 31.5869141,
+        "LKCGPathPoint1_x": 27.0578345,
+        "LKCGPathPoint1_y": 31.1279297,
+        "LKCGPathPoint2_x": 26.9211158,
+        "LKCGPathPoint2_y": 30.756836,
+        "LKCGPathType": 3
+       },
+       {
+        "$class": "CACGPathCodingSegment",
+        "LKCGPathPoint0_x": 26.784397,
+        "LKCGPathPoint0_y": 30.3857422,
+        "LKCGPathPoint1_x": 26.550022,
+        "LKCGPathPoint1_y": 30.1416016,
+        "LKCGPathPoint2_x": 26.2179908,
+        "LKCGPathPoint2_y": 30.0244141,
+        "LKCGPathType": 3
+       },
+       {
+        "$class": "CACGPathCodingSegment",
+        "LKCGPathPoint0_x": 25.846897,
+        "LKCGPathPoint0_y": 29.9072266,
+        "LKCGPathPoint1_x": 25.4904517,
+        "LKCGPathPoint1_y": 29.9365235,
+        "LKCGPathPoint2_x": 25.1486548,
+        "LKCGPathPoint2_y": 30.1123047,
+        "LKCGPathType": 3
+       },
+       {
+        "$class": "CACGPathCodingSegment",
+        "LKCGPathPoint0_x": 24.806858,
+        "LKCGPathPoint0_y": 30.288086,
+        "LKCGPathPoint1_x": 24.5383033,
+        "LKCGPathPoint1_y": 30.6591797,
+        "LKCGPathPoint2_x": 24.3429908,
+        "LKCGPathPoint2_y": 31.225586,
+        "LKCGPathType": 3
+       },
+       {
+        "$class": "CACGPathCodingSegment",
+        "LKCGPathPoint0_x": 16.7258033,
+        "LKCGPathPoint0_y": 52.1142579,
+        "LKCGPathType": 1
+       },
+       {
+        "$class": "CACGPathCodingSegment",
+        "LKCGPathPoint0_x": 16.3547095,
+        "LKCGPathPoint0_y": 53.1298829,
+        "LKCGPathPoint1_x": 15.7638892,
+        "LKCGPathPoint1_y": 53.8378907,
+        "LKCGPathPoint2_x": 14.9533423,
+        "LKCGPathPoint2_y": 54.2382813,
+        "LKCGPathType": 3
+       },
+       {
+        "$class": "CACGPathCodingSegment",
+        "LKCGPathPoint0_x": 14.1427955,
+        "LKCGPathPoint0_y": 54.6386719,
+        "LKCGPathPoint1_x": 13.3078345,
+        "LKCGPathPoint1_y": 54.6826173,
+        "LKCGPathPoint2_x": 12.4484595,
+        "LKCGPathPoint2_y": 54.3701173,
+        "LKCGPathType": 3
+       },
+       {
+        "$class": "CACGPathCodingSegment",
+        "LKCGPathPoint0_x": 11.5109595,
+        "LKCGPathPoint0_y": 54.038086,
+        "LKCGPathPoint1_x": 10.866428299999999,
+        "LKCGPathPoint1_y": 53.4570313,
+        "LKCGPathPoint2_x": 10.5148658,
+        "LKCGPathPoint2_y": 52.6269532,
+        "LKCGPathType": 3
+       },
+       {
+        "$class": "CACGPathCodingSegment",
+        "LKCGPathPoint0_x": 10.1633033,
+        "LKCGPathPoint0_y": 51.7968751,
+        "LKCGPathPoint1_x": 10.1730689,
+        "LKCGPathPoint1_y": 50.8740235,
+        "LKCGPathPoint2_x": 10.5441627,
+        "LKCGPathPoint2_y": 49.8583985,
+        "LKCGPathType": 3
+       },
+       {
+        "$class": "CACGPathCodingSegment",
+        "LKCGPathPoint0_x": 21.638115286681,
+        "LKCGPathPoint0_y": 20.671417879478,
+        "LKCGPathType": 1
+       },
+       {
+        "$class": "CACGPathCodingSegment",
+        "LKCGPathPoint0_x": 21.774833986681,
+        "LKCGPathPoint0_y": 20.300323879478,
+        "LKCGPathPoint1_x": 21.851081175803,
+        "LKCGPathPoint1_y": 18.655976962881,
+        "LKCGPathPoint2_x": 21.466051805882,
+        "LKCGPathPoint2_y": 17.866386423039,
+        "LKCGPathType": 3
+       },
+       {
+        "$class": "CACGPathCodingSegment",
+        "LKCGPathPoint0_x": 21.081022435961,
+        "LKCGPathPoint0_y": 17.076795883197,
+        "LKCGPathPoint1_x": 20.391098598582,
+        "LKCGPathPoint1_y": 16.650771241135,
+        "LKCGPathPoint2_x": 20.156723598582,
+        "LKCGPathPoint2_y": 16.572646241135,
+        "LKCGPathType": 3
+       },
+       {
+        "$class": "CACGPathCodingSegment",
+        "LKCGPathPoint0_x": 18.030025698582,
+        "LKCGPathPoint0_y": 15.465224241135,
+        "LKCGPathPoint1_x": 15.637134485671,
+        "LKCGPathPoint1_y": 15.786716663665,
+        "LKCGPathPoint2_x": 12.00624954658,
+        "LKCGPathPoint2_y": 17.398189967836,
+        "LKCGPathType": 3
+       },
+       {
+        "$class": "CACGPathCodingSegment",
+        "LKCGPathPoint0_x": 8.375364607489,
+        "LKCGPathPoint0_y": 19.009663272007,
+        "LKCGPathPoint1_x": 1.392018160725,
+        "LKCGPathPoint1_y": 19.067627161052,
+        "LKCGPathPoint2_x": 0.5016597974015,
+        "LKCGPathPoint2_y": 15.68000089212,
+        "LKCGPathType": 3
+       },
+       {
+        "$class": "CACGPathCodingSegment",
+        "LKCGPathPoint0_x": -0.38869856592170005,
+        "LKCGPathPoint0_y": 12.292374623188,
+        "LKCGPathPoint1_x": 3.969699921834,
+        "LKCGPathPoint1_y": 12.422126690053,
+        "LKCGPathPoint2_x": 6.821876951621,
+        "LKCGPathPoint2_y": 11.413204633315,
+        "LKCGPathType": 3
+       },
+       {
+        "$class": "CACGPathCodingSegment",
+        "LKCGPathPoint0_x": 9.674053981409,
+        "LKCGPathPoint0_y": 10.404282576578,
+        "LKCGPathPoint1_x": 12.330965105958,
+        "LKCGPathPoint1_y": 9.550536590707999,
+        "LKCGPathPoint2_x": 17.302604908795,
+        "LKCGPathPoint2_y": 7.4376754063109995,
+        "LKCGPathType": 3
+       },
+       {
+        "$class": "CACGPathCodingSegment",
+        "LKCGPathPoint0_x": 22.274244711632,
+        "LKCGPathPoint0_y": 5.324814221914,
+        "LKCGPathPoint1_x": 24.109459425187,
+        "LKCGPathPoint1_y": 2.291537467803,
+        "LKCGPathPoint2_x": 29.391825094332,
+        "LKCGPathPoint2_y": 0.8378092955402,
+        "LKCGPathType": 3
+       },
+       {
+        "$class": "CACGPathCodingSegment",
+        "LKCGPathPoint0_x": 34.674190763476,
+        "LKCGPathPoint0_y": -0.6159188767227,
+        "LKCGPathPoint1_x": 37.9953344,
+        "LKCGPathPoint1_y": 0.20996100000000004,
+        "LKCGPathPoint2_x": 42.3898654,
+        "LKCGPathPoint2_y": 1.8115230000000002,
+        "LKCGPathType": 3
+       },
+       {
+        "$class": "CACGPathCodingSegment",
+        "LKCGPathType": 4
+       }
+      ]
+     }
+    },
+    {
+     "type": "LKStateSetValue",
+     "keyPath": "transform.rotation.z",
+     "target": {
+      "uid": 54,
+      "name": "origin",
+      "path": "Root Layer/scaler/origin"
+     },
+     "value": -0.0349066
+    },
+    {
+     "type": "LKStateSetValue",
+     "keyPath": "position.x",
+     "target": {
+      "uid": 60,
+      "name": "Hand",
+      "path": "Root Layer/scaler/origin/Hand"
+     },
+     "value": 4.1311
+    },
+    {
+     "type": "LKStateSetValue",
+     "keyPath": "position.y",
+     "target": {
+      "uid": 60,
+      "name": "Hand",
+      "path": "Root Layer/scaler/origin/Hand"
+     },
+     "value": -0.6468
+    }
+   ],
+   "name": "State 1",
+   "owner": "Root Layer"
+  }
+ ],
+ "stateTransitions": [
+  {
+   "type": "LKStateTransition",
+   "uid": 211,
+   "elements": [
+    {
+     "type": "LKStateTransitionElement",
+     "target": {
+      "uid": 60,
+      "name": "Hand",
+      "path": "Root Layer/scaler/origin/Hand"
+     },
+     "key": "path",
+     "animation": {
+      "type": "CASpringAnimation",
+      "uid": 215,
+      "damping": 18.5596,
+      "duration": 0.995,
+      "fillMode": "backwards",
+      "keyPath": "path",
+      "mass": 1.0,
+      "mica_autorecalculatesDuration": true,
+      "stiffness": 86.1149,
+      "velocity": 0.0,
+      "derived": {
+       "omega0": 9.27981,
+       "dampingRatio": 1.0,
+       "criticalDamping": 18.55962,
+       "dampingRatioNote": "1=critically damped, <1 underdamped, >1 overdamped"
+      }
+     }
+    },
+    {
+     "type": "LKStateTransitionElement",
+     "target": {
+      "uid": 54,
+      "name": "origin",
+      "path": "Root Layer/scaler/origin"
+     },
+     "key": "transform.rotation.z",
+     "animation": {
+      "type": "CASpringAnimation",
+      "uid": 233,
+      "damping": 18.5596,
+      "duration": 0.995,
+      "fillMode": "backwards",
+      "keyPath": "transform.rotation.z",
+      "mass": 1.0,
+      "mica_autorecalculatesDuration": true,
+      "stiffness": 86.1149,
+      "velocity": 0.0,
+      "derived": {
+       "omega0": 9.27981,
+       "dampingRatio": 1.0,
+       "criticalDamping": 18.55962,
+       "dampingRatioNote": "1=critically damped, <1 underdamped, >1 overdamped"
+      }
+     }
+    },
+    {
+     "type": "LKStateTransitionElement",
+     "target": {
+      "uid": 60,
+      "name": "Hand",
+      "path": "Root Layer/scaler/origin/Hand"
+     },
+     "key": "position.y",
+     "animation": {
+      "type": "CASpringAnimation",
+      "uid": 241,
+      "damping": 18.5596,
+      "duration": 0.995,
+      "fillMode": "backwards",
+      "keyPath": "position.y",
+      "mass": 1.0,
+      "mica_autorecalculatesDuration": true,
+      "stiffness": 86.1149,
+      "velocity": 0.0,
+      "derived": {
+       "omega0": 9.27981,
+       "dampingRatio": 1.0,
+       "criticalDamping": 18.55962,
+       "dampingRatioNote": "1=critically damped, <1 underdamped, >1 overdamped"
+      }
+     }
+    },
+    {
+     "type": "LKStateTransitionElement",
+     "target": {
+      "uid": 60,
+      "name": "Hand",
+      "path": "Root Layer/scaler/origin/Hand"
+     },
+     "key": "position.x",
+     "animation": {
+      "type": "CASpringAnimation",
+      "uid": 249,
+      "damping": 18.5596,
+      "duration": 0.995,
+      "fillMode": "backwards",
+      "keyPath": "position.x",
+      "mass": 1.0,
+      "mica_autorecalculatesDuration": true,
+      "stiffness": 86.1149,
+      "velocity": 0.0,
+      "derived": {
+       "omega0": 9.27981,
+       "dampingRatio": 1.0,
+       "criticalDamping": 18.55962,
+       "dampingRatioNote": "1=critically damped, <1 underdamped, >1 overdamped"
+      }
+     }
+    }
+   ],
+   "fromState": "*",
+   "toState": "State 1",
+   "owner": "Root Layer"
+  },
+  {
+   "type": "LKStateTransition",
+   "uid": 255,
+   "elements": [
+    {
+     "type": "LKStateTransitionElement",
+     "target": {
+      "uid": 60,
+      "name": "Hand",
+      "path": "Root Layer/scaler/origin/Hand"
+     },
+     "key": "path",
+     "animation": {
+      "type": "CASpringAnimation",
+      "uid": 258,
+      "damping": 18.5596,
+      "duration": 0.995,
+      "fillMode": "backwards",
+      "keyPath": "path",
+      "mass": 1.0,
+      "mica_autorecalculatesDuration": true,
+      "stiffness": 86.1149,
+      "velocity": 0.0,
+      "derived": {
+       "omega0": 9.27981,
+       "dampingRatio": 1.0,
+       "criticalDamping": 18.55962,
+       "dampingRatioNote": "1=critically damped, <1 underdamped, >1 overdamped"
+      }
+     }
+    },
+    {
+     "type": "LKStateTransitionElement",
+     "target": {
+      "uid": 54,
+      "name": "origin",
+      "path": "Root Layer/scaler/origin"
+     },
+     "key": "transform.rotation.z",
+     "animation": {
+      "type": "CASpringAnimation",
+      "uid": 264,
+      "damping": 18.5596,
+      "duration": 0.995,
+      "fillMode": "backwards",
+      "keyPath": "transform.rotation.z",
+      "mass": 1.0,
+      "mica_autorecalculatesDuration": true,
+      "stiffness": 86.1149,
+      "velocity": 0.0,
+      "derived": {
+       "omega0": 9.27981,
+       "dampingRatio": 1.0,
+       "criticalDamping": 18.55962,
+       "dampingRatioNote": "1=critically damped, <1 underdamped, >1 overdamped"
+      }
+     }
+    },
+    {
+     "type": "LKStateTransitionElement",
+     "target": {
+      "uid": 60,
+      "name": "Hand",
+      "path": "Root Layer/scaler/origin/Hand"
+     },
+     "key": "position.y",
+     "animation": {
+      "type": "CASpringAnimation",
+      "uid": 272,
+      "damping": 18.5596,
+      "duration": 0.995,
+      "fillMode": "backwards",
+      "keyPath": "position.y",
+      "mass": 1.0,
+      "mica_autorecalculatesDuration": true,
+      "stiffness": 86.1149,
+      "velocity": 0.0,
+      "derived": {
+       "omega0": 9.27981,
+       "dampingRatio": 1.0,
+       "criticalDamping": 18.55962,
+       "dampingRatioNote": "1=critically damped, <1 underdamped, >1 overdamped"
+      }
+     }
+    },
+    {
+     "type": "LKStateTransitionElement",
+     "target": {
+      "uid": 60,
+      "name": "Hand",
+      "path": "Root Layer/scaler/origin/Hand"
+     },
+     "key": "position.x",
+     "animation": {
+      "type": "CASpringAnimation",
+      "uid": 280,
+      "damping": 18.5596,
+      "duration": 0.995,
+      "fillMode": "backwards",
+      "keyPath": "position.x",
+      "mass": 1.0,
+      "mica_autorecalculatesDuration": true,
+      "stiffness": 86.1149,
+      "velocity": 0.0,
+      "derived": {
+       "omega0": 9.27981,
+       "dampingRatio": 1.0,
+       "criticalDamping": 18.55962,
+       "dampingRatioNote": "1=critically damped, <1 underdamped, >1 overdamped"
+      }
+     }
+    }
+   ],
+   "fromState": "State 1",
+   "toState": "*",
+   "owner": "Root Layer"
+  }
+ ],
+ "summary": {
+  "documentWidth": 40.0,
+  "documentHeight": 40.0,
+  "layers": [
+   {
+    "depth": 0,
+    "path": "Root Layer",
+    "uid": 39,
+    "class": "CALayer",
+    "name": "Root Layer",
+    "bounds": {
+     "type": "CGRect",
+     "x": 0.0,
+     "y": 0.0,
+     "width": 40.0,
+     "height": 40.0
+    },
+    "position": {
+     "type": "CGPoint",
+     "x": 20.0,
+     "y": 20.0
+    },
+    "_frame": {
+     "x": 0.0,
+     "y": 0.0,
+     "width": 40.0,
+     "height": 40.0
+    },
+    "cornerCurve": "circular",
+    "allowsGroupOpacity": true,
+    "contentsFormat": "RGBA8"
+   },
+   {
+    "depth": 1,
+    "path": "Root Layer/scaler",
+    "uid": 48,
+    "class": "CALayer",
+    "name": "scaler",
+    "bounds": {
+     "type": "CGRect",
+     "x": 0.0,
+     "y": 0.0,
+     "width": 0.0,
+     "height": 0.0
+    },
+    "position": {
+     "type": "CGPoint",
+     "x": 20.0,
+     "y": 20.0
+    },
+    "_frame": {
+     "x": 20.0,
+     "y": 20.0,
+     "width": 0.0,
+     "height": 0.0
+    },
+    "cornerCurve": "circular",
+    "transform": {
+     "type": "CATransform3D",
+     "m11": 0.3333300054073334,
+     "m12": 0.0,
+     "m13": 0.0,
+     "m14": 0.0,
+     "m21": 0.0,
+     "m22": 0.3333300054073334,
+     "m23": 0.0,
+     "m24": 0.0,
+     "m31": 0.0,
+     "m32": 0.0,
+     "m33": 1.0,
+     "m34": 0.0,
+     "m41": 0.0,
+     "m42": 0.0,
+     "m43": 0.0,
+     "m44": 1.0
+    },
+    "allowsGroupOpacity": true,
+    "contentsFormat": "RGBA8"
+   },
+   {
+    "depth": 2,
+    "path": "Root Layer/scaler/origin",
+    "uid": 54,
+    "class": "CALayer",
+    "name": "origin",
+    "bounds": {
+     "type": "CGRect",
+     "x": 0.0,
+     "y": 0.0,
+     "width": 0.0,
+     "height": 0.0
+    },
+    "position": {
+     "type": "CGPoint",
+     "x": 0.0,
+     "y": 0.0
+    },
+    "_frame": {
+     "x": 0.0,
+     "y": 0.0,
+     "width": 0.0,
+     "height": 0.0
+    },
+    "cornerCurve": "circular",
+    "transform": {
+     "type": "CATransform3D",
+     "m11": 1.17213773727417,
+     "m12": 0.08196385949850082,
+     "m13": 0.0,
+     "m14": 0.0,
+     "m21": -0.08196385949850082,
+     "m22": 1.17213773727417,
+     "m23": 0.0,
+     "m24": 0.0,
+     "m31": 0.0,
+     "m32": 0.0,
+     "m33": 1.0,
+     "m34": 0.0,
+     "m41": 0.0,
+     "m42": 0.0,
+     "m43": 0.0,
+     "m44": 1.0
+    },
+    "allowsGroupOpacity": true,
+    "contentsFormat": "RGBA8"
+   },
+   {
+    "depth": 3,
+    "path": "Root Layer/scaler/origin/Hand",
+    "uid": 60,
+    "class": "CAShapeLayer",
+    "name": "Hand",
+    "bounds": {
+     "type": "CGRect",
+     "x": 0.0,
+     "y": 0.0,
+     "width": 55.83713150024414,
+     "height": 54.6826171875
+    },
+    "position": {
+     "type": "CGPoint",
+     "x": 0.5111092925071716,
+     "y": 0.0532226487994194
+    },
+    "_frame": {
+     "x": -27.4075,
+     "y": -27.2881,
+     "width": 55.83713150024414,
+     "height": 54.6826171875
+    },
+    "cornerCurve": "circular",
+    "allowsGroupOpacity": true,
+    "contentsFormat": "RGBA8"
+   }
+  ],
+  "stateNames": [
+   "State 1"
+  ],
+  "transitionCount": 2
+ }
+}

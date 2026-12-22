@@ -1,0 +1,72 @@
+# Bundle: System/Library/PrivateFrameworks/TVSystemUI.framework
+# Files: Localizable.strings
+# Keys: 65
+AirPlayCRDModeDefaultMessage1Wired = Send what’s on your iOS device or computer to this display using AirPlay.
+AirPlayCRDModeDefaultMessage1Wireless = Wirelessly share content from your iPhone, iPad, or Mac.
+AirPlayCRDModeDefaultMessage2Wired_WIFI = To start, turn on Wi-Fi and Bluetooth on your device and choose this Apple TV from the AirPlay menu. If you can’t see this Apple TV, make sure you’re connected to the same network. Learn more at help.apple.com/appletv
+AirPlayCRDModeDefaultMessage2Wired_WLAN = To start, turn on WLAN and Bluetooth on your device and choose this Apple TV from the AirPlay menu. If you can’t see this Apple TV, make sure you’re connected to the same network. Learn more at help.apple.com/appletv
+AirPlayCRDModeDefaultMessage2Wireless = Learn more at apple.com/airplay
+AirPlayCRDModeInstructions1Label = Wi-Fi Network
+AirPlayCRDModeInstructions2Label = Choose This TV
+AirPlayItem = AirPlay
+BSRDescription = If you can see the Apple logo, select OK.
+BSRSubtitleFormat_AllResolutions = In %@, the resolution will change.
+BSRSubtitleFormat_SingleResolution = In %@, the resolution will change back to the previous one.
+BSRTitleFormat = New Resolution: %@
+ConsentSelectButtonTitle = Select:
+GroupRecommendationsAddUserUpsellAddUserButtonTitle = Add Profiles to Apple TV
+GroupRecommendationsAddUserUpsellCancelButtonTitle = Not Now
+GroupRecommendationsAddUserUpsellSubtitle = You can add more members of your household to get recommendations for everyone included.
+GroupRecommendationsConsentDialogAuthorizeButtonTitle = Include Me
+GroupRecommendationsConsentDialogCancelButtonTitle = Not Now
+GroupRecommendationsConsentDialogDenyButtonTitle = Don’t Include Me
+GroupRecommendationsConsentDialogFooterText = The watch history of each profile may be used to recommend content for everyone on this Apple TV. You can turn this off anytime in Settings.
+GroupRecommendationsConsentDialogSubtitle = %@, would you like to be included in group recommendations along with other profiles on this Apple TV?
+GroupRecommendationsFilterButtonEmptySessionTitle = Set Up
+GroupRecommendationsFilterButtonTitle = Edit
+GroupRecommendationsTitle = For All of You
+HOME_THEATER_ACCEPT_BUTTON_TITLE = Use as TV Speakers
+HOME_THEATER_DECLINE_BUTTON_TITLE = Not Now
+HOME_THEATER_DESCRIPTION = When Apple TV and HomePod are in the same room, you can choose to use HomePod as the home theater speakers for this Apple TV.
+
+Use Siri to control your television.
+Say, “Hey Siri, pause the TV.”
+HOME_THEATER_DESCRIPTION_NO_SIRI = When Apple TV and HomePod are in the same room, you can choose to use HomePod as the home theater speakers for this Apple TV.
+HOME_THEATER_FOOTER = You can change this later in Audio Output in Settings.
+HOME_THEATER_SPEAKER_BUTTON_TITLE_PLURAL_FORMAT = Use %@ HomePod Speakers
+HOME_THEATER_SPEAKER_BUTTON_TITLE_SINGULAR_FORMAT = Use %@ HomePod
+HOME_THEATER_TITLE_PLURAL = Use HomePod Speakers as TV Speakers?
+HOME_THEATER_TITLE_SINGULAR = Use HomePod as TV Speakers?
+OSUpdateDownloadingText = Downloading the latest update…
+OSUpdateNoUnplugWarningText = Do not unplug your Apple TV while it’s updating. This may take a few minutes.
+OSUpdateRestoreCheckingText = Checking for latest update…
+OSUpdateShowUpdateRestartButtonText = Restart
+OSUpdateSlowUpdateText = This Apple TV update is taking longer than expected.
+To try again, restart your Apple TV, then go to Settings > System > Software Updates > Update Software.
+OSUpdateStep1of2Text = Step 1 of 2: Preparing Update…
+RecognizeMyVoiceDenyButton = Not Now
+RecognizeMyVoiceEnableButton = Set Up
+RecognizeMyVoiceFooterNote = If your Apple TV is in your home or added to your home later, your Siri voice profile from your iPhone will be associated with your home so Siri can recognize your voice on this Apple TV and any current or future Siri‑enabled devices in your home.
+RecognizeMyVoiceSubtitle = Siri can recognize your voice to automatically switch to your profile, play your music, and give you TV recommendations.
+RecognizeMyVoiceTitle = Set Up Voice Recognition
+RestrictionsPasscodeEntryPrompt = Enter your four-digit passcode.
+RestrictionsPasscodeEntryTitle = Enter Passcode
+TVAppDisplayNameCleaning = Cleaning…
+TVAppDisplayNameInstalling = Installing…
+TVAppDisplayNameLoading = Loading…
+TVAppDisplayNamePaused = Paused
+TVAppDisplayNameWaiting = Waiting…
+TVDialogCancel = Cancel
+TVDialogOK = OK
+TVSUICameraPreview_Connecting = Connecting…
+TVSUICameraPreview_Plug_iPad_ToContinue = Connect iPad to Power
+TVSUICameraPreview_Plug_iPhone_ToContinue = Connect iPhone to Power
+TVSUICameraPreview_Position_iPad_ToContinue = Position iPad to continue
+TVSUICameraPreview_Position_iPhone_ToContinue = Position iPhone to continue
+TVSUICameraPreview_PressPlayPauseButtonToSkip_AX = Press Play/Pause button to skip this step
+TVSUICameraPreview_PressTVButtonToSkip_AX = Press TV button to skip this step
+TVSUICameraPreview_PressToSkip = Press + to skip this step
+TVSUICameraPreview_StartingCamera = Starting camera
+TVSUICameraPreview_iPad_IsReady = iPad is Ready
+TVSUICameraPreview_iPhone_IsReady = iPhone is Ready
+TVSUIProfileAddUserTitle = Add Profile

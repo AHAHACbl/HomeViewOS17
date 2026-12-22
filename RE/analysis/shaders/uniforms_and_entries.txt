@@ -1,0 +1,2918 @@
+==================== Cerberus_default__composite_kernel
+==================== /Users/arseny/Projects/stuff/HomeViewOS17/RE/analysis/shaders/ir/Cerberus_default__composite_kernel.ll
+ENTRY air.kernel !{ptr @composite_kernel, !16, !17}
+  args: !{!18, !19, !20, !21, !22, !23, !24, !25, !26}
+    arg 0: kind=air.thread_position_in_grid name=thread_id type=uint2 loc= size= gen=
+    arg 1: kind=air.threads_per_grid name=thread_count type=uint2 loc= size= gen=
+    arg 2: kind=air.buffer name=decay type=float loc=0 size=4 gen=
+    arg 3: kind=air.buffer name=time type=float loc=1 size=4 gen=
+    arg 4: kind=air.buffer name=direction type=float loc=2 size=4 gen=
+    arg 5: kind=air.texture name=src_tex type=texture2d<half, write> loc=0 size= gen=
+    arg 6: kind=air.texture name=src_tex_smp type=texture2d<half, sample> loc=1 size= gen=
+    arg 7: kind=air.texture name=noise_tex type=texture3d<float, sample> loc=2 size= gen=
+    arg 8: kind=air.texture name=dst_tex_smp type=texture2d<half, sample> loc=3 size= gen=
+SAMPLER: @__air_sampler_state = internal addrspace(2) constant [2 x i64] [i64 34901797601020489, i64 0], align 8
+
+==================== Cerberus_default__generate_noise_kernel
+==================== /Users/arseny/Projects/stuff/HomeViewOS17/RE/analysis/shaders/ir/Cerberus_default__generate_noise_kernel.ll
+ENTRY air.kernel !{ptr @generate_noise_kernel, !16, !17}
+  args: !{!18, !19, !20}
+    arg 0: kind=air.thread_position_in_grid name=thread_id type=uint3 loc= size= gen=
+    arg 1: kind=air.threads_per_grid name=thread_count type=uint3 loc= size= gen=
+    arg 2: kind=air.texture name=tex type=texture3d<half, write> loc=0 size= gen=
+
+==================== Cerberus_default__quad_fragment
+==================== /Users/arseny/Projects/stuff/HomeViewOS17/RE/analysis/shaders/ir/Cerberus_default__quad_fragment.ll
+ENTRY air.fragment !{ptr @quad_fragment, !16, !18}
+  args: !{!19, !20, !21}
+    arg 0: kind=air.position name=position type=float4 loc= size= gen=
+    arg 1: kind=air.buffer name=resolution type=int2 loc=0 size=8 gen=
+    arg 2: kind=air.texture name=intermediate type=texture2d<half, sample> loc=0 size= gen=
+SAMPLER: @__air_sampler_state = internal addrspace(2) constant [2 x i64] [i64 34901797601020489, i64 0], align 8
+
+==================== Cerberus_default__quad_vertex
+==================== /Users/arseny/Projects/stuff/HomeViewOS17/RE/analysis/shaders/ir/Cerberus_default__quad_vertex.ll
+ENTRY air.vertex !{ptr @quad_vertex, !16, !18}
+  args: !{!19, !20, !21}
+    arg 0: kind=air.buffer name=vertices type=float3 loc=0 size= gen=
+    arg 1: kind=air.vertex_id name=vid type=uint loc= size= gen=
+    arg 2: kind=air.instance_id name=iid type=uint loc= size= gen=
+
+==================== Cerberus_default__render_intermediate_kernel
+==================== /Users/arseny/Projects/stuff/HomeViewOS17/RE/analysis/shaders/ir/Cerberus_default__render_intermediate_kernel.ll
+ENTRY air.kernel !{ptr @render_intermediate_kernel, !16, !17}
+  args: !{!18, !19, !20, !21, !22, !23}
+    arg 0: kind=air.thread_position_in_grid name=thread_id type=uint2 loc= size= gen=
+    arg 1: kind=air.threads_per_grid name=thread_count type=uint2 loc= size= gen=
+    arg 2: kind=air.buffer name=time type=float loc=0 size=4 gen=
+    arg 3: kind=air.buffer name=radius type=float loc=1 size=4 gen=
+    arg 4: kind=air.texture name=noise_tex type=texture3d<float, sample> loc=0 size= gen=
+    arg 5: kind=air.texture name=tex type=texture2d<half, write> loc=1 size= gen=
+
+==================== DesignLibrary_default__siriEffect
+==================== /Users/arseny/Projects/stuff/HomeViewOS17/RE/analysis/shaders/ir/DesignLibrary_default__siriEffect.ll
+ENTRY air.kernel !{ptr @siriEffect, !16, !17}
+  args: !{!18, !19, !24}
+    arg 0: kind=air.texture name=out type=texture2d<half, write> loc=0 size= gen=
+    arg 1: kind=air.buffer name=u type=SiriWaveUniforms loc=0 size=272 gen=
+    arg 2: kind=air.thread_position_in_grid name=gid type=uint2 loc= size= gen=
+STRUCT SiriEffectUniforms size=40 field=effect
+  @   0 +  4 float      time
+  @   4 +  4 float      resolved
+  @   8 +  4 float      unresolvedScale
+  @  12 +  4 float      power
+  @  16 +  4 float      scale
+  @  24 +  8 float2     size
+  @  32 +  8 float2     anchor
+STRUCT WaveUniforms size=144 field=wave
+  @   0 +  4 float      amplitude
+  @   4 +  4 float      freq
+  @   8 +  4 float      aberrationFreq
+  @  12 +  4 float      speed
+  @  16 +  4 float      phase
+  @  20 +  4 float      scale
+  @  24 +  4 float      aberration
+  @  28 +  4 float      centerThickness
+  @  32 +  4 float      aberrationThickness
+  @  36 +  4 float      intensity
+  @  40 +  4 float      falloff
+  @  44 +  4 float      edgeMask
+  @  48 +  4 float      edgeMaskInset
+  @  52 +  4 float      bandFill
+  @  56 +  4 float      bandFillThickness
+  @  60 +  4 float      bloom
+  @  64 +  4 float      bloomThickness
+  @  68 +  4 float      redChannelShift
+  @  72 +  4 float      greenChannelShift
+  @  76 +  4 float      chromaBoost
+  @  80 +  4 float      waveSaturation
+  @  84 +  4 float      amplitudeTaper
+  @  88 +  4 float      aberrationAmplitudeTaper
+  @  92 +  4 float      aberrationTaper
+  @  96 +  4 float      freqTaper
+  @ 100 +  4 float      low
+  @ 104 +  4 float      mid
+  @ 108 +  4 float      high
+  @ 112 +  4 float      lowAmplitude
+  @ 116 +  4 float      lowIntensity
+  @ 120 +  4 float      lowAberration
+  @ 124 +  4 float      lowAberrationThickness
+  @ 128 +  4 float      lowAberrationIntensity
+  @ 132 +  4 float      midAberration
+  @ 136 +  4 float      midBandFill
+  @ 140 +  4 float      highAberration
+STRUCT FluidDotsUniforms size=84 field=fluidDots
+  @   0 +  4 float      rotation
+  @   4 +  4 float      ringRadius
+  @   8 +  4 float      dotRadius
+  @  12 +  4 float      pairOffset
+  @  16 +  4 float      pairSmoothness
+  @  20 +  4 float      smoothness
+  @  24 +  4 float      progress0
+  @  28 +  4 float      progress1
+  @  32 +  4 float      progress2
+  @  36 +  4 float      progress3
+  @  40 +  4 float      progress4
+  @  44 +  4 float      progress5
+  @  48 +  4 float      scaleDuration
+  @  52 +  4 float      scaleStagger
+  @  56 +  4 float      scaleMin
+  @  60 +  4 float      scaleMax
+  @  64 +  4 float      glowRadius
+  @  68 +  4 float      glowStrength
+  @  72 +  4 float      scale
+  @  76 +  4 float      appear
+  @  80 +  4 float      useBlack
+
+==================== DesignLibrary_default__spectralRings
+==================== /Users/arseny/Projects/stuff/HomeViewOS17/RE/analysis/shaders/ir/DesignLibrary_default__spectralRings.ll
+ENTRY air.kernel !{ptr @spectralRings, !16, !17}
+  args: !{!18, !19, !21}
+    arg 0: kind=air.texture name=outTexture type=texture2d<half, write> loc=0 size= gen=
+    arg 1: kind=air.buffer name=uniforms type=GlassGlowUniforms loc=0 size=112 gen=
+    arg 2: kind=air.thread_position_in_grid name=gid type=uint2 loc= size= gen=
+STRUCT GlassGlowUniforms size=112 field=
+  @   0 +  4 float      time
+  @   8 +  8 float2     size
+  @  16 +  8 float2     ringPositions
+
+==================== DesignLibrary_siriwave__siriEffect_fluidDots
+==================== /Users/arseny/Projects/stuff/HomeViewOS17/RE/analysis/shaders/ir/DesignLibrary_siriwave__siriEffect_fluidDots.ll
+ENTRY air.kernel !{ptr @siriEffect_fluidDots, !16, !17}
+  args: !{!18, !19, !24}
+    arg 0: kind=air.texture name=out type=texture2d<half, write> loc=0 size= gen=
+    arg 1: kind=air.buffer name=u type=SiriWaveUniforms loc=0 size=272 gen=
+    arg 2: kind=air.thread_position_in_grid name=gid type=uint2 loc= size= gen=
+STRUCT SiriEffectUniforms size=40 field=effect
+  @   0 +  4 float      time
+  @   4 +  4 float      resolved
+  @   8 +  4 float      unresolvedScale
+  @  12 +  4 float      power
+  @  16 +  4 float      scale
+  @  24 +  8 float2     size
+  @  32 +  8 float2     anchor
+STRUCT WaveUniforms size=144 field=wave
+  @   0 +  4 float      amplitude
+  @   4 +  4 float      freq
+  @   8 +  4 float      aberrationFreq
+  @  12 +  4 float      speed
+  @  16 +  4 float      phase
+  @  20 +  4 float      scale
+  @  24 +  4 float      aberration
+  @  28 +  4 float      centerThickness
+  @  32 +  4 float      aberrationThickness
+  @  36 +  4 float      intensity
+  @  40 +  4 float      falloff
+  @  44 +  4 float      edgeMask
+  @  48 +  4 float      edgeMaskInset
+  @  52 +  4 float      bandFill
+  @  56 +  4 float      bandFillThickness
+  @  60 +  4 float      bloom
+  @  64 +  4 float      bloomThickness
+  @  68 +  4 float      redChannelShift
+  @  72 +  4 float      greenChannelShift
+  @  76 +  4 float      chromaBoost
+  @  80 +  4 float      waveSaturation
+  @  84 +  4 float      amplitudeTaper
+  @  88 +  4 float      aberrationAmplitudeTaper
+  @  92 +  4 float      aberrationTaper
+  @  96 +  4 float      freqTaper
+  @ 100 +  4 float      low
+  @ 104 +  4 float      mid
+  @ 108 +  4 float      high
+  @ 112 +  4 float      lowAmplitude
+  @ 116 +  4 float      lowIntensity
+  @ 120 +  4 float      lowAberration
+  @ 124 +  4 float      lowAberrationThickness
+  @ 128 +  4 float      lowAberrationIntensity
+  @ 132 +  4 float      midAberration
+  @ 136 +  4 float      midBandFill
+  @ 140 +  4 float      highAberration
+STRUCT FluidDotsUniforms size=84 field=fluidDots
+  @   0 +  4 float      rotation
+  @   4 +  4 float      ringRadius
+  @   8 +  4 float      dotRadius
+  @  12 +  4 float      pairOffset
+  @  16 +  4 float      pairSmoothness
+  @  20 +  4 float      smoothness
+  @  24 +  4 float      progress0
+  @  28 +  4 float      progress1
+  @  32 +  4 float      progress2
+  @  36 +  4 float      progress3
+  @  40 +  4 float      progress4
+  @  44 +  4 float      progress5
+  @  48 +  4 float      scaleDuration
+  @  52 +  4 float      scaleStagger
+  @  56 +  4 float      scaleMin
+  @  60 +  4 float      scaleMax
+  @  64 +  4 float      glowRadius
+  @  68 +  4 float      glowStrength
+  @  72 +  4 float      scale
+  @  76 +  4 float      appear
+  @  80 +  4 float      useBlack
+
+==================== DesignLibrary_siriwave__siriEffect_wave
+==================== /Users/arseny/Projects/stuff/HomeViewOS17/RE/analysis/shaders/ir/DesignLibrary_siriwave__siriEffect_wave.ll
+ENTRY air.kernel !{ptr @siriEffect_wave, !16, !17}
+  args: !{!18, !19, !24}
+    arg 0: kind=air.texture name=out type=texture2d<half, write> loc=0 size= gen=
+    arg 1: kind=air.buffer name=u type=SiriWaveUniforms loc=0 size=272 gen=
+    arg 2: kind=air.thread_position_in_grid name=gid type=uint2 loc= size= gen=
+STRUCT SiriEffectUniforms size=40 field=effect
+  @   0 +  4 float      time
+  @   4 +  4 float      resolved
+  @   8 +  4 float      unresolvedScale
+  @  12 +  4 float      power
+  @  16 +  4 float      scale
+  @  24 +  8 float2     size
+  @  32 +  8 float2     anchor
+STRUCT WaveUniforms size=144 field=wave
+  @   0 +  4 float      amplitude
+  @   4 +  4 float      freq
+  @   8 +  4 float      aberrationFreq
+  @  12 +  4 float      speed
+  @  16 +  4 float      phase
+  @  20 +  4 float      scale
+  @  24 +  4 float      aberration
+  @  28 +  4 float      centerThickness
+  @  32 +  4 float      aberrationThickness
+  @  36 +  4 float      intensity
+  @  40 +  4 float      falloff
+  @  44 +  4 float      edgeMask
+  @  48 +  4 float      edgeMaskInset
+  @  52 +  4 float      bandFill
+  @  56 +  4 float      bandFillThickness
+  @  60 +  4 float      bloom
+  @  64 +  4 float      bloomThickness
+  @  68 +  4 float      redChannelShift
+  @  72 +  4 float      greenChannelShift
+  @  76 +  4 float      chromaBoost
+  @  80 +  4 float      waveSaturation
+  @  84 +  4 float      amplitudeTaper
+  @  88 +  4 float      aberrationAmplitudeTaper
+  @  92 +  4 float      aberrationTaper
+  @  96 +  4 float      freqTaper
+  @ 100 +  4 float      low
+  @ 104 +  4 float      mid
+  @ 108 +  4 float      high
+  @ 112 +  4 float      lowAmplitude
+  @ 116 +  4 float      lowIntensity
+  @ 120 +  4 float      lowAberration
+  @ 124 +  4 float      lowAberrationThickness
+  @ 128 +  4 float      lowAberrationIntensity
+  @ 132 +  4 float      midAberration
+  @ 136 +  4 float      midBandFill
+  @ 140 +  4 float      highAberration
+STRUCT FluidDotsUniforms size=84 field=fluidDots
+  @   0 +  4 float      rotation
+  @   4 +  4 float      ringRadius
+  @   8 +  4 float      dotRadius
+  @  12 +  4 float      pairOffset
+  @  16 +  4 float      pairSmoothness
+  @  20 +  4 float      smoothness
+  @  24 +  4 float      progress0
+  @  28 +  4 float      progress1
+  @  32 +  4 float      progress2
+  @  36 +  4 float      progress3
+  @  40 +  4 float      progress4
+  @  44 +  4 float      progress5
+  @  48 +  4 float      scaleDuration
+  @  52 +  4 float      scaleStagger
+  @  56 +  4 float      scaleMin
+  @  60 +  4 float      scaleMax
+  @  64 +  4 float      glowRadius
+  @  68 +  4 float      glowStrength
+  @  72 +  4 float      scale
+  @  76 +  4 float      appear
+  @  80 +  4 float      useBlack
+
+==================== DimensionalAnalog_default__blendTextureFragment
+==================== /Users/arseny/Projects/stuff/HomeViewOS17/RE/analysis/shaders/ir/DimensionalAnalog_default__blendTextureFragment.ll
+ENTRY air.fragment !{ptr @blendTextureFragment, !16, !18}
+  args: !{!19, !20, !21, !22}
+    arg 0: kind=air.position name=position type=float4 loc= size= gen=
+    arg 1: kind=air.fragment_input name=uv type=float2 loc= size= gen=generated(2uvDv2_f)
+    arg 2: kind=air.texture name=blendTexture type=texture2d<half, sample> loc=0 size= gen=
+    arg 3: kind=air.buffer name=blendData type=BlendData loc=17 size=4 gen=
+SAMPLER: @__air_sampler_state = internal addrspace(2) constant [2 x i64] [i64 34901797601036873, i64 0], align 8
+STRUCT BlendData size=4 field=
+  @   0 +  4 float      blendAlpha
+
+==================== DimensionalAnalog_default__fullscreenQuadVertex
+==================== /Users/arseny/Projects/stuff/HomeViewOS17/RE/analysis/shaders/ir/DimensionalAnalog_default__fullscreenQuadVertex.ll
+ENTRY air.vertex !{ptr @fullscreenQuadVertex, !16, !19}
+  args: !{!20}
+    arg 0: kind=air.vertex_id name=vertexIndex type=ushort loc= size= gen=
+
+==================== DimensionalAnalog_default__meshFragment
+==================== /Users/arseny/Projects/stuff/HomeViewOS17/RE/analysis/shaders/ir/DimensionalAnalog_default__meshFragment.ll
+ENTRY air.fragment !{ptr @meshFragment, !16, !18}
+  args: !{!19, !20, !21, !22, !23, !24, !25, !26, !27, !28, !30, !32, !34, !35, !36}
+    arg 0: kind=air.position name=position type=float4 loc= size= gen=
+    arg 1: kind=air.fragment_input name=texcoord type=float2 loc= size= gen=generated(8texcoordDv2_f)
+    arg 2: kind=air.fragment_input name=shadowSpacePosition type=float4 loc= size= gen=generated(19shadowSpacePositionDv4_f)
+    arg 3: kind=air.fragment_input name=normal type=half3 loc= size= gen=generated(6normalDv3_Dh)
+    arg 4: kind=air.fragment_input name=viewDir type=half3 loc= size= gen=generated(7viewDirDv3_Dh)
+    arg 5: kind=air.fragment_input name=ambientOcclusion type=half3 loc= size= gen=generated(16ambientOcclusionDv3_Dh)
+    arg 6: kind=air.fragment_input name=worldPosition type=float3 loc= size= gen=generated(13worldPositionDv3_f)
+    arg 7: kind=air.fragment_input name=modelPosition type=half3 loc= size= gen=generated(13modelPositionDv3_Dh)
+    arg 8: kind=air.fragment_input name=xScale type=half loc= size= gen=generated(6xScaleDh)
+    arg 9: kind=air.buffer name=material type=Material loc=12 size=80 gen=
+    arg 10: kind=air.buffer name=lightingInfo type=LightingInfo loc=13 size=208 gen=
+    arg 11: kind=air.buffer name=handGeometryInfo type=HandGeometryInfo loc=15 size=32 gen=
+    arg 12: kind=air.texture name=varianceShadowMap type=texture2d<float, sample> loc=2 size= gen=
+    arg 13: kind=air.texture name=ambientIBLCube type=texturecube<half, sample> loc=3 size= gen=
+    arg 14: kind=air.texture name=blurredBgMap type=texture2d<half, sample> loc=4 size= gen=
+SAMPLER: @__air_sampler_state = internal addrspace(2) constant [2 x i64] [i64 34901797601036873, i64 0], align 8
+SAMPLER: @__air_sampler_state.1 = internal addrspace(2) constant [2 x i64] [i64 34901797600561737, i64 0], align 8
+STRUCT Material size=80 field=
+  @   0 +  4 float      roughness
+  @   4 +  4 float      subsurfaceStrength
+  @  16 + 16 float3     albedo
+  @  32 +  4 float      transmissionFactor
+  @  36 +  4 float      diffuseFactor
+  @  48 + 16 float3     emissive
+  @  64 +  4 float      emissiveFactor
+STRUCT LightingInfo size=208 field=
+  @   0 + 16 float3     lightColor
+  @  16 + 16 float3     lightDirection
+  @  32 +  8 float2     handShadowStart1
+  @  40 +  8 float2     handShadowEnd1
+  @  48 +  4 float      handShadowHeight1
+  @  52 +  4 float      handShadowRadius1
+  @  56 +  4 float      handGlowStrength1
+  @  64 + 16 float3     handGlowColor1
+  @  80 +  8 float2     handShadowStart2
+  @  88 +  8 float2     handShadowEnd2
+  @  96 +  4 float      handShadowHeight2
+  @ 100 +  4 float      handShadowRadius2
+  @ 104 +  4 float      handGlowStrength2
+  @ 112 + 16 float3     handGlowColor2
+  @ 128 +  8 float2     handShadowStart3
+  @ 136 +  8 float2     handShadowEnd3
+  @ 144 +  4 float      handShadowHeight3
+  @ 148 +  4 float      handShadowRadius3
+  @ 152 +  4 float      handGlowStrength3
+  @ 160 + 16 float3     handGlowColor3
+  @ 176 + 16 float3     handsEmissiveGlowColor
+  @ 192 +  4 float      nightMode
+  @ 196 +  4 float      diagonalGradientStrength
+STRUCT HandGeometryInfo size=32 field=
+  @   0 +  8 float2     handStart
+  @   8 +  8 float2     handEnd
+  @  16 +  4 float      handRadius
+  @  20 +  4 float      armWidth
+  @  24 +  4 float      centerRadius
+
+==================== DimensionalAnalog_default__meshVertex
+==================== /Users/arseny/Projects/stuff/HomeViewOS17/RE/analysis/shaders/ir/DimensionalAnalog_default__meshVertex.ll
+ENTRY air.vertex !{ptr @meshVertex, !16, !26}
+  args: !{!27, !28, !29, !30, !31}
+    arg 0: kind=air.vertex_input name=position type=float3 loc=0 size= gen=
+    arg 1: kind=air.vertex_input name=texcoord type=float2 loc=2 size= gen=
+    arg 2: kind=air.vertex_input name=normal type=float3 loc=1 size= gen=
+    arg 3: kind=air.vertex_input name=color type=float3 loc=3 size= gen=
+    arg 4: kind=air.buffer name=frameData type=FrameData loc=10 size=400 gen=
+STRUCT FrameData size=400 field=
+  @   0 + 64 float4x4   projectionMatrix
+  @  64 + 64 float4x4   modelViewMatrix
+  @ 128 + 64 float4x4   modelMatrix
+  @ 192 + 48 float3x3   normalMatrix
+  @ 240 + 64 float4x4   shadowProjectionMatrix
+  @ 304 + 64 float4x4   shadowModelViewMatrix
+  @ 368 + 16 float3     cameraPosition
+  @ 384 +  4 float      smearFactor
+
+==================== DimensionalAnalog_default__quadHeightfieldFragment
+==================== /Users/arseny/Projects/stuff/HomeViewOS17/RE/analysis/shaders/ir/DimensionalAnalog_default__quadHeightfieldFragment.ll
+ENTRY air.fragment !{ptr @quadHeightfieldFragment, !16, !18}
+  args: !{!19, !20, !21, !22, !23, !24, !25, !26, !28, !30, !32, !33, !34, !35}
+    arg 0: kind=air.position name=position type=float4 loc= size= gen=
+    arg 1: kind=air.fragment_input name=normalizedPos type=float3 loc= size= gen=generated(13normalizedPosDv3_f)
+    arg 2: kind=air.fragment_input name=normal type=half3 loc= size= gen=generated(6normalDv3_Dh)
+    arg 3: kind=air.fragment_input name=uv type=float2 loc= size= gen=generated(2uvDv2_f)
+    arg 4: kind=air.fragment_input name=worldPosition type=float3 loc= size= gen=generated(13worldPositionDv3_f)
+    arg 5: kind=air.fragment_input name=shadowSpacePosition type=float4 loc= size= gen=generated(19shadowSpacePositionDv4_f)
+    arg 6: kind=air.fragment_input name=viewDir type=half3 loc= size= gen=generated(7viewDirDv3_Dh)
+    arg 7: kind=air.buffer name=material type=Material loc=12 size=80 gen=
+    arg 8: kind=air.buffer name=lightingInfo type=LightingInfo loc=13 size=208 gen=
+    arg 9: kind=air.buffer name=parallaxInfo type=ParallaxDepthInfo loc=16 size=96 gen=
+    arg 10: kind=air.texture name=heightMap type=texture2d<half, sample> loc=0 size= gen=
+    arg 11: kind=air.texture name=varianceShadowMap type=texture2d<float, sample> loc=2 size= gen=
+    arg 12: kind=air.texture name=ambientIBLCube type=texturecube<half, sample> loc=3 size= gen=
+    arg 13: kind=air.texture name=grainNormalMap type=texture2d<half, sample> loc=5 size= gen=
+SAMPLER: @__air_sampler_state = internal addrspace(2) constant [2 x i64] [i64 34901797601036873, i64 0], align 8
+SAMPLER: @__air_sampler_state.1 = internal addrspace(2) constant [2 x i64] [i64 34901797600561737, i64 0], align 8
+STRUCT Material size=80 field=
+  @   0 +  4 float      roughness
+  @   4 +  4 float      subsurfaceStrength
+  @  16 + 16 float3     albedo
+  @  32 +  4 float      transmissionFactor
+  @  36 +  4 float      diffuseFactor
+  @  48 + 16 float3     emissive
+  @  64 +  4 float      emissiveFactor
+STRUCT LightingInfo size=208 field=
+  @   0 + 16 float3     lightColor
+  @  16 + 16 float3     lightDirection
+  @  32 +  8 float2     handShadowStart1
+  @  40 +  8 float2     handShadowEnd1
+  @  48 +  4 float      handShadowHeight1
+  @  52 +  4 float      handShadowRadius1
+  @  56 +  4 float      handGlowStrength1
+  @  64 + 16 float3     handGlowColor1
+  @  80 +  8 float2     handShadowStart2
+  @  88 +  8 float2     handShadowEnd2
+  @  96 +  4 float      handShadowHeight2
+  @ 100 +  4 float      handShadowRadius2
+  @ 104 +  4 float      handGlowStrength2
+  @ 112 + 16 float3     handGlowColor2
+  @ 128 +  8 float2     handShadowStart3
+  @ 136 +  8 float2     handShadowEnd3
+  @ 144 +  4 float      handShadowHeight3
+  @ 148 +  4 float      handShadowRadius3
+  @ 152 +  4 float      handGlowStrength3
+  @ 160 + 16 float3     handGlowColor3
+  @ 176 + 16 float3     handsEmissiveGlowColor
+  @ 192 +  4 float      nightMode
+  @ 196 +  4 float      diagonalGradientStrength
+STRUCT ParallaxDepthInfo size=96 field=
+  @   0 +  4 float      fullWidth
+  @   4 +  4 float      maxDepth
+  @   8 +  4 float      normalScale
+  @  12 +  4 float      debossHandAngle
+  @  16 +  4 float      debossExtent
+  @  20 +  4 float      debossStrength
+  @  32 + 64 float4x4   shadowPVMatrix
+
+==================== DimensionalAnalog_default__quadVertex
+==================== /Users/arseny/Projects/stuff/HomeViewOS17/RE/analysis/shaders/ir/DimensionalAnalog_default__quadVertex.ll
+ENTRY air.vertex !{ptr @quadVertex, !16, !24}
+  args: !{!25, !27}
+    arg 0: kind=air.buffer name=frameData type=FrameData loc=10 size=400 gen=
+    arg 1: kind=air.vertex_id name=vertexIndex type=ushort loc= size= gen=
+STRUCT FrameData size=400 field=
+  @   0 + 64 float4x4   projectionMatrix
+  @  64 + 64 float4x4   modelViewMatrix
+  @ 128 + 64 float4x4   modelMatrix
+  @ 192 + 48 float3x3   normalMatrix
+  @ 240 + 64 float4x4   shadowProjectionMatrix
+  @ 304 + 64 float4x4   shadowModelViewMatrix
+  @ 368 + 16 float3     cameraPosition
+  @ 384 +  4 float      smearFactor
+
+==================== DimensionalAnalog_default__shadowMeshVertex
+==================== /Users/arseny/Projects/stuff/HomeViewOS17/RE/analysis/shaders/ir/DimensionalAnalog_default__shadowMeshVertex.ll
+ENTRY air.vertex !{ptr @shadowMeshVertex, !16, !18}
+  args: !{!19, !20, !21, !22, !23}
+    arg 0: kind=air.vertex_input name=position type=float3 loc=0 size= gen=
+    arg 1: kind=air.vertex_input name=texcoord type=float2 loc=2 size= gen=
+    arg 2: kind=air.vertex_input name=normal type=float3 loc=1 size= gen=
+    arg 3: kind=air.vertex_input name=color type=float3 loc=3 size= gen=
+    arg 4: kind=air.buffer name=shadowData type=ShadowData loc=14 size=144 gen=
+STRUCT ShadowData size=144 field=
+  @   0 + 64 float4x4   projectionMatrix
+  @  64 + 64 float4x4   modelViewMatrix
+  @ 128 +  4 float      smearFactor
+
+==================== DimensionalAnalog_default__shadowQuadVertex
+==================== /Users/arseny/Projects/stuff/HomeViewOS17/RE/analysis/shaders/ir/DimensionalAnalog_default__shadowQuadVertex.ll
+ENTRY air.vertex !{ptr @shadowQuadVertex, !16, !24}
+  args: !{!25, !27}
+    arg 0: kind=air.buffer name=shadowData type=ShadowData loc=14 size=144 gen=
+    arg 1: kind=air.vertex_id name=vertexIndex type=ushort loc= size= gen=
+STRUCT ShadowData size=144 field=
+  @   0 + 64 float4x4   projectionMatrix
+  @  64 + 64 float4x4   modelViewMatrix
+  @ 128 +  4 float      smearFactor
+
+==================== DimensionalAnalog_default__varianceShadowMeshFragment
+==================== /Users/arseny/Projects/stuff/HomeViewOS17/RE/analysis/shaders/ir/DimensionalAnalog_default__varianceShadowMeshFragment.ll
+ENTRY air.fragment !{ptr @varianceShadowMeshFragment, !16, !18}
+  args: !{!19}
+    arg 0: kind=air.position name=position type=float4 loc= size= gen=
+
+==================== HomeAccessoryControlUI_default__fragmentShader
+==================== /Users/arseny/Projects/stuff/HomeViewOS17/RE/analysis/shaders/ir/HomeAccessoryControlUI_default__fragmentShader.ll
+ENTRY air.fragment !{ptr @fragmentShader, !16, !18}
+  args: !{!19, !20, !21}
+    arg 0: kind=air.fragment_input name=normalPos type=float2 loc= size= gen=generated(9normalPosDv2_f)
+    arg 1: kind=air.position name=pos type=float4 loc= size= gen=
+    arg 2: kind=air.buffer name=fragmentShaderArgs type=FragmentShaderArguments loc=0 size= gen=
+STRUCT FragmentShaderArguments size=4 field=
+  @   0 +  2 ushort     startColor
+  @   2 +  2 ushort     endColor
+
+==================== HomeAccessoryControlUI_default__vertexShader
+==================== /Users/arseny/Projects/stuff/HomeViewOS17/RE/analysis/shaders/ir/HomeAccessoryControlUI_default__vertexShader.ll
+ENTRY air.vertex !{ptr @vertexShader, !16, !19}
+  args: !{!20, !22}
+    arg 0: kind=air.buffer name=vertexArray type=Vertex loc=0 size= gen=
+    arg 1: kind=air.vertex_id name=vid type=uint loc= size= gen=
+STRUCT Vertex size=8 field=
+  @   0 +  8 float2     pos
+
+==================== IconRendering_default__clampToEdges
+==================== /Users/arseny/Projects/stuff/HomeViewOS17/RE/analysis/shaders/ir/IconRendering_default__clampToEdges.ll
+SAMPLER: @__air_sampler_state = internal addrspace(2) constant [2 x i64] [i64 34901797601020489, i64 0], align 8
+
+==================== IconRendering_default__clampedPlusL
+==================== /Users/arseny/Projects/stuff/HomeViewOS17/RE/analysis/shaders/ir/IconRendering_default__clampedPlusL.ll
+
+==================== IconRendering_default__glassHighlight
+==================== /Users/arseny/Projects/stuff/HomeViewOS17/RE/analysis/shaders/ir/IconRendering_default__glassHighlight.ll
+SAMPLER: @__air_sampler_state = internal addrspace(2) constant [2 x i64] [i64 34901797601053184, i64 0], align 8
+
+==================== IconRendering_default__glow
+==================== /Users/arseny/Projects/stuff/HomeViewOS17/RE/analysis/shaders/ir/IconRendering_default__glow.ll
+SAMPLER: @__air_sampler_state = internal addrspace(2) constant [2 x i64] [i64 34901797601053184, i64 0], align 8
+
+==================== IconRendering_default__sdfFill
+==================== /Users/arseny/Projects/stuff/HomeViewOS17/RE/analysis/shaders/ir/IconRendering_default__sdfFill.ll
+SAMPLER: @__air_sampler_state = internal addrspace(2) constant [2 x i64] [i64 34901797601053184, i64 0], align 8
+
+==================== IconRendering_default__shapeAwareGradientMask
+==================== /Users/arseny/Projects/stuff/HomeViewOS17/RE/analysis/shaders/ir/IconRendering_default__shapeAwareGradientMask.ll
+SAMPLER: @__air_sampler_state = internal addrspace(2) constant [2 x i64] [i64 34901797601053184, i64 0], align 8
+
+==================== IconRendering_default__simplifiedShapeAwareGradientMask
+==================== /Users/arseny/Projects/stuff/HomeViewOS17/RE/analysis/shaders/ir/IconRendering_default__simplifiedShapeAwareGradientMask.ll
+SAMPLER: @__air_sampler_state = internal addrspace(2) constant [2 x i64] [i64 34901797601053184, i64 0], align 8
+
+==================== MaterialTimeKit_default__glassMaterialEmboss
+==================== /Users/arseny/Projects/stuff/HomeViewOS17/RE/analysis/shaders/ir/MaterialTimeKit_default__glassMaterialEmboss.ll
+SAMPLER: @__air_sampler_state = internal addrspace(2) constant [2 x i64] [i64 34901797601020489, i64 0], align 8
+
+==================== MaterialTimeKit_default__glassMaterialSheen
+==================== /Users/arseny/Projects/stuff/HomeViewOS17/RE/analysis/shaders/ir/MaterialTimeKit_default__glassMaterialSheen.ll
+
+==================== MaterialTimeKit_default__glassMaterialSheenGradient
+==================== /Users/arseny/Projects/stuff/HomeViewOS17/RE/analysis/shaders/ir/MaterialTimeKit_default__glassMaterialSheenGradient.ll
+
+==================== MaterialTimeKit_default__specularEdgeHightlightBoxSearch
+==================== /Users/arseny/Projects/stuff/HomeViewOS17/RE/analysis/shaders/ir/MaterialTimeKit_default__specularEdgeHightlightBoxSearch.ll
+SAMPLER: @__air_sampler_state = internal addrspace(2) constant [2 x i64] [i64 34901797601020489, i64 0], align 8
+
+==================== QuartzCore_default__alpha_smooth_threshold_lpf
+==================== /Users/arseny/Projects/stuff/HomeViewOS17/RE/analysis/shaders/ir/QuartzCore_default__alpha_smooth_threshold_lpf.ll
+ENTRY air.fragment !{ptr @alpha_smooth_threshold_lpf, !16, !18}
+  args: !{!19, !20, !21, !22, !24}
+    arg 0: kind=air.position name=position type=float4 loc= size= gen=
+    arg 1: kind=air.fragment_input name=texcoord0 type=float2 loc= size= gen=generated(9texcoord0Dv2_f)
+    arg 2: kind=air.texture name=texture0 type=texture2d<float, sample> loc=3 size= gen=
+    arg 3: kind=air.buffer name=u type=AlphaSmoothThresholdUniforms loc=1 size=32 gen=
+    arg 4: kind=air.buffer name=edr_scale type=float loc=6 size=4 gen=
+SAMPLER: @__air_sampler_state.2 = internal addrspace(2) constant [2 x i64] [i64 34901797601020489, i64 0], align 8
+STRUCT AlphaSmoothThresholdUniforms size=32 field=
+  @   0 + 16 float4     params
+  @  16 + 16 float4     color
+
+==================== QuartzCore_default__brim_init_lpf
+==================== /Users/arseny/Projects/stuff/HomeViewOS17/RE/analysis/shaders/ir/QuartzCore_default__brim_init_lpf.ll
+ENTRY air.fragment !{ptr @brim_init_lpf, !16, !18}
+  args: !{!19, !20, !21, !22, !23}
+    arg 0: kind=air.position name=position type=float4 loc= size= gen=
+    arg 1: kind=air.fragment_input name=color type=float4 loc= size= gen=generated(5colorDv4_f)
+    arg 2: kind=air.fragment_input name=texcoord0_0 type=float2 loc= size= gen=generated(11texcoord0_0Dv2_f)
+    arg 3: kind=air.texture name=surf type=texture2d<float, sample> loc=3 size= gen=
+    arg 4: kind=air.buffer name=u type=BrimInitUniforms loc=1 size=4 gen=
+SAMPLER: @__air_sampler_state.3 = internal addrspace(2) constant [2 x i64] [i64 34901797601017856, i64 0], align 8
+STRUCT BrimInitUniforms size=4 field=
+  @   0 +  4 float      alpha_threshold
+
+==================== QuartzCore_default__brim_jump_lpf
+==================== /Users/arseny/Projects/stuff/HomeViewOS17/RE/analysis/shaders/ir/QuartzCore_default__brim_jump_lpf.ll
+ENTRY air.fragment !{ptr @brim_jump_lpf, !16, !18}
+  args: !{!19, !20, !21, !22, !23, !24}
+    arg 0: kind=air.position name=position type=float4 loc= size= gen=
+    arg 1: kind=air.fragment_input name=texcoord0 type=float2 loc= size= gen=generated(9texcoord0Dv2_f)
+    arg 2: kind=air.fragment_input name=texcoord1 type=float2 loc= size= gen=generated(9texcoord1Dv2_f)
+    arg 3: kind=air.texture name=dist_surf type=texture2d<uint, sample> loc=3 size= gen=
+    arg 4: kind=air.texture name=img_surf type=texture2d<float, sample> loc=4 size= gen=
+    arg 5: kind=air.buffer name=u type=BrimJumpUniforms loc=1 size=12 gen=
+SAMPLER: @__air_sampler_state.3 = internal addrspace(2) constant [2 x i64] [i64 34901797601017856, i64 0], align 8
+STRUCT BrimJumpUniforms size=12 field=
+  @   0 +  4 float      jump_dist
+  @   4 +  4 float      offset
+  @   8 +  4 float      alpha_threshold
+
+==================== QuartzCore_default__brim_outline_lpf
+==================== /Users/arseny/Projects/stuff/HomeViewOS17/RE/analysis/shaders/ir/QuartzCore_default__brim_outline_lpf.ll
+ENTRY air.fragment !{ptr @brim_outline_lpf, !16, !19}
+  args: !{!20, !21, !22, !23, !24, !25, !27}
+    arg 0: kind=air.position name=position type=float4 loc= size= gen=
+    arg 1: kind=air.fragment_input name=texcoord0 type=float2 loc= size= gen=generated(9texcoord0Dv2_f)
+    arg 2: kind=air.fragment_input name=texcoord1 type=float2 loc= size= gen=generated(9texcoord1Dv2_f)
+    arg 3: kind=air.texture name=dist_surf type=texture2d<uint, sample> loc=3 size= gen=
+    arg 4: kind=air.texture name=img_surf type=texture2d<float, sample> loc=4 size= gen=
+    arg 5: kind=air.buffer name=u type=BrimOutlineUniforms loc=1 size=64 gen=
+    arg 6: kind=air.buffer name=edr_scale type=float loc=6 size=4 gen=
+SAMPLER: @__air_sampler_state.3 = internal addrspace(2) constant [2 x i64] [i64 34901797601017856, i64 0], align 8
+STRUCT BrimOutlineUniforms size=64 field=
+  @   0 + 16 float4     rim_color
+  @  16 + 16 float4     border_color
+  @  32 +  4 float      rim_width
+  @  36 +  4 float      border_width
+  @  40 +  4 float      rim_soft
+  @  44 +  4 float      border_soft
+  @  48 +  4 float      alpha_threshold
+  @  52 +  4 float      offset
+
+==================== QuartzCore_default__chromatic_aberration_lpf
+==================== /Users/arseny/Projects/stuff/HomeViewOS17/RE/analysis/shaders/ir/QuartzCore_default__chromatic_aberration_lpf.ll
+ENTRY air.fragment !{ptr @chromatic_aberration_lpf, !16, !18}
+  args: !{!19, !20, !21, !22, !23}
+    arg 0: kind=air.position name=position type=float4 loc= size= gen=
+    arg 1: kind=air.fragment_input name=color type=float4 loc= size= gen=generated(5colorDv4_f)
+    arg 2: kind=air.fragment_input name=texcoord0_0 type=float2 loc= size= gen=generated(11texcoord0_0Dv2_f)
+    arg 3: kind=air.texture name=surf type=texture2d<float, sample> loc=3 size= gen=
+    arg 4: kind=air.buffer name=u type=ChromaticAberrationUniforms loc=1 size=40 gen=
+SAMPLER: @__air_sampler_state.2 = internal addrspace(2) constant [2 x i64] [i64 34901797601020489, i64 0], align 8
+STRUCT ChromaticAberrationUniforms size=40 field=
+  @   0 +  8 float2     r_offset
+  @   8 +  8 float2     g_offset
+  @  16 +  8 float2     b_offset
+  @  24 +  8 float2     uv_min
+  @  32 +  8 float2     uv_max
+
+==================== QuartzCore_default__chromatic_aberration_lph
+==================== /Users/arseny/Projects/stuff/HomeViewOS17/RE/analysis/shaders/ir/QuartzCore_default__chromatic_aberration_lph.ll
+ENTRY air.fragment !{ptr @chromatic_aberration_lph, !16, !18}
+  args: !{!19, !20, !21, !22, !23}
+    arg 0: kind=air.position name=position type=float4 loc= size= gen=
+    arg 1: kind=air.fragment_input name=color type=half4 loc= size= gen=generated(5colorDv4_Dh)
+    arg 2: kind=air.fragment_input name=texcoord0_0 type=float2 loc= size= gen=generated(11texcoord0_0Dv2_f)
+    arg 3: kind=air.texture name=surf type=texture2d<half, sample> loc=3 size= gen=
+    arg 4: kind=air.buffer name=u type=ChromaticAberrationUniforms loc=1 size=32 gen=
+SAMPLER: @__air_sampler_state.2 = internal addrspace(2) constant [2 x i64] [i64 34901797601020489, i64 0], align 8
+STRUCT ChromaticAberrationUniforms size=32 field=
+  @   0 +  4 half2      r_offset
+  @   4 +  4 half2      g_offset
+  @   8 +  4 half2      b_offset
+  @  16 +  8 float2     uv_min
+  @  24 +  8 float2     uv_max
+
+==================== QuartzCore_default__chromatic_aberration_map_lpf
+==================== /Users/arseny/Projects/stuff/HomeViewOS17/RE/analysis/shaders/ir/QuartzCore_default__chromatic_aberration_map_lpf.ll
+ENTRY air.fragment !{ptr @chromatic_aberration_map_lpf, !16, !18}
+  args: !{!19, !20, !21, !22, !23, !24, !26}
+    arg 0: kind=air.position name=position type=float4 loc= size= gen=
+    arg 1: kind=air.fragment_input name=texcoord0 type=float2 loc= size= gen=generated(9texcoord0Dv2_f)
+    arg 2: kind=air.fragment_input name=texcoord1 type=float2 loc= size= gen=generated(9texcoord1Dv2_f)
+    arg 3: kind=air.texture name=source_texture type=texture2d<float, sample> loc=3 size= gen=
+    arg 4: kind=air.texture name=mask_texture type=texture2d<float, sample> loc=4 size= gen=
+    arg 5: kind=air.buffer name=u type=DisplacementMapUniforms loc=1 size=32 gen=
+    arg 6: kind=air.buffer name=edr_scale type=float loc=6 size=4 gen=
+SAMPLER: @__air_sampler_state.1 = internal addrspace(2) constant [2 x i64] [i64 34901797601028681, i64 0], align 8
+STRUCT DisplacementMapUniforms size=32 field=
+  @   0 + 16 float4     mat
+  @  16 +  8 float2     clamp
+  @  24 +  8 float2     offset
+
+==================== QuartzCore_default__chromatic_aberration_map_lph
+==================== /Users/arseny/Projects/stuff/HomeViewOS17/RE/analysis/shaders/ir/QuartzCore_default__chromatic_aberration_map_lph.ll
+ENTRY air.fragment !{ptr @chromatic_aberration_map_lph, !16, !18}
+  args: !{!19, !20, !21, !22, !23, !24, !26}
+    arg 0: kind=air.position name=position type=float4 loc= size= gen=
+    arg 1: kind=air.fragment_input name=texcoord0 type=float2 loc= size= gen=generated(9texcoord0Dv2_f)
+    arg 2: kind=air.fragment_input name=texcoord1 type=float2 loc= size= gen=generated(9texcoord1Dv2_f)
+    arg 3: kind=air.texture name=source_texture type=texture2d<half, sample> loc=3 size= gen=
+    arg 4: kind=air.texture name=mask_texture type=texture2d<half, sample> loc=4 size= gen=
+    arg 5: kind=air.buffer name=u type=DisplacementMapUniforms loc=1 size=32 gen=
+    arg 6: kind=air.buffer name=edr_scale type=half loc=6 size=2 gen=
+SAMPLER: @__air_sampler_state.1 = internal addrspace(2) constant [2 x i64] [i64 34901797601028681, i64 0], align 8
+STRUCT DisplacementMapUniforms size=32 field=
+  @   0 + 16 float4     mat
+  @  16 +  8 float2     clamp
+  @  24 +  8 float2     offset
+
+==================== QuartzCore_default__compute_simd_blur_11
+==================== /Users/arseny/Projects/stuff/HomeViewOS17/RE/analysis/shaders/ir/QuartzCore_default__compute_simd_blur_11.ll
+ENTRY air.kernel !{ptr @compute_simd_blur_11, !16, !17}
+  args: !{!18, !20, !21, !22, !24, !25, !26, !27, !28, !29}
+    arg 0: kind=air.imageblock name=block type=imageblock<ComputeColorData, layout_explicit> loc= size= gen=
+    arg 1: kind=air.texture name=in_tex type=texture2d<half, read> loc=0 size= gen=
+    arg 2: kind=air.texture name=out_tex type=texture2d<half, write> loc=1 size= gen=
+    arg 3: kind=air.buffer name=uniforms type=CA::OGL::Metal::ComputeSIMDBlurUniforms loc=0 size=20 gen=
+    arg 4: kind=air.buffer name=weights type=half loc=1 size= gen=
+    arg 5: kind=air.thread_position_in_grid name=gid type=ushort2 loc= size= gen=
+    arg 6: kind=air.thread_position_in_threadgroup name=tid type=ushort2 loc= size= gen=
+    arg 7: kind=air.threadgroup_position_in_grid name=group_pos type=ushort2 loc= size= gen=
+    arg 8: kind=air.thread_index_in_simdgroup name=simd_lane type=ushort loc= size= gen=
+    arg 9: kind=air.simdgroup_index_in_threadgroup name=simd_group type=ushort loc= size= gen=
+STRUCT imageblock<ComputeColorData, layout_explicit> size=8 field=air.arg_name
+  @   0 +  8 half4      data
+STRUCT CA::OGL::Metal::ComputeSIMDBlurUniforms size=20 field=
+  @   0 +  4 ushort2    src_offset
+  @   4 +  4 ushort2    dst_offset
+  @   8 +  4 ushort2    fill_offset
+  @  12 +  4 ushort2    group_size
+  @  16 +  2 ushort     horizontal
+  @  18 +  2 half       edr_scale
+
+==================== QuartzCore_default__displacement_map_lpf
+==================== /Users/arseny/Projects/stuff/HomeViewOS17/RE/analysis/shaders/ir/QuartzCore_default__displacement_map_lpf.ll
+ENTRY air.fragment !{ptr @displacement_map_lpf, !16, !18}
+  args: !{!19, !20, !21, !22, !23, !24, !26}
+    arg 0: kind=air.position name=position type=float4 loc= size= gen=
+    arg 1: kind=air.fragment_input name=texcoord0 type=float2 loc= size= gen=generated(9texcoord0Dv2_f)
+    arg 2: kind=air.fragment_input name=texcoord1 type=float2 loc= size= gen=generated(9texcoord1Dv2_f)
+    arg 3: kind=air.texture name=source_texture type=texture2d<float, sample> loc=3 size= gen=
+    arg 4: kind=air.texture name=mask_texture type=texture2d<float, sample> loc=4 size= gen=
+    arg 5: kind=air.buffer name=u type=DisplacementMapUniforms loc=1 size=32 gen=
+    arg 6: kind=air.buffer name=edr_scale type=float loc=6 size=4 gen=
+SAMPLER: @__air_sampler_state.1 = internal addrspace(2) constant [2 x i64] [i64 34901797601028681, i64 0], align 8
+STRUCT DisplacementMapUniforms size=32 field=
+  @   0 + 16 float4     mat
+  @  16 +  8 float2     clamp
+  @  24 +  8 float2     offset
+
+==================== QuartzCore_default__downsample_4_frag_lpf
+==================== /Users/arseny/Projects/stuff/HomeViewOS17/RE/analysis/shaders/ir/QuartzCore_default__downsample_4_frag_lpf.ll
+ENTRY air.fragment !{ptr @downsample_4_frag_lpf, !16, !18}
+  args: !{!19, !20, !21, !22, !23, !25}
+    arg 0: kind=air.position name=position type=float4 loc= size= gen=
+    arg 1: kind=air.fragment_input name=texcoord0 type=float2 loc= size= gen=generated(9texcoord0Dv2_f)
+    arg 2: kind=air.texture name=texture0 type=texture2d<float, sample> loc=3 size= gen=
+    arg 3: kind=air.sampler name=sampler0 type=sampler loc=0 size= gen=
+    arg 4: kind=air.buffer name=u type=DownsampleBlurUniforms loc=1 size=96 gen=
+    arg 5: kind=air.buffer name=edr_scale type=float loc=6 size=4 gen=
+STRUCT DownsampleBlurUniforms size=96 field=
+  @   0 +  8 float2     offset
+  @  64 + 16 float4     weight
+
+==================== QuartzCore_default__downsample_6_frag_lpf
+==================== /Users/arseny/Projects/stuff/HomeViewOS17/RE/analysis/shaders/ir/QuartzCore_default__downsample_6_frag_lpf.ll
+ENTRY air.fragment !{ptr @downsample_6_frag_lpf, !16, !18}
+  args: !{!19, !20, !21, !22, !23, !25}
+    arg 0: kind=air.position name=position type=float4 loc= size= gen=
+    arg 1: kind=air.fragment_input name=texcoord0 type=float2 loc= size= gen=generated(9texcoord0Dv2_f)
+    arg 2: kind=air.texture name=texture0 type=texture2d<float, sample> loc=3 size= gen=
+    arg 3: kind=air.sampler name=sampler0 type=sampler loc=0 size= gen=
+    arg 4: kind=air.buffer name=u type=DownsampleBlurUniforms loc=1 size=96 gen=
+    arg 5: kind=air.buffer name=edr_scale type=float loc=6 size=4 gen=
+STRUCT DownsampleBlurUniforms size=96 field=
+  @   0 +  8 float2     offset
+  @  64 + 16 float4     weight
+
+==================== QuartzCore_default__downsample_8_frag_lpf
+==================== /Users/arseny/Projects/stuff/HomeViewOS17/RE/analysis/shaders/ir/QuartzCore_default__downsample_8_frag_lpf.ll
+ENTRY air.fragment !{ptr @downsample_8_frag_lpf, !16, !18}
+  args: !{!19, !20, !21, !22, !23, !25}
+    arg 0: kind=air.position name=position type=float4 loc= size= gen=
+    arg 1: kind=air.fragment_input name=texcoord0 type=float2 loc= size= gen=generated(9texcoord0Dv2_f)
+    arg 2: kind=air.texture name=texture0 type=texture2d<float, sample> loc=3 size= gen=
+    arg 3: kind=air.sampler name=sampler0 type=sampler loc=0 size= gen=
+    arg 4: kind=air.buffer name=u type=DownsampleBlurUniforms loc=1 size=96 gen=
+    arg 5: kind=air.buffer name=edr_scale type=float loc=6 size=4 gen=
+STRUCT DownsampleBlurUniforms size=96 field=
+  @   0 +  8 float2     offset
+  @  64 + 16 float4     weight
+
+==================== QuartzCore_default__downsample_blur_2_compute
+==================== /Users/arseny/Projects/stuff/HomeViewOS17/RE/analysis/shaders/ir/QuartzCore_default__downsample_blur_2_compute.ll
+ENTRY air.kernel !{ptr @downsample_blur_2_compute, !16, !17}
+  args: !{!18, !20, !21, !22, !24, !25, !26}
+    arg 0: kind=air.imageblock name=block type=imageblock<ComputeColorData, layout_explicit> loc= size= gen=
+    arg 1: kind=air.texture name=textureIn type=texture2d<half, sample> loc=0 size= gen=
+    arg 2: kind=air.texture name=textureOut type=texture2d<half, write> loc=1 size= gen=
+    arg 3: kind=air.buffer name=u type=CA::OGL::Metal::ComputeBlurUniforms loc=0 size=192 gen=
+    arg 4: kind=air.thread_position_in_grid name=gid type=ushort2 loc= size= gen=
+    arg 5: kind=air.thread_position_in_threadgroup name=tid type=ushort2 loc= size= gen=
+    arg 6: kind=air.threadgroup_position_in_grid name=tgPos type=ushort2 loc= size= gen=
+SAMPLER: @__air_sampler_state.5 = internal addrspace(2) constant [2 x i64] [i64 34901797601053257, i64 0], align 8
+STRUCT imageblock<ComputeColorData, layout_explicit> size=8 field=air.arg_name
+  @   0 +  8 half4      data
+STRUCT CA::OGL::Metal::ComputeBlurUniforms size=192 field=
+  @   0 +  8 float2     offset
+  @  64 + 16 float4     weight
+  @  96 +  4 int        tg_bounds
+  @ 112 +  4 ushort2    group_size
+  @ 116 +  2 half       divide
+  @ 118 +  2 half       edr_scale
+  @ 120 +  8 float2     dst_vertex_to_tex_scale
+  @ 128 +  8 float2     dst_vertex_to_tex_offset
+  @ 144 + 16 float4     tex_mat
+  @ 160 +  8 float2     src_size
+  @ 168 +  4 int        tg_offset_x
+  @ 172 +  4 int        tg_offset_y
+  @ 176 +  1 bool       clamp_edges
+  @ 180 +  4 uint       blend_function
+
+==================== QuartzCore_default__downsample_blur_2_frag_lpf
+==================== /Users/arseny/Projects/stuff/HomeViewOS17/RE/analysis/shaders/ir/QuartzCore_default__downsample_blur_2_frag_lpf.ll
+ENTRY air.fragment !{ptr @downsample_blur_2_frag_lpf, !16, !18}
+  args: !{!19, !20, !21, !22, !23, !25}
+    arg 0: kind=air.position name=position type=float4 loc= size= gen=
+    arg 1: kind=air.fragment_input name=texcoord0 type=float2 loc= size= gen=generated(9texcoord0Dv2_f)
+    arg 2: kind=air.texture name=texture0 type=texture2d<float, sample> loc=3 size= gen=
+    arg 3: kind=air.sampler name=sampler0 type=sampler loc=0 size= gen=
+    arg 4: kind=air.buffer name=u type=DownsampleBlurUniforms loc=1 size=96 gen=
+    arg 5: kind=air.buffer name=edr_scale type=float loc=6 size=4 gen=
+STRUCT DownsampleBlurUniforms size=96 field=
+  @   0 +  8 float2     offset
+  @  64 + 16 float4     weight
+
+==================== QuartzCore_default__downsample_blur_4_compute
+==================== /Users/arseny/Projects/stuff/HomeViewOS17/RE/analysis/shaders/ir/QuartzCore_default__downsample_blur_4_compute.ll
+ENTRY air.kernel !{ptr @downsample_blur_4_compute, !16, !17}
+  args: !{!18, !20, !21, !22, !24, !25, !26}
+    arg 0: kind=air.imageblock name=block type=imageblock<ComputeColorData, layout_explicit> loc= size= gen=
+    arg 1: kind=air.texture name=textureIn type=texture2d<half, sample> loc=0 size= gen=
+    arg 2: kind=air.texture name=textureOut type=texture2d<half, write> loc=1 size= gen=
+    arg 3: kind=air.buffer name=u type=CA::OGL::Metal::ComputeBlurUniforms loc=0 size=192 gen=
+    arg 4: kind=air.thread_position_in_grid name=gid type=ushort2 loc= size= gen=
+    arg 5: kind=air.thread_position_in_threadgroup name=tid type=ushort2 loc= size= gen=
+    arg 6: kind=air.threadgroup_position_in_grid name=tgPos type=ushort2 loc= size= gen=
+SAMPLER: @__air_sampler_state.5 = internal addrspace(2) constant [2 x i64] [i64 34901797601053257, i64 0], align 8
+STRUCT imageblock<ComputeColorData, layout_explicit> size=8 field=air.arg_name
+  @   0 +  8 half4      data
+STRUCT CA::OGL::Metal::ComputeBlurUniforms size=192 field=
+  @   0 +  8 float2     offset
+  @  64 + 16 float4     weight
+  @  96 +  4 int        tg_bounds
+  @ 112 +  4 ushort2    group_size
+  @ 116 +  2 half       divide
+  @ 118 +  2 half       edr_scale
+  @ 120 +  8 float2     dst_vertex_to_tex_scale
+  @ 128 +  8 float2     dst_vertex_to_tex_offset
+  @ 144 + 16 float4     tex_mat
+  @ 160 +  8 float2     src_size
+  @ 168 +  4 int        tg_offset_x
+  @ 172 +  4 int        tg_offset_y
+  @ 176 +  1 bool       clamp_edges
+  @ 180 +  4 uint       blend_function
+
+==================== QuartzCore_default__downsample_blur_4_frag_lpf
+==================== /Users/arseny/Projects/stuff/HomeViewOS17/RE/analysis/shaders/ir/QuartzCore_default__downsample_blur_4_frag_lpf.ll
+ENTRY air.fragment !{ptr @downsample_blur_4_frag_lpf, !16, !18}
+  args: !{!19, !20, !21, !22, !23, !25}
+    arg 0: kind=air.position name=position type=float4 loc= size= gen=
+    arg 1: kind=air.fragment_input name=texcoord0 type=float2 loc= size= gen=generated(9texcoord0Dv2_f)
+    arg 2: kind=air.texture name=texture0 type=texture2d<float, sample> loc=3 size= gen=
+    arg 3: kind=air.sampler name=sampler0 type=sampler loc=0 size= gen=
+    arg 4: kind=air.buffer name=u type=DownsampleBlurUniforms loc=1 size=96 gen=
+    arg 5: kind=air.buffer name=edr_scale type=float loc=6 size=4 gen=
+STRUCT DownsampleBlurUniforms size=96 field=
+  @   0 +  8 float2     offset
+  @  64 + 16 float4     weight
+
+==================== QuartzCore_default__glass_background_all_lpf
+==================== /Users/arseny/Projects/stuff/HomeViewOS17/RE/analysis/shaders/ir/QuartzCore_default__glass_background_all_lpf.ll
+ENTRY air.fragment !{ptr @glass_background_all_lpf, !16, !18}
+  args: !{!19, !20, !21, !22, !23, !24, !26, !28}
+    arg 0: kind=air.position name=position type=float4 loc= size= gen=
+    arg 1: kind=air.fragment_input name=texcoord0 type=float2 loc= size= gen=generated(9texcoord0Dv2_f)
+    arg 2: kind=air.fragment_input name=texcoord1 type=float2 loc= size= gen=generated(9texcoord1Dv2_f)
+    arg 3: kind=air.texture name=source_texture type=texture2d<float, sample> loc=3 size= gen=
+    arg 4: kind=air.texture name=sdf_texture type=texture2d<float, sample> loc=4 size= gen=
+    arg 5: kind=air.buffer name=u type=GlassBackgroundUniforms loc=1 size=320 gen=
+    arg 6: kind=air.buffer name=u_ext type=GlassBackgroundUniformsExt loc=9 size=28 gen=
+    arg 7: kind=air.buffer name=edr_scale type=float loc=6 size=4 gen=
+SAMPLER: @__air_sampler_state.4 = internal addrspace(2) constant [2 x i64] [i64 34901797601036873, i64 0], align 8
+SAMPLER: @__air_sampler_state.1 = internal addrspace(2) constant [2 x i64] [i64 34901797601028681, i64 0], align 8
+STRUCT GlassBackgroundUniforms size=320 field=
+  @   0 + 16 float4     displacement_mat
+  @  16 +  4 float      inner_refraction_amount
+  @  20 +  4 float      inner_refraction_inv_height
+  @  24 +  4 float      outer_refraction_amount
+  @  28 +  4 float      outer_refraction_inv_height
+  @  32 +  4 float      refraction_threshold0
+  @  36 +  4 float      refraction_threshold1
+  @  40 +  4 float      blur_radius
+  @  44 +  4 float      edge_bleed_blur_radius
+  @  48 +  4 float      edge_bleed_amount
+  @  52 +  4 float      edge_bleed_inv_height
+  @  56 +  4 float      shadow_amount
+  @  60 +  4 float      shadow_inv_height
+  @  64 +  8 float2     shadow_offset
+  @  72 +  4 float      shadow_blur_radius
+  @  76 +  4 float      shadow_inv_radius
+  @  80 +  8 half4      face_cm0
+  @  88 +  8 half4      face_cm1
+  @  96 +  8 half4      face_cm2
+  @ 104 +  8 half4      bleed_cm0
+  @ 112 +  8 half4      bleed_cm1
+  @ 120 +  8 half4      bleed_cm2
+  @ 128 +  8 half4      shadow_cm0
+  @ 136 +  8 half4      shadow_cm1
+  @ 144 +  8 half4      shadow_cm2
+  @ 152 +  4 float      shadow_contribution
+  @ 156 +  4 float      shadow_face_opacity
+  @ 160 +  4 float      blur_alpha0
+  @ 164 +  4 float      blur_alpha1
+  @ 168 +  4 float      blur_alpha2
+  @ 172 +  4 float      blur_alpha3
+  @ 176 +  4 float      blur_dist0
+  @ 180 +  4 float      blur_dist1
+  @ 184 +  4 float      blur_dist2
+  @ 188 +  4 float      blur_dist3
+  @ 192 +  4 float      edge_bleed_dist0
+  @ 196 +  4 float      edge_bleed_dist1
+  @ 200 +  4 float      edge_bleed_opacity
+  @ 204 +  4 float      face_opacity
+  @ 208 +  8 float2     bleed_darken
+  @ 216 +  4 float      shadow_dist_offset
+  @ 220 +  4 float      shadow_opacity
+  @ 224 +  4 float      refraction_opacity
+  @ 228 +  4 float      holding_tone_opacity
+  @ 232 +  4 float      sdr_shadow_dist0
+  @ 236 +  4 float      sdr_shadow_inv
+  @ 240 +  8 float2     ring_shadow_offset
+  @ 248 +  4 float      ring_shadow_stroke_width
+  @ 252 +  4 float      ring_shadow_radius
+  @ 256 +  4 float      ring_shadow_opacity
+  @ 260 +  4 float      ring_shadow_mask
+  @ 264 +  8 float2     key_fill_highlight_dir
+  @ 272 +  4 float      key_fill_highlight_height
+  @ 276 +  4 float      key_fill_highlight_spread
+  @ 280 +  4 float      key_fill_highlight_amount
+  @ 284 +  4 float      key_fill_highlight_effect_offset
+  @ 288 +  4 float      key_fill_highlight_color_bias
+  @ 292 +  4 float      blur_fill_blur_radius
+  @ 296 +  4 float      blur_fill_lighten_opacity
+  @ 300 +  4 float      blur_fill_darken_opacity
+  @ 304 +  4 float      blur_fill_normal_opacity
+  @ 308 +  4 float      aberration_amount
+  @ 312 +  8 float2     aberration_dir
+STRUCT GlassBackgroundUniformsExt size=28 field=
+  @   0 +  4 float      inv_aberration_height
+  @   4 +  4 float      aberration_offset
+  @   8 +  4 float      sdr_white_value
+  @  12 +  4 float      clamp_limit
+  @  16 +  4 float      face_color_matrix_max_luma_complement
+  @  20 +  1 bool       preserve_hue
+  @  21 +  1 bool       blur_fill_enabled
+  @  22 +  1 bool       stroke_mode
+  @  23 +  1 bool       highlight_extension
+  @  24 +  1 bool       wants_highlight_bias_correction
+
+==================== QuartzCore_default__glass_background_c_lpf
+==================== /Users/arseny/Projects/stuff/HomeViewOS17/RE/analysis/shaders/ir/QuartzCore_default__glass_background_c_lpf.ll
+ENTRY air.fragment !{ptr @glass_background_c_lpf, !16, !18}
+  args: !{!19, !20, !21, !22, !23, !24, !26, !28}
+    arg 0: kind=air.position name=position type=float4 loc= size= gen=
+    arg 1: kind=air.fragment_input name=texcoord0 type=float2 loc= size= gen=generated(9texcoord0Dv2_f)
+    arg 2: kind=air.fragment_input name=texcoord1 type=float2 loc= size= gen=generated(9texcoord1Dv2_f)
+    arg 3: kind=air.texture name=source_texture type=texture2d<float, sample> loc=3 size= gen=
+    arg 4: kind=air.texture name=sdf_texture type=texture2d<float, sample> loc=4 size= gen=
+    arg 5: kind=air.buffer name=u type=GlassBackgroundUniforms loc=1 size=320 gen=
+    arg 6: kind=air.buffer name=u_ext type=GlassBackgroundUniformsExt loc=9 size=28 gen=
+    arg 7: kind=air.buffer name=edr_scale type=float loc=6 size=4 gen=
+SAMPLER: @__air_sampler_state.4 = internal addrspace(2) constant [2 x i64] [i64 34901797601036873, i64 0], align 8
+SAMPLER: @__air_sampler_state.1 = internal addrspace(2) constant [2 x i64] [i64 34901797601028681, i64 0], align 8
+STRUCT GlassBackgroundUniforms size=320 field=
+  @   0 + 16 float4     displacement_mat
+  @  16 +  4 float      inner_refraction_amount
+  @  20 +  4 float      inner_refraction_inv_height
+  @  24 +  4 float      outer_refraction_amount
+  @  28 +  4 float      outer_refraction_inv_height
+  @  32 +  4 float      refraction_threshold0
+  @  36 +  4 float      refraction_threshold1
+  @  40 +  4 float      blur_radius
+  @  44 +  4 float      edge_bleed_blur_radius
+  @  48 +  4 float      edge_bleed_amount
+  @  52 +  4 float      edge_bleed_inv_height
+  @  56 +  4 float      shadow_amount
+  @  60 +  4 float      shadow_inv_height
+  @  64 +  8 float2     shadow_offset
+  @  72 +  4 float      shadow_blur_radius
+  @  76 +  4 float      shadow_inv_radius
+  @  80 +  8 half4      face_cm0
+  @  88 +  8 half4      face_cm1
+  @  96 +  8 half4      face_cm2
+  @ 104 +  8 half4      bleed_cm0
+  @ 112 +  8 half4      bleed_cm1
+  @ 120 +  8 half4      bleed_cm2
+  @ 128 +  8 half4      shadow_cm0
+  @ 136 +  8 half4      shadow_cm1
+  @ 144 +  8 half4      shadow_cm2
+  @ 152 +  4 float      shadow_contribution
+  @ 156 +  4 float      shadow_face_opacity
+  @ 160 +  4 float      blur_alpha0
+  @ 164 +  4 float      blur_alpha1
+  @ 168 +  4 float      blur_alpha2
+  @ 172 +  4 float      blur_alpha3
+  @ 176 +  4 float      blur_dist0
+  @ 180 +  4 float      blur_dist1
+  @ 184 +  4 float      blur_dist2
+  @ 188 +  4 float      blur_dist3
+  @ 192 +  4 float      edge_bleed_dist0
+  @ 196 +  4 float      edge_bleed_dist1
+  @ 200 +  4 float      edge_bleed_opacity
+  @ 204 +  4 float      face_opacity
+  @ 208 +  8 float2     bleed_darken
+  @ 216 +  4 float      shadow_dist_offset
+  @ 220 +  4 float      shadow_opacity
+  @ 224 +  4 float      refraction_opacity
+  @ 228 +  4 float      holding_tone_opacity
+  @ 232 +  4 float      sdr_shadow_dist0
+  @ 236 +  4 float      sdr_shadow_inv
+  @ 240 +  8 float2     ring_shadow_offset
+  @ 248 +  4 float      ring_shadow_stroke_width
+  @ 252 +  4 float      ring_shadow_radius
+  @ 256 +  4 float      ring_shadow_opacity
+  @ 260 +  4 float      ring_shadow_mask
+  @ 264 +  8 float2     key_fill_highlight_dir
+  @ 272 +  4 float      key_fill_highlight_height
+  @ 276 +  4 float      key_fill_highlight_spread
+  @ 280 +  4 float      key_fill_highlight_amount
+  @ 284 +  4 float      key_fill_highlight_effect_offset
+  @ 288 +  4 float      key_fill_highlight_color_bias
+  @ 292 +  4 float      blur_fill_blur_radius
+  @ 296 +  4 float      blur_fill_lighten_opacity
+  @ 300 +  4 float      blur_fill_darken_opacity
+  @ 304 +  4 float      blur_fill_normal_opacity
+  @ 308 +  4 float      aberration_amount
+  @ 312 +  8 float2     aberration_dir
+STRUCT GlassBackgroundUniformsExt size=28 field=
+  @   0 +  4 float      inv_aberration_height
+  @   4 +  4 float      aberration_offset
+  @   8 +  4 float      sdr_white_value
+  @  12 +  4 float      clamp_limit
+  @  16 +  4 float      face_color_matrix_max_luma_complement
+  @  20 +  1 bool       preserve_hue
+  @  21 +  1 bool       blur_fill_enabled
+  @  22 +  1 bool       stroke_mode
+  @  23 +  1 bool       highlight_extension
+  @  24 +  1 bool       wants_highlight_bias_correction
+
+==================== QuartzCore_default__glass_background_ce_lpf
+==================== /Users/arseny/Projects/stuff/HomeViewOS17/RE/analysis/shaders/ir/QuartzCore_default__glass_background_ce_lpf.ll
+ENTRY air.fragment !{ptr @glass_background_ce_lpf, !16, !18}
+  args: !{!19, !20, !21, !22, !23, !24, !26, !28}
+    arg 0: kind=air.position name=position type=float4 loc= size= gen=
+    arg 1: kind=air.fragment_input name=texcoord0 type=float2 loc= size= gen=generated(9texcoord0Dv2_f)
+    arg 2: kind=air.fragment_input name=texcoord1 type=float2 loc= size= gen=generated(9texcoord1Dv2_f)
+    arg 3: kind=air.texture name=source_texture type=texture2d<float, sample> loc=3 size= gen=
+    arg 4: kind=air.texture name=sdf_texture type=texture2d<float, sample> loc=4 size= gen=
+    arg 5: kind=air.buffer name=u type=GlassBackgroundUniforms loc=1 size=320 gen=
+    arg 6: kind=air.buffer name=u_ext type=GlassBackgroundUniformsExt loc=9 size=28 gen=
+    arg 7: kind=air.buffer name=edr_scale type=float loc=6 size=4 gen=
+SAMPLER: @__air_sampler_state.4 = internal addrspace(2) constant [2 x i64] [i64 34901797601036873, i64 0], align 8
+SAMPLER: @__air_sampler_state.1 = internal addrspace(2) constant [2 x i64] [i64 34901797601028681, i64 0], align 8
+STRUCT GlassBackgroundUniforms size=320 field=
+  @   0 + 16 float4     displacement_mat
+  @  16 +  4 float      inner_refraction_amount
+  @  20 +  4 float      inner_refraction_inv_height
+  @  24 +  4 float      outer_refraction_amount
+  @  28 +  4 float      outer_refraction_inv_height
+  @  32 +  4 float      refraction_threshold0
+  @  36 +  4 float      refraction_threshold1
+  @  40 +  4 float      blur_radius
+  @  44 +  4 float      edge_bleed_blur_radius
+  @  48 +  4 float      edge_bleed_amount
+  @  52 +  4 float      edge_bleed_inv_height
+  @  56 +  4 float      shadow_amount
+  @  60 +  4 float      shadow_inv_height
+  @  64 +  8 float2     shadow_offset
+  @  72 +  4 float      shadow_blur_radius
+  @  76 +  4 float      shadow_inv_radius
+  @  80 +  8 half4      face_cm0
+  @  88 +  8 half4      face_cm1
+  @  96 +  8 half4      face_cm2
+  @ 104 +  8 half4      bleed_cm0
+  @ 112 +  8 half4      bleed_cm1
+  @ 120 +  8 half4      bleed_cm2
+  @ 128 +  8 half4      shadow_cm0
+  @ 136 +  8 half4      shadow_cm1
+  @ 144 +  8 half4      shadow_cm2
+  @ 152 +  4 float      shadow_contribution
+  @ 156 +  4 float      shadow_face_opacity
+  @ 160 +  4 float      blur_alpha0
+  @ 164 +  4 float      blur_alpha1
+  @ 168 +  4 float      blur_alpha2
+  @ 172 +  4 float      blur_alpha3
+  @ 176 +  4 float      blur_dist0
+  @ 180 +  4 float      blur_dist1
+  @ 184 +  4 float      blur_dist2
+  @ 188 +  4 float      blur_dist3
+  @ 192 +  4 float      edge_bleed_dist0
+  @ 196 +  4 float      edge_bleed_dist1
+  @ 200 +  4 float      edge_bleed_opacity
+  @ 204 +  4 float      face_opacity
+  @ 208 +  8 float2     bleed_darken
+  @ 216 +  4 float      shadow_dist_offset
+  @ 220 +  4 float      shadow_opacity
+  @ 224 +  4 float      refraction_opacity
+  @ 228 +  4 float      holding_tone_opacity
+  @ 232 +  4 float      sdr_shadow_dist0
+  @ 236 +  4 float      sdr_shadow_inv
+  @ 240 +  8 float2     ring_shadow_offset
+  @ 248 +  4 float      ring_shadow_stroke_width
+  @ 252 +  4 float      ring_shadow_radius
+  @ 256 +  4 float      ring_shadow_opacity
+  @ 260 +  4 float      ring_shadow_mask
+  @ 264 +  8 float2     key_fill_highlight_dir
+  @ 272 +  4 float      key_fill_highlight_height
+  @ 276 +  4 float      key_fill_highlight_spread
+  @ 280 +  4 float      key_fill_highlight_amount
+  @ 284 +  4 float      key_fill_highlight_effect_offset
+  @ 288 +  4 float      key_fill_highlight_color_bias
+  @ 292 +  4 float      blur_fill_blur_radius
+  @ 296 +  4 float      blur_fill_lighten_opacity
+  @ 300 +  4 float      blur_fill_darken_opacity
+  @ 304 +  4 float      blur_fill_normal_opacity
+  @ 308 +  4 float      aberration_amount
+  @ 312 +  8 float2     aberration_dir
+STRUCT GlassBackgroundUniformsExt size=28 field=
+  @   0 +  4 float      inv_aberration_height
+  @   4 +  4 float      aberration_offset
+  @   8 +  4 float      sdr_white_value
+  @  12 +  4 float      clamp_limit
+  @  16 +  4 float      face_color_matrix_max_luma_complement
+  @  20 +  1 bool       preserve_hue
+  @  21 +  1 bool       blur_fill_enabled
+  @  22 +  1 bool       stroke_mode
+  @  23 +  1 bool       highlight_extension
+  @  24 +  1 bool       wants_highlight_bias_correction
+
+==================== QuartzCore_default__glass_background_cr_lpf
+==================== /Users/arseny/Projects/stuff/HomeViewOS17/RE/analysis/shaders/ir/QuartzCore_default__glass_background_cr_lpf.ll
+ENTRY air.fragment !{ptr @glass_background_cr_lpf, !16, !18}
+  args: !{!19, !20, !21, !22, !23, !24, !26, !28}
+    arg 0: kind=air.position name=position type=float4 loc= size= gen=
+    arg 1: kind=air.fragment_input name=texcoord0 type=float2 loc= size= gen=generated(9texcoord0Dv2_f)
+    arg 2: kind=air.fragment_input name=texcoord1 type=float2 loc= size= gen=generated(9texcoord1Dv2_f)
+    arg 3: kind=air.texture name=source_texture type=texture2d<float, sample> loc=3 size= gen=
+    arg 4: kind=air.texture name=sdf_texture type=texture2d<float, sample> loc=4 size= gen=
+    arg 5: kind=air.buffer name=u type=GlassBackgroundUniforms loc=1 size=320 gen=
+    arg 6: kind=air.buffer name=u_ext type=GlassBackgroundUniformsExt loc=9 size=28 gen=
+    arg 7: kind=air.buffer name=edr_scale type=float loc=6 size=4 gen=
+SAMPLER: @__air_sampler_state.4 = internal addrspace(2) constant [2 x i64] [i64 34901797601036873, i64 0], align 8
+SAMPLER: @__air_sampler_state.1 = internal addrspace(2) constant [2 x i64] [i64 34901797601028681, i64 0], align 8
+STRUCT GlassBackgroundUniforms size=320 field=
+  @   0 + 16 float4     displacement_mat
+  @  16 +  4 float      inner_refraction_amount
+  @  20 +  4 float      inner_refraction_inv_height
+  @  24 +  4 float      outer_refraction_amount
+  @  28 +  4 float      outer_refraction_inv_height
+  @  32 +  4 float      refraction_threshold0
+  @  36 +  4 float      refraction_threshold1
+  @  40 +  4 float      blur_radius
+  @  44 +  4 float      edge_bleed_blur_radius
+  @  48 +  4 float      edge_bleed_amount
+  @  52 +  4 float      edge_bleed_inv_height
+  @  56 +  4 float      shadow_amount
+  @  60 +  4 float      shadow_inv_height
+  @  64 +  8 float2     shadow_offset
+  @  72 +  4 float      shadow_blur_radius
+  @  76 +  4 float      shadow_inv_radius
+  @  80 +  8 half4      face_cm0
+  @  88 +  8 half4      face_cm1
+  @  96 +  8 half4      face_cm2
+  @ 104 +  8 half4      bleed_cm0
+  @ 112 +  8 half4      bleed_cm1
+  @ 120 +  8 half4      bleed_cm2
+  @ 128 +  8 half4      shadow_cm0
+  @ 136 +  8 half4      shadow_cm1
+  @ 144 +  8 half4      shadow_cm2
+  @ 152 +  4 float      shadow_contribution
+  @ 156 +  4 float      shadow_face_opacity
+  @ 160 +  4 float      blur_alpha0
+  @ 164 +  4 float      blur_alpha1
+  @ 168 +  4 float      blur_alpha2
+  @ 172 +  4 float      blur_alpha3
+  @ 176 +  4 float      blur_dist0
+  @ 180 +  4 float      blur_dist1
+  @ 184 +  4 float      blur_dist2
+  @ 188 +  4 float      blur_dist3
+  @ 192 +  4 float      edge_bleed_dist0
+  @ 196 +  4 float      edge_bleed_dist1
+  @ 200 +  4 float      edge_bleed_opacity
+  @ 204 +  4 float      face_opacity
+  @ 208 +  8 float2     bleed_darken
+  @ 216 +  4 float      shadow_dist_offset
+  @ 220 +  4 float      shadow_opacity
+  @ 224 +  4 float      refraction_opacity
+  @ 228 +  4 float      holding_tone_opacity
+  @ 232 +  4 float      sdr_shadow_dist0
+  @ 236 +  4 float      sdr_shadow_inv
+  @ 240 +  8 float2     ring_shadow_offset
+  @ 248 +  4 float      ring_shadow_stroke_width
+  @ 252 +  4 float      ring_shadow_radius
+  @ 256 +  4 float      ring_shadow_opacity
+  @ 260 +  4 float      ring_shadow_mask
+  @ 264 +  8 float2     key_fill_highlight_dir
+  @ 272 +  4 float      key_fill_highlight_height
+  @ 276 +  4 float      key_fill_highlight_spread
+  @ 280 +  4 float      key_fill_highlight_amount
+  @ 284 +  4 float      key_fill_highlight_effect_offset
+  @ 288 +  4 float      key_fill_highlight_color_bias
+  @ 292 +  4 float      blur_fill_blur_radius
+  @ 296 +  4 float      blur_fill_lighten_opacity
+  @ 300 +  4 float      blur_fill_darken_opacity
+  @ 304 +  4 float      blur_fill_normal_opacity
+  @ 308 +  4 float      aberration_amount
+  @ 312 +  8 float2     aberration_dir
+STRUCT GlassBackgroundUniformsExt size=28 field=
+  @   0 +  4 float      inv_aberration_height
+  @   4 +  4 float      aberration_offset
+  @   8 +  4 float      sdr_white_value
+  @  12 +  4 float      clamp_limit
+  @  16 +  4 float      face_color_matrix_max_luma_complement
+  @  20 +  1 bool       preserve_hue
+  @  21 +  1 bool       blur_fill_enabled
+  @  22 +  1 bool       stroke_mode
+  @  23 +  1 bool       highlight_extension
+  @  24 +  1 bool       wants_highlight_bias_correction
+
+==================== QuartzCore_default__glass_background_e_lpf
+==================== /Users/arseny/Projects/stuff/HomeViewOS17/RE/analysis/shaders/ir/QuartzCore_default__glass_background_e_lpf.ll
+ENTRY air.fragment !{ptr @glass_background_e_lpf, !16, !18}
+  args: !{!19, !20, !21, !22, !23, !24, !26, !28}
+    arg 0: kind=air.position name=position type=float4 loc= size= gen=
+    arg 1: kind=air.fragment_input name=texcoord0 type=float2 loc= size= gen=generated(9texcoord0Dv2_f)
+    arg 2: kind=air.fragment_input name=texcoord1 type=float2 loc= size= gen=generated(9texcoord1Dv2_f)
+    arg 3: kind=air.texture name=source_texture type=texture2d<float, sample> loc=3 size= gen=
+    arg 4: kind=air.texture name=sdf_texture type=texture2d<float, sample> loc=4 size= gen=
+    arg 5: kind=air.buffer name=u type=GlassBackgroundUniforms loc=1 size=320 gen=
+    arg 6: kind=air.buffer name=u_ext type=GlassBackgroundUniformsExt loc=9 size=28 gen=
+    arg 7: kind=air.buffer name=edr_scale type=float loc=6 size=4 gen=
+SAMPLER: @__air_sampler_state.4 = internal addrspace(2) constant [2 x i64] [i64 34901797601036873, i64 0], align 8
+SAMPLER: @__air_sampler_state.1 = internal addrspace(2) constant [2 x i64] [i64 34901797601028681, i64 0], align 8
+STRUCT GlassBackgroundUniforms size=320 field=
+  @   0 + 16 float4     displacement_mat
+  @  16 +  4 float      inner_refraction_amount
+  @  20 +  4 float      inner_refraction_inv_height
+  @  24 +  4 float      outer_refraction_amount
+  @  28 +  4 float      outer_refraction_inv_height
+  @  32 +  4 float      refraction_threshold0
+  @  36 +  4 float      refraction_threshold1
+  @  40 +  4 float      blur_radius
+  @  44 +  4 float      edge_bleed_blur_radius
+  @  48 +  4 float      edge_bleed_amount
+  @  52 +  4 float      edge_bleed_inv_height
+  @  56 +  4 float      shadow_amount
+  @  60 +  4 float      shadow_inv_height
+  @  64 +  8 float2     shadow_offset
+  @  72 +  4 float      shadow_blur_radius
+  @  76 +  4 float      shadow_inv_radius
+  @  80 +  8 half4      face_cm0
+  @  88 +  8 half4      face_cm1
+  @  96 +  8 half4      face_cm2
+  @ 104 +  8 half4      bleed_cm0
+  @ 112 +  8 half4      bleed_cm1
+  @ 120 +  8 half4      bleed_cm2
+  @ 128 +  8 half4      shadow_cm0
+  @ 136 +  8 half4      shadow_cm1
+  @ 144 +  8 half4      shadow_cm2
+  @ 152 +  4 float      shadow_contribution
+  @ 156 +  4 float      shadow_face_opacity
+  @ 160 +  4 float      blur_alpha0
+  @ 164 +  4 float      blur_alpha1
+  @ 168 +  4 float      blur_alpha2
+  @ 172 +  4 float      blur_alpha3
+  @ 176 +  4 float      blur_dist0
+  @ 180 +  4 float      blur_dist1
+  @ 184 +  4 float      blur_dist2
+  @ 188 +  4 float      blur_dist3
+  @ 192 +  4 float      edge_bleed_dist0
+  @ 196 +  4 float      edge_bleed_dist1
+  @ 200 +  4 float      edge_bleed_opacity
+  @ 204 +  4 float      face_opacity
+  @ 208 +  8 float2     bleed_darken
+  @ 216 +  4 float      shadow_dist_offset
+  @ 220 +  4 float      shadow_opacity
+  @ 224 +  4 float      refraction_opacity
+  @ 228 +  4 float      holding_tone_opacity
+  @ 232 +  4 float      sdr_shadow_dist0
+  @ 236 +  4 float      sdr_shadow_inv
+  @ 240 +  8 float2     ring_shadow_offset
+  @ 248 +  4 float      ring_shadow_stroke_width
+  @ 252 +  4 float      ring_shadow_radius
+  @ 256 +  4 float      ring_shadow_opacity
+  @ 260 +  4 float      ring_shadow_mask
+  @ 264 +  8 float2     key_fill_highlight_dir
+  @ 272 +  4 float      key_fill_highlight_height
+  @ 276 +  4 float      key_fill_highlight_spread
+  @ 280 +  4 float      key_fill_highlight_amount
+  @ 284 +  4 float      key_fill_highlight_effect_offset
+  @ 288 +  4 float      key_fill_highlight_color_bias
+  @ 292 +  4 float      blur_fill_blur_radius
+  @ 296 +  4 float      blur_fill_lighten_opacity
+  @ 300 +  4 float      blur_fill_darken_opacity
+  @ 304 +  4 float      blur_fill_normal_opacity
+  @ 308 +  4 float      aberration_amount
+  @ 312 +  8 float2     aberration_dir
+STRUCT GlassBackgroundUniformsExt size=28 field=
+  @   0 +  4 float      inv_aberration_height
+  @   4 +  4 float      aberration_offset
+  @   8 +  4 float      sdr_white_value
+  @  12 +  4 float      clamp_limit
+  @  16 +  4 float      face_color_matrix_max_luma_complement
+  @  20 +  1 bool       preserve_hue
+  @  21 +  1 bool       blur_fill_enabled
+  @  22 +  1 bool       stroke_mode
+  @  23 +  1 bool       highlight_extension
+  @  24 +  1 bool       wants_highlight_bias_correction
+
+==================== QuartzCore_default__glass_background_minimal_lpf
+==================== /Users/arseny/Projects/stuff/HomeViewOS17/RE/analysis/shaders/ir/QuartzCore_default__glass_background_minimal_lpf.ll
+ENTRY air.fragment !{ptr @glass_background_minimal_lpf, !16, !18}
+  args: !{!19, !20, !21, !22, !23, !24, !26, !28}
+    arg 0: kind=air.position name=position type=float4 loc= size= gen=
+    arg 1: kind=air.fragment_input name=texcoord0 type=float2 loc= size= gen=generated(9texcoord0Dv2_f)
+    arg 2: kind=air.fragment_input name=texcoord1 type=float2 loc= size= gen=generated(9texcoord1Dv2_f)
+    arg 3: kind=air.texture name=source_texture type=texture2d<float, sample> loc=3 size= gen=
+    arg 4: kind=air.texture name=sdf_texture type=texture2d<float, sample> loc=4 size= gen=
+    arg 5: kind=air.buffer name=u type=GlassBackgroundUniforms loc=1 size=320 gen=
+    arg 6: kind=air.buffer name=u_ext type=GlassBackgroundUniformsExt loc=9 size=28 gen=
+    arg 7: kind=air.buffer name=edr_scale type=float loc=6 size=4 gen=
+SAMPLER: @__air_sampler_state.4 = internal addrspace(2) constant [2 x i64] [i64 34901797601036873, i64 0], align 8
+SAMPLER: @__air_sampler_state.1 = internal addrspace(2) constant [2 x i64] [i64 34901797601028681, i64 0], align 8
+STRUCT GlassBackgroundUniforms size=320 field=
+  @   0 + 16 float4     displacement_mat
+  @  16 +  4 float      inner_refraction_amount
+  @  20 +  4 float      inner_refraction_inv_height
+  @  24 +  4 float      outer_refraction_amount
+  @  28 +  4 float      outer_refraction_inv_height
+  @  32 +  4 float      refraction_threshold0
+  @  36 +  4 float      refraction_threshold1
+  @  40 +  4 float      blur_radius
+  @  44 +  4 float      edge_bleed_blur_radius
+  @  48 +  4 float      edge_bleed_amount
+  @  52 +  4 float      edge_bleed_inv_height
+  @  56 +  4 float      shadow_amount
+  @  60 +  4 float      shadow_inv_height
+  @  64 +  8 float2     shadow_offset
+  @  72 +  4 float      shadow_blur_radius
+  @  76 +  4 float      shadow_inv_radius
+  @  80 +  8 half4      face_cm0
+  @  88 +  8 half4      face_cm1
+  @  96 +  8 half4      face_cm2
+  @ 104 +  8 half4      bleed_cm0
+  @ 112 +  8 half4      bleed_cm1
+  @ 120 +  8 half4      bleed_cm2
+  @ 128 +  8 half4      shadow_cm0
+  @ 136 +  8 half4      shadow_cm1
+  @ 144 +  8 half4      shadow_cm2
+  @ 152 +  4 float      shadow_contribution
+  @ 156 +  4 float      shadow_face_opacity
+  @ 160 +  4 float      blur_alpha0
+  @ 164 +  4 float      blur_alpha1
+  @ 168 +  4 float      blur_alpha2
+  @ 172 +  4 float      blur_alpha3
+  @ 176 +  4 float      blur_dist0
+  @ 180 +  4 float      blur_dist1
+  @ 184 +  4 float      blur_dist2
+  @ 188 +  4 float      blur_dist3
+  @ 192 +  4 float      edge_bleed_dist0
+  @ 196 +  4 float      edge_bleed_dist1
+  @ 200 +  4 float      edge_bleed_opacity
+  @ 204 +  4 float      face_opacity
+  @ 208 +  8 float2     bleed_darken
+  @ 216 +  4 float      shadow_dist_offset
+  @ 220 +  4 float      shadow_opacity
+  @ 224 +  4 float      refraction_opacity
+  @ 228 +  4 float      holding_tone_opacity
+  @ 232 +  4 float      sdr_shadow_dist0
+  @ 236 +  4 float      sdr_shadow_inv
+  @ 240 +  8 float2     ring_shadow_offset
+  @ 248 +  4 float      ring_shadow_stroke_width
+  @ 252 +  4 float      ring_shadow_radius
+  @ 256 +  4 float      ring_shadow_opacity
+  @ 260 +  4 float      ring_shadow_mask
+  @ 264 +  8 float2     key_fill_highlight_dir
+  @ 272 +  4 float      key_fill_highlight_height
+  @ 276 +  4 float      key_fill_highlight_spread
+  @ 280 +  4 float      key_fill_highlight_amount
+  @ 284 +  4 float      key_fill_highlight_effect_offset
+  @ 288 +  4 float      key_fill_highlight_color_bias
+  @ 292 +  4 float      blur_fill_blur_radius
+  @ 296 +  4 float      blur_fill_lighten_opacity
+  @ 300 +  4 float      blur_fill_darken_opacity
+  @ 304 +  4 float      blur_fill_normal_opacity
+  @ 308 +  4 float      aberration_amount
+  @ 312 +  8 float2     aberration_dir
+STRUCT GlassBackgroundUniformsExt size=28 field=
+  @   0 +  4 float      inv_aberration_height
+  @   4 +  4 float      aberration_offset
+  @   8 +  4 float      sdr_white_value
+  @  12 +  4 float      clamp_limit
+  @  16 +  4 float      face_color_matrix_max_luma_complement
+  @  20 +  1 bool       preserve_hue
+  @  21 +  1 bool       blur_fill_enabled
+  @  22 +  1 bool       stroke_mode
+  @  23 +  1 bool       highlight_extension
+  @  24 +  1 bool       wants_highlight_bias_correction
+
+==================== QuartzCore_default__glass_background_r_lpf
+==================== /Users/arseny/Projects/stuff/HomeViewOS17/RE/analysis/shaders/ir/QuartzCore_default__glass_background_r_lpf.ll
+ENTRY air.fragment !{ptr @glass_background_r_lpf, !16, !18}
+  args: !{!19, !20, !21, !22, !23, !24, !26, !28}
+    arg 0: kind=air.position name=position type=float4 loc= size= gen=
+    arg 1: kind=air.fragment_input name=texcoord0 type=float2 loc= size= gen=generated(9texcoord0Dv2_f)
+    arg 2: kind=air.fragment_input name=texcoord1 type=float2 loc= size= gen=generated(9texcoord1Dv2_f)
+    arg 3: kind=air.texture name=source_texture type=texture2d<float, sample> loc=3 size= gen=
+    arg 4: kind=air.texture name=sdf_texture type=texture2d<float, sample> loc=4 size= gen=
+    arg 5: kind=air.buffer name=u type=GlassBackgroundUniforms loc=1 size=320 gen=
+    arg 6: kind=air.buffer name=u_ext type=GlassBackgroundUniformsExt loc=9 size=28 gen=
+    arg 7: kind=air.buffer name=edr_scale type=float loc=6 size=4 gen=
+SAMPLER: @__air_sampler_state.4 = internal addrspace(2) constant [2 x i64] [i64 34901797601036873, i64 0], align 8
+SAMPLER: @__air_sampler_state.1 = internal addrspace(2) constant [2 x i64] [i64 34901797601028681, i64 0], align 8
+STRUCT GlassBackgroundUniforms size=320 field=
+  @   0 + 16 float4     displacement_mat
+  @  16 +  4 float      inner_refraction_amount
+  @  20 +  4 float      inner_refraction_inv_height
+  @  24 +  4 float      outer_refraction_amount
+  @  28 +  4 float      outer_refraction_inv_height
+  @  32 +  4 float      refraction_threshold0
+  @  36 +  4 float      refraction_threshold1
+  @  40 +  4 float      blur_radius
+  @  44 +  4 float      edge_bleed_blur_radius
+  @  48 +  4 float      edge_bleed_amount
+  @  52 +  4 float      edge_bleed_inv_height
+  @  56 +  4 float      shadow_amount
+  @  60 +  4 float      shadow_inv_height
+  @  64 +  8 float2     shadow_offset
+  @  72 +  4 float      shadow_blur_radius
+  @  76 +  4 float      shadow_inv_radius
+  @  80 +  8 half4      face_cm0
+  @  88 +  8 half4      face_cm1
+  @  96 +  8 half4      face_cm2
+  @ 104 +  8 half4      bleed_cm0
+  @ 112 +  8 half4      bleed_cm1
+  @ 120 +  8 half4      bleed_cm2
+  @ 128 +  8 half4      shadow_cm0
+  @ 136 +  8 half4      shadow_cm1
+  @ 144 +  8 half4      shadow_cm2
+  @ 152 +  4 float      shadow_contribution
+  @ 156 +  4 float      shadow_face_opacity
+  @ 160 +  4 float      blur_alpha0
+  @ 164 +  4 float      blur_alpha1
+  @ 168 +  4 float      blur_alpha2
+  @ 172 +  4 float      blur_alpha3
+  @ 176 +  4 float      blur_dist0
+  @ 180 +  4 float      blur_dist1
+  @ 184 +  4 float      blur_dist2
+  @ 188 +  4 float      blur_dist3
+  @ 192 +  4 float      edge_bleed_dist0
+  @ 196 +  4 float      edge_bleed_dist1
+  @ 200 +  4 float      edge_bleed_opacity
+  @ 204 +  4 float      face_opacity
+  @ 208 +  8 float2     bleed_darken
+  @ 216 +  4 float      shadow_dist_offset
+  @ 220 +  4 float      shadow_opacity
+  @ 224 +  4 float      refraction_opacity
+  @ 228 +  4 float      holding_tone_opacity
+  @ 232 +  4 float      sdr_shadow_dist0
+  @ 236 +  4 float      sdr_shadow_inv
+  @ 240 +  8 float2     ring_shadow_offset
+  @ 248 +  4 float      ring_shadow_stroke_width
+  @ 252 +  4 float      ring_shadow_radius
+  @ 256 +  4 float      ring_shadow_opacity
+  @ 260 +  4 float      ring_shadow_mask
+  @ 264 +  8 float2     key_fill_highlight_dir
+  @ 272 +  4 float      key_fill_highlight_height
+  @ 276 +  4 float      key_fill_highlight_spread
+  @ 280 +  4 float      key_fill_highlight_amount
+  @ 284 +  4 float      key_fill_highlight_effect_offset
+  @ 288 +  4 float      key_fill_highlight_color_bias
+  @ 292 +  4 float      blur_fill_blur_radius
+  @ 296 +  4 float      blur_fill_lighten_opacity
+  @ 300 +  4 float      blur_fill_darken_opacity
+  @ 304 +  4 float      blur_fill_normal_opacity
+  @ 308 +  4 float      aberration_amount
+  @ 312 +  8 float2     aberration_dir
+STRUCT GlassBackgroundUniformsExt size=28 field=
+  @   0 +  4 float      inv_aberration_height
+  @   4 +  4 float      aberration_offset
+  @   8 +  4 float      sdr_white_value
+  @  12 +  4 float      clamp_limit
+  @  16 +  4 float      face_color_matrix_max_luma_complement
+  @  20 +  1 bool       preserve_hue
+  @  21 +  1 bool       blur_fill_enabled
+  @  22 +  1 bool       stroke_mode
+  @  23 +  1 bool       highlight_extension
+  @  24 +  1 bool       wants_highlight_bias_correction
+
+==================== QuartzCore_default__glass_background_re_lpf
+==================== /Users/arseny/Projects/stuff/HomeViewOS17/RE/analysis/shaders/ir/QuartzCore_default__glass_background_re_lpf.ll
+ENTRY air.fragment !{ptr @glass_background_re_lpf, !16, !18}
+  args: !{!19, !20, !21, !22, !23, !24, !26, !28}
+    arg 0: kind=air.position name=position type=float4 loc= size= gen=
+    arg 1: kind=air.fragment_input name=texcoord0 type=float2 loc= size= gen=generated(9texcoord0Dv2_f)
+    arg 2: kind=air.fragment_input name=texcoord1 type=float2 loc= size= gen=generated(9texcoord1Dv2_f)
+    arg 3: kind=air.texture name=source_texture type=texture2d<float, sample> loc=3 size= gen=
+    arg 4: kind=air.texture name=sdf_texture type=texture2d<float, sample> loc=4 size= gen=
+    arg 5: kind=air.buffer name=u type=GlassBackgroundUniforms loc=1 size=320 gen=
+    arg 6: kind=air.buffer name=u_ext type=GlassBackgroundUniformsExt loc=9 size=28 gen=
+    arg 7: kind=air.buffer name=edr_scale type=float loc=6 size=4 gen=
+SAMPLER: @__air_sampler_state.4 = internal addrspace(2) constant [2 x i64] [i64 34901797601036873, i64 0], align 8
+SAMPLER: @__air_sampler_state.1 = internal addrspace(2) constant [2 x i64] [i64 34901797601028681, i64 0], align 8
+STRUCT GlassBackgroundUniforms size=320 field=
+  @   0 + 16 float4     displacement_mat
+  @  16 +  4 float      inner_refraction_amount
+  @  20 +  4 float      inner_refraction_inv_height
+  @  24 +  4 float      outer_refraction_amount
+  @  28 +  4 float      outer_refraction_inv_height
+  @  32 +  4 float      refraction_threshold0
+  @  36 +  4 float      refraction_threshold1
+  @  40 +  4 float      blur_radius
+  @  44 +  4 float      edge_bleed_blur_radius
+  @  48 +  4 float      edge_bleed_amount
+  @  52 +  4 float      edge_bleed_inv_height
+  @  56 +  4 float      shadow_amount
+  @  60 +  4 float      shadow_inv_height
+  @  64 +  8 float2     shadow_offset
+  @  72 +  4 float      shadow_blur_radius
+  @  76 +  4 float      shadow_inv_radius
+  @  80 +  8 half4      face_cm0
+  @  88 +  8 half4      face_cm1
+  @  96 +  8 half4      face_cm2
+  @ 104 +  8 half4      bleed_cm0
+  @ 112 +  8 half4      bleed_cm1
+  @ 120 +  8 half4      bleed_cm2
+  @ 128 +  8 half4      shadow_cm0
+  @ 136 +  8 half4      shadow_cm1
+  @ 144 +  8 half4      shadow_cm2
+  @ 152 +  4 float      shadow_contribution
+  @ 156 +  4 float      shadow_face_opacity
+  @ 160 +  4 float      blur_alpha0
+  @ 164 +  4 float      blur_alpha1
+  @ 168 +  4 float      blur_alpha2
+  @ 172 +  4 float      blur_alpha3
+  @ 176 +  4 float      blur_dist0
+  @ 180 +  4 float      blur_dist1
+  @ 184 +  4 float      blur_dist2
+  @ 188 +  4 float      blur_dist3
+  @ 192 +  4 float      edge_bleed_dist0
+  @ 196 +  4 float      edge_bleed_dist1
+  @ 200 +  4 float      edge_bleed_opacity
+  @ 204 +  4 float      face_opacity
+  @ 208 +  8 float2     bleed_darken
+  @ 216 +  4 float      shadow_dist_offset
+  @ 220 +  4 float      shadow_opacity
+  @ 224 +  4 float      refraction_opacity
+  @ 228 +  4 float      holding_tone_opacity
+  @ 232 +  4 float      sdr_shadow_dist0
+  @ 236 +  4 float      sdr_shadow_inv
+  @ 240 +  8 float2     ring_shadow_offset
+  @ 248 +  4 float      ring_shadow_stroke_width
+  @ 252 +  4 float      ring_shadow_radius
+  @ 256 +  4 float      ring_shadow_opacity
+  @ 260 +  4 float      ring_shadow_mask
+  @ 264 +  8 float2     key_fill_highlight_dir
+  @ 272 +  4 float      key_fill_highlight_height
+  @ 276 +  4 float      key_fill_highlight_spread
+  @ 280 +  4 float      key_fill_highlight_amount
+  @ 284 +  4 float      key_fill_highlight_effect_offset
+  @ 288 +  4 float      key_fill_highlight_color_bias
+  @ 292 +  4 float      blur_fill_blur_radius
+  @ 296 +  4 float      blur_fill_lighten_opacity
+  @ 300 +  4 float      blur_fill_darken_opacity
+  @ 304 +  4 float      blur_fill_normal_opacity
+  @ 308 +  4 float      aberration_amount
+  @ 312 +  8 float2     aberration_dir
+STRUCT GlassBackgroundUniformsExt size=28 field=
+  @   0 +  4 float      inv_aberration_height
+  @   4 +  4 float      aberration_offset
+  @   8 +  4 float      sdr_white_value
+  @  12 +  4 float      clamp_limit
+  @  16 +  4 float      face_color_matrix_max_luma_complement
+  @  20 +  1 bool       preserve_hue
+  @  21 +  1 bool       blur_fill_enabled
+  @  22 +  1 bool       stroke_mode
+  @  23 +  1 bool       highlight_extension
+  @  24 +  1 bool       wants_highlight_bias_correction
+
+==================== QuartzCore_default__glass_background_sdf_all_lpf
+==================== /Users/arseny/Projects/stuff/HomeViewOS17/RE/analysis/shaders/ir/QuartzCore_default__glass_background_sdf_all_lpf.ll
+ENTRY air.fragment !{ptr @glass_background_sdf_all_lpf, !16, !18}
+  args: !{!19, !20, !21, !22, !23, !27, !29}
+    arg 0: kind=air.position name=position type=float4 loc= size= gen=
+    arg 1: kind=air.fragment_input name=sdf_uv type=float2 loc= size= gen=generated(6sdf_uvDv2_f)
+    arg 2: kind=air.fragment_input name=src_uv type=float2 loc= size= gen=generated(6src_uvDv2_f)
+    arg 3: kind=air.texture name=source_texture type=texture2d<float, sample> loc=3 size= gen=
+    arg 4: kind=air.buffer name=u type=GlassBackgroundUniformsSdf loc=1 size=368 gen=
+    arg 5: kind=air.buffer name=u_ext type=GlassBackgroundUniformsExt loc=9 size=28 gen=
+    arg 6: kind=air.buffer name=edr_scale type=float loc=6 size=4 gen=
+SAMPLER: @__air_sampler_state.4 = internal addrspace(2) constant [2 x i64] [i64 34901797601036873, i64 0], align 8
+STRUCT SdfFragmentUniforms size=48 field=sdf
+  @   0 + 16 float4     arg
+  @  16 + 16 float4     tr
+  @  32 + 16 float4     arg2
+STRUCT GlassBackgroundUniforms size=320 field=glass
+  @   0 + 16 float4     displacement_mat
+  @  16 +  4 float      inner_refraction_amount
+  @  20 +  4 float      inner_refraction_inv_height
+  @  24 +  4 float      outer_refraction_amount
+  @  28 +  4 float      outer_refraction_inv_height
+  @  32 +  4 float      refraction_threshold0
+  @  36 +  4 float      refraction_threshold1
+  @  40 +  4 float      blur_radius
+  @  44 +  4 float      edge_bleed_blur_radius
+  @  48 +  4 float      edge_bleed_amount
+  @  52 +  4 float      edge_bleed_inv_height
+  @  56 +  4 float      shadow_amount
+  @  60 +  4 float      shadow_inv_height
+  @  64 +  8 float2     shadow_offset
+  @  72 +  4 float      shadow_blur_radius
+  @  76 +  4 float      shadow_inv_radius
+  @  80 +  8 half4      face_cm0
+  @  88 +  8 half4      face_cm1
+  @  96 +  8 half4      face_cm2
+  @ 104 +  8 half4      bleed_cm0
+  @ 112 +  8 half4      bleed_cm1
+  @ 120 +  8 half4      bleed_cm2
+  @ 128 +  8 half4      shadow_cm0
+  @ 136 +  8 half4      shadow_cm1
+  @ 144 +  8 half4      shadow_cm2
+  @ 152 +  4 float      shadow_contribution
+  @ 156 +  4 float      shadow_face_opacity
+  @ 160 +  4 float      blur_alpha0
+  @ 164 +  4 float      blur_alpha1
+  @ 168 +  4 float      blur_alpha2
+  @ 172 +  4 float      blur_alpha3
+  @ 176 +  4 float      blur_dist0
+  @ 180 +  4 float      blur_dist1
+  @ 184 +  4 float      blur_dist2
+  @ 188 +  4 float      blur_dist3
+  @ 192 +  4 float      edge_bleed_dist0
+  @ 196 +  4 float      edge_bleed_dist1
+  @ 200 +  4 float      edge_bleed_opacity
+  @ 204 +  4 float      face_opacity
+  @ 208 +  8 float2     bleed_darken
+  @ 216 +  4 float      shadow_dist_offset
+  @ 220 +  4 float      shadow_opacity
+  @ 224 +  4 float      refraction_opacity
+  @ 228 +  4 float      holding_tone_opacity
+  @ 232 +  4 float      sdr_shadow_dist0
+  @ 236 +  4 float      sdr_shadow_inv
+  @ 240 +  8 float2     ring_shadow_offset
+  @ 248 +  4 float      ring_shadow_stroke_width
+  @ 252 +  4 float      ring_shadow_radius
+  @ 256 +  4 float      ring_shadow_opacity
+  @ 260 +  4 float      ring_shadow_mask
+  @ 264 +  8 float2     key_fill_highlight_dir
+  @ 272 +  4 float      key_fill_highlight_height
+  @ 276 +  4 float      key_fill_highlight_spread
+  @ 280 +  4 float      key_fill_highlight_amount
+  @ 284 +  4 float      key_fill_highlight_effect_offset
+  @ 288 +  4 float      key_fill_highlight_color_bias
+  @ 292 +  4 float      blur_fill_blur_radius
+  @ 296 +  4 float      blur_fill_lighten_opacity
+  @ 300 +  4 float      blur_fill_darken_opacity
+  @ 304 +  4 float      blur_fill_normal_opacity
+  @ 308 +  4 float      aberration_amount
+  @ 312 +  8 float2     aberration_dir
+STRUCT GlassBackgroundUniformsExt size=28 field=
+  @   0 +  4 float      inv_aberration_height
+  @   4 +  4 float      aberration_offset
+  @   8 +  4 float      sdr_white_value
+  @  12 +  4 float      clamp_limit
+  @  16 +  4 float      face_color_matrix_max_luma_complement
+  @  20 +  1 bool       preserve_hue
+  @  21 +  1 bool       blur_fill_enabled
+  @  22 +  1 bool       stroke_mode
+  @  23 +  1 bool       highlight_extension
+  @  24 +  1 bool       wants_highlight_bias_correction
+
+==================== QuartzCore_default__glass_background_sdf_all_lph
+==================== /Users/arseny/Projects/stuff/HomeViewOS17/RE/analysis/shaders/ir/QuartzCore_default__glass_background_sdf_all_lph.ll
+ENTRY air.fragment !{ptr @glass_background_sdf_all_lph, !16, !18}
+  args: !{!19, !20, !21, !22, !23, !27, !29}
+    arg 0: kind=air.position name=position type=float4 loc= size= gen=
+    arg 1: kind=air.fragment_input name=sdf_uv type=float2 loc= size= gen=generated(6sdf_uvDv2_f)
+    arg 2: kind=air.fragment_input name=src_uv type=float2 loc= size= gen=generated(6src_uvDv2_f)
+    arg 3: kind=air.texture name=source_texture type=texture2d<half, sample> loc=3 size= gen=
+    arg 4: kind=air.buffer name=u type=GlassBackgroundUniformsSdf loc=1 size=288 gen=
+    arg 5: kind=air.buffer name=u_ext type=GlassBackgroundUniformsExt loc=9 size=28 gen=
+    arg 6: kind=air.buffer name=edr_scale type=half loc=6 size=2 gen=
+SAMPLER: @__air_sampler_state.4 = internal addrspace(2) constant [2 x i64] [i64 34901797601036873, i64 0], align 8
+STRUCT SdfFragmentUniforms size=48 field=sdf
+  @   0 + 16 float4     arg
+  @  16 + 16 float4     tr
+  @  32 + 16 float4     arg2
+STRUCT GlassBackgroundUniforms size=240 field=glass
+  @   0 + 16 float4     displacement_mat
+  @  16 +  4 float      inner_refraction_amount
+  @  20 +  4 float      inner_refraction_inv_height
+  @  24 +  4 float      outer_refraction_amount
+  @  28 +  4 float      outer_refraction_inv_height
+  @  32 +  4 float      refraction_threshold0
+  @  36 +  4 float      refraction_threshold1
+  @  40 +  4 float      blur_radius
+  @  44 +  4 float      edge_bleed_blur_radius
+  @  48 +  4 float      edge_bleed_amount
+  @  52 +  4 float      edge_bleed_inv_height
+  @  56 +  4 float      shadow_amount
+  @  60 +  4 float      shadow_inv_height
+  @  64 +  8 float2     shadow_offset
+  @  72 +  4 float      shadow_blur_radius
+  @  76 +  4 float      shadow_inv_radius
+  @  80 +  8 half4      face_cm0
+  @  88 +  8 half4      face_cm1
+  @  96 +  8 half4      face_cm2
+  @ 104 +  8 half4      bleed_cm0
+  @ 112 +  8 half4      bleed_cm1
+  @ 120 +  8 half4      bleed_cm2
+  @ 128 +  8 half4      shadow_cm0
+  @ 136 +  8 half4      shadow_cm1
+  @ 144 +  8 half4      shadow_cm2
+  @ 152 +  4 float      shadow_contribution
+  @ 156 +  4 float      shadow_face_opacity
+  @ 160 +  2 half       blur_alpha0
+  @ 162 +  2 half       blur_alpha1
+  @ 164 +  2 half       blur_alpha2
+  @ 166 +  2 half       blur_alpha3
+  @ 168 +  2 half       blur_dist0
+  @ 170 +  2 half       blur_dist1
+  @ 172 +  2 half       blur_dist2
+  @ 174 +  2 half       blur_dist3
+  @ 176 +  2 half       edge_bleed_dist0
+  @ 178 +  2 half       edge_bleed_dist1
+  @ 180 +  2 half       edge_bleed_opacity
+  @ 182 +  2 half       face_opacity
+  @ 184 +  4 half2      bleed_darken
+  @ 188 +  2 half       shadow_dist_offset
+  @ 190 +  2 half       shadow_opacity
+  @ 192 +  2 half       refraction_opacity
+  @ 194 +  2 half       holding_tone_opacity
+  @ 196 +  2 half       sdr_shadow_dist0
+  @ 198 +  2 half       sdr_shadow_inv
+  @ 200 +  4 half2      ring_shadow_offset
+  @ 204 +  2 half       ring_shadow_stroke_width
+  @ 206 +  2 half       ring_shadow_radius
+  @ 208 +  2 half       ring_shadow_opacity
+  @ 210 +  2 half       ring_shadow_mask
+  @ 212 +  4 half2      key_fill_highlight_dir
+  @ 216 +  2 half       key_fill_highlight_height
+  @ 218 +  2 half       key_fill_highlight_spread
+  @ 220 +  2 half       key_fill_highlight_amount
+  @ 222 +  2 half       key_fill_highlight_effect_offset
+  @ 224 +  2 half       key_fill_highlight_color_bias
+  @ 226 +  2 half       blur_fill_blur_radius
+  @ 228 +  2 half       blur_fill_lighten_opacity
+  @ 230 +  2 half       blur_fill_darken_opacity
+  @ 232 +  2 half       blur_fill_normal_opacity
+  @ 234 +  2 half       aberration_amount
+  @ 236 +  4 half2      aberration_dir
+STRUCT GlassBackgroundUniformsExt size=28 field=
+  @   0 +  4 float      inv_aberration_height
+  @   4 +  4 float      aberration_offset
+  @   8 +  4 float      sdr_white_value
+  @  12 +  4 float      clamp_limit
+  @  16 +  4 float      face_color_matrix_max_luma_complement
+  @  20 +  1 bool       preserve_hue
+  @  21 +  1 bool       blur_fill_enabled
+  @  22 +  1 bool       stroke_mode
+  @  23 +  1 bool       highlight_extension
+  @  24 +  1 bool       wants_highlight_bias_correction
+
+==================== QuartzCore_default__glass_background_sdf_minimal_lpf
+==================== /Users/arseny/Projects/stuff/HomeViewOS17/RE/analysis/shaders/ir/QuartzCore_default__glass_background_sdf_minimal_lpf.ll
+ENTRY air.fragment !{ptr @glass_background_sdf_minimal_lpf, !16, !18}
+  args: !{!19, !20, !21, !22, !23, !27, !29}
+    arg 0: kind=air.position name=position type=float4 loc= size= gen=
+    arg 1: kind=air.fragment_input name=sdf_uv type=float2 loc= size= gen=generated(6sdf_uvDv2_f)
+    arg 2: kind=air.fragment_input name=src_uv type=float2 loc= size= gen=generated(6src_uvDv2_f)
+    arg 3: kind=air.texture name=source_texture type=texture2d<float, sample> loc=3 size= gen=
+    arg 4: kind=air.buffer name=u type=GlassBackgroundUniformsSdf loc=1 size=368 gen=
+    arg 5: kind=air.buffer name=u_ext type=GlassBackgroundUniformsExt loc=9 size=28 gen=
+    arg 6: kind=air.buffer name=edr_scale type=float loc=6 size=4 gen=
+SAMPLER: @__air_sampler_state.4 = internal addrspace(2) constant [2 x i64] [i64 34901797601036873, i64 0], align 8
+STRUCT SdfFragmentUniforms size=48 field=sdf
+  @   0 + 16 float4     arg
+  @  16 + 16 float4     tr
+  @  32 + 16 float4     arg2
+STRUCT GlassBackgroundUniforms size=320 field=glass
+  @   0 + 16 float4     displacement_mat
+  @  16 +  4 float      inner_refraction_amount
+  @  20 +  4 float      inner_refraction_inv_height
+  @  24 +  4 float      outer_refraction_amount
+  @  28 +  4 float      outer_refraction_inv_height
+  @  32 +  4 float      refraction_threshold0
+  @  36 +  4 float      refraction_threshold1
+  @  40 +  4 float      blur_radius
+  @  44 +  4 float      edge_bleed_blur_radius
+  @  48 +  4 float      edge_bleed_amount
+  @  52 +  4 float      edge_bleed_inv_height
+  @  56 +  4 float      shadow_amount
+  @  60 +  4 float      shadow_inv_height
+  @  64 +  8 float2     shadow_offset
+  @  72 +  4 float      shadow_blur_radius
+  @  76 +  4 float      shadow_inv_radius
+  @  80 +  8 half4      face_cm0
+  @  88 +  8 half4      face_cm1
+  @  96 +  8 half4      face_cm2
+  @ 104 +  8 half4      bleed_cm0
+  @ 112 +  8 half4      bleed_cm1
+  @ 120 +  8 half4      bleed_cm2
+  @ 128 +  8 half4      shadow_cm0
+  @ 136 +  8 half4      shadow_cm1
+  @ 144 +  8 half4      shadow_cm2
+  @ 152 +  4 float      shadow_contribution
+  @ 156 +  4 float      shadow_face_opacity
+  @ 160 +  4 float      blur_alpha0
+  @ 164 +  4 float      blur_alpha1
+  @ 168 +  4 float      blur_alpha2
+  @ 172 +  4 float      blur_alpha3
+  @ 176 +  4 float      blur_dist0
+  @ 180 +  4 float      blur_dist1
+  @ 184 +  4 float      blur_dist2
+  @ 188 +  4 float      blur_dist3
+  @ 192 +  4 float      edge_bleed_dist0
+  @ 196 +  4 float      edge_bleed_dist1
+  @ 200 +  4 float      edge_bleed_opacity
+  @ 204 +  4 float      face_opacity
+  @ 208 +  8 float2     bleed_darken
+  @ 216 +  4 float      shadow_dist_offset
+  @ 220 +  4 float      shadow_opacity
+  @ 224 +  4 float      refraction_opacity
+  @ 228 +  4 float      holding_tone_opacity
+  @ 232 +  4 float      sdr_shadow_dist0
+  @ 236 +  4 float      sdr_shadow_inv
+  @ 240 +  8 float2     ring_shadow_offset
+  @ 248 +  4 float      ring_shadow_stroke_width
+  @ 252 +  4 float      ring_shadow_radius
+  @ 256 +  4 float      ring_shadow_opacity
+  @ 260 +  4 float      ring_shadow_mask
+  @ 264 +  8 float2     key_fill_highlight_dir
+  @ 272 +  4 float      key_fill_highlight_height
+  @ 276 +  4 float      key_fill_highlight_spread
+  @ 280 +  4 float      key_fill_highlight_amount
+  @ 284 +  4 float      key_fill_highlight_effect_offset
+  @ 288 +  4 float      key_fill_highlight_color_bias
+  @ 292 +  4 float      blur_fill_blur_radius
+  @ 296 +  4 float      blur_fill_lighten_opacity
+  @ 300 +  4 float      blur_fill_darken_opacity
+  @ 304 +  4 float      blur_fill_normal_opacity
+  @ 308 +  4 float      aberration_amount
+  @ 312 +  8 float2     aberration_dir
+STRUCT GlassBackgroundUniformsExt size=28 field=
+  @   0 +  4 float      inv_aberration_height
+  @   4 +  4 float      aberration_offset
+  @   8 +  4 float      sdr_white_value
+  @  12 +  4 float      clamp_limit
+  @  16 +  4 float      face_color_matrix_max_luma_complement
+  @  20 +  1 bool       preserve_hue
+  @  21 +  1 bool       blur_fill_enabled
+  @  22 +  1 bool       stroke_mode
+  @  23 +  1 bool       highlight_extension
+  @  24 +  1 bool       wants_highlight_bias_correction
+
+==================== QuartzCore_default__glass_foreground_lpf
+==================== /Users/arseny/Projects/stuff/HomeViewOS17/RE/analysis/shaders/ir/QuartzCore_default__glass_foreground_lpf.ll
+ENTRY air.fragment !{ptr @glass_foreground_lpf, !16, !18}
+  args: !{!19, !20, !21, !22, !23, !24, !26}
+    arg 0: kind=air.position name=position type=float4 loc= size= gen=
+    arg 1: kind=air.fragment_input name=texcoord0 type=float2 loc= size= gen=generated(9texcoord0Dv2_f)
+    arg 2: kind=air.fragment_input name=texcoord1 type=float2 loc= size= gen=generated(9texcoord1Dv2_f)
+    arg 3: kind=air.texture name=source_texture type=texture2d<float, sample> loc=3 size= gen=
+    arg 4: kind=air.texture name=sdf_texture type=texture2d<float, sample> loc=4 size= gen=
+    arg 5: kind=air.buffer name=u type=GlassForegroundUniforms loc=1 size=80 gen=
+    arg 6: kind=air.buffer name=edr_scale type=float loc=6 size=4 gen=
+SAMPLER: @__air_sampler_state.4 = internal addrspace(2) constant [2 x i64] [i64 34901797601036873, i64 0], align 8
+SAMPLER: @__air_sampler_state.1 = internal addrspace(2) constant [2 x i64] [i64 34901797601028681, i64 0], align 8
+STRUCT GlassForegroundUniforms size=80 field=
+  @   0 + 16 float4     displacement_mat
+  @  16 +  4 float      refraction_amount
+  @  20 +  4 float      inv_refraction_height
+  @  24 +  4 float      refraction_offset
+  @  28 +  4 float      aberration_amount
+  @  32 +  4 float      inv_aberration_height
+  @  36 +  4 float      aberration_offset
+  @  40 +  8 float2     aberration_dir
+  @  48 +  4 float      edge_start
+  @  52 +  4 float      edge_end
+  @  56 +  4 float      edge_opacity_start
+  @  60 +  4 float      edge_opacity_end
+  @  64 +  8 float2     refraction_dir
+
+==================== QuartzCore_default__glass_foreground_lph
+==================== /Users/arseny/Projects/stuff/HomeViewOS17/RE/analysis/shaders/ir/QuartzCore_default__glass_foreground_lph.ll
+ENTRY air.fragment !{ptr @glass_foreground_lph, !16, !18}
+  args: !{!19, !20, !21, !22, !23, !24, !26}
+    arg 0: kind=air.position name=position type=float4 loc= size= gen=
+    arg 1: kind=air.fragment_input name=texcoord0 type=float2 loc= size= gen=generated(9texcoord0Dv2_f)
+    arg 2: kind=air.fragment_input name=texcoord1 type=float2 loc= size= gen=generated(9texcoord1Dv2_f)
+    arg 3: kind=air.texture name=source_texture type=texture2d<half, sample> loc=3 size= gen=
+    arg 4: kind=air.texture name=sdf_texture type=texture2d<half, sample> loc=4 size= gen=
+    arg 5: kind=air.buffer name=u type=GlassForegroundUniforms loc=1 size=80 gen=
+    arg 6: kind=air.buffer name=edr_scale type=half loc=6 size=2 gen=
+SAMPLER: @__air_sampler_state.4 = internal addrspace(2) constant [2 x i64] [i64 34901797601036873, i64 0], align 8
+SAMPLER: @__air_sampler_state.1 = internal addrspace(2) constant [2 x i64] [i64 34901797601028681, i64 0], align 8
+STRUCT GlassForegroundUniforms size=80 field=
+  @   0 + 16 float4     displacement_mat
+  @  16 +  4 float      refraction_amount
+  @  20 +  4 float      inv_refraction_height
+  @  24 +  4 float      refraction_offset
+  @  28 +  4 float      aberration_amount
+  @  32 +  4 float      inv_aberration_height
+  @  36 +  4 float      aberration_offset
+  @  40 +  8 float2     aberration_dir
+  @  48 +  4 float      edge_start
+  @  52 +  4 float      edge_end
+  @  56 +  4 float      edge_opacity_start
+  @  60 +  4 float      edge_opacity_end
+  @  64 +  8 float2     refraction_dir
+
+==================== QuartzCore_default__glass_foreground_sdf_lpf
+==================== /Users/arseny/Projects/stuff/HomeViewOS17/RE/analysis/shaders/ir/QuartzCore_default__glass_foreground_sdf_lpf.ll
+ENTRY air.fragment !{ptr @glass_foreground_sdf_lpf, !16, !18}
+  args: !{!19, !20, !21, !22, !23, !27}
+    arg 0: kind=air.position name=position type=float4 loc= size= gen=
+    arg 1: kind=air.fragment_input name=sdf_uv type=float2 loc= size= gen=generated(6sdf_uvDv2_f)
+    arg 2: kind=air.fragment_input name=src_uv type=float2 loc= size= gen=generated(6src_uvDv2_f)
+    arg 3: kind=air.texture name=source_texture type=texture2d<float, sample> loc=3 size= gen=
+    arg 4: kind=air.buffer name=u type=GlassForegroundSdfUniforms loc=1 size=128 gen=
+    arg 5: kind=air.buffer name=edr_scale type=float loc=6 size=4 gen=
+SAMPLER: @__air_sampler_state.4 = internal addrspace(2) constant [2 x i64] [i64 34901797601036873, i64 0], align 8
+STRUCT SdfFragmentUniforms size=48 field=sdf
+  @   0 + 16 float4     arg
+  @  16 + 16 float4     tr
+  @  32 + 16 float4     arg2
+STRUCT GlassForegroundUniforms size=80 field=glass
+  @   0 + 16 float4     displacement_mat
+  @  16 +  4 float      refraction_amount
+  @  20 +  4 float      inv_refraction_height
+  @  24 +  4 float      refraction_offset
+  @  28 +  4 float      aberration_amount
+  @  32 +  4 float      inv_aberration_height
+  @  36 +  4 float      aberration_offset
+  @  40 +  8 float2     aberration_dir
+  @  48 +  4 float      edge_start
+  @  52 +  4 float      edge_end
+  @  56 +  4 float      edge_opacity_start
+  @  60 +  4 float      edge_opacity_end
+  @  64 +  8 float2     refraction_dir
+
+==================== QuartzCore_default__home_affordance_base_lpf
+==================== /Users/arseny/Projects/stuff/HomeViewOS17/RE/analysis/shaders/ir/QuartzCore_default__home_affordance_base_lpf.ll
+ENTRY air.fragment !{ptr @home_affordance_base_lpf, !16, !18}
+  args: !{!19, !20, !21, !22, !23, !24}
+    arg 0: kind=air.position name=position type=float4 loc= size= gen=
+    arg 1: kind=air.fragment_input name=color type=float4 loc= size= gen=generated(5colorDv4_f)
+    arg 2: kind=air.fragment_input name=texcoord0_0 type=float2 loc= size= gen=generated(11texcoord0_0Dv2_f)
+    arg 3: kind=air.texture name=surf type=texture2d<float, sample> loc=3 size= gen=
+    arg 4: kind=air.texture name=colormap type=texture2d<float, sample> loc=4 size= gen=
+    arg 5: kind=air.buffer name=u type=AffordanceUniforms loc=1 size=32 gen=
+SAMPLER: @__air_sampler_state.2 = internal addrspace(2) constant [2 x i64] [i64 34901797601020489, i64 0], align 8
+STRUCT AffordanceUniforms size=32 field=
+  @   0 + 16 float4     add_color
+  @  16 +  4 float      map_opacity
+  @  20 +  4 float      overlay_backdrop_opacity
+
+==================== QuartzCore_default__luma_boost_lpf
+==================== /Users/arseny/Projects/stuff/HomeViewOS17/RE/analysis/shaders/ir/QuartzCore_default__luma_boost_lpf.ll
+ENTRY air.fragment !{ptr @luma_boost_lpf, !16, !18}
+  args: !{!19, !20, !21, !22, !23, !25}
+    arg 0: kind=air.position name=position type=float4 loc= size= gen=
+    arg 1: kind=air.fragment_input name=color type=float4 loc= size= gen=generated(5colorDv4_f)
+    arg 2: kind=air.fragment_input name=texcoord0_0 type=float2 loc= size= gen=generated(11texcoord0_0Dv2_f)
+    arg 3: kind=air.texture name=lut_texture type=texture2d<float, sample> loc=3 size= gen=
+    arg 4: kind=air.buffer name=u type=LumaBoostUniforms loc=1 size=12 gen=
+    arg 5: kind=air.render_target name=d0 type=float4 loc= size= gen=
+SAMPLER: @__air_sampler_state.2 = internal addrspace(2) constant [2 x i64] [i64 34901797601020489, i64 0], align 8
+STRUCT LumaBoostUniforms size=12 field=
+  @   0 +  4 float      scale
+  @   4 +  4 float      inv_edr
+  @   8 +  4 float      edr
+
+==================== QuartzCore_default__narrow_blur_11_compute
+==================== /Users/arseny/Projects/stuff/HomeViewOS17/RE/analysis/shaders/ir/QuartzCore_default__narrow_blur_11_compute.ll
+ENTRY air.kernel !{ptr @narrow_blur_11_compute, !16, !17}
+  args: !{!18, !20, !21, !22, !24, !25, !26}
+    arg 0: kind=air.imageblock name=block type=imageblock<ComputeColorData, layout_explicit> loc= size= gen=
+    arg 1: kind=air.texture name=textureIn type=texture2d<half, sample> loc=0 size= gen=
+    arg 2: kind=air.texture name=textureOut type=texture2d<half, write> loc=1 size= gen=
+    arg 3: kind=air.buffer name=u type=CA::OGL::Metal::ComputeBlurUniforms loc=0 size=192 gen=
+    arg 4: kind=air.thread_position_in_grid name=gid type=ushort2 loc= size= gen=
+    arg 5: kind=air.thread_position_in_threadgroup name=tid type=ushort2 loc= size= gen=
+    arg 6: kind=air.threadgroup_position_in_grid name=tgPos type=ushort2 loc= size= gen=
+SAMPLER: @__air_sampler_state.5 = internal addrspace(2) constant [2 x i64] [i64 34901797601053257, i64 0], align 8
+STRUCT imageblock<ComputeColorData, layout_explicit> size=8 field=air.arg_name
+  @   0 +  8 half4      data
+STRUCT CA::OGL::Metal::ComputeBlurUniforms size=192 field=
+  @   0 +  8 float2     offset
+  @  64 + 16 float4     weight
+  @  96 +  4 int        tg_bounds
+  @ 112 +  4 ushort2    group_size
+  @ 116 +  2 half       divide
+  @ 118 +  2 half       edr_scale
+  @ 120 +  8 float2     dst_vertex_to_tex_scale
+  @ 128 +  8 float2     dst_vertex_to_tex_offset
+  @ 144 + 16 float4     tex_mat
+  @ 160 +  8 float2     src_size
+  @ 168 +  4 int        tg_offset_x
+  @ 172 +  4 int        tg_offset_y
+  @ 176 +  1 bool       clamp_edges
+  @ 180 +  4 uint       blend_function
+
+==================== QuartzCore_default__narrow_blur_11_frag_lpf
+==================== /Users/arseny/Projects/stuff/HomeViewOS17/RE/analysis/shaders/ir/QuartzCore_default__narrow_blur_11_frag_lpf.ll
+ENTRY air.fragment !{ptr @narrow_blur_11_frag_lpf, !16, !18}
+  args: !{!19, !20, !21, !22, !23, !25}
+    arg 0: kind=air.position name=position type=float4 loc= size= gen=
+    arg 1: kind=air.fragment_input name=texcoord0 type=float2 loc= size= gen=generated(9texcoord0Dv2_f)
+    arg 2: kind=air.texture name=texture0 type=texture2d<float, sample> loc=3 size= gen=
+    arg 3: kind=air.sampler name=sampler0 type=sampler loc=0 size= gen=
+    arg 4: kind=air.buffer name=u type=NarrowBlurUniforms loc=1 size=112 gen=
+    arg 5: kind=air.buffer name=edr_scale type=float loc=6 size=4 gen=
+STRUCT NarrowBlurUniforms size=112 field=
+  @   0 +  8 float2     offset
+  @  64 + 16 float4     weight
+  @  96 +  4 float      divide
+
+==================== QuartzCore_default__narrow_blur_15_frag_lpf
+==================== /Users/arseny/Projects/stuff/HomeViewOS17/RE/analysis/shaders/ir/QuartzCore_default__narrow_blur_15_frag_lpf.ll
+ENTRY air.fragment !{ptr @narrow_blur_15_frag_lpf, !16, !18}
+  args: !{!19, !20, !21, !22, !23, !25}
+    arg 0: kind=air.position name=position type=float4 loc= size= gen=
+    arg 1: kind=air.fragment_input name=texcoord0 type=float2 loc= size= gen=generated(9texcoord0Dv2_f)
+    arg 2: kind=air.texture name=texture0 type=texture2d<float, sample> loc=3 size= gen=
+    arg 3: kind=air.sampler name=sampler0 type=sampler loc=0 size= gen=
+    arg 4: kind=air.buffer name=u type=NarrowBlurUniforms loc=1 size=112 gen=
+    arg 5: kind=air.buffer name=edr_scale type=float loc=6 size=4 gen=
+STRUCT NarrowBlurUniforms size=112 field=
+  @   0 +  8 float2     offset
+  @  64 + 16 float4     weight
+  @  96 +  4 float      divide
+
+==================== QuartzCore_default__narrow_blur_19_frag_lpf
+==================== /Users/arseny/Projects/stuff/HomeViewOS17/RE/analysis/shaders/ir/QuartzCore_default__narrow_blur_19_frag_lpf.ll
+ENTRY air.fragment !{ptr @narrow_blur_19_frag_lpf, !16, !18}
+  args: !{!19, !20, !21, !22, !23, !25}
+    arg 0: kind=air.position name=position type=float4 loc= size= gen=
+    arg 1: kind=air.fragment_input name=texcoord0 type=float2 loc= size= gen=generated(9texcoord0Dv2_f)
+    arg 2: kind=air.texture name=texture0 type=texture2d<float, sample> loc=3 size= gen=
+    arg 3: kind=air.sampler name=sampler0 type=sampler loc=0 size= gen=
+    arg 4: kind=air.buffer name=u type=NarrowBlurUniforms loc=1 size=112 gen=
+    arg 5: kind=air.buffer name=edr_scale type=float loc=6 size=4 gen=
+STRUCT NarrowBlurUniforms size=112 field=
+  @   0 +  8 float2     offset
+  @  64 + 16 float4     weight
+  @  96 +  4 float      divide
+
+==================== QuartzCore_default__narrow_blur_23_frag_lpf
+==================== /Users/arseny/Projects/stuff/HomeViewOS17/RE/analysis/shaders/ir/QuartzCore_default__narrow_blur_23_frag_lpf.ll
+ENTRY air.fragment !{ptr @narrow_blur_23_frag_lpf, !16, !18}
+  args: !{!19, !20, !21, !22, !23, !25}
+    arg 0: kind=air.position name=position type=float4 loc= size= gen=
+    arg 1: kind=air.fragment_input name=texcoord0 type=float2 loc= size= gen=generated(9texcoord0Dv2_f)
+    arg 2: kind=air.texture name=texture0 type=texture2d<float, sample> loc=3 size= gen=
+    arg 3: kind=air.sampler name=sampler0 type=sampler loc=0 size= gen=
+    arg 4: kind=air.buffer name=u type=NarrowBlurUniforms loc=1 size=112 gen=
+    arg 5: kind=air.buffer name=edr_scale type=float loc=6 size=4 gen=
+STRUCT NarrowBlurUniforms size=112 field=
+  @   0 +  8 float2     offset
+  @  64 + 16 float4     weight
+  @  96 +  4 float      divide
+
+==================== QuartzCore_default__narrow_blur_27_compute
+==================== /Users/arseny/Projects/stuff/HomeViewOS17/RE/analysis/shaders/ir/QuartzCore_default__narrow_blur_27_compute.ll
+ENTRY air.kernel !{ptr @narrow_blur_27_compute, !16, !17}
+  args: !{!18, !20, !21, !22, !24, !25, !26}
+    arg 0: kind=air.imageblock name=block type=imageblock<ComputeColorData, layout_explicit> loc= size= gen=
+    arg 1: kind=air.texture name=textureIn type=texture2d<half, sample> loc=0 size= gen=
+    arg 2: kind=air.texture name=textureOut type=texture2d<half, write> loc=1 size= gen=
+    arg 3: kind=air.buffer name=u type=CA::OGL::Metal::ComputeBlurUniforms loc=0 size=192 gen=
+    arg 4: kind=air.thread_position_in_grid name=gid type=ushort2 loc= size= gen=
+    arg 5: kind=air.thread_position_in_threadgroup name=tid type=ushort2 loc= size= gen=
+    arg 6: kind=air.threadgroup_position_in_grid name=tgPos type=ushort2 loc= size= gen=
+SAMPLER: @__air_sampler_state.5 = internal addrspace(2) constant [2 x i64] [i64 34901797601053257, i64 0], align 8
+SAMPLER: %45 = tail call fast fastcc <4 x half> @_Z21narrow_blur_27_sampleIDv4_fLb1EEDv4_DhN5metal9texture2dIDhLNS2_6accessE0ELNS2_16memory_coherenceE0EvEEPU11MTLconstantKDv2_fPU11MTLconstantKT_DhS7_NS2_7samplerE(ptr addrspace(1) %1, ptr addrspace(2) noundef %40, ptr addrspace(2) noundef %41, half noundef %4
+SAMPLER: %47 = tail call fast fastcc <4 x half> @_Z21narrow_blur_27_sampleIDv4_fLb0EEDv4_DhN5metal9texture2dIDhLNS2_6accessE0ELNS2_16memory_coherenceE0EvEEPU11MTLconstantKDv2_fPU11MTLconstantKT_DhS7_NS2_7samplerE(ptr addrspace(1) %1, ptr addrspace(2) noundef %40, ptr addrspace(2) noundef %41, half noundef %4
+STRUCT imageblock<ComputeColorData, layout_explicit> size=8 field=air.arg_name
+  @   0 +  8 half4      data
+STRUCT CA::OGL::Metal::ComputeBlurUniforms size=192 field=
+  @   0 +  8 float2     offset
+  @  64 + 16 float4     weight
+  @  96 +  4 int        tg_bounds
+  @ 112 +  4 ushort2    group_size
+  @ 116 +  2 half       divide
+  @ 118 +  2 half       edr_scale
+  @ 120 +  8 float2     dst_vertex_to_tex_scale
+  @ 128 +  8 float2     dst_vertex_to_tex_offset
+  @ 144 + 16 float4     tex_mat
+  @ 160 +  8 float2     src_size
+  @ 168 +  4 int        tg_offset_x
+  @ 172 +  4 int        tg_offset_y
+  @ 176 +  1 bool       clamp_edges
+  @ 180 +  4 uint       blend_function
+
+==================== QuartzCore_default__narrow_blur_27_frag_lpf
+==================== /Users/arseny/Projects/stuff/HomeViewOS17/RE/analysis/shaders/ir/QuartzCore_default__narrow_blur_27_frag_lpf.ll
+ENTRY air.fragment !{ptr @narrow_blur_27_frag_lpf, !16, !18}
+  args: !{!19, !20, !21, !22, !23, !25}
+    arg 0: kind=air.position name=position type=float4 loc= size= gen=
+    arg 1: kind=air.fragment_input name=texcoord0 type=float2 loc= size= gen=generated(9texcoord0Dv2_f)
+    arg 2: kind=air.texture name=texture0 type=texture2d<float, sample> loc=3 size= gen=
+    arg 3: kind=air.sampler name=sampler0 type=sampler loc=0 size= gen=
+    arg 4: kind=air.buffer name=u type=NarrowBlurUniforms loc=1 size=112 gen=
+    arg 5: kind=air.buffer name=edr_scale type=float loc=6 size=4 gen=
+STRUCT NarrowBlurUniforms size=112 field=
+  @   0 +  8 float2     offset
+  @  64 + 16 float4     weight
+  @  96 +  4 float      divide
+
+==================== QuartzCore_default__narrow_blur_7_frag_lpf
+==================== /Users/arseny/Projects/stuff/HomeViewOS17/RE/analysis/shaders/ir/QuartzCore_default__narrow_blur_7_frag_lpf.ll
+ENTRY air.fragment !{ptr @narrow_blur_7_frag_lpf, !16, !18}
+  args: !{!19, !20, !21, !22, !23, !25}
+    arg 0: kind=air.position name=position type=float4 loc= size= gen=
+    arg 1: kind=air.fragment_input name=texcoord0 type=float2 loc= size= gen=generated(9texcoord0Dv2_f)
+    arg 2: kind=air.texture name=texture0 type=texture2d<float, sample> loc=3 size= gen=
+    arg 3: kind=air.sampler name=sampler0 type=sampler loc=0 size= gen=
+    arg 4: kind=air.buffer name=u type=NarrowBlurUniforms loc=1 size=112 gen=
+    arg 5: kind=air.buffer name=edr_scale type=float loc=6 size=4 gen=
+STRUCT NarrowBlurUniforms size=112 field=
+  @   0 +  8 float2     offset
+  @  64 + 16 float4     weight
+  @  96 +  4 float      divide
+
+==================== QuartzCore_default__resolve_blur_weight_frag_lpf
+==================== /Users/arseny/Projects/stuff/HomeViewOS17/RE/analysis/shaders/ir/QuartzCore_default__resolve_blur_weight_frag_lpf.ll
+ENTRY air.fragment !{ptr @resolve_blur_weight_frag_lpf, !16, !18}
+  args: !{!19, !20, !21, !22, !23, !24, !26}
+    arg 0: kind=air.position name=position type=float4 loc= size= gen=
+    arg 1: kind=air.fragment_input name=color type=float4 loc= size= gen=generated(5colorDv4_f)
+    arg 2: kind=air.fragment_input name=texcoord0_0 type=float2 loc= size= gen=generated(11texcoord0_0Dv2_f)
+    arg 3: kind=air.texture name=texture0 type=texture2d<float, sample> loc=3 size= gen=
+    arg 4: kind=air.sampler name=sampler0 type=sampler loc=0 size= gen=
+    arg 5: kind=air.buffer name=u type=ResolveBlurWeightUniforms loc=1 size=4 gen=
+    arg 6: kind=air.buffer name=edr_scale type=float loc=6 size=4 gen=
+STRUCT ResolveBlurWeightUniforms size=4 field=
+  @   0 +  4 float      mask_offset
+
+==================== QuartzCore_default__rim_outline_lpf
+==================== /Users/arseny/Projects/stuff/HomeViewOS17/RE/analysis/shaders/ir/QuartzCore_default__rim_outline_lpf.ll
+ENTRY air.fragment !{ptr @rim_outline_lpf, !16, !19}
+  args: !{!20, !21, !22, !23, !24, !25}
+    arg 0: kind=air.position name=position type=float4 loc= size= gen=
+    arg 1: kind=air.fragment_input name=texcoord0 type=float2 loc= size= gen=generated(9texcoord0Dv2_f)
+    arg 2: kind=air.fragment_input name=texcoord1 type=float2 loc= size= gen=generated(9texcoord1Dv2_f)
+    arg 3: kind=air.texture name=dist_surf type=texture2d<uint, sample> loc=3 size= gen=
+    arg 4: kind=air.texture name=img_surf type=texture2d<float, sample> loc=4 size= gen=
+    arg 5: kind=air.buffer name=u type=RimOutlineUniforms loc=1 size=32 gen=
+SAMPLER: @__air_sampler_state.3 = internal addrspace(2) constant [2 x i64] [i64 34901797601017856, i64 0], align 8
+STRUCT RimOutlineUniforms size=32 field=
+  @   0 + 16 float4     rim_color
+  @  16 +  4 float      rim_width
+  @  20 +  4 float      rim_soft
+  @  24 +  4 float      alpha_threshold
+  @  28 +  4 float      offset
+
+==================== QuartzCore_default__sdf_gen_field_lpf
+==================== /Users/arseny/Projects/stuff/HomeViewOS17/RE/analysis/shaders/ir/QuartzCore_default__sdf_gen_field_lpf.ll
+ENTRY air.fragment !{ptr @sdf_gen_field_lpf, !16, !18}
+  args: !{!19, !20, !21, !22, !23, !24}
+    arg 0: kind=air.position name=position type=float4 loc= size= gen=
+    arg 1: kind=air.fragment_input name=texcoord0 type=float2 loc= size= gen=generated(9texcoord0Dv2_f)
+    arg 2: kind=air.fragment_input name=texcoord1 type=float2 loc= size= gen=generated(9texcoord1Dv2_f)
+    arg 3: kind=air.texture name=dist_surf type=texture2d<uint, sample> loc=3 size= gen=
+    arg 4: kind=air.texture name=img_surf type=texture2d<float, sample> loc=4 size= gen=
+    arg 5: kind=air.buffer name=u type=float4 loc=1 size=16 gen=
+
+==================== QuartzCore_default__sdf_gen_gradients_lpf
+==================== /Users/arseny/Projects/stuff/HomeViewOS17/RE/analysis/shaders/ir/QuartzCore_default__sdf_gen_gradients_lpf.ll
+ENTRY air.fragment !{ptr @sdf_gen_gradients_lpf, !16, !18}
+  args: !{!19, !20, !21, !22, !23, !24}
+    arg 0: kind=air.position name=position type=float4 loc= size= gen=
+    arg 1: kind=air.fragment_input name=texcoord0 type=float2 loc= size= gen=generated(9texcoord0Dv2_f)
+    arg 2: kind=air.fragment_input name=texcoord1 type=float2 loc= size= gen=generated(9texcoord1Dv2_f)
+    arg 3: kind=air.texture name=base_surf type=texture2d<float, sample> loc=3 size= gen=
+    arg 4: kind=air.texture name=blur_surf type=texture2d<float, sample> loc=4 size= gen=
+    arg 5: kind=air.buffer name=u type=float4 loc=1 size=16 gen=
+
+==================== QuartzCore_default__simple_rim_lpf
+==================== /Users/arseny/Projects/stuff/HomeViewOS17/RE/analysis/shaders/ir/QuartzCore_default__simple_rim_lpf.ll
+ENTRY air.fragment !{ptr @simple_rim_lpf, !16, !18}
+  args: !{!19, !20, !21, !22, !23}
+    arg 0: kind=air.position name=position type=float4 loc= size= gen=
+    arg 1: kind=air.fragment_input name=color type=float4 loc= size= gen=generated(5colorDv4_f)
+    arg 2: kind=air.fragment_input name=texcoord0_0 type=float2 loc= size= gen=generated(11texcoord0_0Dv2_f)
+    arg 3: kind=air.texture name=surf type=texture2d<float, sample> loc=3 size= gen=
+    arg 4: kind=air.buffer name=u type=SimpleRimUniforms loc=1 size=32 gen=
+SAMPLER: @__air_sampler_state.2 = internal addrspace(2) constant [2 x i64] [i64 34901797601020489, i64 0], align 8
+STRUCT SimpleRimUniforms size=32 field=
+  @   0 + 16 float4     color
+  @  16 +  4 float      width
+  @  20 +  4 float      inside
+  @  24 +  4 float      soft
+
+==================== QuartzCore_default__single_pass_blur_3_lpf
+==================== /Users/arseny/Projects/stuff/HomeViewOS17/RE/analysis/shaders/ir/QuartzCore_default__single_pass_blur_3_lpf.ll
+ENTRY air.fragment !{ptr @single_pass_blur_3_lpf, !16, !18}
+  args: !{!19, !20, !21, !22, !23, !25}
+    arg 0: kind=air.position name=position type=float4 loc= size= gen=
+    arg 1: kind=air.fragment_input name=texcoord0 type=float2 loc= size= gen=generated(9texcoord0Dv2_f)
+    arg 2: kind=air.texture name=texture0 type=texture2d<float, sample> loc=3 size= gen=
+    arg 3: kind=air.sampler name=sampler0 type=sampler loc=0 size= gen=
+    arg 4: kind=air.buffer name=u type=NarrowBlurUniforms loc=1 size=112 gen=
+    arg 5: kind=air.buffer name=edr_scale type=float loc=6 size=4 gen=
+STRUCT NarrowBlurUniforms size=112 field=
+  @   0 +  8 float2     offset
+  @  64 + 16 float4     weight
+  @  96 +  4 float      divide
+
+==================== QuartzCore_default__variable_blur_clamp_downsample_frag_lpf
+==================== /Users/arseny/Projects/stuff/HomeViewOS17/RE/analysis/shaders/ir/QuartzCore_default__variable_blur_clamp_downsample_frag_lpf.ll
+ENTRY air.fragment !{ptr @variable_blur_clamp_downsample_frag_lpf, !16, !18}
+  args: !{!19, !20, !21, !22, !23, !25}
+    arg 0: kind=air.position name=position type=float4 loc= size= gen=
+    arg 1: kind=air.fragment_input name=texcoord0 type=float2 loc= size= gen=generated(9texcoord0Dv2_f)
+    arg 2: kind=air.texture name=texture0 type=texture2d<float, sample> loc=3 size= gen=
+    arg 3: kind=air.sampler name=sampler0 type=sampler loc=0 size= gen=
+    arg 4: kind=air.buffer name=u type=VariableBlurDownsampleUniforms loc=1 size=32 gen=
+    arg 5: kind=air.buffer name=edr_scale type=float loc=6 size=4 gen=
+SAMPLER: @__air_sampler_state.6 = internal addrspace(2) constant [2 x i64] [i64 34901797601028608, i64 0], align 8
+STRUCT VariableBlurDownsampleUniforms size=32 field=
+  @   0 +  4 float      source_level
+  @   4 +  4 float      dx
+  @   8 +  4 float      dy
+  @  12 +  4 float      _unused
+  @  16 + 16 float4     clamp
+
+==================== QuartzCore_default__variable_blur_copy_base_mip_compute
+==================== /Users/arseny/Projects/stuff/HomeViewOS17/RE/analysis/shaders/ir/QuartzCore_default__variable_blur_copy_base_mip_compute.ll
+ENTRY air.kernel !{ptr @variable_blur_copy_base_mip_compute, !16, !17}
+  args: !{!18, !20, !21, !22, !23, !24}
+    arg 0: kind=air.imageblock name=block type=imageblock<VarBlurTextureData, layout_explicit> loc= size= gen=
+    arg 1: kind=air.thread_position_in_threadgroup name=tid type=ushort2 loc= size= gen=
+    arg 2: kind=air.threadgroup_position_in_grid name=tgPos type=ushort2 loc= size= gen=
+    arg 3: kind=air.texture name=textureIn type=texture2d<half, sample> loc=0 size= gen=
+    arg 4: kind=air.texture name=textureOut type=texture2d<half, write> loc=1 size= gen=
+    arg 5: kind=air.buffer name=u type=CA::OGL::Metal::VarBlurCopyBaseMipUniforms loc=0 size=32 gen=
+STRUCT imageblock<VarBlurTextureData, layout_explicit> size=8 field=air.arg_name
+  @   0 +  8 half4      data
+STRUCT CA::OGL::Metal::VarBlurCopyBaseMipUniforms size=32 field=
+  @   0 +  4 short2     tex_coord_base
+  @   8 +  8 short4     tex_coord_clamp
+  @  16 +  4 ushort2    dst_0_size
+  @  20 +  4 ushort2    dst_1_size
+  @  24 +  2 ushort     dst_1_level
+  @  26 +  1 bool       no_base_mip
+  @  27 +  1 uchar      edge_mode
+
+==================== QuartzCore_default__variable_blur_downsample_compute
+==================== /Users/arseny/Projects/stuff/HomeViewOS17/RE/analysis/shaders/ir/QuartzCore_default__variable_blur_downsample_compute.ll
+ENTRY air.kernel !{ptr @variable_blur_downsample_compute, !16, !17}
+  args: !{!18, !20, !21, !22, !23, !24, !25, !26}
+    arg 0: kind=air.imageblock name=block type=imageblock<VarBlurTextureData, layout_explicit> loc= size= gen=
+    arg 1: kind=air.thread_position_in_grid name=gid type=ushort2 loc= size= gen=
+    arg 2: kind=air.thread_position_in_threadgroup name=tid type=ushort2 loc= size= gen=
+    arg 3: kind=air.threads_per_threadgroup name=tgSize type=ushort2 loc= size= gen=
+    arg 4: kind=air.threadgroup_position_in_grid name=tgPos type=ushort2 loc= size= gen=
+    arg 5: kind=air.texture name=textureIn type=texture2d<half, sample> loc=0 size= gen=
+    arg 6: kind=air.texture name=textureOut type=texture2d<half, write> loc=1 size= gen=
+    arg 7: kind=air.buffer name=u type=CA::OGL::Metal::VariableBlurDownsampleComputeUniforms loc=0 size=16 gen=
+SAMPLER: @__air_sampler_state.1 = internal addrspace(2) constant [2 x i64] [i64 34901797601028681, i64 0], align 8
+STRUCT imageblock<VarBlurTextureData, layout_explicit> size=8 field=air.arg_name
+  @   0 +  8 half4      data
+STRUCT CA::OGL::Metal::VariableBlurDownsampleComputeUniforms size=16 field=
+  @   0 +  2 ushort     src_level
+  @   2 +  2 ushort     dst_level
+  @   4 +  2 ushort     dst_w
+  @   6 +  2 ushort     dst_h
+  @   8 +  4 float      dst_dx
+  @  12 +  4 float      dst_dy
+
+==================== QuartzCore_default__variable_blur_downsample_frag_lpf
+==================== /Users/arseny/Projects/stuff/HomeViewOS17/RE/analysis/shaders/ir/QuartzCore_default__variable_blur_downsample_frag_lpf.ll
+ENTRY air.fragment !{ptr @variable_blur_downsample_frag_lpf, !16, !18}
+  args: !{!19, !20, !21, !22, !23, !25}
+    arg 0: kind=air.position name=position type=float4 loc= size= gen=
+    arg 1: kind=air.fragment_input name=texcoord0 type=float2 loc= size= gen=generated(9texcoord0Dv2_f)
+    arg 2: kind=air.texture name=texture0 type=texture2d<float, sample> loc=3 size= gen=
+    arg 3: kind=air.sampler name=sampler0 type=sampler loc=0 size= gen=
+    arg 4: kind=air.buffer name=u type=VariableBlurDownsampleUniforms loc=1 size=32 gen=
+    arg 5: kind=air.buffer name=edr_scale type=float loc=6 size=4 gen=
+SAMPLER: @__air_sampler_state.6 = internal addrspace(2) constant [2 x i64] [i64 34901797601028608, i64 0], align 8
+STRUCT VariableBlurDownsampleUniforms size=32 field=
+  @   0 +  4 float      source_level
+  @   4 +  4 float      dx
+  @   8 +  4 float      dy
+  @  12 +  4 float      _unused
+  @  16 + 16 float4     clamp
+
+==================== QuartzCore_default__variable_blur_frag_lpf
+==================== /Users/arseny/Projects/stuff/HomeViewOS17/RE/analysis/shaders/ir/QuartzCore_default__variable_blur_frag_lpf.ll
+ENTRY air.fragment !{ptr @variable_blur_frag_lpf, !16, !18}
+  args: !{!19, !20, !21, !22, !23, !24, !25, !26, !28}
+    arg 0: kind=air.position name=position type=float4 loc= size= gen=
+    arg 1: kind=air.fragment_input name=texcoord0 type=float2 loc= size= gen=generated(9texcoord0Dv2_f)
+    arg 2: kind=air.fragment_input name=texcoord1 type=float2 loc= size= gen=generated(9texcoord1Dv2_f)
+    arg 3: kind=air.texture name=source_texture type=texture2d<float, sample> loc=3 size= gen=
+    arg 4: kind=air.texture name=mask_texture type=texture2d<float, sample> loc=4 size= gen=
+    arg 5: kind=air.buffer name=noise_scale type=float loc=5 size=4 gen=
+    arg 6: kind=air.texture name=noise_texture type=texture2d<float, sample> loc=9 size= gen=
+    arg 7: kind=air.buffer name=u type=VariableBlurUniforms loc=1 size=64 gen=
+    arg 8: kind=air.buffer name=edr_scale type=float loc=6 size=4 gen=
+SAMPLER: @__air_sampler_state.5 = internal addrspace(2) constant [2 x i64] [i64 34901797601018002, i64 0], align 8
+SAMPLER: @__air_sampler_state.4 = internal addrspace(2) constant [2 x i64] [i64 34901797601036873, i64 0], align 8
+SAMPLER: @__air_sampler_state.1 = internal addrspace(2) constant [2 x i64] [i64 34901797601028681, i64 0], align 8
+STRUCT VariableBlurUniforms size=64 field=
+  @   0 +  4 float      max_blur
+  @   4 +  4 float      noise
+  @   8 +  4 float      divide
+  @  12 +  4 float      offset
+  @  16 +  4 float      dx
+  @  20 +  4 float      dy
+  @  24 +  4 float      fade_mul
+  @  28 +  4 float      fade_add
+  @  32 +  4 float      fill_radius
+  @  36 +  4 float      fill_darken_opacity
+  @  40 +  4 float      fill_lighten_opacity
+  @  44 +  4 float      fill_normal_opacity
+  @  48 +  4 float      high_quality
+  @  52 +  4 float      reserved
+
+==================== RenderBox_default__filter_blur_fragment
+==================== /Users/arseny/Projects/stuff/HomeViewOS17/RE/analysis/shaders/ir/RenderBox_default__filter_blur_fragment.ll
+ENTRY air.fragment !{ptr @filter_blur_fragment, !16, !18}
+  args: !{!19, !20, !24, !25, !27, !29}
+    arg 0: kind=air.position name=position type=float4 loc= size= gen=
+    arg 1: kind=air.buffer name=g type=RB::Shader::FilterGlobals loc=0 size=160 gen=
+    arg 2: kind=air.texture name=tex type=texture2d<half, sample> loc=0 size= gen=
+    arg 3: kind=air.function_constant name=noise_tex type=texture2d<half, sample> loc=3 size= gen=
+    arg 4: kind=air.function_constant name=coverage type=float2 loc= size= gen=
+    arg 5: kind=air.function_constant name=color type=half4 loc= size= gen=
+SAMPLER: @__air_sampler_state.17 = internal addrspace(2) constant [2 x i64] [i64 34901797601020562, i64 0], align 8
+SAMPLER: @__air_sampler_state.13 = internal addrspace(2) constant [2 x i64] [i64 34901797601028681, i64 0], align 8
+SAMPLER: @__air_sampler_state = internal addrspace(2) constant [2 x i64] [i64 34901797601053257, i64 0], align 8
+STRUCT RB::Shader::PlaneGlobals size=28 field=coverage
+  @   0 +  8 packed_float2 view_matrix
+  @  24 +  4 float      depth
+STRUCT RB::Shader::Filter::BlurGlobals size=132 field=filter
+  @   0 +  8 packed_float2 tex_scale
+  @   8 +  8 packed_float2 tex_offset
+  @  16 +  8 packed_float2 tex_min
+  @  24 +  8 packed_float2 tex_max
+  @  32 +  8 packed_float2 offset
+  @  96 +  4 float      weight
+  @ 128 +  4 int        tex_level
+
+==================== ResponsiveArt_binary__colorMatrixNode
+==================== /Users/arseny/Projects/stuff/HomeViewOS17/RE/analysis/shaders/ir/ResponsiveArt_binary__colorMatrixNode.ll
+ENTRY air.kernel !{ptr @colorMatrixNode, !16, !17}
+  args: !{!18, !19, !20, !22}
+    arg 0: kind=air.texture name=output type=texture2d<half, write> loc=0 size= gen=
+    arg 1: kind=air.texture name=input type=texture2d<half, sample> loc=1 size= gen=
+    arg 2: kind=air.buffer name=colorMatrix type=ColorMatrixNodeShaderArgument loc=0 size=80 gen=
+    arg 3: kind=air.thread_position_in_grid name=gid type=uint2 loc= size= gen=
+SAMPLER: @__air_sampler_state = internal addrspace(2) constant [2 x i64] [i64 34901797601020489, i64 0], align 8
+STRUCT ColorMatrixNodeShaderArgument size=80 field=
+  @   0 + 64 float4x4   col1To4
+  @  64 + 16 float4     col5
+
+==================== ResponsiveArt_binary__composite3
+==================== /Users/arseny/Projects/stuff/HomeViewOS17/RE/analysis/shaders/ir/ResponsiveArt_binary__composite3.ll
+ENTRY air.kernel !{ptr @composite3, !16, !17}
+  args: !{!18, !19, !20, !21, !22, !23, !24, !26, !27, !28, !29}
+    arg 0: kind=air.texture name=output type=texture2d<half, write> loc=0 size= gen=
+    arg 1: kind=air.texture name=input0 type=texture2d<half, sample> loc=1 size= gen=
+    arg 2: kind=air.texture name=input1 type=texture2d<half, sample> loc=2 size= gen=
+    arg 3: kind=air.texture name=input2 type=texture2d<half, sample> loc=3 size= gen=
+    arg 4: kind=air.buffer name=operation0 type=int loc=0 size=4 gen=
+    arg 5: kind=air.buffer name=operation1 type=int loc=1 size=4 gen=
+    arg 6: kind=air.buffer name=input0PreCompositeColorMatrix type=ColorMatrixNodeShaderArgument loc=2 size=80 gen=
+    arg 7: kind=air.buffer name=input1PreCompositeColorMatrix type=ColorMatrixNodeShaderArgument loc=3 size=80 gen=
+    arg 8: kind=air.buffer name=input2PreCompositeColorMatrix type=ColorMatrixNodeShaderArgument loc=4 size=80 gen=
+    arg 9: kind=air.buffer name=postCompositeColorMatrix type=ColorMatrixNodeShaderArgument loc=5 size=80 gen=
+    arg 10: kind=air.thread_position_in_grid name=gid type=uint2 loc= size= gen=
+SAMPLER: @__air_sampler_state = internal addrspace(2) constant [2 x i64] [i64 34901797601017929, i64 0], align 8
+STRUCT ColorMatrixNodeShaderArgument size=80 field=
+  @   0 + 64 float4x4   col1To4
+  @  64 + 16 float4     col5
+
+==================== ResponsiveArt_binary__compositeConstant
+==================== /Users/arseny/Projects/stuff/HomeViewOS17/RE/analysis/shaders/ir/ResponsiveArt_binary__compositeConstant.ll
+ENTRY air.kernel !{ptr @compositeConstant, !16, !17}
+  args: !{!18, !19, !20, !21, !22, !24, !25}
+    arg 0: kind=air.texture name=output type=texture2d<float, write> loc=0 size= gen=
+    arg 1: kind=air.texture name=input type=texture2d<float, sample> loc=1 size= gen=
+    arg 2: kind=air.buffer name=operation type=int loc=0 size=4 gen=
+    arg 3: kind=air.buffer name=color type=float4 loc=1 size=16 gen=
+    arg 4: kind=air.buffer name=inputPreCompositeColorMatrix type=ColorMatrixNodeShaderArgument loc=2 size=80 gen=
+    arg 5: kind=air.buffer name=inputOnTop type=bool loc=3 size=1 gen=
+    arg 6: kind=air.thread_position_in_grid name=gid type=uint2 loc= size= gen=
+SAMPLER: @__air_sampler_state = internal addrspace(2) constant [2 x i64] [i64 34901797601017929, i64 0], align 8
+STRUCT ColorMatrixNodeShaderArgument size=80 field=
+  @   0 + 64 float4x4   col1To4
+  @  64 + 16 float4     col5
+
+==================== ResponsiveArt_binary__compositeNode
+==================== /Users/arseny/Projects/stuff/HomeViewOS17/RE/analysis/shaders/ir/ResponsiveArt_binary__compositeNode.ll
+ENTRY air.kernel !{ptr @compositeNode, !16, !17}
+  args: !{!18, !19, !20, !21, !22, !24, !25, !26}
+    arg 0: kind=air.texture name=output type=texture2d<half, write> loc=0 size= gen=
+    arg 1: kind=air.texture name=inputTop type=texture2d<half, sample> loc=1 size= gen=
+    arg 2: kind=air.texture name=inputBottom type=texture2d<half, sample> loc=2 size= gen=
+    arg 3: kind=air.buffer name=operation type=int loc=0 size=4 gen=
+    arg 4: kind=air.buffer name=topPreCompositeColorMatrix type=ColorMatrixNodeShaderArgument loc=1 size=80 gen=
+    arg 5: kind=air.buffer name=bottomPreCompositeColorMatrix type=ColorMatrixNodeShaderArgument loc=2 size=80 gen=
+    arg 6: kind=air.buffer name=postCompositeColorMatrix type=ColorMatrixNodeShaderArgument loc=3 size=80 gen=
+    arg 7: kind=air.thread_position_in_grid name=gid type=uint2 loc= size= gen=
+SAMPLER: @__air_sampler_state = internal addrspace(2) constant [2 x i64] [i64 34901797601017929, i64 0], align 8
+STRUCT ColorMatrixNodeShaderArgument size=80 field=
+  @   0 + 64 float4x4   col1To4
+  @  64 + 16 float4     col5
+
+==================== ResponsiveArt_binary__computeCopy
+==================== /Users/arseny/Projects/stuff/HomeViewOS17/RE/analysis/shaders/ir/ResponsiveArt_binary__computeCopy.ll
+ENTRY air.kernel !{ptr @computeCopy, !16, !17}
+  args: !{!18, !19, !20, !21}
+    arg 0: kind=air.texture name=output type=texture2d<half, write> loc=0 size= gen=
+    arg 1: kind=air.texture name=input type=texture2d<half, sample> loc=1 size= gen=
+    arg 2: kind=air.buffer name=copySampleMode type=int loc=0 size=4 gen=
+    arg 3: kind=air.thread_position_in_grid name=gid type=uint2 loc= size= gen=
+SAMPLER: @__air_sampler_state.2 = internal addrspace(2) constant [2 x i64] [i64 34901797601053257, i64 0], align 8
+SAMPLER: @__air_sampler_state.1 = internal addrspace(2) constant [2 x i64] [i64 34901797601020416, i64 0], align 8
+SAMPLER: @__air_sampler_state = internal addrspace(2) constant [2 x i64] [i64 34901797601017856, i64 0], align 8
+
+==================== ResponsiveArt_binary__constantColor
+==================== /Users/arseny/Projects/stuff/HomeViewOS17/RE/analysis/shaders/ir/ResponsiveArt_binary__constantColor.ll
+ENTRY air.kernel !{ptr @constantColor, !16, !17}
+  args: !{!18, !19, !20}
+    arg 0: kind=air.texture name=output type=texture2d<half, write> loc=0 size= gen=
+    arg 1: kind=air.buffer name=color type=float4 loc=0 size=16 gen=
+    arg 2: kind=air.thread_position_in_grid name=gid type=uint2 loc= size= gen=
+
+==================== ResponsiveArt_binary__fluidSimAdvect
+==================== /Users/arseny/Projects/stuff/HomeViewOS17/RE/analysis/shaders/ir/ResponsiveArt_binary__fluidSimAdvect.ll
+ENTRY air.kernel !{ptr @fluidSimAdvect, !16, !17}
+  args: !{!18, !19, !20, !21, !22, !23, !24}
+    arg 0: kind=air.texture name=output type=texture2d<half, write> loc=0 size= gen=
+    arg 1: kind=air.texture name=u type=texture2d<half, sample> loc=1 size= gen=
+    arg 2: kind=air.texture name=x type=texture2d<half, sample> loc=2 size= gen=
+    arg 3: kind=air.buffer name=timestep type=float loc=0 size=4 gen=
+    arg 4: kind=air.buffer name=numericalDiffusion type=float loc=1 size=4 gen=
+    arg 5: kind=air.buffer name=cubicInterp type=bool loc=2 size=1 gen=
+    arg 6: kind=air.thread_position_in_grid name=gid type=uint2 loc= size= gen=
+SAMPLER: @__air_sampler_state = internal addrspace(2) constant [2 x i64] [i64 34901797601020489, i64 0], align 8
+SAMPLER: @__air_sampler_state.1 = internal addrspace(2) constant [2 x i64] [i64 34901797601053257, i64 0], align 8
+
+==================== ResponsiveArt_binary__fluidSimBoundaryPressure
+==================== /Users/arseny/Projects/stuff/HomeViewOS17/RE/analysis/shaders/ir/ResponsiveArt_binary__fluidSimBoundaryPressure.ll
+ENTRY air.kernel !{ptr @fluidSimBoundaryPressure, !16, !17}
+  args: !{!18, !19, !20, !21}
+    arg 0: kind=air.texture name=output type=texture2d<half, write> loc=0 size= gen=
+    arg 1: kind=air.texture name=x type=texture2d<half, sample> loc=1 size= gen=
+    arg 2: kind=air.texture name=boundary type=texture2d<half, sample> loc=2 size= gen=
+    arg 3: kind=air.thread_position_in_grid name=gid type=uint2 loc= size= gen=
+SAMPLER: @__air_sampler_state.1 = internal addrspace(2) constant [2 x i64] [i64 34901797601020489, i64 0], align 8
+SAMPLER: @__air_sampler_state = internal addrspace(2) constant [2 x i64] [i64 34901797601017929, i64 0], align 8
+
+==================== ResponsiveArt_binary__fluidSimBoundaryVelocity
+==================== /Users/arseny/Projects/stuff/HomeViewOS17/RE/analysis/shaders/ir/ResponsiveArt_binary__fluidSimBoundaryVelocity.ll
+ENTRY air.kernel !{ptr @fluidSimBoundaryVelocity, !16, !17}
+  args: !{!18, !19, !20, !21}
+    arg 0: kind=air.texture name=output type=texture2d<half, write> loc=0 size= gen=
+    arg 1: kind=air.texture name=x type=texture2d<half, sample> loc=1 size= gen=
+    arg 2: kind=air.texture name=boundary type=texture2d<half, sample> loc=2 size= gen=
+    arg 3: kind=air.thread_position_in_grid name=gid type=uint2 loc= size= gen=
+SAMPLER: @__air_sampler_state.1 = internal addrspace(2) constant [2 x i64] [i64 34901797601020489, i64 0], align 8
+SAMPLER: @__air_sampler_state = internal addrspace(2) constant [2 x i64] [i64 34901797601017929, i64 0], align 8
+
+==================== ResponsiveArt_binary__fluidSimDivergence
+==================== /Users/arseny/Projects/stuff/HomeViewOS17/RE/analysis/shaders/ir/ResponsiveArt_binary__fluidSimDivergence.ll
+ENTRY air.kernel !{ptr @fluidSimDivergence, !16, !17}
+  args: !{!18, !19, !20}
+    arg 0: kind=air.texture name=output type=texture2d<half, write> loc=0 size= gen=
+    arg 1: kind=air.texture name=w type=texture2d<half, sample> loc=1 size= gen=
+    arg 2: kind=air.thread_position_in_grid name=gid type=uint2 loc= size= gen=
+SAMPLER: @__air_sampler_state = internal addrspace(2) constant [2 x i64] [i64 34901797601020416, i64 0], align 8
+
+==================== ResponsiveArt_binary__fluidSimGradient
+==================== /Users/arseny/Projects/stuff/HomeViewOS17/RE/analysis/shaders/ir/ResponsiveArt_binary__fluidSimGradient.ll
+ENTRY air.kernel !{ptr @fluidSimGradient, !16, !17}
+  args: !{!18, !19, !20, !21}
+    arg 0: kind=air.texture name=output type=texture2d<half, write> loc=0 size= gen=
+    arg 1: kind=air.texture name=w type=texture2d<half, sample> loc=1 size= gen=
+    arg 2: kind=air.texture name=p type=texture2d<half, sample> loc=2 size= gen=
+    arg 3: kind=air.thread_position_in_grid name=gid type=uint2 loc= size= gen=
+SAMPLER: @__air_sampler_state = internal addrspace(2) constant [2 x i64] [i64 34901797601020416, i64 0], align 8
+
+==================== ResponsiveArt_binary__fluidSimJacobi
+==================== /Users/arseny/Projects/stuff/HomeViewOS17/RE/analysis/shaders/ir/ResponsiveArt_binary__fluidSimJacobi.ll
+ENTRY air.kernel !{ptr @fluidSimJacobi, !16, !17}
+  args: !{!18, !19, !20, !21, !22, !23}
+    arg 0: kind=air.texture name=output type=texture2d<half, write> loc=0 size= gen=
+    arg 1: kind=air.texture name=x type=texture2d<half, sample> loc=1 size= gen=
+    arg 2: kind=air.texture name=b type=texture2d<half, sample> loc=2 size= gen=
+    arg 3: kind=air.buffer name=alpha type=float loc=0 size=4 gen=
+    arg 4: kind=air.buffer name=rBeta type=float loc=1 size=4 gen=
+    arg 5: kind=air.thread_position_in_grid name=gid type=uint2 loc= size= gen=
+SAMPLER: @__air_sampler_state = internal addrspace(2) constant [2 x i64] [i64 34901797601020416, i64 0], align 8
+
+==================== ResponsiveArt_binary__fluidSimJacobiPressure
+==================== /Users/arseny/Projects/stuff/HomeViewOS17/RE/analysis/shaders/ir/ResponsiveArt_binary__fluidSimJacobiPressure.ll
+ENTRY air.kernel !{ptr @fluidSimJacobiPressure, !16, !17}
+  args: !{!18, !19, !20, !21, !22, !23}
+    arg 0: kind=air.texture name=output type=texture2d<half, write> loc=0 size= gen=
+    arg 1: kind=air.texture name=x type=texture2d<half, sample> loc=1 size= gen=
+    arg 2: kind=air.texture name=b type=texture2d<half, sample> loc=2 size= gen=
+    arg 3: kind=air.buffer name=alpha type=float loc=0 size=4 gen=
+    arg 4: kind=air.buffer name=rBeta type=float loc=1 size=4 gen=
+    arg 5: kind=air.thread_position_in_grid name=gid type=uint2 loc= size= gen=
+SAMPLER: @__air_sampler_state = internal addrspace(2) constant [2 x i64] [i64 34901797601020416, i64 0], align 8
+
+==================== ResponsiveArt_binary__fluidSimTextureBoundaryGenerator
+==================== /Users/arseny/Projects/stuff/HomeViewOS17/RE/analysis/shaders/ir/ResponsiveArt_binary__fluidSimTextureBoundaryGenerator.ll
+ENTRY air.kernel !{ptr @fluidSimTextureBoundaryGenerator, !16, !17}
+  args: !{!18, !19}
+    arg 0: kind=air.texture name=output type=texture2d<half, write> loc=0 size= gen=
+    arg 1: kind=air.thread_position_in_grid name=gid type=uint2 loc= size= gen=
+
+==================== ResponsiveArt_binary__fluidSimVorticity
+==================== /Users/arseny/Projects/stuff/HomeViewOS17/RE/analysis/shaders/ir/ResponsiveArt_binary__fluidSimVorticity.ll
+ENTRY air.kernel !{ptr @fluidSimVorticity, !16, !17}
+  args: !{!18, !19, !20}
+    arg 0: kind=air.texture name=output type=texture2d<half, write> loc=0 size= gen=
+    arg 1: kind=air.texture name=u type=texture2d<half, sample> loc=1 size= gen=
+    arg 2: kind=air.thread_position_in_grid name=gid type=uint2 loc= size= gen=
+SAMPLER: @__air_sampler_state = internal addrspace(2) constant [2 x i64] [i64 34901797601020416, i64 0], align 8
+
+==================== ResponsiveArt_binary__fluidSimVorticityConfinement
+==================== /Users/arseny/Projects/stuff/HomeViewOS17/RE/analysis/shaders/ir/ResponsiveArt_binary__fluidSimVorticityConfinement.ll
+ENTRY air.kernel !{ptr @fluidSimVorticityConfinement, !16, !17}
+  args: !{!18, !19, !20, !21, !22, !23}
+    arg 0: kind=air.texture name=output type=texture2d<half, write> loc=0 size= gen=
+    arg 1: kind=air.texture name=omega type=texture2d<half, sample> loc=1 size= gen=
+    arg 2: kind=air.texture name=u type=texture2d<half, sample> loc=2 size= gen=
+    arg 3: kind=air.buffer name=epsilon type=float loc=0 size=4 gen=
+    arg 4: kind=air.buffer name=deltaTime type=float loc=1 size=4 gen=
+    arg 5: kind=air.thread_position_in_grid name=gid type=uint2 loc= size= gen=
+SAMPLER: @__air_sampler_state = internal addrspace(2) constant [2 x i64] [i64 34901797601020416, i64 0], align 8
+
+==================== ResponsiveArt_binary__lookupNode
+==================== /Users/arseny/Projects/stuff/HomeViewOS17/RE/analysis/shaders/ir/ResponsiveArt_binary__lookupNode.ll
+ENTRY air.kernel !{ptr @lookupNode, !16, !17}
+  args: !{!18, !19, !20, !21, !23}
+    arg 0: kind=air.texture name=output type=texture2d<float, write> loc=0 size= gen=
+    arg 1: kind=air.texture name=source type=texture2d<float, sample> loc=1 size= gen=
+    arg 2: kind=air.texture name=lookup type=texture2d<float, sample> loc=2 size= gen=
+    arg 3: kind=air.buffer name=arguments type=LookupArguments loc=0 size=24 gen=
+    arg 4: kind=air.thread_position_in_grid name=gid type=uint2 loc= size= gen=
+SAMPLER: @__air_sampler_state = internal addrspace(2) constant [2 x i64] [i64 34901797601017929, i64 0], align 8
+STRUCT LookupArguments size=24 field=
+  @   0 +  8 float2     indexRange
+  @   8 +  8 float2     darkUV
+  @  16 +  8 float2     lightUV
+
+==================== ResponsiveArt_binary__patchworkLimitNode
+==================== /Users/arseny/Projects/stuff/HomeViewOS17/RE/analysis/shaders/ir/ResponsiveArt_binary__patchworkLimitNode.ll
+ENTRY air.kernel !{ptr @patchworkLimitNode, !16, !17}
+  args: !{!18, !19, !20, !22}
+    arg 0: kind=air.texture name=output type=texture2d<float, write> loc=0 size= gen=
+    arg 1: kind=air.texture name=input type=texture2d<float, sample> loc=1 size= gen=
+    arg 2: kind=air.buffer name=arguments type=LimitArguments loc=0 size=32 gen=
+    arg 3: kind=air.thread_position_in_grid name=gid type=uint2 loc= size= gen=
+SAMPLER: @__air_sampler_state = internal addrspace(2) constant [2 x i64] [i64 34901797601017929, i64 0], align 8
+STRUCT LimitArguments size=32 field=
+  @   0 + 16 float4     limitLower
+  @  16 + 16 float4     limitUpper
+
+==================== ResponsiveArt_binary__rampLookupNode
+==================== /Users/arseny/Projects/stuff/HomeViewOS17/RE/analysis/shaders/ir/ResponsiveArt_binary__rampLookupNode.ll
+ENTRY air.kernel !{ptr @rampLookupNode, !16, !17}
+  args: !{!18, !19, !20, !21, !22, !24, !26, !27, !29, !30, !31, !32, !33, !34, !35, !37, !38, !39, !40}
+    arg 0: kind=air.texture name=output type=texture2d<half, write> loc=0 size= gen=
+    arg 1: kind=air.texture name=input type=texture2d<half, sample> loc=1 size= gen=
+    arg 2: kind=air.buffer name=transform type=float3x3 loc=0 size=48 gen=
+    arg 3: kind=air.buffer name=interpolationProgress01 type=float loc=1 size=4 gen=
+    arg 4: kind=air.buffer name=colorMatrix0 type=ColorMatrixNodeShaderArgument loc=2 size=80 gen=
+    arg 5: kind=air.buffer name=rampParameters0A type=RampArguments loc=3 size=12 gen=
+    arg 6: kind=air.buffer name=rampParameters0B type=RampArguments loc=4 size=12 gen=
+    arg 7: kind=air.buffer name=lookupParameters0 type=LookupArguments loc=5 size=24 gen=
+    arg 8: kind=air.buffer name=interpolationProgress0 type=float loc=6 size=4 gen=
+    arg 9: kind=air.buffer name=colorMatrix1 type=ColorMatrixNodeShaderArgument loc=7 size=80 gen=
+    arg 10: kind=air.buffer name=rampParameters1A type=RampArguments loc=8 size=12 gen=
+    arg 11: kind=air.buffer name=rampParameters1B type=RampArguments loc=9 size=12 gen=
+    arg 12: kind=air.buffer name=lookupParameters1 type=LookupArguments loc=10 size=24 gen=
+    arg 13: kind=air.buffer name=interpolationProgress1 type=float loc=11 size=4 gen=
+    arg 14: kind=air.buffer name=rampKeys0A type=RampKey loc=12 size= gen=
+    arg 15: kind=air.buffer name=rampKeys0B type=RampKey loc=13 size= gen=
+    arg 16: kind=air.buffer name=rampKeys1A type=RampKey loc=14 size= gen=
+    arg 17: kind=air.buffer name=rampKeys1B type=RampKey loc=15 size= gen=
+    arg 18: kind=air.thread_position_in_grid name=gid type=uint2 loc= size= gen=
+SAMPLER: @__air_sampler_state = internal addrspace(2) constant [2 x i64] [i64 34901797601053257, i64 0], align 8
+STRUCT ColorMatrixNodeShaderArgument size=80 field=
+  @   0 + 64 float4x4   col1To4
+  @  64 + 16 float4     col5
+STRUCT RampArguments size=12 field=
+  @   0 +  4 int        type
+  @   4 +  4 int        interpolationMode
+  @   8 +  4 int        rampKeysLength
+STRUCT LookupArguments size=24 field=
+  @   0 +  8 float2     indexRange
+  @   8 +  8 float2     darkUV
+  @  16 +  8 float2     lightUV
+STRUCT RampKey size=32 field=
+  @   0 +  4 float      position
+  @  16 + 16 float4     color
+
+==================== ResponsiveArt_binary__rampNode
+==================== /Users/arseny/Projects/stuff/HomeViewOS17/RE/analysis/shaders/ir/ResponsiveArt_binary__rampNode.ll
+ENTRY air.kernel !{ptr @rampNode, !16, !17}
+  args: !{!18, !19, !21, !23}
+    arg 0: kind=air.texture name=output type=texture2d<float, write> loc=0 size= gen=
+    arg 1: kind=air.buffer name=arguments type=RampArguments loc=0 size=12 gen=
+    arg 2: kind=air.buffer name=rampKeys type=RampKey loc=1 size= gen=
+    arg 3: kind=air.thread_position_in_grid name=gid type=uint2 loc= size= gen=
+STRUCT RampArguments size=12 field=
+  @   0 +  4 int        type
+  @   4 +  4 int        interpolationMode
+  @   8 +  4 int        rampKeysLength
+STRUCT RampKey size=32 field=
+  @   0 +  4 float      position
+  @  16 + 16 float4     color
+
+==================== ResponsiveArt_binary__responsiveArtDyeNode
+==================== /Users/arseny/Projects/stuff/HomeViewOS17/RE/analysis/shaders/ir/ResponsiveArt_binary__responsiveArtDyeNode.ll
+ENTRY air.kernel !{ptr @responsiveArtDyeNode, !16, !17}
+  args: !{!18, !19, !21, !23}
+    arg 0: kind=air.texture name=output type=texture2d<half, write> loc=0 size= gen=
+    arg 1: kind=air.buffer name=arguments type=ResponsiveArtDyeArguments loc=0 size=12 gen=
+    arg 2: kind=air.buffer name=instances type=ResponsiveArtDyeInstance loc=1 size= gen=
+    arg 3: kind=air.thread_position_in_grid name=gid type=uint2 loc= size= gen=
+STRUCT ResponsiveArtDyeArguments size=12 field=
+  @   0 +  4 float      aspectRatio
+  @   4 +  4 int        numInstances
+  @   8 +  1 bool       velocityTreatment
+STRUCT ResponsiveArtDyeInstance size=32 field=
+  @   0 +  8 float2     normalizedPoint
+  @   8 +  4 float      radius
+  @  16 + 16 float4     color
+
+==================== ResponsiveArt_binary__textureTransform
+==================== /Users/arseny/Projects/stuff/HomeViewOS17/RE/analysis/shaders/ir/ResponsiveArt_binary__textureTransform.ll
+ENTRY air.kernel !{ptr @textureTransform, !16, !17}
+  args: !{!18, !19, !20, !21, !22}
+    arg 0: kind=air.texture name=output type=texture2d<half, write> loc=0 size= gen=
+    arg 1: kind=air.texture name=input type=texture2d<half, sample> loc=1 size= gen=
+    arg 2: kind=air.buffer name=transform type=float3x3 loc=0 size=48 gen=
+    arg 3: kind=air.buffer name=anchorPoint type=float2 loc=1 size=8 gen=
+    arg 4: kind=air.thread_position_in_grid name=gid type=uint2 loc= size= gen=
+SAMPLER: @__air_sampler_state = internal addrspace(2) constant [2 x i64] [i64 34901797601020416, i64 0], align 8
+
+==================== SiriUICore_default__EdgeLightFragment
+==================== /Users/arseny/Projects/stuff/HomeViewOS17/RE/analysis/shaders/ir/SiriUICore_default__EdgeLightFragment.ll
+ENTRY air.fragment !{ptr @EdgeLightFragment, !16, !18}
+  args: !{!19, !20, !21, !22, !23, !24, !26}
+    arg 0: kind=air.position name=position type=float4 loc= size= gen=
+    arg 1: kind=air.fragment_input name=normalizedPosition type=float2 loc= size= gen=generated(18normalizedPositionDv2_f)
+    arg 2: kind=air.fragment_input name=noiseTexOffset type=float3 loc= size= gen=generated(14noiseTexOffsetDv3_f)
+    arg 3: kind=air.fragment_input name=noiseCenter type=float2 loc= size= gen=generated(11noiseCenterDv2_f)
+    arg 4: kind=air.texture name=noiseTexture type=texture3d<half, sample> loc=0 size= gen=
+    arg 5: kind=air.buffer name=uniforms type=SUICEdgeLightFragUniforms loc=0 size=24 gen=
+    arg 6: kind=air.buffer name=layoutInfo type=SUICEdgeLightLayoutInfo loc=1 size=48 gen=
+SAMPLER: @__air_sampler_state = internal addrspace(2) constant [2 x i64] [i64 34901797601020562, i64 0], align 8
+STRUCT SUICEdgeLightFragUniforms size=24 field=
+  @   0 +  8 float2     burstCenter
+  @   8 +  4 half2      direction
+  @  12 +  2 half       directionRadius
+  @  14 +  2 half       falloffScale
+  @  16 +  2 half       time
+  @  18 +  2 half       noiseRotation
+  @  20 +  2 half       defaultFlameOpacity
+STRUCT SUICEdgeLightLayoutInfo size=48 field=
+  @   0 +  8 float2     resolution
+  @   8 +  4 float      yxRatio
+  @  16 + 16 float4     screenRadii
+  @  32 +  4 float      falloffCoefficient
+  @  36 +  2 half       flameScale
+  @  38 +  2 half       flameScaleDucked
+  @  40 +  2 half       burstOpacity
+  @  42 +  2 half       contrast
+
+==================== SiriUICore_default__EdgeLightFragment2
+==================== /Users/arseny/Projects/stuff/HomeViewOS17/RE/analysis/shaders/ir/SiriUICore_default__EdgeLightFragment2.ll
+ENTRY air.fragment !{ptr @EdgeLightFragment2, !16, !18}
+  args: !{!19, !20, !21, !22, !23, !24, !26}
+    arg 0: kind=air.position name=position type=float4 loc= size= gen=
+    arg 1: kind=air.fragment_input name=normalizedPosition type=float2 loc= size= gen=generated(18normalizedPositionDv2_f)
+    arg 2: kind=air.fragment_input name=noiseTexOffset type=float3 loc= size= gen=generated(14noiseTexOffsetDv3_f)
+    arg 3: kind=air.fragment_input name=noiseCenter type=float2 loc= size= gen=generated(11noiseCenterDv2_f)
+    arg 4: kind=air.texture name=noiseTexture type=texture3d<half, sample> loc=0 size= gen=
+    arg 5: kind=air.buffer name=uniforms type=SUICEdgeLightFragUniforms loc=0 size=24 gen=
+    arg 6: kind=air.buffer name=layoutInfo type=SUICEdgeLightLayoutInfo loc=1 size=48 gen=
+SAMPLER: @__air_sampler_state = internal addrspace(2) constant [2 x i64] [i64 34901797601020562, i64 0], align 8
+STRUCT SUICEdgeLightFragUniforms size=24 field=
+  @   0 +  8 float2     burstCenter
+  @   8 +  4 half2      direction
+  @  12 +  2 half       directionRadius
+  @  14 +  2 half       falloffScale
+  @  16 +  2 half       time
+  @  18 +  2 half       noiseRotation
+  @  20 +  2 half       defaultFlameOpacity
+STRUCT SUICEdgeLightLayoutInfo size=48 field=
+  @   0 +  8 float2     resolution
+  @   8 +  4 float      yxRatio
+  @  16 + 16 float4     screenRadii
+  @  32 +  4 float      falloffCoefficient
+  @  36 +  2 half       flameScale
+  @  38 +  2 half       flameScaleDucked
+  @  40 +  2 half       burstOpacity
+  @  42 +  2 half       contrast
+
+==================== SiriUICore_default__SiriBlur
+==================== /Users/arseny/Projects/stuff/HomeViewOS17/RE/analysis/shaders/ir/SiriUICore_default__SiriBlur.ll
+ENTRY air.kernel !{ptr @SiriBlur, !16, !17}
+  args: !{!18, !19, !20, !21, !22, !23}
+    arg 0: kind=air.texture name=inTexture type=texture2d<half, sample> loc=0 size= gen=
+    arg 1: kind=air.texture name=outTexture type=texture2d<half, write> loc=1 size= gen=
+    arg 2: kind=air.buffer name=LOD type=float loc=0 size=4 gen=
+    arg 3: kind=air.buffer name=isHorizontal type=bool loc=1 size=1 gen=
+    arg 4: kind=air.thread_position_in_grid name=gid type=uint2 loc= size= gen=
+    arg 5: kind=air.threads_per_grid name=totalThreads type=uint2 loc= size= gen=
+SAMPLER: @__air_sampler_state.4 = internal addrspace(2) constant [2 x i64] [i64 34901797601036873, i64 0], align 8
+
+==================== SiriUICore_default__siriAuraFragmentShader
+==================== /Users/arseny/Projects/stuff/HomeViewOS17/RE/analysis/shaders/ir/SiriUICore_default__siriAuraFragmentShader.ll
+ENTRY air.fragment !{ptr @siriAuraFragmentShader, !16, !18}
+  args: !{!19, !20, !21, !22, !23, !24, !25, !26, !27}
+    arg 0: kind=air.position name=clipSpacePosition type=float4 loc= size= gen=
+    arg 1: kind=air.fragment_input name=height_center_alpha_unitSize type=float4 loc= size= gen=generated(28height_center_alpha_unitSizeDv4_f)
+    arg 2: kind=air.fragment_input name=channelCoord type=float3 loc= size= gen=generated(12channelCoordDv3_f)
+    arg 3: kind=air.fragment_input name=colorNoise type=float3 loc= size= gen=generated(10colorNoiseDv3_f)
+    arg 4: kind=air.fragment_input name=alpha3f type=float3 loc= size= gen=generated(7alpha3fDv3_f)
+    arg 5: kind=air.fragment_input name=alpha1f type=float loc= size= gen=generated(7alpha1ff)
+    arg 6: kind=air.fragment_input name=boundsX type=float loc= size= gen=generated(7boundsXf)
+    arg 7: kind=air.fragment_input name=centerY type=float loc= size= gen=generated(7centerYf)
+    arg 8: kind=air.fragment_input name=viewportZ type=float loc= size= gen=generated(9viewportZf)
+
+==================== SiriUICore_default__siriFlameFragmentShader
+==================== /Users/arseny/Projects/stuff/HomeViewOS17/RE/analysis/shaders/ir/SiriUICore_default__siriFlameFragmentShader.ll
+ENTRY air.fragment !{ptr @siriFlameFragmentShader, !16, !18}
+  args: !{!19, !20, !21, !22, !23, !24, !25, !26, !27}
+    arg 0: kind=air.position name=clipSpacePosition type=float4 loc= size= gen=
+    arg 1: kind=air.fragment_input name=height_center_alpha_unitSize type=float4 loc= size= gen=generated(28height_center_alpha_unitSizeDv4_f)
+    arg 2: kind=air.fragment_input name=channelCoord type=float3 loc= size= gen=generated(12channelCoordDv3_f)
+    arg 3: kind=air.fragment_input name=colorNoise type=float3 loc= size= gen=generated(10colorNoiseDv3_f)
+    arg 4: kind=air.fragment_input name=alpha3f type=float3 loc= size= gen=generated(7alpha3fDv3_f)
+    arg 5: kind=air.fragment_input name=alpha1f type=float loc= size= gen=generated(7alpha1ff)
+    arg 6: kind=air.fragment_input name=boundsX type=float loc= size= gen=generated(7boundsXf)
+    arg 7: kind=air.fragment_input name=centerY type=float loc= size= gen=generated(7centerYf)
+    arg 8: kind=air.fragment_input name=viewportZ type=float loc= size= gen=generated(9viewportZf)
+
+==================== WeatherUI_ForegroundEffect__droplets_fragment
+==================== /Users/arseny/Projects/stuff/HomeViewOS17/RE/analysis/shaders/ir/WeatherUI_ForegroundEffect__droplets_fragment.ll
+ENTRY air.fragment !{ptr @droplets_fragment, !16, !18}
+  args: !{!19, !20, !21, !22, !23, !24, !25, !26, !27, !28, !29, !31, !32}
+    arg 0: kind=air.position name=position type=float4 loc= size= gen=
+    arg 1: kind=air.fragment_input name=uv type=float2 loc= size= gen=generated(2uvDv2_f)
+    arg 2: kind=air.fragment_input name=backgroundUV type=float2 loc= size= gen=generated(12backgroundUVDv2_f)
+    arg 3: kind=air.fragment_input name=aspectUV type=float2 loc= size= gen=generated(8aspectUVDv2_f)
+    arg 4: kind=air.fragment_input name=initalAspactUV type=half2 loc= size= gen=generated(14initalAspactUVDv2_Dh)
+    arg 5: kind=air.fragment_input name=croppedUV type=half2 loc= size= gen=generated(9croppedUVDv2_Dh)
+    arg 6: kind=air.fragment_input name=border type=half2 loc= size= gen=generated(6borderDv2_Dh)
+    arg 7: kind=air.fragment_input name=dropletUVScaled type=float2 loc= size= gen=generated(15dropletUVScaledDv2_f)
+    arg 8: kind=air.fragment_input name=dropletUVScaledUp type=float2 loc= size= gen=generated(17dropletUVScaledUpDv2_f)
+    arg 9: kind=air.buffer name=myTime type=float loc=0 size=4 gen=
+    arg 10: kind=air.buffer name=fc type=ForegroundEffectShaderParameters loc=1 size=112 gen=
+    arg 11: kind=air.texture name=backgroundTexture type=texture2d<half, sample> loc=0 size= gen=
+    arg 12: kind=air.texture name=backgroundBlurTexture type=texture2d<half, sample> loc=1 size= gen=
+SAMPLER: @__air_sampler_state = internal addrspace(2) constant [2 x i64] [i64 34901797601020489, i64 0], align 8
+STRUCT ForegroundEffectShaderParameters size=112 field=
+  @   0 +  4 int        randomSeed
+  @   8 +  8 float2     drawableSizeRatioWithBackground
+  @  16 +  8 float2     drawableSize
+  @  24 +  8 float2     normalizedPositionInBackground
+  @  32 +  4 float      drawableAspectRatio
+  @  40 +  8 float2     initalDrawableSize
+  @  48 +  4 float      initalAspectRatio
+  @  52 +  4 float      invertedInitalAspectRatio
+  @  56 +  4 float      horizontalScaleFactor
+  @  60 +  4 float      dropletsScale
+  @  64 +  4 float      dropletsRefractionStrength
+  @  68 +  4 float      dropletsHighlightStrength
+  @  72 +  4 float      dropletsLayer1Opacity
+  @  76 +  4 float      dropletsStillDensity
+  @  80 +  4 float      dropletsMovingDensity
+  @  84 +  4 float      dropletsNotMovingTimeMultiplyer
+  @  88 +  4 float      frostScale
+  @  92 +  4 float      frostLayer1OverlayOpacity
+  @  96 +  4 float      frostLayer2AdditivetOpacity
+  @ 100 +  4 float      frostAdditiveMaskTop
+  @ 104 +  4 float      frostAdditiveMaskBottom
+  @ 108 +  4 float      frostAdditiveMaskAmount
+
+==================== WeatherUI_ForegroundEffect__frost_fragment
+==================== /Users/arseny/Projects/stuff/HomeViewOS17/RE/analysis/shaders/ir/WeatherUI_ForegroundEffect__frost_fragment.ll
+ENTRY air.fragment !{ptr @frost_fragment, !16, !18}
+  args: !{!19, !20, !21, !22, !23, !24, !25, !26, !27, !28, !29, !31, !32}
+    arg 0: kind=air.position name=position type=float4 loc= size= gen=
+    arg 1: kind=air.fragment_input name=uv type=float2 loc= size= gen=generated(2uvDv2_f)
+    arg 2: kind=air.fragment_input name=backgroundUV type=float2 loc= size= gen=generated(12backgroundUVDv2_f)
+    arg 3: kind=air.fragment_input name=aspectUV type=float2 loc= size= gen=generated(8aspectUVDv2_f)
+    arg 4: kind=air.fragment_input name=initalAspactUV type=half2 loc= size= gen=generated(14initalAspactUVDv2_Dh)
+    arg 5: kind=air.fragment_input name=croppedUV type=half2 loc= size= gen=generated(9croppedUVDv2_Dh)
+    arg 6: kind=air.fragment_input name=border type=half2 loc= size= gen=generated(6borderDv2_Dh)
+    arg 7: kind=air.fragment_input name=dropletUVScaled type=float2 loc= size= gen=generated(15dropletUVScaledDv2_f)
+    arg 8: kind=air.fragment_input name=dropletUVScaledUp type=float2 loc= size= gen=generated(17dropletUVScaledUpDv2_f)
+    arg 9: kind=air.buffer name=myTime type=float loc=0 size=4 gen=
+    arg 10: kind=air.buffer name=fc type=ForegroundEffectShaderParameters loc=1 size=112 gen=
+    arg 11: kind=air.texture name=backgroundBlurTexture type=texture2d<half, sample> loc=0 size= gen=
+    arg 12: kind=air.texture name=frostSpriteTexture type=texture2d<half, sample> loc=1 size= gen=
+SAMPLER: @__air_sampler_state = internal addrspace(2) constant [2 x i64] [i64 34901797601020489, i64 0], align 8
+STRUCT ForegroundEffectShaderParameters size=112 field=
+  @   0 +  4 int        randomSeed
+  @   8 +  8 float2     drawableSizeRatioWithBackground
+  @  16 +  8 float2     drawableSize
+  @  24 +  8 float2     normalizedPositionInBackground
+  @  32 +  4 float      drawableAspectRatio
+  @  40 +  8 float2     initalDrawableSize
+  @  48 +  4 float      initalAspectRatio
+  @  52 +  4 float      invertedInitalAspectRatio
+  @  56 +  4 float      horizontalScaleFactor
+  @  60 +  4 float      dropletsScale
+  @  64 +  4 float      dropletsRefractionStrength
+  @  68 +  4 float      dropletsHighlightStrength
+  @  72 +  4 float      dropletsLayer1Opacity
+  @  76 +  4 float      dropletsStillDensity
+  @  80 +  4 float      dropletsMovingDensity
+  @  84 +  4 float      dropletsNotMovingTimeMultiplyer
+  @  88 +  4 float      frostScale
+  @  92 +  4 float      frostLayer1OverlayOpacity
+  @  96 +  4 float      frostLayer2AdditivetOpacity
+  @ 100 +  4 float      frostAdditiveMaskTop
+  @ 104 +  4 float      frostAdditiveMaskBottom
+  @ 108 +  4 float      frostAdditiveMaskAmount
+
+==================== WeatherUI_ForegroundEffect__simple_image_vertex
+==================== /Users/arseny/Projects/stuff/HomeViewOS17/RE/analysis/shaders/ir/WeatherUI_ForegroundEffect__simple_image_vertex.ll
+ENTRY air.vertex !{ptr @simple_image_vertex, !16, !26}
+  args: !{!27, !29}
+    arg 0: kind=air.buffer name=vertices type=VertexIn loc=0 size= gen=
+    arg 1: kind=air.vertex_id name=vertexID type=ushort loc= size= gen=
+STRUCT VertexIn size=32 field=
+  @   0 + 16 float3     position
+  @  16 +  8 float2     textureCoordinates
+
+==================== WeatherUI_ForegroundEffect__vertex_main
+==================== /Users/arseny/Projects/stuff/HomeViewOS17/RE/analysis/shaders/ir/WeatherUI_ForegroundEffect__vertex_main.ll
+ENTRY air.vertex !{ptr @vertex_main, !16, !26}
+  args: !{!27, !29, !31}
+    arg 0: kind=air.buffer name=vertices type=VertexIn loc=0 size= gen=
+    arg 1: kind=air.buffer name=fc type=ForegroundEffectShaderParameters loc=1 size=112 gen=
+    arg 2: kind=air.vertex_id name=vertexID type=ushort loc= size= gen=
+STRUCT VertexIn size=32 field=
+  @   0 + 16 float3     position
+  @  16 +  8 float2     textureCoordinates
+STRUCT ForegroundEffectShaderParameters size=112 field=
+  @   0 +  4 int        randomSeed
+  @   8 +  8 float2     drawableSizeRatioWithBackground
+  @  16 +  8 float2     drawableSize
+  @  24 +  8 float2     normalizedPositionInBackground
+  @  32 +  4 float      drawableAspectRatio
+  @  40 +  8 float2     initalDrawableSize
+  @  48 +  4 float      initalAspectRatio
+  @  52 +  4 float      invertedInitalAspectRatio
+  @  56 +  4 float      horizontalScaleFactor
+  @  60 +  4 float      dropletsScale
+  @  64 +  4 float      dropletsRefractionStrength
+  @  68 +  4 float      dropletsHighlightStrength
+  @  72 +  4 float      dropletsLayer1Opacity
+  @  76 +  4 float      dropletsStillDensity
+  @  80 +  4 float      dropletsMovingDensity
+  @  84 +  4 float      dropletsNotMovingTimeMultiplyer
+  @  88 +  4 float      frostScale
+  @  92 +  4 float      frostLayer1OverlayOpacity
+  @  96 +  4 float      frostLayer2AdditivetOpacity
+  @ 100 +  4 float      frostAdditiveMaskTop
+  @ 104 +  4 float      frostAdditiveMaskBottom
+  @ 108 +  4 float      frostAdditiveMaskAmount
+
+==================== WeatherUI_ForegroundEffect__weather_material_match_fragment
+==================== /Users/arseny/Projects/stuff/HomeViewOS17/RE/analysis/shaders/ir/WeatherUI_ForegroundEffect__weather_material_match_fragment.ll
+ENTRY air.fragment !{ptr @weather_material_match_fragment, !16, !18}
+  args: !{!19, !20, !21, !22, !23, !24, !25, !26, !27, !28, !29, !31}
+    arg 0: kind=air.position name=position type=float4 loc= size= gen=
+    arg 1: kind=air.fragment_input name=uv type=float2 loc= size= gen=generated(2uvDv2_f)
+    arg 2: kind=air.fragment_input name=backgroundUV type=float2 loc= size= gen=generated(12backgroundUVDv2_f)
+    arg 3: kind=air.fragment_input name=aspectUV type=float2 loc= size= gen=generated(8aspectUVDv2_f)
+    arg 4: kind=air.fragment_input name=initalAspactUV type=half2 loc= size= gen=generated(14initalAspactUVDv2_Dh)
+    arg 5: kind=air.fragment_input name=croppedUV type=half2 loc= size= gen=generated(9croppedUVDv2_Dh)
+    arg 6: kind=air.fragment_input name=border type=half2 loc= size= gen=generated(6borderDv2_Dh)
+    arg 7: kind=air.fragment_input name=dropletUVScaled type=float2 loc= size= gen=generated(15dropletUVScaledDv2_f)
+    arg 8: kind=air.fragment_input name=dropletUVScaledUp type=float2 loc= size= gen=generated(17dropletUVScaledUpDv2_f)
+    arg 9: kind=air.buffer name=myTime type=float loc=0 size=4 gen=
+    arg 10: kind=air.buffer name=fc type=ForegroundEffectShaderParameters loc=1 size=112 gen=
+    arg 11: kind=air.texture name=backgroundBlurTexture type=texture2d<half, sample> loc=0 size= gen=
+SAMPLER: @__air_sampler_state = internal addrspace(2) constant [2 x i64] [i64 34901797601020489, i64 0], align 8
+STRUCT ForegroundEffectShaderParameters size=112 field=
+  @   0 +  4 int        randomSeed
+  @   8 +  8 float2     drawableSizeRatioWithBackground
+  @  16 +  8 float2     drawableSize
+  @  24 +  8 float2     normalizedPositionInBackground
+  @  32 +  4 float      drawableAspectRatio
+  @  40 +  8 float2     initalDrawableSize
+  @  48 +  4 float      initalAspectRatio
+  @  52 +  4 float      invertedInitalAspectRatio
+  @  56 +  4 float      horizontalScaleFactor
+  @  60 +  4 float      dropletsScale
+  @  64 +  4 float      dropletsRefractionStrength
+  @  68 +  4 float      dropletsHighlightStrength
+  @  72 +  4 float      dropletsLayer1Opacity
+  @  76 +  4 float      dropletsStillDensity
+  @  80 +  4 float      dropletsMovingDensity
+  @  84 +  4 float      dropletsNotMovingTimeMultiplyer
+  @  88 +  4 float      frostScale
+  @  92 +  4 float      frostLayer1OverlayOpacity
+  @  96 +  4 float      frostLayer2AdditivetOpacity
+  @ 100 +  4 float      frostAdditiveMaskTop
+  @ 104 +  4 float      frostAdditiveMaskBottom
+  @ 108 +  4 float      frostAdditiveMaskAmount

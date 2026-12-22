@@ -1,0 +1,20 @@
+# Bundle: System/Library/ExtensionKit/Extensions/PhotosMemoriesPoster.appex
+# Files: Localizable.strings
+# Keys: 17
+APPINTENTS_HIDE_PHOTO_DESCRIPTION = Hide photo from memory
+APPINTENTS_HIDE_PHOTO_TITLE = Hide Photo from Memory
+APPINTENTS_NEXT_MEMORY_PARAMETER_SUMMARY = Next Memory
+APPINTENTS_NEXT_MEMORY_TITLE = Next Memory
+APPINTENTS_NEXT_PHOTO_PARAMETER_SUMMARY = Next Photo
+APPINTENTS_NEXT_PHOTO_TITLE = Next Photo
+APPINTENTS_PREVIOUS_MEMORY_PARAMETER_SUMMARY = Previous Memory
+APPINTENTS_PREVIOUS_MEMORY_TITLE = Previous Memory
+APPINTENTS_PREVIOUS_PHOTO_PARAMETER_SUMMARY = Previous Photo
+APPINTENTS_PREVIOUS_PHOTO_TITLE = Previous Photo
+MEMORIES_POSTER_DAILY_DESCRIPTOR_TITLE = Daily Memories
+MEMORIES_POSTER_DESCRIPTOR_TITLE = Memories
+MEMORIES_POSTER_FAVORITE_DESCRIPTOR_TITLE = Favorite Memories
+Navigate to the next memory = Navigate to the next memory
+Navigate to the next photo = Navigate to the next photo
+Navigate to the previous memory = Navigate to the previous memory
+Navigate to the previous photo = Navigate to the previous photo

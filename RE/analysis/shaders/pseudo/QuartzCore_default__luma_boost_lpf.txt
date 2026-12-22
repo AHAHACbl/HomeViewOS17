@@ -1,0 +1,26 @@
+
+// ===== FUNCTION luma_boost_lpf =====
+// args: <4 x float> %0, <4 x float> %1, <2 x float> %2, ptr addrspace(1) %3, ptr addrspace(2) noundef readonly align 4 captures(none) dereferenceable(12) "air-buffer-no-alias" %4, <4 x float> noundef %5
+  %7 = shufflevector <4 x float> %5, <4 x float> undef, <3 x i32> <i32 0, i32 1, i32 2>
+  %8 = dot(<float 0.2126, float 0.7152, float 0.0722>, %7)
+  // gep %9 = getelementptr inbounds %struct.BrimJumpUniforms.31.162, ptr addrspace(2) %4, i64 0, i32 1
+  %10 = load float, ptr addrspace(2) %9, align 4
+  // gep %11 = getelementptr inbounds %struct.BrimJumpUniforms.31.162, ptr addrspace(2) %4, i64 0, i32 0
+  %12 = load float, ptr addrspace(2) %11, align 4
+  %13 = %8 * 0.9921875
+  %14 = %13 * %10
+  %15 = %14 + 3.906250e-03
+  %16 = ins(<2 x float> <float undef, float 5.000000e-01>, [0]=%15)
+  %17 = sample_texture_2d.v4f32(readonly captures(none) %3, readonly captures(none) @__air_sampler_state.2, %16, true, zeroinitializer, false, 0.000000e+00, 0.000000e+00, 0)
+  %18 = %17.f0
+  %19 = %18[0]
+  // gep %20 = getelementptr inbounds %struct.BrimJumpUniforms.31.162, ptr addrspace(2) %4, i64 0, i32 2
+  %21 = load float, ptr addrspace(2) %20, align 4
+  %22 = %21 * %12
+  %23 = %22 * %19
+  %24 = ins(undef, [0]=%23)
+  %25 = shufflevector <3 x float> %24, <3 x float> undef, <3 x i32> zeroinitializer
+  %26 = %25 + %7
+  %27 = shufflevector <3 x float> %26, <3 x float> undef, <4 x i32> <i32 0, i32 1, i32 2, i32 undef>
+  %28 = shufflevector <4 x float> %27, <4 x float> %5, <4 x i32> <i32 0, i32 1, i32 2, i32 7>
+  ret <4 x float> %28

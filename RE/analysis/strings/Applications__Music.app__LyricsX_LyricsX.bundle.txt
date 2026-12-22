@@ -1,0 +1,10 @@
+# Bundle: Applications/Music.app/LyricsX_LyricsX.bundle
+# Files: Localizable.strings
+# Keys: 7
+,  = , 
+Automatically created pronunciation = Automatically created pronunciation
+Automatically created translation = Automatically created translation
+Automatically created translation and pronunciation = Automatically created translation and pronunciation
+Instrumental Break = Instrumental Break
+Lyrics = Lyrics
+Written By:  = Written By: 

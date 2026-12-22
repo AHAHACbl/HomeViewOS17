@@ -1,0 +1,1753 @@
+{
+ "dir": "System/Library/PrivateFrameworks/UIKitCore.framework/Artwork.bundle/DoubleTapUndo.ca",
+ "index": {
+  "documentHeight": 316.0,
+  "documentResizesToView": false,
+  "documentWidth": 464.0,
+  "dynamicGuidesEnabled": true,
+  "geometryFlipped": false,
+  "guidesEnabled": true,
+  "interactiveMouseEventsEnabled": true,
+  "interactiveTouchEventsEnabled": false,
+  "loopEnd": 2.3333,
+  "loopStart": 0.0,
+  "loopingEnabled": true,
+  "multitouchDisablesMouse": false,
+  "multitouchEnabled": false,
+  "presentationMouseEventsEnabled": true,
+  "presentationTouchEventsEnabled": false,
+  "rootDocument": "main.caml",
+  "savesWindowFrame": false,
+  "scalesToFitInPlayer": false,
+  "showsTouches": true,
+  "snappingEnabled": true,
+  "timelineMarkers": "[(null)]",
+  "touchesColor": "1 1 0 0.8",
+  "unitsInPixelsInPlayer": true,
+  "useSingleAppMode": false
+ },
+ "root": {
+  "_tag": "CALayer",
+  "attrs": {
+   "allowsEdgeAntialiasing": "1",
+   "allowsGroupOpacity": "1",
+   "bounds": "0 0 464 316",
+   "contentsFormat": "RGBA8",
+   "duration": "2.3333",
+   "name": "Root Layer",
+   "position": "232 158",
+   "repeatCount": "inf",
+   "mica_expanded": "1"
+  },
+  "props": {},
+  "sublayers": [
+   {
+    "_tag": "CALayer",
+    "attrs": {
+     "allowsEdgeAntialiasing": "1",
+     "allowsGroupOpacity": "1",
+     "bounds": "0 0 456 308",
+     "contentsFormat": "RGBA8",
+     "hidden": "0",
+     "name": "MenuFrameBarLight 2.png",
+     "position": "232 158"
+    },
+    "props": {
+     "contents": {
+      "type": "CGImage",
+      "src": "assets/MenuFrameBarLight%202.png"
+     }
+    }
+   },
+   {
+    "_tag": "CALayer",
+    "attrs": {
+     "allowsEdgeAntialiasing": "1",
+     "allowsGroupOpacity": "1",
+     "bounds": "0 0 50 20",
+     "contentsFormat": "RGBA8",
+     "hidden": "0",
+     "name": "Selected button.png",
+     "position": "125 276",
+     "mica_expanded": "1"
+    },
+    "props": {
+     "contents": {
+      "type": "CGImage",
+      "src": "assets/Selected%20button.png"
+     }
+    },
+    "animations": [
+     {
+      "_tag": "animation",
+      "type": "CAKeyframeAnimation",
+      "keyPath": "opacity",
+      "beginTime": "0.67",
+      "duration": "1.4",
+      "fillMode": "both",
+      "removedOnCompletion": "0",
+      "_children": {
+       "keyTimes": [
+        {
+         "_tag": "keyTimes",
+         "attrs": {},
+         "children": [
+          {
+           "_tag": "integer",
+           "value": "0"
+          },
+          {
+           "_tag": "real",
+           "value": "0.0818595"
+          },
+          {
+           "_tag": "real",
+           "value": "0.910609"
+          },
+          {
+           "_tag": "integer",
+           "value": "1"
+          }
+         ]
+        }
+       ],
+       "values": [
+        {
+         "_tag": "values",
+         "attrs": {},
+         "children": [
+          {
+           "_tag": "integer",
+           "value": "0"
+          },
+          {
+           "_tag": "integer",
+           "value": "1"
+          },
+          {
+           "_tag": "integer",
+           "value": "1"
+          },
+          {
+           "_tag": "integer",
+           "value": "0"
+          }
+         ]
+        }
+       ]
+      }
+     }
+    ]
+   },
+   {
+    "_tag": "CALayer",
+    "attrs": {
+     "allowsEdgeAntialiasing": "1",
+     "allowsGroupOpacity": "1",
+     "bounds": "0 0 464 316",
+     "contentsFormat": "RGBA8",
+     "duration": "2.33333",
+     "geometryFlipped": "1",
+     "name": "Dots",
+     "position": "232 158",
+     "mica_expanded": "1"
+    },
+    "props": {},
+    "sublayers": [
+     {
+      "_tag": "CALayer",
+      "attrs": {
+       "allowsEdgeAntialiasing": "1",
+       "allowsGroupOpacity": "1",
+       "backgroundColor": "0 0.4784 1",
+       "bounds": "0 0 24 24",
+       "contentsFormat": "RGBA8",
+       "cornerRadius": "12",
+       "name": "Blue Dot 3",
+       "position": "232.011 148"
+      },
+      "props": {},
+      "animations": [
+       {
+        "_tag": "p",
+        "key": "animation-2",
+        "type": "CAKeyframeAnimation",
+        "keyPath": "opacity",
+        "beginTime": "0.1",
+        "duration": "0.433854",
+        "fillMode": "both",
+        "removedOnCompletion": "0",
+        "_children": {
+         "keyTimes": [
+          {
+           "_tag": "keyTimes",
+           "attrs": {},
+           "children": [
+            {
+             "_tag": "integer",
+             "value": "0"
+            },
+            {
+             "_tag": "real",
+             "value": "0.115246"
+            },
+            {
+             "_tag": "integer",
+             "value": "1"
+            }
+           ]
+          }
+         ],
+         "timingFunctions": [
+          {
+           "_tag": "timingFunctions",
+           "attrs": {},
+           "children": [
+            {
+             "_tag": "CAMediaTimingFunction",
+             "value": "0.16667 0 0.83333 1"
+            },
+            {
+             "_tag": "CAMediaTimingFunction",
+             "value": "0.33333 0 0.66667 1"
+            }
+           ]
+          }
+         ],
+         "values": [
+          {
+           "_tag": "values",
+           "attrs": {},
+           "children": [
+            {
+             "_tag": "integer",
+             "value": "0"
+            },
+            {
+             "_tag": "real",
+             "value": "0.8"
+            },
+            {
+             "_tag": "integer",
+             "value": "0"
+            }
+           ]
+          }
+         ]
+        }
+       },
+       {
+        "_tag": "p",
+        "key": "animation-1",
+        "type": "CAKeyframeAnimation",
+        "keyPath": "transform.scale.xy",
+        "beginTime": "0.100098",
+        "duration": "0.433757",
+        "fillMode": "both",
+        "removedOnCompletion": "0",
+        "_children": {
+         "keyTimes": [
+          {
+           "_tag": "keyTimes",
+           "attrs": {},
+           "children": [
+            {
+             "_tag": "integer",
+             "value": "0"
+            },
+            {
+             "_tag": "integer",
+             "value": "1"
+            }
+           ]
+          }
+         ],
+         "timingFunctions": [
+          {
+           "_tag": "timingFunctions",
+           "attrs": {},
+           "children": [
+            {
+             "_tag": "CAMediaTimingFunction",
+             "value": "0.33333 0 0.66667 1"
+            }
+           ]
+          }
+         ],
+         "values": [
+          {
+           "_tag": "values",
+           "attrs": {},
+           "children": [
+            {
+             "_tag": "real",
+             "value": "1.666"
+            },
+            {
+             "_tag": "real",
+             "value": "3.5"
+            }
+           ]
+          }
+         ]
+        }
+       }
+      ]
+     },
+     {
+      "_tag": "CALayer",
+      "attrs": {
+       "allowsEdgeAntialiasing": "1",
+       "allowsGroupOpacity": "1",
+       "backgroundColor": "0 0.4784 1",
+       "bounds": "0 0 24 24",
+       "contentsFormat": "RGBA8",
+       "cornerRadius": "12",
+       "name": "Blue Dot 3",
+       "position": "232.011 148"
+      },
+      "props": {},
+      "animations": [
+       {
+        "_tag": "p",
+        "key": "animation-2",
+        "type": "CAKeyframeAnimation",
+        "keyPath": "opacity",
+        "beginTime": "0.50001",
+        "duration": "0.434245",
+        "fillMode": "both",
+        "removedOnCompletion": "0",
+        "_children": {
+         "keyTimes": [
+          {
+           "_tag": "keyTimes",
+           "attrs": {},
+           "children": [
+            {
+             "_tag": "integer",
+             "value": "0"
+            },
+            {
+             "_tag": "real",
+             "value": "0.115142"
+            },
+            {
+             "_tag": "integer",
+             "value": "1"
+            }
+           ]
+          }
+         ],
+         "timingFunctions": [
+          {
+           "_tag": "timingFunctions",
+           "attrs": {},
+           "children": [
+            {
+             "_tag": "CAMediaTimingFunction",
+             "value": "0.16667 0 0.83333 1"
+            },
+            {
+             "_tag": "CAMediaTimingFunction",
+             "value": "0.33333 0 0.66667 1"
+            }
+           ]
+          }
+         ],
+         "values": [
+          {
+           "_tag": "values",
+           "attrs": {},
+           "children": [
+            {
+             "_tag": "integer",
+             "value": "0"
+            },
+            {
+             "_tag": "real",
+             "value": "0.8"
+            },
+            {
+             "_tag": "integer",
+             "value": "0"
+            }
+           ]
+          }
+         ]
+        }
+       },
+       {
+        "_tag": "p",
+        "key": "animation-1",
+        "type": "CAKeyframeAnimation",
+        "keyPath": "transform.scale.xy",
+        "beginTime": "0.500498",
+        "duration": "0.433757",
+        "fillMode": "both",
+        "removedOnCompletion": "0",
+        "_children": {
+         "keyTimes": [
+          {
+           "_tag": "keyTimes",
+           "attrs": {},
+           "children": [
+            {
+             "_tag": "integer",
+             "value": "0"
+            },
+            {
+             "_tag": "integer",
+             "value": "1"
+            }
+           ]
+          }
+         ],
+         "timingFunctions": [
+          {
+           "_tag": "timingFunctions",
+           "attrs": {},
+           "children": [
+            {
+             "_tag": "CAMediaTimingFunction",
+             "value": "0.33333 0 0.66667 1"
+            }
+           ]
+          }
+         ],
+         "values": [
+          {
+           "_tag": "values",
+           "attrs": {},
+           "children": [
+            {
+             "_tag": "real",
+             "value": "1.666"
+            },
+            {
+             "_tag": "real",
+             "value": "3.5"
+            }
+           ]
+          }
+         ]
+        }
+       }
+      ]
+     },
+     {
+      "_tag": "CALayer",
+      "attrs": {
+       "allowsEdgeAntialiasing": "1",
+       "allowsGroupOpacity": "1",
+       "bounds": "0 0 24 24",
+       "contentsFormat": "RGBA8",
+       "cornerRadius": "12",
+       "name": "Blue Dot",
+       "position": "232.011 148"
+      },
+      "props": {
+       "backgroundColor": {
+        "opacity": "0.8",
+        "value": "0 0.4784 1"
+       }
+      },
+      "animations": [
+       {
+        "_tag": "p",
+        "key": "animation-2",
+        "type": "CAKeyframeAnimation",
+        "keyPath": "transform.scale.y",
+        "beginTime": "1e-100",
+        "beginTimeMode": "absolute",
+        "duration": "0.8",
+        "fillMode": "both",
+        "removedOnCompletion": "0",
+        "_children": {
+         "keyTimes": [
+          {
+           "_tag": "keyTimes",
+           "attrs": {},
+           "children": [
+            {
+             "_tag": "integer",
+             "value": "0"
+            },
+            {
+             "_tag": "real",
+             "value": "0.25"
+            },
+            {
+             "_tag": "real",
+             "value": "0.5"
+            },
+            {
+             "_tag": "real",
+             "value": "0.75"
+            },
+            {
+             "_tag": "integer",
+             "value": "1"
+            }
+           ]
+          }
+         ],
+         "timingFunctions": [
+          {
+           "_tag": "timingFunctions",
+           "attrs": {},
+           "children": [
+            {
+             "_tag": "CAMediaTimingFunction",
+             "value": "0.33333 0 0.66667 1"
+            },
+            {
+             "_tag": "CAMediaTimingFunction",
+             "value": "0.33333 0 0.66667 1"
+            },
+            {
+             "_tag": "CAMediaTimingFunction",
+             "value": "0.33333 0 0.66667 1"
+            },
+            {
+             "_tag": "CAMediaTimingFunction",
+             "value": "0.33333 0 0.66667 1"
+            }
+           ]
+          }
+         ],
+         "values": [
+          {
+           "_tag": "values",
+           "attrs": {},
+           "children": [
+            {
+             "_tag": "real",
+             "value": "2.002"
+            },
+            {
+             "_tag": "real",
+             "value": "1.4"
+            },
+            {
+             "_tag": "real",
+             "value": "2.002"
+            },
+            {
+             "_tag": "real",
+             "value": "1.4"
+            },
+            {
+             "_tag": "real",
+             "value": "2.002"
+            }
+           ]
+          }
+         ]
+        }
+       },
+       {
+        "_tag": "p",
+        "key": "animation-1",
+        "type": "CAKeyframeAnimation",
+        "keyPath": "transform.scale.x",
+        "beginTime": "1e-100",
+        "beginTimeMode": "absolute",
+        "duration": "0.8",
+        "fillMode": "both",
+        "removedOnCompletion": "0",
+        "_children": {
+         "keyTimes": [
+          {
+           "_tag": "keyTimes",
+           "attrs": {},
+           "children": [
+            {
+             "_tag": "integer",
+             "value": "0"
+            },
+            {
+             "_tag": "real",
+             "value": "0.25"
+            },
+            {
+             "_tag": "real",
+             "value": "0.5"
+            },
+            {
+             "_tag": "real",
+             "value": "0.75"
+            },
+            {
+             "_tag": "integer",
+             "value": "1"
+            }
+           ]
+          }
+         ],
+         "timingFunctions": [
+          {
+           "_tag": "timingFunctions",
+           "attrs": {},
+           "children": [
+            {
+             "_tag": "CAMediaTimingFunction",
+             "value": "0.33333 0 0.66667 1"
+            },
+            {
+             "_tag": "CAMediaTimingFunction",
+             "value": "0.33333 0 0.66667 1"
+            },
+            {
+             "_tag": "CAMediaTimingFunction",
+             "value": "0.33333 0 0.66667 1"
+            },
+            {
+             "_tag": "CAMediaTimingFunction",
+             "value": "0.33333 0 0.66667 1"
+            }
+           ]
+          }
+         ],
+         "values": [
+          {
+           "_tag": "values",
+           "attrs": {},
+           "children": [
+            {
+             "_tag": "real",
+             "value": "2.002"
+            },
+            {
+             "_tag": "real",
+             "value": "1.4"
+            },
+            {
+             "_tag": "real",
+             "value": "2.002"
+            },
+            {
+             "_tag": "real",
+             "value": "1.4"
+            },
+            {
+             "_tag": "real",
+             "value": "2.002"
+            }
+           ]
+          }
+         ]
+        }
+       }
+      ]
+     },
+     {
+      "_tag": "CALayer",
+      "attrs": {
+       "allowsEdgeAntialiasing": "1",
+       "allowsGroupOpacity": "1",
+       "backgroundColor": "0 0.4784 1",
+       "bounds": "0 0 24 24",
+       "contentsFormat": "RGBA8",
+       "cornerRadius": "12",
+       "name": "Blue Dot 3",
+       "position": "170.136 157.75"
+      },
+      "props": {},
+      "animations": [
+       {
+        "_tag": "p",
+        "key": "animation-2",
+        "type": "CAKeyframeAnimation",
+        "keyPath": "opacity",
+        "beginTime": "0.1",
+        "duration": "0.433854",
+        "fillMode": "both",
+        "removedOnCompletion": "0",
+        "_children": {
+         "keyTimes": [
+          {
+           "_tag": "keyTimes",
+           "attrs": {},
+           "children": [
+            {
+             "_tag": "integer",
+             "value": "0"
+            },
+            {
+             "_tag": "real",
+             "value": "0.115246"
+            },
+            {
+             "_tag": "integer",
+             "value": "1"
+            }
+           ]
+          }
+         ],
+         "timingFunctions": [
+          {
+           "_tag": "timingFunctions",
+           "attrs": {},
+           "children": [
+            {
+             "_tag": "CAMediaTimingFunction",
+             "value": "0.16667 0 0.83333 1"
+            },
+            {
+             "_tag": "CAMediaTimingFunction",
+             "value": "0.33333 0 0.66667 1"
+            }
+           ]
+          }
+         ],
+         "values": [
+          {
+           "_tag": "values",
+           "attrs": {},
+           "children": [
+            {
+             "_tag": "integer",
+             "value": "0"
+            },
+            {
+             "_tag": "real",
+             "value": "0.8"
+            },
+            {
+             "_tag": "integer",
+             "value": "0"
+            }
+           ]
+          }
+         ]
+        }
+       },
+       {
+        "_tag": "p",
+        "key": "animation-1",
+        "type": "CAKeyframeAnimation",
+        "keyPath": "transform.scale.xy",
+        "beginTime": "0.100098",
+        "duration": "0.433757",
+        "fillMode": "both",
+        "removedOnCompletion": "0",
+        "_children": {
+         "keyTimes": [
+          {
+           "_tag": "keyTimes",
+           "attrs": {},
+           "children": [
+            {
+             "_tag": "integer",
+             "value": "0"
+            },
+            {
+             "_tag": "integer",
+             "value": "1"
+            }
+           ]
+          }
+         ],
+         "timingFunctions": [
+          {
+           "_tag": "timingFunctions",
+           "attrs": {},
+           "children": [
+            {
+             "_tag": "CAMediaTimingFunction",
+             "value": "0.33333 0 0.66667 1"
+            }
+           ]
+          }
+         ],
+         "values": [
+          {
+           "_tag": "values",
+           "attrs": {},
+           "children": [
+            {
+             "_tag": "real",
+             "value": "1.666"
+            },
+            {
+             "_tag": "real",
+             "value": "3.5"
+            }
+           ]
+          }
+         ]
+        }
+       }
+      ]
+     },
+     {
+      "_tag": "CALayer",
+      "attrs": {
+       "allowsEdgeAntialiasing": "1",
+       "allowsGroupOpacity": "1",
+       "backgroundColor": "0 0.4784 1",
+       "bounds": "0 0 24 24",
+       "contentsFormat": "RGBA8",
+       "cornerRadius": "12",
+       "name": "Blue Dot 3",
+       "position": "170.136 157.75"
+      },
+      "props": {},
+      "animations": [
+       {
+        "_tag": "p",
+        "key": "animation-2",
+        "type": "CAKeyframeAnimation",
+        "keyPath": "opacity",
+        "beginTime": "0.50001",
+        "duration": "0.434245",
+        "fillMode": "both",
+        "removedOnCompletion": "0",
+        "_children": {
+         "keyTimes": [
+          {
+           "_tag": "keyTimes",
+           "attrs": {},
+           "children": [
+            {
+             "_tag": "integer",
+             "value": "0"
+            },
+            {
+             "_tag": "real",
+             "value": "0.115142"
+            },
+            {
+             "_tag": "integer",
+             "value": "1"
+            }
+           ]
+          }
+         ],
+         "timingFunctions": [
+          {
+           "_tag": "timingFunctions",
+           "attrs": {},
+           "children": [
+            {
+             "_tag": "CAMediaTimingFunction",
+             "value": "0.16667 0 0.83333 1"
+            },
+            {
+             "_tag": "CAMediaTimingFunction",
+             "value": "0.33333 0 0.66667 1"
+            }
+           ]
+          }
+         ],
+         "values": [
+          {
+           "_tag": "values",
+           "attrs": {},
+           "children": [
+            {
+             "_tag": "integer",
+             "value": "0"
+            },
+            {
+             "_tag": "real",
+             "value": "0.8"
+            },
+            {
+             "_tag": "integer",
+             "value": "0"
+            }
+           ]
+          }
+         ]
+        }
+       },
+       {
+        "_tag": "p",
+        "key": "animation-1",
+        "type": "CAKeyframeAnimation",
+        "keyPath": "transform.scale.xy",
+        "beginTime": "0.500498",
+        "duration": "0.433757",
+        "fillMode": "both",
+        "removedOnCompletion": "0",
+        "_children": {
+         "keyTimes": [
+          {
+           "_tag": "keyTimes",
+           "attrs": {},
+           "children": [
+            {
+             "_tag": "integer",
+             "value": "0"
+            },
+            {
+             "_tag": "integer",
+             "value": "1"
+            }
+           ]
+          }
+         ],
+         "timingFunctions": [
+          {
+           "_tag": "timingFunctions",
+           "attrs": {},
+           "children": [
+            {
+             "_tag": "CAMediaTimingFunction",
+             "value": "0.33333 0 0.66667 1"
+            }
+           ]
+          }
+         ],
+         "values": [
+          {
+           "_tag": "values",
+           "attrs": {},
+           "children": [
+            {
+             "_tag": "real",
+             "value": "1.666"
+            },
+            {
+             "_tag": "real",
+             "value": "3.5"
+            }
+           ]
+          }
+         ]
+        }
+       }
+      ]
+     },
+     {
+      "_tag": "CALayer",
+      "attrs": {
+       "allowsEdgeAntialiasing": "1",
+       "allowsGroupOpacity": "1",
+       "bounds": "0 0 24 24",
+       "contentsFormat": "RGBA8",
+       "cornerRadius": "12",
+       "name": "Blue Dot",
+       "position": "170.136 157.75"
+      },
+      "props": {
+       "backgroundColor": {
+        "opacity": "0.8",
+        "value": "0 0.4784 1"
+       }
+      },
+      "animations": [
+       {
+        "_tag": "p",
+        "key": "animation-2",
+        "type": "CAKeyframeAnimation",
+        "keyPath": "transform.scale.y",
+        "beginTime": "1e-100",
+        "beginTimeMode": "absolute",
+        "duration": "0.8",
+        "fillMode": "both",
+        "removedOnCompletion": "0",
+        "_children": {
+         "keyTimes": [
+          {
+           "_tag": "keyTimes",
+           "attrs": {},
+           "children": [
+            {
+             "_tag": "integer",
+             "value": "0"
+            },
+            {
+             "_tag": "real",
+             "value": "0.25"
+            },
+            {
+             "_tag": "real",
+             "value": "0.5"
+            },
+            {
+             "_tag": "real",
+             "value": "0.75"
+            },
+            {
+             "_tag": "integer",
+             "value": "1"
+            }
+           ]
+          }
+         ],
+         "timingFunctions": [
+          {
+           "_tag": "timingFunctions",
+           "attrs": {},
+           "children": [
+            {
+             "_tag": "CAMediaTimingFunction",
+             "value": "0.33333 0 0.66667 1"
+            },
+            {
+             "_tag": "CAMediaTimingFunction",
+             "value": "0.33333 0 0.66667 1"
+            },
+            {
+             "_tag": "CAMediaTimingFunction",
+             "value": "0.33333 0 0.66667 1"
+            },
+            {
+             "_tag": "CAMediaTimingFunction",
+             "value": "0.33333 0 0.66667 1"
+            }
+           ]
+          }
+         ],
+         "values": [
+          {
+           "_tag": "values",
+           "attrs": {},
+           "children": [
+            {
+             "_tag": "real",
+             "value": "2.002"
+            },
+            {
+             "_tag": "real",
+             "value": "1.4"
+            },
+            {
+             "_tag": "real",
+             "value": "2.002"
+            },
+            {
+             "_tag": "real",
+             "value": "1.4"
+            },
+            {
+             "_tag": "real",
+             "value": "2.002"
+            }
+           ]
+          }
+         ]
+        }
+       },
+       {
+        "_tag": "p",
+        "key": "animation-1",
+        "type": "CAKeyframeAnimation",
+        "keyPath": "transform.scale.x",
+        "beginTime": "1e-100",
+        "beginTimeMode": "absolute",
+        "duration": "0.8",
+        "fillMode": "both",
+        "removedOnCompletion": "0",
+        "_children": {
+         "keyTimes": [
+          {
+           "_tag": "keyTimes",
+           "attrs": {},
+           "children": [
+            {
+             "_tag": "integer",
+             "value": "0"
+            },
+            {
+             "_tag": "real",
+             "value": "0.25"
+            },
+            {
+             "_tag": "real",
+             "value": "0.5"
+            },
+            {
+             "_tag": "real",
+             "value": "0.75"
+            },
+            {
+             "_tag": "integer",
+             "value": "1"
+            }
+           ]
+          }
+         ],
+         "timingFunctions": [
+          {
+           "_tag": "timingFunctions",
+           "attrs": {},
+           "children": [
+            {
+             "_tag": "CAMediaTimingFunction",
+             "value": "0.33333 0 0.66667 1"
+            },
+            {
+             "_tag": "CAMediaTimingFunction",
+             "value": "0.33333 0 0.66667 1"
+            },
+            {
+             "_tag": "CAMediaTimingFunction",
+             "value": "0.33333 0 0.66667 1"
+            },
+            {
+             "_tag": "CAMediaTimingFunction",
+             "value": "0.33333 0 0.66667 1"
+            }
+           ]
+          }
+         ],
+         "values": [
+          {
+           "_tag": "values",
+           "attrs": {},
+           "children": [
+            {
+             "_tag": "real",
+             "value": "2.002"
+            },
+            {
+             "_tag": "real",
+             "value": "1.4"
+            },
+            {
+             "_tag": "real",
+             "value": "2.002"
+            },
+            {
+             "_tag": "real",
+             "value": "1.4"
+            },
+            {
+             "_tag": "real",
+             "value": "2.002"
+            }
+           ]
+          }
+         ]
+        }
+       }
+      ]
+     },
+     {
+      "_tag": "CALayer",
+      "attrs": {
+       "allowsEdgeAntialiasing": "1",
+       "allowsGroupOpacity": "1",
+       "backgroundColor": "0 0.4784 1",
+       "bounds": "0 0 24 24",
+       "contentsFormat": "RGBA8",
+       "cornerRadius": "12",
+       "name": "Blue Dot 3",
+       "position": "294.261 158"
+      },
+      "props": {},
+      "animations": [
+       {
+        "_tag": "p",
+        "key": "animation-2",
+        "type": "CAKeyframeAnimation",
+        "keyPath": "opacity",
+        "beginTime": "0.1",
+        "duration": "0.433854",
+        "fillMode": "both",
+        "removedOnCompletion": "0",
+        "_children": {
+         "keyTimes": [
+          {
+           "_tag": "keyTimes",
+           "attrs": {},
+           "children": [
+            {
+             "_tag": "integer",
+             "value": "0"
+            },
+            {
+             "_tag": "real",
+             "value": "0.115246"
+            },
+            {
+             "_tag": "integer",
+             "value": "1"
+            }
+           ]
+          }
+         ],
+         "timingFunctions": [
+          {
+           "_tag": "timingFunctions",
+           "attrs": {},
+           "children": [
+            {
+             "_tag": "CAMediaTimingFunction",
+             "value": "0.16667 0 0.83333 1"
+            },
+            {
+             "_tag": "CAMediaTimingFunction",
+             "value": "0.33333 0 0.66667 1"
+            }
+           ]
+          }
+         ],
+         "values": [
+          {
+           "_tag": "values",
+           "attrs": {},
+           "children": [
+            {
+             "_tag": "integer",
+             "value": "0"
+            },
+            {
+             "_tag": "real",
+             "value": "0.8"
+            },
+            {
+             "_tag": "integer",
+             "value": "0"
+            }
+           ]
+          }
+         ]
+        }
+       },
+       {
+        "_tag": "p",
+        "key": "animation-1",
+        "type": "CAKeyframeAnimation",
+        "keyPath": "transform.scale.xy",
+        "beginTime": "0.100098",
+        "duration": "0.433757",
+        "fillMode": "both",
+        "removedOnCompletion": "0",
+        "_children": {
+         "keyTimes": [
+          {
+           "_tag": "keyTimes",
+           "attrs": {},
+           "children": [
+            {
+             "_tag": "integer",
+             "value": "0"
+            },
+            {
+             "_tag": "integer",
+             "value": "1"
+            }
+           ]
+          }
+         ],
+         "timingFunctions": [
+          {
+           "_tag": "timingFunctions",
+           "attrs": {},
+           "children": [
+            {
+             "_tag": "CAMediaTimingFunction",
+             "value": "0.33333 0 0.66667 1"
+            }
+           ]
+          }
+         ],
+         "values": [
+          {
+           "_tag": "values",
+           "attrs": {},
+           "children": [
+            {
+             "_tag": "real",
+             "value": "1.666"
+            },
+            {
+             "_tag": "real",
+             "value": "3.5"
+            }
+           ]
+          }
+         ]
+        }
+       }
+      ]
+     },
+     {
+      "_tag": "CALayer",
+      "attrs": {
+       "allowsEdgeAntialiasing": "1",
+       "allowsGroupOpacity": "1",
+       "backgroundColor": "0 0.4784 1",
+       "bounds": "0 0 24 24",
+       "contentsFormat": "RGBA8",
+       "cornerRadius": "12",
+       "name": "Blue Dot 3",
+       "position": "294.261 158"
+      },
+      "props": {},
+      "animations": [
+       {
+        "_tag": "p",
+        "key": "animation-2",
+        "type": "CAKeyframeAnimation",
+        "keyPath": "opacity",
+        "beginTime": "0.50001",
+        "duration": "0.434245",
+        "fillMode": "both",
+        "removedOnCompletion": "0",
+        "_children": {
+         "keyTimes": [
+          {
+           "_tag": "keyTimes",
+           "attrs": {},
+           "children": [
+            {
+             "_tag": "integer",
+             "value": "0"
+            },
+            {
+             "_tag": "real",
+             "value": "0.115142"
+            },
+            {
+             "_tag": "integer",
+             "value": "1"
+            }
+           ]
+          }
+         ],
+         "timingFunctions": [
+          {
+           "_tag": "timingFunctions",
+           "attrs": {},
+           "children": [
+            {
+             "_tag": "CAMediaTimingFunction",
+             "value": "0.16667 0 0.83333 1"
+            },
+            {
+             "_tag": "CAMediaTimingFunction",
+             "value": "0.33333 0 0.66667 1"
+            }
+           ]
+          }
+         ],
+         "values": [
+          {
+           "_tag": "values",
+           "attrs": {},
+           "children": [
+            {
+             "_tag": "integer",
+             "value": "0"
+            },
+            {
+             "_tag": "real",
+             "value": "0.8"
+            },
+            {
+             "_tag": "integer",
+             "value": "0"
+            }
+           ]
+          }
+         ]
+        }
+       },
+       {
+        "_tag": "p",
+        "key": "animation-1",
+        "type": "CAKeyframeAnimation",
+        "keyPath": "transform.scale.xy",
+        "beginTime": "0.500498",
+        "duration": "0.433757",
+        "fillMode": "both",
+        "removedOnCompletion": "0",
+        "_children": {
+         "keyTimes": [
+          {
+           "_tag": "keyTimes",
+           "attrs": {},
+           "children": [
+            {
+             "_tag": "integer",
+             "value": "0"
+            },
+            {
+             "_tag": "integer",
+             "value": "1"
+            }
+           ]
+          }
+         ],
+         "timingFunctions": [
+          {
+           "_tag": "timingFunctions",
+           "attrs": {},
+           "children": [
+            {
+             "_tag": "CAMediaTimingFunction",
+             "value": "0.33333 0 0.66667 1"
+            }
+           ]
+          }
+         ],
+         "values": [
+          {
+           "_tag": "values",
+           "attrs": {},
+           "children": [
+            {
+             "_tag": "real",
+             "value": "1.666"
+            },
+            {
+             "_tag": "real",
+             "value": "3.5"
+            }
+           ]
+          }
+         ]
+        }
+       }
+      ]
+     },
+     {
+      "_tag": "CALayer",
+      "attrs": {
+       "allowsEdgeAntialiasing": "1",
+       "allowsGroupOpacity": "1",
+       "bounds": "0 0 24 24",
+       "contentsFormat": "RGBA8",
+       "cornerRadius": "12",
+       "name": "Blue Dot",
+       "position": "294.261 158"
+      },
+      "props": {
+       "backgroundColor": {
+        "opacity": "0.8",
+        "value": "0 0.4784 1"
+       }
+      },
+      "animations": [
+       {
+        "_tag": "p",
+        "key": "animation-2",
+        "type": "CAKeyframeAnimation",
+        "keyPath": "transform.scale.y",
+        "beginTime": "1e-100",
+        "beginTimeMode": "absolute",
+        "duration": "0.8",
+        "fillMode": "both",
+        "removedOnCompletion": "0",
+        "_children": {
+         "keyTimes": [
+          {
+           "_tag": "keyTimes",
+           "attrs": {},
+           "children": [
+            {
+             "_tag": "integer",
+             "value": "0"
+            },
+            {
+             "_tag": "real",
+             "value": "0.25"
+            },
+            {
+             "_tag": "real",
+             "value": "0.5"
+            },
+            {
+             "_tag": "real",
+             "value": "0.75"
+            },
+            {
+             "_tag": "integer",
+             "value": "1"
+            }
+           ]
+          }
+         ],
+         "timingFunctions": [
+          {
+           "_tag": "timingFunctions",
+           "attrs": {},
+           "children": [
+            {
+             "_tag": "CAMediaTimingFunction",
+             "value": "0.33333 0 0.66667 1"
+            },
+            {
+             "_tag": "CAMediaTimingFunction",
+             "value": "0.33333 0 0.66667 1"
+            },
+            {
+             "_tag": "CAMediaTimingFunction",
+             "value": "0.33333 0 0.66667 1"
+            },
+            {
+             "_tag": "CAMediaTimingFunction",
+             "value": "0.33333 0 0.66667 1"
+            }
+           ]
+          }
+         ],
+         "values": [
+          {
+           "_tag": "values",
+           "attrs": {},
+           "children": [
+            {
+             "_tag": "real",
+             "value": "2.002"
+            },
+            {
+             "_tag": "real",
+             "value": "1.4"
+            },
+            {
+             "_tag": "real",
+             "value": "2.002"
+            },
+            {
+             "_tag": "real",
+             "value": "1.4"
+            },
+            {
+             "_tag": "real",
+             "value": "2.002"
+            }
+           ]
+          }
+         ]
+        }
+       },
+       {
+        "_tag": "p",
+        "key": "animation-1",
+        "type": "CAKeyframeAnimation",
+        "keyPath": "transform.scale.x",
+        "beginTime": "1e-100",
+        "beginTimeMode": "absolute",
+        "duration": "0.8",
+        "fillMode": "both",
+        "removedOnCompletion": "0",
+        "_children": {
+         "keyTimes": [
+          {
+           "_tag": "keyTimes",
+           "attrs": {},
+           "children": [
+            {
+             "_tag": "integer",
+             "value": "0"
+            },
+            {
+             "_tag": "real",
+             "value": "0.25"
+            },
+            {
+             "_tag": "real",
+             "value": "0.5"
+            },
+            {
+             "_tag": "real",
+             "value": "0.75"
+            },
+            {
+             "_tag": "integer",
+             "value": "1"
+            }
+           ]
+          }
+         ],
+         "timingFunctions": [
+          {
+           "_tag": "timingFunctions",
+           "attrs": {},
+           "children": [
+            {
+             "_tag": "CAMediaTimingFunction",
+             "value": "0.33333 0 0.66667 1"
+            },
+            {
+             "_tag": "CAMediaTimingFunction",
+             "value": "0.33333 0 0.66667 1"
+            },
+            {
+             "_tag": "CAMediaTimingFunction",
+             "value": "0.33333 0 0.66667 1"
+            },
+            {
+             "_tag": "CAMediaTimingFunction",
+             "value": "0.33333 0 0.66667 1"
+            }
+           ]
+          }
+         ],
+         "values": [
+          {
+           "_tag": "values",
+           "attrs": {},
+           "children": [
+            {
+             "_tag": "real",
+             "value": "2.002"
+            },
+            {
+             "_tag": "real",
+             "value": "1.4"
+            },
+            {
+             "_tag": "real",
+             "value": "2.002"
+            },
+            {
+             "_tag": "real",
+             "value": "1.4"
+            },
+            {
+             "_tag": "real",
+             "value": "2.002"
+            }
+           ]
+          }
+         ]
+        }
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "states": []
+ },
+ "summary": {
+  "documentWidth": 464.0,
+  "documentHeight": 316.0,
+  "layers": [
+   {
+    "depth": 0,
+    "path": "Root Layer",
+    "tag": "CALayer",
+    "name": "Root Layer",
+    "bounds": "0 0 464 316",
+    "position": "232 158"
+   },
+   {
+    "depth": 1,
+    "path": "Root Layer/MenuFrameBarLight 2.png",
+    "tag": "CALayer",
+    "name": "MenuFrameBarLight 2.png",
+    "bounds": "0 0 456 308",
+    "position": "232 158",
+    "hidden": "0"
+   },
+   {
+    "depth": 1,
+    "path": "Root Layer/Selected button.png",
+    "tag": "CALayer",
+    "name": "Selected button.png",
+    "bounds": "0 0 50 20",
+    "position": "125 276",
+    "hidden": "0"
+   },
+   {
+    "depth": 1,
+    "path": "Root Layer/Dots",
+    "tag": "CALayer",
+    "name": "Dots",
+    "bounds": "0 0 464 316",
+    "position": "232 158"
+   },
+   {
+    "depth": 2,
+    "path": "Root Layer/Dots/Blue Dot 3",
+    "tag": "CALayer",
+    "name": "Blue Dot 3",
+    "bounds": "0 0 24 24",
+    "position": "232.011 148",
+    "cornerRadius": "12"
+   },
+   {
+    "depth": 2,
+    "path": "Root Layer/Dots/Blue Dot 3",
+    "tag": "CALayer",
+    "name": "Blue Dot 3",
+    "bounds": "0 0 24 24",
+    "position": "232.011 148",
+    "cornerRadius": "12"
+   },
+   {
+    "depth": 2,
+    "path": "Root Layer/Dots/Blue Dot",
+    "tag": "CALayer",
+    "name": "Blue Dot",
+    "bounds": "0 0 24 24",
+    "position": "232.011 148",
+    "cornerRadius": "12",
+    "backgroundColor": {
+     "opacity": "0.8",
+     "value": "0 0.4784 1"
+    }
+   },
+   {
+    "depth": 2,
+    "path": "Root Layer/Dots/Blue Dot 3",
+    "tag": "CALayer",
+    "name": "Blue Dot 3",
+    "bounds": "0 0 24 24",
+    "position": "170.136 157.75",
+    "cornerRadius": "12"
+   },
+   {
+    "depth": 2,
+    "path": "Root Layer/Dots/Blue Dot 3",
+    "tag": "CALayer",
+    "name": "Blue Dot 3",
+    "bounds": "0 0 24 24",
+    "position": "170.136 157.75",
+    "cornerRadius": "12"
+   },
+   {
+    "depth": 2,
+    "path": "Root Layer/Dots/Blue Dot",
+    "tag": "CALayer",
+    "name": "Blue Dot",
+    "bounds": "0 0 24 24",
+    "position": "170.136 157.75",
+    "cornerRadius": "12",
+    "backgroundColor": {
+     "opacity": "0.8",
+     "value": "0 0.4784 1"
+    }
+   },
+   {
+    "depth": 2,
+    "path": "Root Layer/Dots/Blue Dot 3",
+    "tag": "CALayer",
+    "name": "Blue Dot 3",
+    "bounds": "0 0 24 24",
+    "position": "294.261 158",
+    "cornerRadius": "12"
+   },
+   {
+    "depth": 2,
+    "path": "Root Layer/Dots/Blue Dot 3",
+    "tag": "CALayer",
+    "name": "Blue Dot 3",
+    "bounds": "0 0 24 24",
+    "position": "294.261 158",
+    "cornerRadius": "12"
+   },
+   {
+    "depth": 2,
+    "path": "Root Layer/Dots/Blue Dot",
+    "tag": "CALayer",
+    "name": "Blue Dot",
+    "bounds": "0 0 24 24",
+    "position": "294.261 158",
+    "cornerRadius": "12",
+    "backgroundColor": {
+     "opacity": "0.8",
+     "value": "0 0.4784 1"
+    }
+   }
+  ]
+ }
+}

@@ -1,0 +1,51 @@
+
+// ===== FUNCTION chromatic_aberration_map_lpf =====
+// args: <4 x float> %0, <2 x float> %1, <2 x float> %2, ptr addrspace(1) %3, ptr addrspace(1) readonly captures(none) %4, ptr addrspace(2) noundef readonly align 16 captures(none) dereferenceable(32) "air-buffer-no-alias" %5, ptr addrspace(2) noundef readonly align 4 captures(none) dereferenceable(4) "air-buffer-no-alias" %6
+  %8 = sample_texture_2d.v4f32(readonly captures(none) %4, readonly captures(none) @__air_sampler_state.1, %2, true, zeroinitializer, false, 0.000000e+00, 0.000000e+00, 0)
+  %9 = %8.f0
+  %10 = shufflevector <4 x float> %9, <4 x float> undef, <2 x i32> <i32 0, i32 1>
+  %12 = u.offset  // <2 x float> @24
+  %13 = %10 - %12
+  %15 = u.mat  // <4 x float> @0
+  %16 = shufflevector <4 x float> %15, <4 x float> undef, <2 x i32> <i32 0, i32 1>
+  %17 = dot(%13, %16)
+  %18 = ins(undef, [0]=%17)
+  %19 = shufflevector <4 x float> %15, <4 x float> undef, <2 x i32> <i32 2, i32 3>
+  %20 = dot(%13, %19)
+  %21 = ins(%18, [1]=%20)
+  %22 = %21 + %1
+  %23 = sample_texture_2d.v4f32(readonly captures(none) %3, readonly captures(none) @__air_sampler_state.1, %22, true, zeroinitializer, false, 0.000000e+00, 0.000000e+00, 0)
+  %24 = %23.f0
+  %25 = sample_texture_2d.v4f32(readonly captures(none) %3, readonly captures(none) @__air_sampler_state.1, %1, true, zeroinitializer, false, 0.000000e+00, 0.000000e+00, 0)
+  %26 = %25.f0
+  %27 = %1 - %21
+  %28 = sample_texture_2d.v4f32(readonly captures(none) %3, readonly captures(none) @__air_sampler_state.1, %27, true, zeroinitializer, false, 0.000000e+00, 0.000000e+00, 0)
+  %29 = %28.f0
+  %30 = %24[0]
+  %31 = %24[3]
+  %32 = fmax(%31, 1.000000e-06)
+  %33 = %30 / %32
+  %34 = ins(undef, [0]=%33)
+  %35 = %26[1]
+  %36 = %26[3]
+  %37 = fmax(%36, 1.000000e-06)
+  %38 = %35 / %37
+  %39 = ins(%34, [1]=%38)
+  %40 = %36 + %31
+  %41 = %29[2]
+  %42 = %29[3]
+  %43 = fmax(%42, 1.000000e-06)
+  %44 = %41 / %43
+  %45 = ins(%39, [2]=%44)
+  %46 = %40 + %42
+  %47 = %9[2]
+  %48 = %47 * 0.3333333
+  %49 = %48 * %46
+  %50 = load float, ptr addrspace(2) %6, align 4
+  %51 = %49 * %50
+  %52 = ins(undef, [0]=%51)
+  %53 = shufflevector <3 x float> %52, <3 x float> undef, <3 x i32> zeroinitializer
+  %54 = %53 * %45
+  %55 = shufflevector <3 x float> %54, <3 x float> undef, <4 x i32> <i32 0, i32 1, i32 2, i32 undef>
+  %56 = ins(%55, [3]=%49)
+  ret <4 x float> %56

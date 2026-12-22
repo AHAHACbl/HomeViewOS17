@@ -1,0 +1,126 @@
+
+// ===== FUNCTION computeCopy =====
+// args: ptr addrspace(1) %0, ptr addrspace(1) %1, ptr addrspace(2) noundef readonly align 4 captures(none) dereferenceable(4) "air-buffer-no-alias" %2, <2 x i32> noundef %3
+  %5 = cast<air.convert.f.v2f32.u.v2i32>(%3)
+  %6 = %5 + splat (float 5.000000e-01)
+  %7 = get_width_texture_2d(readonly captures(none) %0, 0)
+  %8 = cast<air.convert.f.f32.u.i32>(%7)
+  %9 = ins(undef, [0]=%8)
+  %10 = get_height_texture_2d(readonly captures(none) %0, 0)
+  %11 = cast<air.convert.f.f32.u.i32>(%10)
+  %12 = ins(%9, [1]=%11)
+  %13 = %6 / %12
+  %14 = load i32, ptr addrspace(2) %2, align 4
+  switch i32 %14, label %112 [
+  i32 0, label %15
+  i32 1, label %18
+  i32 2, label %21
+  ]
+
+15:
+  %16 = sample_texture_2d.v4f16(readonly captures(none) %1, readonly captures(none) @__air_sampler_state, %13, true, zeroinitializer, false, 0.000000e+00, 0.000000e+00, 0)
+  %17 = %16.f0
+  br label %112
+
+18:
+  %19 = sample_texture_2d.v4f16(readonly captures(none) %1, readonly captures(none) @__air_sampler_state.1, %13, true, zeroinitializer, false, 0.000000e+00, 0.000000e+00, 0)
+  %20 = %19.f0
+  br label %112
+
+21:
+  %22 = get_width_texture_2d(readonly captures(none) %1, 0)
+  %23 = cast<air.convert.f.f32.u.i32>(%22)
+  %24 = ins(undef, [0]=%23)
+  %25 = get_height_texture_2d(readonly captures(none) %1, 0)
+  %26 = cast<air.convert.f.f32.u.i32>(%25)
+  %27 = ins(%24, [1]=%26)
+  %28 = %27 + splat (float 5.000000e-01)
+  %29 = %28 * %13
+  %30 = %29 + splat (float -5.000000e-01)
+  %31 = trunc(%30)
+  %32 = %30 - %31
+  %33 = bitcast <2 x float> %30 to <2 x i32>
+  %34 = %33 & splat (i32 2147483647)
+  %35 = %34 eq splat (i32 2139095040)
+  %36 = %33 & splat (i32 -2147483648)
+  %37 = bitcast <2 x float> %32 to <2 x i32>
+  %38 = %37 & splat (i32 2147483647)
+  %39 = select <2 x i1> %35, <2 x i32> zeroinitializer, <2 x i32> %38
+  %40 = %39 | %36
+  %41 = bitcast <2 x i32> %40 to <2 x float>
+  %42 = %31 + splat (float 5.000000e-01)
+  %43 = cast<air.convert.f.v2f16.f.v2f32>(%41)
+  %44 = %43 * %43
+  %45 = %44 * %43
+  %46 = %43 * splat (half 3)
+  %47 = %44 * splat (half 3)
+  %48 = %46 + %45
+  %49 = splat (half 1) - %48
+  %50 = %49 + %47
+  %51 = %50 * splat (half 0.166626)
+  %52 = %45 * splat (half -3)
+  %53 = %46 + splat (half 1)
+  %54 = %53 + %47
+  %55 = %54 + %52
+  %56 = %55 * splat (half 0.166626)
+  %57 = %45 * splat (half 0.166626)
+  %58 = %57 + %56
+  %59 = %58 + %51
+  %60 = splat (half 1) - %59
+  %61 = %60 + %51
+  %62 = cast<air.convert.f.v2f16.f.v2f32>(%42)
+  %63 = %62 + splat (half -1)
+  %64 = %60 / %61
+  %65 = %63 + %64
+  %66 = %56 + %57
+  %67 = %62 + splat (half 1)
+  %68 = %57 / %66
+  %69 = %67 + %68
+  %70 = %61[0]
+  %71 = %61[1]
+  %72 = %70 * %71
+  %73 = ins(undef, [0]=%72)
+  %74 = shufflevector <4 x half> %73, <4 x half> undef, <4 x i32> zeroinitializer
+  %75 = cast<air.convert.f.v2f32.f.v2f16>(%65)
+  %76 = sample_texture_2d.v4f16(readonly captures(none) %1, readonly captures(none) @__air_sampler_state.2, %75, true, zeroinitializer, false, 0.000000e+00, 0.000000e+00, 0)
+  %77 = %76.f0
+  %78 = %74 * %77
+  %79 = %66[0]
+  %80 = %71 * %79
+  %81 = ins(undef, [0]=%80)
+  %82 = shufflevector <4 x half> %81, <4 x half> undef, <4 x i32> zeroinitializer
+  %83 = %69[0]
+  %84 = fpext half %83 to float
+  %85 = ins(undef, [0]=%84)
+  %86 = %65[1]
+  %87 = fpext half %86 to float
+  %88 = ins(%85, [1]=%87)
+  %89 = sample_texture_2d.v4f16(readonly captures(none) %1, readonly captures(none) @__air_sampler_state.2, %88, true, zeroinitializer, false, 0.000000e+00, 0.000000e+00, 0)
+  %90 = %89.f0
+  %91 = fma(%82, %90, %78)
+  %92 = %66[1]
+  %93 = %70 * %92
+  %94 = ins(undef, [0]=%93)
+  %95 = shufflevector <4 x half> %94, <4 x half> undef, <4 x i32> zeroinitializer
+  %96 = %65[0]
+  %97 = fpext half %96 to float
+  %98 = ins(undef, [0]=%97)
+  %99 = %69[1]
+  %100 = fpext half %99 to float
+  %101 = ins(%98, [1]=%100)
+  %102 = sample_texture_2d.v4f16(readonly captures(none) %1, readonly captures(none) @__air_sampler_state.2, %101, true, zeroinitializer, false, 0.000000e+00, 0.000000e+00, 0)
+  %103 = %102.f0
+  %104 = fma(%95, %103, %91)
+  %105 = %79 * %92
+  %106 = ins(undef, [0]=%105)
+  %107 = shufflevector <4 x half> %106, <4 x half> undef, <4 x i32> zeroinitializer
+  %108 = cast<air.convert.f.v2f32.f.v2f16>(%69)
+  %109 = sample_texture_2d.v4f16(readonly captures(none) %1, readonly captures(none) @__air_sampler_state.2, %108, true, zeroinitializer, false, 0.000000e+00, 0.000000e+00, 0)
+  %110 = %109.f0
+  %111 = fma(%107, %110, %104)
+  br label %112
+
+112:
+  %113 = phi(<4 x half> [ undef, %4 ], [ %111, %21 ], [ %20, %18 ], [ %17, %15 ])
+  tail call void @air.write_texture_2d.v4f16(ptr addrspace(1) captures(none) %0, <2 x i32> %3, <4 x half> %113, i32 0, i32 2) #8, !alias.scope !25, !noalias !28
+  ret void

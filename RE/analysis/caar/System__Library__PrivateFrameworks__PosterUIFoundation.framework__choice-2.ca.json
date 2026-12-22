@@ -1,0 +1,119 @@
+{
+ "dir": "System/Library/PrivateFrameworks/PosterUIFoundation.framework/choice-2.ca",
+ "index": {
+  "assetManifest": "assetManifest.caml",
+  "documentHeight": 54.0,
+  "documentResizesToView": false,
+  "documentWidth": 54.0,
+  "dynamicGuidesEnabled": true,
+  "geometryFlipped": false,
+  "guidesEnabled": true,
+  "interactiveMouseEventsEnabled": true,
+  "interactiveShowsCursor": true,
+  "interactiveTouchEventsEnabled": false,
+  "loopEnd": Infinity,
+  "loopStart": 0.0,
+  "loopingEnabled": true,
+  "multitouchDisablesMouse": false,
+  "multitouchEnabled": false,
+  "plugins": [],
+  "presentationMouseEventsEnabled": true,
+  "presentationShowsCursor": true,
+  "presentationTouchEventsEnabled": false,
+  "rootDocument": "main.caml",
+  "savesWindowFrame": false,
+  "scalesToFitInPlayer": false,
+  "showsTouches": true,
+  "snappingEnabled": true,
+  "timelineMarkers": "[(null)]",
+  "touchesColor": "1 1 0 0.8",
+  "unitsInPixelsInPlayer": true
+ },
+ "root": {
+  "_tag": "CALayer",
+  "attrs": {
+   "allowsEdgeAntialiasing": "1",
+   "allowsGroupOpacity": "1",
+   "bounds": "0 0 54 54",
+   "contentsFormat": "RGBA8",
+   "name": "Root Layer",
+   "position": "27 27"
+  },
+  "props": {},
+  "sublayers": [
+   {
+    "_tag": "CALayer",
+    "attrs": {
+     "allowsEdgeAntialiasing": "1",
+     "allowsGroupOpacity": "1",
+     "bounds": "0 0 0 0",
+     "contentsFormat": "RGBA8",
+     "name": "origin",
+     "position": "27 27",
+     "transform": "scale(0.33333, 0.33333, 1)"
+    },
+    "props": {},
+    "sublayers": [
+     {
+      "_tag": "CALayer",
+      "attrs": {
+       "allowsEdgeAntialiasing": "1",
+       "allowsGroupOpacity": "1",
+       "bounds": "0 0 1024 1024",
+       "contentsFormat": "RGBA8",
+       "cornerCurve": "continuous",
+       "cornerRadius": "218.307",
+       "hidden": "0",
+       "masksToBounds": "1",
+       "minificationFilter": "trilinear",
+       "name": "AppIcon.png",
+       "position": "0 0",
+       "transform": "scale(0.15625, 0.15625, 1)"
+      },
+      "props": {
+       "contents": {
+        "type": "CGImage",
+        "src": "assets/AppIcon.png"
+       }
+      }
+     }
+    ]
+   }
+  ]
+ },
+ "summary": {
+  "documentWidth": 54.0,
+  "documentHeight": 54.0,
+  "layers": [
+   {
+    "depth": 0,
+    "path": "Root Layer",
+    "tag": "CALayer",
+    "name": "Root Layer",
+    "bounds": "0 0 54 54",
+    "position": "27 27"
+   },
+   {
+    "depth": 1,
+    "path": "Root Layer/origin",
+    "tag": "CALayer",
+    "name": "origin",
+    "bounds": "0 0 0 0",
+    "position": "27 27",
+    "transform": "scale(0.33333, 0.33333, 1)"
+   },
+   {
+    "depth": 2,
+    "path": "Root Layer/origin/AppIcon.png",
+    "tag": "CALayer",
+    "name": "AppIcon.png",
+    "bounds": "0 0 1024 1024",
+    "position": "0 0",
+    "cornerRadius": "218.307",
+    "cornerCurve": "continuous",
+    "hidden": "0",
+    "transform": "scale(0.15625, 0.15625, 1)"
+   }
+  ]
+ }
+}

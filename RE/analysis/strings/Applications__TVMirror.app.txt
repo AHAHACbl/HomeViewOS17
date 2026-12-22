@@ -1,0 +1,7 @@
+# Bundle: Applications/TVMirror.app
+# Files: InfoPlist.strings, Localizable.strings
+# Keys: 4
+%lldx = %lldx
+Camera is not available = Camera is not available
+InfoPlist.strings:CFBundleDisplayName = Mirror
+Zoom factor = Zoom factor

@@ -1,0 +1,17 @@
+
+// ===== FUNCTION fullscreenQuadVertex =====
+// args: i16 noundef %0
+  %2 = zext i16 %0 to i64
+  %3 = getelementptr inbounds [4 x <3 x float>], ptr addrspace(2) @_ZL12quadVertices, i64 0, i64 %2
+  %4 = load <3 x float>, ptr addrspace(2) %3, align 16
+  %5 = shufflevector <3 x float> %4, <3 x float> undef, <2 x i32> <i32 0, i32 1>
+  %6 = %5 * splat (float 5.000000e-01)
+  %7 = %6 + splat (float 5.000000e-01)
+  %8 = %7[1]
+  %9 = 1.000000e+00 - %8
+  %10 = ins(%7, [1]=%9)
+  %11 = shufflevector <3 x float> %4, <3 x float> undef, <4 x i32> <i32 0, i32 1, i32 2, i32 undef>
+  %12 = ins(%11, [3]=1.000000e+00)
+  %13 = insertvalue <{ <4 x float>, <2 x float> }> undef, <4 x float> %12, 0
+  %14 = insertvalue <{ <4 x float>, <2 x float> }> %13, <2 x float> %10, 1
+  ret <{ <4 x float>, <2 x float> }> %14

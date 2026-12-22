@@ -1,0 +1,1054 @@
+{
+ "file": "Applications/Setup.app/NearbyPhone_Large-J490.caar",
+ "archiver": "NSKeyedArchiver",
+ "version": 100000,
+ "rootLayer": {
+  "uid": 35,
+  "class": "CALayer",
+  "allowsEdgeAntialiasing": true,
+  "allowsGroupOpacity": true,
+  "bounds": {
+   "type": "CGRect",
+   "x": 0.0,
+   "y": 0.0,
+   "width": 96.0,
+   "height": 96.0
+  },
+  "contentsFormat": "RGBA8",
+  "cornerCurve": "circular",
+  "name": "Root Layer",
+  "position": {
+   "type": "CGPoint",
+   "x": 48.0,
+   "y": 48.0
+  },
+  "_frame": {
+   "x": 0.0,
+   "y": 0.0,
+   "width": 96.0,
+   "height": 96.0
+  },
+  "_name": "Root Layer",
+  "sublayers": [
+   {
+    "uid": 44,
+    "class": "CALayer",
+    "allowsEdgeAntialiasing": true,
+    "allowsGroupBlending": false,
+    "allowsGroupOpacity": false,
+    "bounds": {
+     "type": "CGRect",
+     "x": 0.0,
+     "y": 0.0,
+     "width": 96.0,
+     "height": 139.20205688476562
+    },
+    "contentsFormat": "RGBA8",
+    "cornerCurve": "circular",
+    "name": "iphone clip",
+    "position": {
+     "type": "CGPoint",
+     "x": 48.0,
+     "y": 26.398967742919922
+    },
+    "_frame": {
+     "x": 0.0,
+     "y": -43.2021,
+     "width": 96.0,
+     "height": 139.20205688476562
+    },
+    "_name": "iphone clip",
+    "sublayers": [
+     {
+      "uid": 74,
+      "class": "CALayer",
+      "allowsEdgeAntialiasing": true,
+      "allowsGroupBlending": false,
+      "allowsGroupOpacity": false,
+      "bounds": {
+       "type": "CGRect",
+       "x": 0.0,
+       "y": 0.0,
+       "width": 44.0,
+       "height": 108.40412902832031
+      },
+      "contentsFormat": "RGBA8",
+      "cornerCurve": "circular",
+      "name": "iphone",
+      "position": {
+       "type": "CGPoint",
+       "x": 48.0,
+       "y": 54.202064514160156
+      },
+      "_frame": {
+       "x": 26.0,
+       "y": 0.0,
+       "width": 44.0,
+       "height": 108.40412902832031
+      },
+      "_name": "iphone",
+      "sublayers": [
+       {
+        "uid": 80,
+        "class": "CAShapeLayer",
+        "allowsEdgeAntialiasing": true,
+        "allowsGroupOpacity": true,
+        "backgroundColor": {
+         "r": 0.8728,
+         "g": 0.0,
+         "b": 0.0,
+         "a": 0.0,
+         "hex": "#DF0000",
+         "rgba255": [
+          223,
+          0,
+          0,
+          0
+         ]
+        },
+        "borderColor": {
+         "r": 1.0,
+         "g": 1.0,
+         "b": 1.0,
+         "a": 1.0,
+         "hex": "#FFFFFF",
+         "rgba255": [
+          255,
+          255,
+          255,
+          255
+         ]
+        },
+        "borderOffset": 6.0,
+        "borderWidth": 6.0,
+        "bounds": {
+         "type": "CGRect",
+         "x": 0.0,
+         "y": 0.0,
+         "width": 44.0,
+         "height": 108.40412902832031
+        },
+        "contentsFormat": "RGBA8",
+        "cornerCurve": "continuous",
+        "cornerRadius": 6.0,
+        "hidden": false,
+        "name": "iphone-outline",
+        "path": {
+         "$class": "CACGPathCodingProxy",
+         "LKCGPathSegments": []
+        },
+        "position": {
+         "type": "CGPoint",
+         "x": 22.0,
+         "y": 54.202064514160156
+        },
+        "_frame": {
+         "x": 0.0,
+         "y": 0.0,
+         "width": 44.0,
+         "height": 108.40412902832031
+        },
+        "_name": "iphone-outline",
+        "_path": "Root Layer/iphone clip/iphone/iphone-outline"
+       },
+       {
+        "uid": 95,
+        "class": "CAShapeLayer",
+        "allowsEdgeAntialiasing": true,
+        "allowsGroupOpacity": true,
+        "backgroundColor": {
+         "r": 1.0,
+         "g": 1.0,
+         "b": 1.0,
+         "a": 0.21,
+         "hex": "#FFFFFF",
+         "rgba255": [
+          255,
+          255,
+          255,
+          54
+         ]
+        },
+        "borderColor": {
+         "r": 0.0,
+         "g": 0.892,
+         "b": 0.0,
+         "a": 0.0,
+         "hex": "#00E300",
+         "rgba255": [
+          0,
+          227,
+          0,
+          0
+         ]
+        },
+        "borderOffset": 6.0,
+        "borderWidth": 6.0,
+        "bounds": {
+         "type": "CGRect",
+         "x": 0.0,
+         "y": 0.0,
+         "width": 44.0,
+         "height": 108.40412902832031
+        },
+        "contentsFormat": "RGBA8",
+        "cornerCurve": "continuous",
+        "cornerRadius": 6.0,
+        "hidden": false,
+        "name": "iphone-solid",
+        "path": {
+         "$class": "CACGPathCodingProxy",
+         "LKCGPathSegments": []
+        },
+        "position": {
+         "type": "CGPoint",
+         "x": 22.0,
+         "y": 54.202064514160156
+        },
+        "_frame": {
+         "x": 0.0,
+         "y": 0.0,
+         "width": 44.0,
+         "height": 108.40412902832031
+        },
+        "_name": "iphone-solid",
+        "_path": "Root Layer/iphone clip/iphone/iphone-solid"
+       },
+       {
+        "uid": 104,
+        "class": "CAShapeLayer",
+        "allowsEdgeAntialiasing": true,
+        "allowsGroupOpacity": true,
+        "backgroundColor": {
+         "r": 1.0,
+         "g": 1.0,
+         "b": 1.0,
+         "a": 1.0,
+         "hex": "#FFFFFF",
+         "rgba255": [
+          255,
+          255,
+          255,
+          255
+         ]
+        },
+        "bounds": {
+         "type": "CGRect",
+         "x": 0.0,
+         "y": 0.0,
+         "width": 16.0,
+         "height": 5.0
+        },
+        "contentsFormat": "RGBA8",
+        "cornerCurve": "continuous",
+        "cornerRadius": 2.5,
+        "hidden": false,
+        "name": "pill",
+        "path": {
+         "$class": "CACGPathCodingProxy",
+         "LKCGPathSegments": []
+        },
+        "position": {
+         "type": "CGPoint",
+         "x": 21.5,
+         "y": 103.20206451416016
+        },
+        "_frame": {
+         "x": 13.5,
+         "y": 100.7021,
+         "width": 16.0,
+         "height": 5.0
+        },
+        "_name": "pill",
+        "_path": "Root Layer/iphone clip/iphone/pill"
+       }
+      ],
+      "_path": "Root Layer/iphone clip/iphone"
+     }
+    ],
+    "mask": {
+     "uid": 46,
+     "class": "CAShapeLayer",
+     "allowsEdgeAntialiasing": true,
+     "allowsGroupOpacity": true,
+     "backgroundColor": {
+      "r": 0.0,
+      "g": 0.0,
+      "b": 0.0,
+      "a": 1.0,
+      "hex": "#000000",
+      "rgba255": [
+       0,
+       0,
+       0,
+       255
+      ]
+     },
+     "bounds": {
+      "type": "CGRect",
+      "x": 0.0,
+      "y": 0.0,
+      "width": 96.0,
+      "height": 96.0
+     },
+     "contentsFormat": "RGBA8",
+     "cornerCurve": "circular",
+     "cornerRadius": 48.0,
+     "name": "outline-mask",
+     "path": {
+      "$class": "CACGPathCodingProxy",
+      "LKCGPathSegments": []
+     },
+     "position": {
+      "type": "CGPoint",
+      "x": 48.0,
+      "y": 91.20206451416016
+     },
+     "_frame": {
+      "x": 0.0,
+      "y": 43.2021,
+      "width": 96.0,
+      "height": 96.0
+     },
+     "_name": "outline-mask",
+     "_path": "Root Layer/iphone clip/mask/outline-mask"
+    },
+    "_path": "Root Layer/iphone clip"
+   },
+   {
+    "uid": 120,
+    "class": "CAShapeLayer",
+    "allowsEdgeAntialiasing": true,
+    "allowsGroupOpacity": true,
+    "borderColor": {
+     "r": 1.0,
+     "g": 1.0,
+     "b": 1.0,
+     "a": 1.0,
+     "hex": "#FFFFFF",
+     "rgba255": [
+      255,
+      255,
+      255,
+      255
+     ]
+    },
+    "borderWidth": 6.0,
+    "bounds": {
+     "type": "CGRect",
+     "x": 0.0,
+     "y": 0.0,
+     "width": 96.0,
+     "height": 96.0
+    },
+    "contentsFormat": "RGBA8",
+    "cornerCurve": "circular",
+    "cornerRadius": 48.0,
+    "name": "outline",
+    "path": {
+     "$class": "CACGPathCodingProxy",
+     "LKCGPathSegments": []
+    },
+    "position": {
+     "type": "CGPoint",
+     "x": 48.0,
+     "y": 48.0
+    },
+    "_frame": {
+     "x": 0.0,
+     "y": 0.0,
+     "width": 96.0,
+     "height": 96.0
+    },
+    "_name": "outline",
+    "_path": "Root Layer/outline"
+   }
+  ],
+  "states": [
+   {
+    "type": "LKState",
+    "uid": 130,
+    "elements": [
+     {
+      "type": "LKStateSetValue",
+      "keyPath": "position.y",
+      "target": {
+       "uid": 74,
+       "name": "iphone",
+       "path": "Root Layer/iphone clip/iphone"
+      },
+      "value": -25.7979
+     }
+    ],
+    "name": "off"
+   },
+   {
+    "type": "LKState",
+    "uid": 138,
+    "elements": [
+     {
+      "type": "LKStateSetValue",
+      "keyPath": "position.y",
+      "target": {
+       "uid": 74,
+       "name": "iphone",
+       "path": "Root Layer/iphone clip/iphone"
+      },
+      "value": 54
+     }
+    ],
+    "name": "on"
+   }
+  ],
+  "stateTransitions": [
+   {
+    "type": "LKStateTransition",
+    "uid": 146,
+    "elements": [
+     {
+      "type": "LKStateTransitionElement",
+      "target": {
+       "uid": 74,
+       "name": "iphone",
+       "path": "Root Layer/iphone clip/iphone"
+      },
+      "key": "position.y",
+      "animation": {
+       "type": "CASpringAnimation",
+       "uid": 150,
+       "damping": 50.0,
+       "duration": 0.8,
+       "fillMode": "backwards",
+       "keyPath": "position.y",
+       "mass": 2.0,
+       "mica_autorecalculatesDuration": true,
+       "stiffness": 300.0,
+       "velocity": 0.0,
+       "derived": {
+        "omega0": 12.24745,
+        "dampingRatio": 1.02062,
+        "criticalDamping": 48.98979,
+        "dampingRatioNote": "1=critically damped, <1 underdamped, >1 overdamped"
+       }
+      }
+     }
+    ],
+    "fromState": "*",
+    "toState": "off"
+   },
+   {
+    "type": "LKStateTransition",
+    "uid": 170,
+    "elements": [
+     {
+      "type": "LKStateTransitionElement",
+      "target": {
+       "uid": 74,
+       "name": "iphone",
+       "path": "Root Layer/iphone clip/iphone"
+      },
+      "key": "position.y",
+      "animation": {
+       "type": "CASpringAnimation",
+       "uid": 173,
+       "damping": 50.0,
+       "duration": 0.8,
+       "fillMode": "backwards",
+       "keyPath": "position.y",
+       "mass": 2.0,
+       "mica_autorecalculatesDuration": true,
+       "stiffness": 300.0,
+       "velocity": 0.0,
+       "derived": {
+        "omega0": 12.24745,
+        "dampingRatio": 1.02062,
+        "criticalDamping": 48.98979,
+        "dampingRatioNote": "1=critically damped, <1 underdamped, >1 overdamped"
+       }
+      }
+     }
+    ],
+    "fromState": "off",
+    "toState": "*"
+   },
+   {
+    "type": "LKStateTransition",
+    "uid": 178,
+    "elements": [
+     {
+      "type": "LKStateTransitionElement",
+      "target": {
+       "uid": 74,
+       "name": "iphone",
+       "path": "Root Layer/iphone clip/iphone"
+      },
+      "key": "position.y",
+      "animation": {
+       "type": "CASpringAnimation",
+       "uid": 181,
+       "damping": 50.0,
+       "duration": 0.8,
+       "fillMode": "backwards",
+       "keyPath": "position.y",
+       "mass": 2.0,
+       "mica_autorecalculatesDuration": true,
+       "stiffness": 300.0,
+       "velocity": 0.0,
+       "derived": {
+        "omega0": 12.24745,
+        "dampingRatio": 1.02062,
+        "criticalDamping": 48.98979,
+        "dampingRatioNote": "1=critically damped, <1 underdamped, >1 overdamped"
+       }
+      }
+     }
+    ],
+    "fromState": "*",
+    "toState": "on"
+   },
+   {
+    "type": "LKStateTransition",
+    "uid": 186,
+    "elements": [
+     {
+      "type": "LKStateTransitionElement",
+      "target": {
+       "uid": 74,
+       "name": "iphone",
+       "path": "Root Layer/iphone clip/iphone"
+      },
+      "key": "position.y",
+      "animation": {
+       "type": "CASpringAnimation",
+       "uid": 189,
+       "damping": 50.0,
+       "duration": 0.8,
+       "fillMode": "backwards",
+       "keyPath": "position.y",
+       "mass": 2.0,
+       "mica_autorecalculatesDuration": true,
+       "stiffness": 300.0,
+       "velocity": 0.0,
+       "derived": {
+        "omega0": 12.24745,
+        "dampingRatio": 1.02062,
+        "criticalDamping": 48.98979,
+        "dampingRatioNote": "1=critically damped, <1 underdamped, >1 overdamped"
+       }
+      }
+     }
+    ],
+    "fromState": "on",
+    "toState": "*"
+   }
+  ],
+  "_path": "Root Layer"
+ },
+ "document": {
+  "dynamicGuidesEnabled": true,
+  "multitouchEnabled": false,
+  "showsTouches": true,
+  "presentationMouseEventsEnabled": true,
+  "loopStart": 0.0,
+  "presentationTouchEventsEnabled": false,
+  "interactiveShowsCursor": true,
+  "interactiveMouseEventsEnabled": true,
+  "unitsInPixelsInPlayer": true,
+  "geometryFlipped": false,
+  "touchesColor": "1 1 0 0.8",
+  "assetManifest": "assetManifest.caml",
+  "guidesEnabled": true,
+  "presentationShowsCursor": true,
+  "documentWidth": 96.0,
+  "multitouchDisablesMouse": false,
+  "loopingEnabled": true,
+  "rootDocument": "main.caml",
+  "documentHeight": 96.0,
+  "interactiveTouchEventsEnabled": false,
+  "savesWindowFrame": false,
+  "scalesToFitInPlayer": false,
+  "documentResizesToView": false,
+  "snappingEnabled": true,
+  "loopEnd": "inf",
+  "timelineMarkers": "[(null)]"
+ },
+ "states": [
+  {
+   "type": "LKState",
+   "uid": 130,
+   "elements": [
+    {
+     "type": "LKStateSetValue",
+     "keyPath": "position.y",
+     "target": {
+      "uid": 74,
+      "name": "iphone",
+      "path": "Root Layer/iphone clip/iphone"
+     },
+     "value": -25.7979
+    }
+   ],
+   "name": "off",
+   "owner": "Root Layer"
+  },
+  {
+   "type": "LKState",
+   "uid": 138,
+   "elements": [
+    {
+     "type": "LKStateSetValue",
+     "keyPath": "position.y",
+     "target": {
+      "uid": 74,
+      "name": "iphone",
+      "path": "Root Layer/iphone clip/iphone"
+     },
+     "value": 54
+    }
+   ],
+   "name": "on",
+   "owner": "Root Layer"
+  }
+ ],
+ "stateTransitions": [
+  {
+   "type": "LKStateTransition",
+   "uid": 146,
+   "elements": [
+    {
+     "type": "LKStateTransitionElement",
+     "target": {
+      "uid": 74,
+      "name": "iphone",
+      "path": "Root Layer/iphone clip/iphone"
+     },
+     "key": "position.y",
+     "animation": {
+      "type": "CASpringAnimation",
+      "uid": 150,
+      "damping": 50.0,
+      "duration": 0.8,
+      "fillMode": "backwards",
+      "keyPath": "position.y",
+      "mass": 2.0,
+      "mica_autorecalculatesDuration": true,
+      "stiffness": 300.0,
+      "velocity": 0.0,
+      "derived": {
+       "omega0": 12.24745,
+       "dampingRatio": 1.02062,
+       "criticalDamping": 48.98979,
+       "dampingRatioNote": "1=critically damped, <1 underdamped, >1 overdamped"
+      }
+     }
+    }
+   ],
+   "fromState": "*",
+   "toState": "off",
+   "owner": "Root Layer"
+  },
+  {
+   "type": "LKStateTransition",
+   "uid": 170,
+   "elements": [
+    {
+     "type": "LKStateTransitionElement",
+     "target": {
+      "uid": 74,
+      "name": "iphone",
+      "path": "Root Layer/iphone clip/iphone"
+     },
+     "key": "position.y",
+     "animation": {
+      "type": "CASpringAnimation",
+      "uid": 173,
+      "damping": 50.0,
+      "duration": 0.8,
+      "fillMode": "backwards",
+      "keyPath": "position.y",
+      "mass": 2.0,
+      "mica_autorecalculatesDuration": true,
+      "stiffness": 300.0,
+      "velocity": 0.0,
+      "derived": {
+       "omega0": 12.24745,
+       "dampingRatio": 1.02062,
+       "criticalDamping": 48.98979,
+       "dampingRatioNote": "1=critically damped, <1 underdamped, >1 overdamped"
+      }
+     }
+    }
+   ],
+   "fromState": "off",
+   "toState": "*",
+   "owner": "Root Layer"
+  },
+  {
+   "type": "LKStateTransition",
+   "uid": 178,
+   "elements": [
+    {
+     "type": "LKStateTransitionElement",
+     "target": {
+      "uid": 74,
+      "name": "iphone",
+      "path": "Root Layer/iphone clip/iphone"
+     },
+     "key": "position.y",
+     "animation": {
+      "type": "CASpringAnimation",
+      "uid": 181,
+      "damping": 50.0,
+      "duration": 0.8,
+      "fillMode": "backwards",
+      "keyPath": "position.y",
+      "mass": 2.0,
+      "mica_autorecalculatesDuration": true,
+      "stiffness": 300.0,
+      "velocity": 0.0,
+      "derived": {
+       "omega0": 12.24745,
+       "dampingRatio": 1.02062,
+       "criticalDamping": 48.98979,
+       "dampingRatioNote": "1=critically damped, <1 underdamped, >1 overdamped"
+      }
+     }
+    }
+   ],
+   "fromState": "*",
+   "toState": "on",
+   "owner": "Root Layer"
+  },
+  {
+   "type": "LKStateTransition",
+   "uid": 186,
+   "elements": [
+    {
+     "type": "LKStateTransitionElement",
+     "target": {
+      "uid": 74,
+      "name": "iphone",
+      "path": "Root Layer/iphone clip/iphone"
+     },
+     "key": "position.y",
+     "animation": {
+      "type": "CASpringAnimation",
+      "uid": 189,
+      "damping": 50.0,
+      "duration": 0.8,
+      "fillMode": "backwards",
+      "keyPath": "position.y",
+      "mass": 2.0,
+      "mica_autorecalculatesDuration": true,
+      "stiffness": 300.0,
+      "velocity": 0.0,
+      "derived": {
+       "omega0": 12.24745,
+       "dampingRatio": 1.02062,
+       "criticalDamping": 48.98979,
+       "dampingRatioNote": "1=critically damped, <1 underdamped, >1 overdamped"
+      }
+     }
+    }
+   ],
+   "fromState": "on",
+   "toState": "*",
+   "owner": "Root Layer"
+  }
+ ],
+ "summary": {
+  "documentWidth": 96.0,
+  "documentHeight": 96.0,
+  "layers": [
+   {
+    "depth": 0,
+    "path": "Root Layer",
+    "uid": 35,
+    "class": "CALayer",
+    "name": "Root Layer",
+    "bounds": {
+     "type": "CGRect",
+     "x": 0.0,
+     "y": 0.0,
+     "width": 96.0,
+     "height": 96.0
+    },
+    "position": {
+     "type": "CGPoint",
+     "x": 48.0,
+     "y": 48.0
+    },
+    "_frame": {
+     "x": 0.0,
+     "y": 0.0,
+     "width": 96.0,
+     "height": 96.0
+    },
+    "cornerCurve": "circular",
+    "allowsGroupOpacity": true,
+    "contentsFormat": "RGBA8"
+   },
+   {
+    "depth": 1,
+    "path": "Root Layer/iphone clip",
+    "uid": 44,
+    "class": "CALayer",
+    "name": "iphone clip",
+    "bounds": {
+     "type": "CGRect",
+     "x": 0.0,
+     "y": 0.0,
+     "width": 96.0,
+     "height": 139.20205688476562
+    },
+    "position": {
+     "type": "CGPoint",
+     "x": 48.0,
+     "y": 26.398967742919922
+    },
+    "_frame": {
+     "x": 0.0,
+     "y": -43.2021,
+     "width": 96.0,
+     "height": 139.20205688476562
+    },
+    "cornerCurve": "circular",
+    "allowsGroupOpacity": false,
+    "contentsFormat": "RGBA8"
+   },
+   {
+    "depth": 2,
+    "path": "Root Layer/iphone clip/iphone",
+    "uid": 74,
+    "class": "CALayer",
+    "name": "iphone",
+    "bounds": {
+     "type": "CGRect",
+     "x": 0.0,
+     "y": 0.0,
+     "width": 44.0,
+     "height": 108.40412902832031
+    },
+    "position": {
+     "type": "CGPoint",
+     "x": 48.0,
+     "y": 54.202064514160156
+    },
+    "_frame": {
+     "x": 26.0,
+     "y": 0.0,
+     "width": 44.0,
+     "height": 108.40412902832031
+    },
+    "cornerCurve": "circular",
+    "allowsGroupOpacity": false,
+    "contentsFormat": "RGBA8"
+   },
+   {
+    "depth": 3,
+    "path": "Root Layer/iphone clip/iphone/iphone-outline",
+    "uid": 80,
+    "class": "CAShapeLayer",
+    "name": "iphone-outline",
+    "bounds": {
+     "type": "CGRect",
+     "x": 0.0,
+     "y": 0.0,
+     "width": 44.0,
+     "height": 108.40412902832031
+    },
+    "position": {
+     "type": "CGPoint",
+     "x": 22.0,
+     "y": 54.202064514160156
+    },
+    "_frame": {
+     "x": 0.0,
+     "y": 0.0,
+     "width": 44.0,
+     "height": 108.40412902832031
+    },
+    "cornerRadius": 6.0,
+    "cornerCurve": "continuous",
+    "backgroundColor": {
+     "r": 0.8728,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 0.0,
+     "hex": "#DF0000",
+     "rgba255": [
+      223,
+      0,
+      0,
+      0
+     ]
+    },
+    "hidden": false,
+    "allowsGroupOpacity": true,
+    "contentsFormat": "RGBA8"
+   },
+   {
+    "depth": 3,
+    "path": "Root Layer/iphone clip/iphone/iphone-solid",
+    "uid": 95,
+    "class": "CAShapeLayer",
+    "name": "iphone-solid",
+    "bounds": {
+     "type": "CGRect",
+     "x": 0.0,
+     "y": 0.0,
+     "width": 44.0,
+     "height": 108.40412902832031
+    },
+    "position": {
+     "type": "CGPoint",
+     "x": 22.0,
+     "y": 54.202064514160156
+    },
+    "_frame": {
+     "x": 0.0,
+     "y": 0.0,
+     "width": 44.0,
+     "height": 108.40412902832031
+    },
+    "cornerRadius": 6.0,
+    "cornerCurve": "continuous",
+    "backgroundColor": {
+     "r": 1.0,
+     "g": 1.0,
+     "b": 1.0,
+     "a": 0.21,
+     "hex": "#FFFFFF",
+     "rgba255": [
+      255,
+      255,
+      255,
+      54
+     ]
+    },
+    "hidden": false,
+    "allowsGroupOpacity": true,
+    "contentsFormat": "RGBA8"
+   },
+   {
+    "depth": 3,
+    "path": "Root Layer/iphone clip/iphone/pill",
+    "uid": 104,
+    "class": "CAShapeLayer",
+    "name": "pill",
+    "bounds": {
+     "type": "CGRect",
+     "x": 0.0,
+     "y": 0.0,
+     "width": 16.0,
+     "height": 5.0
+    },
+    "position": {
+     "type": "CGPoint",
+     "x": 21.5,
+     "y": 103.20206451416016
+    },
+    "_frame": {
+     "x": 13.5,
+     "y": 100.7021,
+     "width": 16.0,
+     "height": 5.0
+    },
+    "cornerRadius": 2.5,
+    "cornerCurve": "continuous",
+    "backgroundColor": {
+     "r": 1.0,
+     "g": 1.0,
+     "b": 1.0,
+     "a": 1.0,
+     "hex": "#FFFFFF",
+     "rgba255": [
+      255,
+      255,
+      255,
+      255
+     ]
+    },
+    "hidden": false,
+    "allowsGroupOpacity": true,
+    "contentsFormat": "RGBA8"
+   },
+   {
+    "depth": 2,
+    "path": "Root Layer/iphone clip/mask/outline-mask",
+    "uid": 46,
+    "class": "CAShapeLayer",
+    "name": "outline-mask",
+    "bounds": {
+     "type": "CGRect",
+     "x": 0.0,
+     "y": 0.0,
+     "width": 96.0,
+     "height": 96.0
+    },
+    "position": {
+     "type": "CGPoint",
+     "x": 48.0,
+     "y": 91.20206451416016
+    },
+    "_frame": {
+     "x": 0.0,
+     "y": 43.2021,
+     "width": 96.0,
+     "height": 96.0
+    },
+    "cornerRadius": 48.0,
+    "cornerCurve": "circular",
+    "backgroundColor": {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 1.0,
+     "hex": "#000000",
+     "rgba255": [
+      0,
+      0,
+      0,
+      255
+     ]
+    },
+    "allowsGroupOpacity": true,
+    "contentsFormat": "RGBA8"
+   },
+   {
+    "depth": 1,
+    "path": "Root Layer/outline",
+    "uid": 120,
+    "class": "CAShapeLayer",
+    "name": "outline",
+    "bounds": {
+     "type": "CGRect",
+     "x": 0.0,
+     "y": 0.0,
+     "width": 96.0,
+     "height": 96.0
+    },
+    "position": {
+     "type": "CGPoint",
+     "x": 48.0,
+     "y": 48.0
+    },
+    "_frame": {
+     "x": 0.0,
+     "y": 0.0,
+     "width": 96.0,
+     "height": 96.0
+    },
+    "cornerRadius": 48.0,
+    "cornerCurve": "circular",
+    "allowsGroupOpacity": true,
+    "contentsFormat": "RGBA8"
+   }
+  ],
+  "stateNames": [
+   "off",
+   "on"
+  ],
+  "transitionCount": 4
+ }
+}

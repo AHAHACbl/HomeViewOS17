@@ -1,0 +1,440 @@
+{
+ "dir": "System/Library/PrivateFrameworks/ContinuitySing.framework/glowtvOS.ca",
+ "index": {
+  "assetManifest": "assetManifest.caml",
+  "documentHeight": 1080.0,
+  "documentResizesToView": false,
+  "documentWidth": 1920.0,
+  "dynamicGuidesEnabled": true,
+  "geometryFlipped": false,
+  "guidesEnabled": true,
+  "interactiveMouseEventsEnabled": true,
+  "interactiveShowsCursor": true,
+  "interactiveTouchEventsEnabled": false,
+  "loopEnd": Infinity,
+  "loopStart": 0.0,
+  "loopingEnabled": true,
+  "multitouchDisablesMouse": false,
+  "multitouchEnabled": false,
+  "presentationMouseEventsEnabled": true,
+  "presentationShowsCursor": true,
+  "presentationTouchEventsEnabled": false,
+  "publishedObjectNames": [
+   "Reactions_Glow_v2",
+   "Color"
+  ],
+  "rootDocument": "main.caml",
+  "savesWindowFrame": false,
+  "scalesToFitInPlayer": false,
+  "showsTouches": true,
+  "snappingEnabled": true,
+  "timelineMarkers": "[(null)]",
+  "touchesColor": "1 1 0 0.8",
+  "unitsInPixelsInPlayer": true
+ },
+ "root": {
+  "_tag": "CALayer",
+  "attrs": {
+   "allowsEdgeAntialiasing": "0",
+   "allowsGroupOpacity": "1",
+   "bounds": "0 0 1920 1080",
+   "contentsFormat": "RGBA8",
+   "cornerCurve": "circular",
+   "name": "Root Layer",
+   "position": "960 540"
+  },
+  "props": {
+   "backgroundColor": {
+    "opacity": "0",
+    "value": "0 0 0"
+   }
+  },
+  "sublayers": [
+   {
+    "_tag": "CALayer",
+    "attrs": {
+     "id": "Reactions_Glow_v2",
+     "allowsEdgeAntialiasing": "0",
+     "allowsGroupOpacity": "1",
+     "bounds": "0 0 1920 1080",
+     "contentsFormat": "RGBA8",
+     "cornerCurve": "circular",
+     "geometryFlipped": "1",
+     "hidden": "0",
+     "name": "Reactions_Glow_v2",
+     "position": "960 540"
+    },
+    "props": {
+     "compositingFilter": {
+      "type": "CAFilter",
+      "filter": "plusL",
+      "name": "plusL"
+     },
+     "mask": [
+      [
+       "colors",
+       {}
+      ],
+      [
+       "interpolations",
+       {}
+      ],
+      [
+       "type",
+       {
+        "value": "radial"
+       }
+      ]
+     ]
+    },
+    "sublayers": []
+   }
+  ],
+  "states": [
+   {
+    "name": "Off",
+    "elements": [
+     {
+      "_tag": "LKStateSetValue",
+      "final": "false",
+      "targetId": "#1",
+      "keyPath": "position.y",
+      "value": {
+       "_tag": "value",
+       "type": "integer",
+       "value": "1153"
+      }
+     },
+     {
+      "_tag": "LKStateSetValue",
+      "final": "false",
+      "targetId": "#1",
+      "keyPath": "bounds.size.width",
+      "value": {
+       "_tag": "value",
+       "type": "integer",
+       "value": "400"
+      }
+     },
+     {
+      "_tag": "LKStateSetValue",
+      "final": "false",
+      "targetId": "#1",
+      "keyPath": "bounds.size.height",
+      "value": {
+       "_tag": "value",
+       "type": "integer",
+       "value": "400"
+      }
+     },
+     {
+      "_tag": "LKStateSetValue",
+      "final": "false",
+      "targetId": "#1",
+      "keyPath": "opacity",
+      "value": {
+       "_tag": "value",
+       "type": "integer",
+       "value": "0"
+      }
+     }
+    ]
+   },
+   {
+    "name": "On",
+    "elements": []
+   }
+  ],
+  "stateTransitions": [
+   {
+    "fromState": "*",
+    "toState": "Off",
+    "elements": [
+     {
+      "_tag": "LKStateTransitionElement",
+      "final": "false",
+      "key": "position.y",
+      "targetId": "#1",
+      "animation": {
+       "_tag": "animation",
+       "type": "CABasicAnimation",
+       "keyPath": "position.y",
+       "description": "<CABasicAnimation: 0x60000194a340>",
+       "duration": "1.1",
+       "fillMode": "backwards",
+       "timingFunction": "easeInEaseOut",
+       "debugDescription": "<CABasicAnimation:0x60000194a340; animationType = ; hash = 105553000000000.02; CUI_autoreversingDuration = 1.1000000000000001; debugDescription = <CABasicAnimation:0x600002028100; animationType = ; hash = 105553000000000.02; CUI_autoreversingDuration = 1.1000000000000001; debugDescription = <CABasicAnimation:0x600002066180; animationType = ; hash = 105553000000000.02; CUI_autoreversingDuration = 1.1000000000000001; debugDescription = <CABasicAnimation:0x6000020565c0; animationType = ; hash = 105553000000000.02; CUI_autoreversingDuration = 1.1000000000000001; debugDescription = <CABasicAnimation:0x600003d199e0; animationType = ; hash = 105553000000000.02; CUI_autoreversingDuration = 1.1000000000000001; debugDescription = <CABasicAnimation:0x600003ff8960; animationType = ; hash = 105553000000000.02; CUI_autoreversingDuration = 1.1000000000000001; debugDescription = <CABasicAnimation:0x600003f77e00; fromValue = (null); stateTransition = (null); byValue = (null); duration = 1.1; animationType = Spring; toValue = (null); timingFunction = easeInEaseOut; hash = 105553181576128; SCNAnimationEventsKey = (null); keyPath = position.y; delegate = <_NSSafariCAAnimationDelegate: 0x600003a2c4b0>; fillMode = backwards; valueFunction = (null); CAStateControllerTransition = (null); CUI_autoreversingDuration = 0.79999999999999993; description = <CASpringAnimation: 0x600003e48bc0>; debugDescription = <CASpringAnimation:0x600003e48bc0; duration = 0.8; fillMode = backwards; mica_autorecalculatesDuration = true; velocity = 0; damping = 50; stiffness = 300; mass = 2; keyPath = position.y>>; timingFunction = easeInEaseOut; fillMode = backwards; duration = 1.1; description = <CABasicAnimation: 0x600003f77e00>; keyPath = position.y>; timingFunction = easeInEaseOut; fillMode = backwards; duration = 1.1; description = <CABasicAnimation: 0x600003ff8960>; keyPath = position.y>; timingFunction = easeInEaseOut; fillMode = backwards; duration = 1.1; description = <CABasicAnimation: 0x600003d199e0>; keyPath = position.y>; timingFunction = easeInEaseOut; fillMode = backwards; duration = 1.1; description = <CABasicAnimation: 0x6000020565c0>; keyPath = position.y>; timingFunction = easeInEaseOut; fillMode = backwards; duration = 1.1; description = <CABasicAnimation: 0x600002066180>; keyPath = position.y>; timingFunction = easeInEaseOut; fillMode = backwards; duration = 1.1; description = <CABasicAnimation: 0x600002028100>; keyPath = position.y>",
+       "CUI_autoreversingDuration": "1.1",
+       "_children": {
+        "hash": {
+         "_tag": "hash",
+         "type": "real",
+         "value": "1.05553e+14"
+        },
+        "animationType": {
+         "_tag": "animationType"
+        }
+       }
+      }
+     },
+     {
+      "_tag": "LKStateTransitionElement",
+      "final": "false",
+      "key": "bounds.size.width",
+      "targetId": "#1",
+      "animation": {
+       "_tag": "animation",
+       "type": "CABasicAnimation",
+       "keyPath": "bounds.size.width",
+       "description": "<CABasicAnimation: 0x60000194a420>",
+       "duration": "1.1",
+       "fillMode": "backwards",
+       "timingFunction": "easeInEaseOut",
+       "debugDescription": "<CABasicAnimation:0x60000194a420; animationType = ; hash = 105553000000000.02; CUI_autoreversingDuration = 1.1000000000000001; debugDescription = <CABasicAnimation:0x60000202bca0; animationType = ; hash = 105553000000000.02; CUI_autoreversingDuration = 1.1000000000000001; debugDescription = <CABasicAnimation:0x600002066220; animationType = ; hash = 105553000000000.02; CUI_autoreversingDuration = 1.1000000000000001; debugDescription = <CABasicAnimation:0x600002057a40; animationType = ; hash = 105553000000000.02; CUI_autoreversingDuration = 1.1000000000000001; debugDescription = <CABasicAnimation:0x600003d18cc0; animationType = ; hash = 105553000000000.02; CUI_autoreversingDuration = 1.1000000000000001; debugDescription = <CABasicAnimation:0x600003ff9640; animationType = ; hash = 105553000000000.02; CUI_autoreversingDuration = 1.1000000000000001; debugDescription = <CABasicAnimation:0x600003f977c0; fromValue = (null); stateTransition = (null); byValue = (null); duration = 1.1; animationType = Spring; toValue = (null); timingFunction = easeInEaseOut; hash = 105553181473536; SCNAnimationEventsKey = (null); keyPath = bounds.size.width; delegate = <_NSSafariCAAnimationDelegate: 0x600003a21c50>; fillMode = backwards; valueFunction = (null); CAStateControllerTransition = (null); CUI_autoreversingDuration = 0.79999999999999993; description = <CASpringAnimation: 0x600003e2fb00>; debugDescription = <CASpringAnimation:0x600003e2fb00; duration = 0.8; fillMode = backwards; mica_autorecalculatesDuration = true; velocity = 0; damping = 50; stiffness = 300; mass = 2; keyPath = bounds.size.width>>; timingFunction = easeInEaseOut; fillMode = backwards; duration = 1.1; description = <CABasicAnimation: 0x600003f977c0>; keyPath = bounds.size.width>; timingFunction = easeInEaseOut; fillMode = backwards; duration = 1.1; description = <CABasicAnimation: 0x600003ff9640>; keyPath = bounds.size.width>; timingFunction = easeInEaseOut; fillMode = backwards; duration = 1.1; description = <CABasicAnimation: 0x600003d18cc0>; keyPath = bounds.size.width>; timingFunction = easeInEaseOut; fillMode = backwards; duration = 1.1; description = <CABasicAnimation: 0x600002057a40>; keyPath = bounds.size.width>; timingFunction = easeInEaseOut; fillMode = backwards; duration = 1.1; description = <CABasicAnimation: 0x600002066220>; keyPath = bounds.size.width>; timingFunction = easeInEaseOut; fillMode = backwards; duration = 1.1; description = <CABasicAnimation: 0x60000202bca0>; keyPath = bounds.size.width>",
+       "CUI_autoreversingDuration": "1.1",
+       "_children": {
+        "hash": {
+         "_tag": "hash",
+         "type": "real",
+         "value": "1.05553e+14"
+        },
+        "animationType": {
+         "_tag": "animationType"
+        }
+       }
+      }
+     },
+     {
+      "_tag": "LKStateTransitionElement",
+      "final": "false",
+      "key": "bounds.size.height",
+      "targetId": "#1",
+      "animation": {
+       "_tag": "animation",
+       "type": "CABasicAnimation",
+       "keyPath": "bounds.size.height",
+       "description": "<CABasicAnimation: 0x60000194b280>",
+       "duration": "1.1",
+       "fillMode": "backwards",
+       "timingFunction": "easeInEaseOut",
+       "debugDescription": "<CABasicAnimation:0x60000194b280; animationType = ; hash = 105553000000000.02; CUI_autoreversingDuration = 1.1000000000000001; debugDescription = <CABasicAnimation:0x60000202b9e0; animationType = ; hash = 105553000000000.02; CUI_autoreversingDuration = 1.1000000000000001; debugDescription = <CABasicAnimation:0x6000020662e0; animationType = ; hash = 105553000000000.02; CUI_autoreversingDuration = 1.1000000000000001; debugDescription = <CABasicAnimation:0x6000020563a0; animationType = ; hash = 105553000000000.02; CUI_autoreversingDuration = 1.1000000000000001; debugDescription = <CABasicAnimation:0x600003d196c0; animationType = ; hash = 105553000000000.02; CUI_autoreversingDuration = 1.1000000000000001; debugDescription = <CABasicAnimation:0x600003ff8fe0; animationType = ; hash = 105553000000000.02; CUI_autoreversingDuration = 1.1000000000000001; debugDescription = <CABasicAnimation:0x600003f42740; fromValue = (null); stateTransition = (null); byValue = (null); duration = 1.1; animationType = Spring; toValue = (null); timingFunction = easeInEaseOut; hash = 105553175004992; SCNAnimationEventsKey = (null); keyPath = bounds.size.height; delegate = <_NSSafariCAAnimationDelegate: 0x600003a77400>; fillMode = backwards; valueFunction = (null); CAStateControllerTransition = (null); CUI_autoreversingDuration = 0.79999999999999993; description = <CASpringAnimation: 0x600003804740>; debugDescription = <CASpringAnimation:0x600003804740; duration = 0.8; fillMode = backwards; mica_autorecalculatesDuration = true; velocity = 0; damping = 50; stiffness = 300; mass = 2; keyPath = bounds.size.height>>; timingFunction = easeInEaseOut; fillMode = backwards; duration = 1.1; description = <CABasicAnimation: 0x600003f42740>; keyPath = bounds.size.height>; timingFunction = easeInEaseOut; fillMode = backwards; duration = 1.1; description = <CABasicAnimation: 0x600003ff8fe0>; keyPath = bounds.size.height>; timingFunction = easeInEaseOut; fillMode = backwards; duration = 1.1; description = <CABasicAnimation: 0x600003d196c0>; keyPath = bounds.size.height>; timingFunction = easeInEaseOut; fillMode = backwards; duration = 1.1; description = <CABasicAnimation: 0x6000020563a0>; keyPath = bounds.size.height>; timingFunction = easeInEaseOut; fillMode = backwards; duration = 1.1; description = <CABasicAnimation: 0x6000020662e0>; keyPath = bounds.size.height>; timingFunction = easeInEaseOut; fillMode = backwards; duration = 1.1; description = <CABasicAnimation: 0x60000202b9e0>; keyPath = bounds.size.height>",
+       "CUI_autoreversingDuration": "1.1",
+       "_children": {
+        "hash": {
+         "_tag": "hash",
+         "type": "real",
+         "value": "1.05553e+14"
+        },
+        "animationType": {
+         "_tag": "animationType"
+        }
+       }
+      }
+     },
+     {
+      "_tag": "LKStateTransitionElement",
+      "final": "false",
+      "key": "opacity",
+      "targetId": "#1",
+      "animation": {
+       "_tag": "animation",
+       "type": "CABasicAnimation",
+       "keyPath": "opacity",
+       "beginTime": "0.1",
+       "description": "<CABasicAnimation: 0x600001949120>",
+       "duration": "1",
+       "fillMode": "backwards",
+       "timingFunction": "easeInEaseOut",
+       "debugDescription": "<CABasicAnimation:0x600001949120; animationType = ; hash = 105553000000000.02; toValue = 0; fromValue = 1; CUI_autoreversingDuration = 1; debugDescription = <CABasicAnimation:0x600002028680; beginTime = 0.1; animationType = ; hash = 105553000000000.02; toValue = 0; fromValue = 1; CUI_autoreversingDuration = 1; debugDescription = <CABasicAnimation:0x6000020677c0; beginTime = 0.1; toValue = 0.0; fromValue = 1; animationType = ; hash = 105553000000000.02; CUI_autoreversingDuration = 1; debugDescription = <CABasicAnimation:0x600002056560; beginTime = 0.1; animationType = ; hash = 105553000000000.02; CUI_autoreversingDuration = 1; debugDescription = <CABasicAnimation:0x600003d18fa0; beginTime = 0.1; animationType = ; hash = 105553000000000.02; CUI_autoreversingDuration = 1; debugDescription = <CABasicAnimation:0x600003ffbfa0; beginTime = 0.1; animationType = ; hash = 105553000000000.02; CUI_autoreversingDuration = 1; debugDescription = <CABasicAnimation:0x600003f91ac0; beginTime = 0.1; fromValue = (null); stateTransition = (null); byValue = (null); duration = 1; animationType = Spring; toValue = (null); timingFunction = easeInEaseOut; hash = 105553182661600; SCNAnimationEventsKey = (null); keyPath = opacity; delegate = <_NSSafariCAAnimationDelegate: 0x600003a2df50>; fillMode = backwards; valueFunction = (null); CAStateControllerTransition = (null); CUI_autoreversingDuration = 0.79999999999999993; description = <CASpringAnimation: 0x600003f51be0>; debugDescription = <CASpringAnimation:0x600003f51be0; duration = 0.8; fillMode = backwards; mica_autorecalculatesDuration = true; velocity = 0; damping = 50; stiffness = 300; mass = 2; keyPath = opacity>>; timingFunction = easeInEaseOut; fillMode = backwards; duration = 1; description = <CABasicAnimation: 0x600003f91ac0>; keyPath = opacity>; timingFunction = easeInEaseOut; fillMode = backwards; duration = 1; description = <CABasicAnimation: 0x600003ffbfa0>; keyPath = opacity>; timingFunction = easeInEaseOut; fillMode = backwards; duration = 1; description = <CABasicAnimation: 0x600003d18fa0>; keyPath = opacity>; timingFunction = easeInEaseOut; fillMode = backwards; duration = 1; description = <CABasicAnimation: 0x600002056560>; keyPath = opacity>; timingFunction = easeInEaseOut; fillMode = backwards; duration = 1; description = <CABasicAnimation: 0x6000020677c0>; keyPath = opacity>; timingFunction = easeInEaseOut; fillMode = backwards; duration = 1; description = <CABasicAnimation: 0x600002028680>; beginTime = 0.1; keyPath = opacity>",
+       "CUI_autoreversingDuration": "1",
+       "_children": {
+        "fromValue": {
+         "_tag": "fromValue",
+         "type": "integer",
+         "value": "1"
+        },
+        "toValue": {
+         "_tag": "toValue",
+         "type": "integer",
+         "value": "0"
+        },
+        "hash": {
+         "_tag": "hash",
+         "type": "real",
+         "value": "1.05553e+14"
+        },
+        "animationType": {
+         "_tag": "animationType"
+        }
+       }
+      }
+     }
+    ]
+   },
+   {
+    "fromState": "Off",
+    "toState": "*",
+    "elements": [
+     {
+      "_tag": "LKStateTransitionElement",
+      "final": "false",
+      "key": "position.y",
+      "targetId": "#1",
+      "animation": {
+       "_tag": "animation",
+       "type": "CABasicAnimation",
+       "keyPath": "position.y",
+       "description": "<CABasicAnimation: 0x60000194a740>",
+       "duration": "0.33",
+       "fillMode": "backwards",
+       "timingFunction": "0.25 0 0.25 1",
+       "debugDescription": "<CABasicAnimation:0x60000194a740; animationType = ; hash = 105553000000000.02; CUI_autoreversingDuration = 0.33000000000000002; debugDescription = <CABasicAnimation:0x60000202a380; animationType = ; hash = 105553000000000.02; CUI_autoreversingDuration = 0.33000000000000002; debugDescription = <CABasicAnimation:0x600002064500; animationType = ; hash = 105553000000000.02; CUI_autoreversingDuration = 0.33000000000000002; debugDescription = <CABasicAnimation:0x600002057220; animationType = ; hash = 105553000000000.02; CUI_autoreversingDuration = 0.33000000000000002; debugDescription = <CABasicAnimation:0x600003d1ab60; animationType = ; hash = 105553000000000.02; CUI_autoreversingDuration = 0.33000000000000002; debugDescription = <CABasicAnimation:0x600003ff8f80; animationType = ; hash = 105553000000000.02; CUI_autoreversingDuration = 0.33000000000000002; debugDescription = <CABasicAnimation:0x600003f6c8e0; fromValue = (null); stateTransition = (null); byValue = (null); duration = 0.33; animationType = Spring; toValue = (null); timingFunction = easeInEaseOut; hash = 105553181583712; SCNAnimationEventsKey = (null); keyPath = position.y; delegate = <_NSSafariCAAnimationDelegate: 0x600003a1ae10>; fillMode = backwards; valueFunction = (null); CAStateControllerTransition = (null); CUI_autoreversingDuration = 0.79999999999999993; description = <CASpringAnimation: 0x600003e4a960>; debugDescription = <CASpringAnimation:0x600003e4a960; duration = 0.8; fillMode = backwards; mica_autorecalculatesDuration = true; velocity = 0; damping = 50; stiffness = 300; mass = 2; keyPath = position.y>>; timingFunction = easeInEaseOut; fillMode = backwards; duration = 0.33; description = <CABasicAnimation: 0x600003f6c8e0>; keyPath = position.y>; timingFunction = (0.25 0; 0.25 1); fillMode = backwards; duration = 0.33; description = <CABasicAnimation: 0x600003ff8f80>; keyPath = position.y>; timingFunction = (0.25 0; 0.25 1); fillMode = backwards; duration = 0.33; description = <CABasicAnimation: 0x600003d1ab60>; keyPath = position.y>; timingFunction = (0.25 0; 0.25 1); fillMode = backwards; duration = 0.33; description = <CABasicAnimation: 0x600002057220>; keyPath = position.y>; timingFunction = (0.25 0; 0.25 1); fillMode = backwards; duration = 0.33; description = <CABasicAnimation: 0x600002064500>; keyPath = position.y>; timingFunction = (0.25 0; 0.25 1); fillMode = backwards; duration = 0.33; description = <CABasicAnimation: 0x60000202a380>; keyPath = position.y>",
+       "CUI_autoreversingDuration": "0.33",
+       "_children": {
+        "hash": {
+         "_tag": "hash",
+         "type": "real",
+         "value": "1.05553e+14"
+        },
+        "animationType": {
+         "_tag": "animationType"
+        }
+       }
+      }
+     },
+     {
+      "_tag": "LKStateTransitionElement",
+      "final": "false",
+      "key": "bounds.size.width",
+      "targetId": "#1",
+      "animation": {
+       "_tag": "animation",
+       "type": "CABasicAnimation",
+       "keyPath": "bounds.size.width",
+       "description": "<CABasicAnimation: 0x6000019578e0>",
+       "duration": "0.5",
+       "fillMode": "backwards",
+       "timingFunction": "0.25 0 0.25 1",
+       "debugDescription": "<CABasicAnimation:0x6000019578e0; animationType = ; hash = 105553000000000.02; CUI_autoreversingDuration = 0.5; debugDescription = <CABasicAnimation:0x60000202be80; animationType = ; hash = 105553000000000.02; CUI_autoreversingDuration = 0.5; debugDescription = <CABasicAnimation:0x600002067fc0; animationType = ; hash = 105553000000000.02; CUI_autoreversingDuration = 0.5; debugDescription = <CABasicAnimation:0x6000020575c0; animationType = ; hash = 105553000000000.02; CUI_autoreversingDuration = 0.5; debugDescription = <CABasicAnimation:0x600003d1b420; animationType = ; hash = 105553000000000.02; CUI_autoreversingDuration = 0.5; debugDescription = <CABasicAnimation:0x600003ff9760; animationType = ; hash = 105553000000000.02; CUI_autoreversingDuration = 0.5; debugDescription = <CABasicAnimation:0x600003f90460; fromValue = (null); stateTransition = (null); byValue = (null); duration = 0.5; animationType = Spring; toValue = (null); timingFunction = easeInEaseOut; hash = 105553181462464; SCNAnimationEventsKey = (null); keyPath = bounds.size.width; delegate = <_NSSafariCAAnimationDelegate: 0x600003a2b730>; fillMode = backwards; valueFunction = (null); CAStateControllerTransition = (null); CUI_autoreversingDuration = 0.79999999999999993; description = <CASpringAnimation: 0x600003e2cfc0>; debugDescription = <CASpringAnimation:0x600003e2cfc0; duration = 0.8; fillMode = backwards; mica_autorecalculatesDuration = true; velocity = 0; damping = 50; stiffness = 300; mass = 2; keyPath = bounds.size.width>>; timingFunction = easeInEaseOut; fillMode = backwards; duration = 0.5; description = <CABasicAnimation: 0x600003f90460>; keyPath = bounds.size.width>; timingFunction = (0.25 0; 0.25 1); fillMode = backwards; duration = 0.5; description = <CABasicAnimation: 0x600003ff9760>; keyPath = bounds.size.width>; timingFunction = (0.25 0; 0.25 1); fillMode = backwards; duration = 0.5; description = <CABasicAnimation: 0x600003d1b420>; keyPath = bounds.size.width>; timingFunction = (0.25 0; 0.25 1); fillMode = backwards; duration = 0.5; description = <CABasicAnimation: 0x6000020575c0>; keyPath = bounds.size.width>; timingFunction = (0.25 0; 0.25 1); fillMode = backwards; duration = 0.5; description = <CABasicAnimation: 0x600002067fc0>; keyPath = bounds.size.width>; timingFunction = (0.25 0; 0.25 1); fillMode = backwards; duration = 0.5; description = <CABasicAnimation: 0x60000202be80>; keyPath = bounds.size.width>",
+       "CUI_autoreversingDuration": "0.5",
+       "_children": {
+        "hash": {
+         "_tag": "hash",
+         "type": "real",
+         "value": "1.05553e+14"
+        },
+        "animationType": {
+         "_tag": "animationType"
+        }
+       }
+      }
+     },
+     {
+      "_tag": "LKStateTransitionElement",
+      "final": "false",
+      "key": "bounds.size.height",
+      "targetId": "#1",
+      "animation": {
+       "_tag": "animation",
+       "type": "CABasicAnimation",
+       "keyPath": "bounds.size.height",
+       "description": "<CABasicAnimation: 0x600001955f00>",
+       "duration": "0.5",
+       "fillMode": "backwards",
+       "timingFunction": "0.25 0 0.25 1",
+       "debugDescription": "<CABasicAnimation:0x600001955f00; animationType = ; hash = 105553000000000.02; CUI_autoreversingDuration = 0.5; debugDescription = <CABasicAnimation:0x60000202a1a0; animationType = ; hash = 105553000000000.02; CUI_autoreversingDuration = 0.5; debugDescription = <CABasicAnimation:0x600002065220; animationType = ; hash = 105553000000000.02; CUI_autoreversingDuration = 0.5; debugDescription = <CABasicAnimation:0x600002056e60; animationType = ; hash = 105553000000000.02; CUI_autoreversingDuration = 0.5; debugDescription = <CABasicAnimation:0x600003d1a760; animationType = ; hash = 105553000000000.02; CUI_autoreversingDuration = 0.5; debugDescription = <CABasicAnimation:0x600003ff9380; animationType = ; hash = 105553000000000.02; CUI_autoreversingDuration = 0.5; debugDescription = <CABasicAnimation:0x600003f99000; fromValue = (null); stateTransition = (null); byValue = (null); duration = 0.5; animationType = Spring; toValue = (null); timingFunction = easeInEaseOut; hash = 105553175006336; SCNAnimationEventsKey = (null); keyPath = bounds.size.height; delegate = <_NSSafariCAAnimationDelegate: 0x600003a0dcc0>; fillMode = backwards; valueFunction = (null); CAStateControllerTransition = (null); CUI_autoreversingDuration = 0.79999999999999993; description = <CASpringAnimation: 0x600003804c80>; debugDescription = <CASpringAnimation:0x600003804c80; duration = 0.8; fillMode = backwards; mica_autorecalculatesDuration = true; velocity = 0; damping = 50; stiffness = 300; mass = 2; keyPath = bounds.size.height>>; timingFunction = easeInEaseOut; fillMode = backwards; duration = 0.5; description = <CABasicAnimation: 0x600003f99000>; keyPath = bounds.size.height>; timingFunction = (0.25 0; 0.25 1); fillMode = backwards; duration = 0.5; description = <CABasicAnimation: 0x600003ff9380>; keyPath = bounds.size.height>; timingFunction = (0.25 0; 0.25 1); fillMode = backwards; duration = 0.5; description = <CABasicAnimation: 0x600003d1a760>; keyPath = bounds.size.height>; timingFunction = (0.25 0; 0.25 1); fillMode = backwards; duration = 0.5; description = <CABasicAnimation: 0x600002056e60>; keyPath = bounds.size.height>; timingFunction = (0.25 0; 0.25 1); fillMode = backwards; duration = 0.5; description = <CABasicAnimation: 0x600002065220>; keyPath = bounds.size.height>; timingFunction = (0.25 0; 0.25 1); fillMode = backwards; duration = 0.5; description = <CABasicAnimation: 0x60000202a1a0>; keyPath = bounds.size.height>",
+       "CUI_autoreversingDuration": "0.5",
+       "_children": {
+        "hash": {
+         "_tag": "hash",
+         "type": "real",
+         "value": "1.05553e+14"
+        },
+        "animationType": {
+         "_tag": "animationType"
+        }
+       }
+      }
+     },
+     {
+      "_tag": "LKStateTransitionElement",
+      "final": "false",
+      "key": "opacity",
+      "targetId": "#1",
+      "animation": {
+       "_tag": "animation",
+       "type": "CABasicAnimation",
+       "keyPath": "opacity",
+       "description": "<CABasicAnimation: 0x6000019579a0>",
+       "duration": "0.33",
+       "fillMode": "backwards",
+       "timingFunction": "easeInEaseOut",
+       "debugDescription": "<CABasicAnimation:0x6000019579a0; animationType = ; hash = 105553000000000.02; toValue = 1; fromValue = 0; CUI_autoreversingDuration = 0.33000000000000002; debugDescription = <CABasicAnimation:0x600002028840; animationType = ; hash = 105553000000000.02; toValue = 1; fromValue = 0; CUI_autoreversingDuration = 0.33000000000000002; debugDescription = <CABasicAnimation:0x6000020655e0; toValue = 1; fromValue = 0.0; animationType = ; hash = 105553000000000.02; CUI_autoreversingDuration = 0.33000000000000002; debugDescription = <CABasicAnimation:0x6000020568c0; animationType = ; hash = 105553000000000.02; CUI_autoreversingDuration = 0.33000000000000002; debugDescription = <CABasicAnimation:0x600003d18240; animationType = ; hash = 105553000000000.02; CUI_autoreversingDuration = 0.33000000000000002; debugDescription = <CABasicAnimation:0x600003ff90a0; animationType = ; hash = 105553000000000.02; CUI_autoreversingDuration = 0.33000000000000002; debugDescription = <CABasicAnimation:0x600003f9ab00; fromValue = (null); stateTransition = (null); byValue = (null); duration = 0.33; animationType = Spring; toValue = (null); timingFunction = easeInEaseOut; hash = 105553182657312; SCNAnimationEventsKey = (null); keyPath = opacity; delegate = <_NSSafariCAAnimationDelegate: 0x600003aa2680>; fillMode = backwards; valueFunction = (null); CAStateControllerTransition = (null); CUI_autoreversingDuration = 0.79999999999999993; description = <CASpringAnimation: 0x600003f50b20>; debugDescription = <CASpringAnimation:0x600003f50b20; duration = 0.8; fillMode = backwards; mica_autorecalculatesDuration = true; velocity = 0; damping = 50; stiffness = 300; mass = 2; keyPath = opacity>>; timingFunction = easeInEaseOut; fillMode = backwards; duration = 0.33; description = <CABasicAnimation: 0x600003f9ab00>; keyPath = opacity>; timingFunction = easeInEaseOut; fillMode = backwards; duration = 0.33; description = <CABasicAnimation: 0x600003ff90a0>; keyPath = opacity>; timingFunction = easeInEaseOut; fillMode = backwards; duration = 0.33; description = <CABasicAnimation: 0x600003d18240>; keyPath = opacity>; timingFunction = easeInEaseOut; fillMode = backwards; duration = 0.33; description = <CABasicAnimation: 0x6000020568c0>; keyPath = opacity>; timingFunction = easeInEaseOut; fillMode = backwards; duration = 0.33; description = <CABasicAnimation: 0x6000020655e0>; keyPath = opacity>; timingFunction = easeInEaseOut; fillMode = backwards; duration = 0.33; description = <CABasicAnimation: 0x600002028840>; keyPath = opacity>",
+       "CUI_autoreversingDuration": "0.33",
+       "_children": {
+        "fromValue": {
+         "_tag": "fromValue",
+         "type": "integer",
+         "value": "0"
+        },
+        "toValue": {
+         "_tag": "toValue",
+         "type": "integer",
+         "value": "1"
+        },
+        "hash": {
+         "_tag": "hash",
+         "type": "real",
+         "value": "1.05553e+14"
+        },
+        "animationType": {
+         "_tag": "animationType"
+        }
+       }
+      }
+     }
+    ]
+   },
+   {
+    "fromState": "*",
+    "toState": "On",
+    "elements": []
+   },
+   {
+    "fromState": "On",
+    "toState": "*",
+    "elements": []
+   }
+  ]
+ },
+ "summary": {
+  "documentWidth": 1920.0,
+  "documentHeight": 1080.0,
+  "layers": [
+   {
+    "depth": 0,
+    "path": "Root Layer",
+    "tag": "CALayer",
+    "name": "Root Layer",
+    "bounds": "0 0 1920 1080",
+    "position": "960 540",
+    "cornerCurve": "circular",
+    "backgroundColor": {
+     "opacity": "0",
+     "value": "0 0 0"
+    }
+   },
+   {
+    "depth": 1,
+    "path": "Root Layer/Reactions_Glow_v2",
+    "tag": "CALayer",
+    "id": "Reactions_Glow_v2",
+    "name": "Reactions_Glow_v2",
+    "bounds": "0 0 1920 1080",
+    "position": "960 540",
+    "cornerCurve": "circular",
+    "hidden": "0"
+   }
+  ]
+ }
+}

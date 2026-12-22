@@ -1,0 +1,24 @@
+
+// ===== FUNCTION fluidSimBoundaryPressure =====
+// args: ptr addrspace(1) %0, ptr addrspace(1) %1, ptr addrspace(1) %2, <2 x i32> noundef %3
+  %5 = get_width_texture_2d(readonly captures(none) %0, 0)
+  %6 = cast<air.convert.f.f32.u.i32>(%5)
+  %7 = ins(undef, [0]=%6)
+  %8 = get_height_texture_2d(readonly captures(none) %0, 0)
+  %9 = cast<air.convert.f.f32.u.i32>(%8)
+  %10 = ins(%7, [1]=%9)
+  %11 = splat (float 1.000000e+00) / %10
+  %12 = cast<air.convert.f.v2f32.u.v2i32>(%3)
+  %13 = %12 + splat (float 5.000000e-01)
+  %14 = %13 * %11
+  %15 = sample_texture_2d.v4f16(readonly captures(none) %2, readonly captures(none) @__air_sampler_state, %14, true, zeroinitializer, false, 0.000000e+00, 0.000000e+00, 0)
+  %16 = %15.f0
+  %17 = shufflevector <4 x half> %16, <4 x half> undef, <2 x i32> <i32 0, i32 1>
+  %18 = cast<air.convert.f.v2f32.f.v2f16>(%17)
+  %19 = %18 * %11
+  %20 = %19 + %14
+  %21 = sample_texture_2d.v4f16(readonly captures(none) %1, readonly captures(none) @__air_sampler_state.1, %20, true, zeroinitializer, false, 0.000000e+00, 0.000000e+00, 0)
+  %22 = %21.f0
+  %23 = shufflevector <4 x half> %22, <4 x half> undef, <4 x i32> zeroinitializer
+  tail call void @air.write_texture_2d.v4f16(ptr addrspace(1) captures(none) %0, <2 x i32> %3, <4 x half> %23, i32 0, i32 2) #8, !alias.scope !24
+  ret void

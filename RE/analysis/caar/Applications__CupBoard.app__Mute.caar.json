@@ -1,0 +1,6234 @@
+{
+ "file": "Applications/CupBoard.app/Mute.caar",
+ "archiver": "NSKeyedArchiver",
+ "version": 100000,
+ "rootLayer": {
+  "uid": 36,
+  "class": "CALayer",
+  "allowsEdgeAntialiasing": true,
+  "allowsGroupOpacity": true,
+  "backgroundColor": {
+   "r": 0.9797,
+   "g": 0.06809,
+   "b": 0.3118,
+   "a": 0.0,
+   "hex": "#FA1150",
+   "rgba255": [
+    250,
+    17,
+    80,
+    0
+   ]
+  },
+  "bounds": {
+   "type": "CGRect",
+   "x": 0.0,
+   "y": 0.0,
+   "width": 48.0,
+   "height": 48.0
+  },
+  "contentsFormat": "RGBA8",
+  "cornerCurve": "circular",
+  "hidden": false,
+  "name": "ringer",
+  "position": {
+   "type": "CGPoint",
+   "x": 24.0,
+   "y": 24.0
+  },
+  "remoteEffects": [],
+  "_frame": {
+   "x": 0.0,
+   "y": 0.0,
+   "width": 48.0,
+   "height": 48.0
+  },
+  "_name": "ringer",
+  "sublayers": [
+   {
+    "uid": 51,
+    "class": "CATransformLayer",
+    "allowsEdgeAntialiasing": true,
+    "allowsGroupOpacity": true,
+    "anchorPoint": {
+     "type": "CGPoint",
+     "x": 0.5,
+     "y": 0.7916666865348816
+    },
+    "bounds": {
+     "type": "CGRect",
+     "x": 0.0,
+     "y": 0.0,
+     "width": 48.0,
+     "height": 48.0
+    },
+    "contentsFormat": "RGBA8",
+    "cornerCurve": "circular",
+    "name": "br1",
+    "position": {
+     "type": "CGPoint",
+     "x": 24.0,
+     "y": 38.70000076293945
+    },
+    "remoteEffects": [],
+    "transform": {
+     "type": "CATransform3D",
+     "m11": 1.0499999523162842,
+     "m12": 0.0,
+     "m13": 0.0,
+     "m14": 0.0,
+     "m21": -7.848511336307291e-18,
+     "m22": 1.0499999523162842,
+     "m23": 0.0,
+     "m24": 0.0,
+     "m31": 0.0,
+     "m32": 0.0,
+     "m33": 1.0,
+     "m34": 0.0,
+     "m41": 0.0,
+     "m42": 0.0,
+     "m43": 0.0,
+     "m44": 1.0
+    },
+    "_frame": {
+     "x": 0.0,
+     "y": 0.7,
+     "width": 48.0,
+     "height": 48.0
+    },
+    "_name": "br1",
+    "sublayers": [
+     {
+      "uid": 60,
+      "class": "CATransformLayer",
+      "allowsEdgeAntialiasing": true,
+      "allowsGroupOpacity": true,
+      "anchorPoint": {
+       "type": "CGPoint",
+       "x": 0.5,
+       "y": 0.7916666865348816
+      },
+      "bounds": {
+       "type": "CGRect",
+       "x": 0.0,
+       "y": 0.0,
+       "width": 48.0,
+       "height": 48.0
+      },
+      "contentsFormat": "RGBA8",
+      "cornerCurve": "circular",
+      "hidden": false,
+      "name": "br2",
+      "position": {
+       "type": "CGPoint",
+       "x": 24.0,
+       "y": 38.0
+      },
+      "remoteEffects": [],
+      "transform": {
+       "type": "CATransform3D",
+       "m11": 1.0,
+       "m12": 0.0,
+       "m13": 0.0,
+       "m14": 0.0,
+       "m21": -3.4274528534106752e-18,
+       "m22": 1.0,
+       "m23": 0.0,
+       "m24": 0.0,
+       "m31": 0.0,
+       "m32": 0.0,
+       "m33": 1.0,
+       "m34": 0.0,
+       "m41": 0.0,
+       "m42": 0.0,
+       "m43": 0.0,
+       "m44": 1.0
+      },
+      "_frame": {
+       "x": 0.0,
+       "y": -0.0,
+       "width": 48.0,
+       "height": 48.0
+      },
+      "_name": "br2",
+      "sublayers": [
+       {
+        "uid": 69,
+        "class": "CATransformLayer",
+        "allowsEdgeAntialiasing": true,
+        "allowsGroupOpacity": true,
+        "bounds": {
+         "type": "CGRect",
+         "x": 0.0,
+         "y": 0.0,
+         "width": 48.0,
+         "height": 48.0
+        },
+        "contentsFormat": "RGBA8",
+        "cornerCurve": "circular",
+        "hidden": false,
+        "name": "dynamic bell holder",
+        "position": {
+         "type": "CGPoint",
+         "x": 24.0,
+         "y": 24.0
+        },
+        "remoteEffects": [],
+        "_frame": {
+         "x": 0.0,
+         "y": 0.0,
+         "width": 48.0,
+         "height": 48.0
+        },
+        "_name": "dynamic bell holder",
+        "sublayers": [
+         {
+          "uid": 77,
+          "class": "CALayer",
+          "allowsEdgeAntialiasing": true,
+          "allowsGroupOpacity": true,
+          "bounds": {
+           "type": "CGRect",
+           "x": 0.0,
+           "y": 0.0,
+           "width": 48.0,
+           "height": 48.0
+          },
+          "contentsFormat": "RGBA8",
+          "cornerCurve": "circular",
+          "hidden": true,
+          "name": "dynamic bell",
+          "position": {
+           "type": "CGPoint",
+           "x": 24.0,
+           "y": 24.0
+          },
+          "remoteEffects": [],
+          "_frame": {
+           "x": 0.0,
+           "y": 0.0,
+           "width": 48.0,
+           "height": 48.0
+          },
+          "_name": "dynamic bell",
+          "sublayers": [
+           {
+            "uid": 85,
+            "class": "CAShapeLayer",
+            "allowsEdgeAntialiasing": true,
+            "allowsGroupOpacity": true,
+            "bounds": {
+             "type": "CGRect",
+             "x": 0.0,
+             "y": 0.0,
+             "width": 81.4351806640625,
+             "height": 73.3369140625
+            },
+            "contentsFormat": "RGBA8",
+            "cornerCurve": "circular",
+            "fillColor": {
+             "r": 1.0,
+             "g": 1.0,
+             "b": 1.0,
+             "a": 1.0,
+             "hex": "#FFFFFF",
+             "rgba255": [
+              255,
+              255,
+              255,
+              255
+             ]
+            },
+            "name": "unmuted bell new",
+            "path": {
+             "$class": "CACGPathCodingProxy",
+             "LKCGPathSegments": [
+              {
+               "$class": "CACGPathCodingSegment",
+               "LKCGPathPoint0_x": 6.61315918,
+               "LKCGPathPoint0_y": 0.0,
+               "LKCGPathType": 0
+              },
+              {
+               "$class": "CACGPathCodingSegment",
+               "LKCGPathPoint0_x": 74.8220215,
+               "LKCGPathPoint0_y": 0.0,
+               "LKCGPathType": 1
+              },
+              {
+               "$class": "CACGPathCodingSegment",
+               "LKCGPathPoint0_x": 76.8898926,
+               "LKCGPathPoint0_y": 0.0,
+               "LKCGPathPoint1_x": 78.5090535,
+               "LKCGPathPoint1_y": 0.4874268,
+               "LKCGPathPoint2_x": 79.6795044,
+               "LKCGPathPoint2_y": 1.4622803,
+               "LKCGPathType": 3
+              },
+              {
+               "$class": "CACGPathCodingSegment",
+               "LKCGPathPoint0_x": 80.8499552,
+               "LKCGPathPoint0_y": 2.4371338,
+               "LKCGPathPoint1_x": 81.4351807,
+               "LKCGPathPoint1_y": 3.7349244,
+               "LKCGPathPoint2_x": 81.4351807,
+               "LKCGPathPoint2_y": 5.3556519,
+               "LKCGPathType": 3
+              },
+              {
+               "$class": "CACGPathCodingSegment",
+               "LKCGPathPoint0_x": 81.4351807,
+               "LKCGPathPoint0_y": 6.8036092,
+               "LKCGPathPoint1_x": 81.0227254,
+               "LKCGPathPoint1_y": 8.2041219,
+               "LKCGPathPoint2_x": 80.1978149,
+               "LKCGPathPoint2_y": 9.55719,
+               "LKCGPathType": 3
+              },
+              {
+               "$class": "CACGPathCodingSegment",
+               "LKCGPathPoint0_x": 79.3729045,
+               "LKCGPathPoint0_y": 10.910258,
+               "LKCGPathPoint1_x": 78.3389689,
+               "LKCGPathPoint1_y": 12.2310995,
+               "LKCGPathPoint2_x": 77.0960083,
+               "LKCGPathPoint2_y": 13.5197144,
+               "LKCGPathType": 3
+              },
+              {
+               "$class": "CACGPathCodingSegment",
+               "LKCGPathPoint0_x": 75.8530477,
+               "LKCGPathPoint0_y": 14.8083293,
+               "LKCGPathPoint1_x": 74.6114299,
+               "LKCGPathPoint1_y": 16.0935873,
+               "LKCGPathPoint2_x": 73.3711548,
+               "LKCGPathPoint2_y": 17.3754883,
+               "LKCGPathType": 3
+              },
+              {
+               "$class": "CACGPathCodingSegment",
+               "LKCGPathPoint0_x": 72.4142049,
+               "LKCGPathPoint0_y": 18.3472087,
+               "LKCGPathPoint1_x": 71.66863,
+               "LKCGPathPoint1_y": 19.6229554,
+               "LKCGPathPoint2_x": 71.1344299,
+               "LKCGPathPoint2_y": 21.2027283,
+               "LKCGPathType": 3
+              },
+              {
+               "$class": "CACGPathCodingSegment",
+               "LKCGPathPoint0_x": 70.6002299,
+               "LKCGPathPoint0_y": 22.7825013,
+               "LKCGPathPoint1_x": 70.2018738,
+               "LKCGPathPoint1_y": 24.470927,
+               "LKCGPathPoint2_x": 69.9393616,
+               "LKCGPathPoint2_y": 26.2680054,
+               "LKCGPathType": 3
+              },
+              {
+               "$class": "CACGPathCodingSegment",
+               "LKCGPathPoint0_x": 69.6768494,
+               "LKCGPathPoint0_y": 28.0650839,
+               "LKCGPathPoint1_x": 69.4815877,
+               "LKCGPathPoint1_y": 29.8162842,
+               "LKCGPathPoint2_x": 69.3535767,
+               "LKCGPathPoint2_y": 31.5216065,
+               "LKCGPathType": 3
+              },
+              {
+               "$class": "CACGPathCodingSegment",
+               "LKCGPathPoint0_x": 69.2466024,
+               "LKCGPathPoint0_y": 36.9755046,
+               "LKCGPathPoint1_x": 68.6345215,
+               "LKCGPathPoint1_y": 41.8377991,
+               "LKCGPathPoint2_x": 67.517334,
+               "LKCGPathPoint2_y": 46.10849,
+               "LKCGPathType": 3
+              },
+              {
+               "$class": "CACGPathCodingSegment",
+               "LKCGPathPoint0_x": 66.4001465,
+               "LKCGPathPoint0_y": 50.3791809,
+               "LKCGPathPoint1_x": 64.6803894,
+               "LKCGPathPoint1_y": 53.9685262,
+               "LKCGPathPoint2_x": 62.3580627,
+               "LKCGPathPoint2_y": 56.8765259,
+               "LKCGPathType": 3
+              },
+              {
+               "$class": "CACGPathCodingSegment",
+               "LKCGPathPoint0_x": 60.0357361,
+               "LKCGPathPoint0_y": 59.7845256,
+               "LKCGPathPoint1_x": 56.9790243,
+               "LKCGPathPoint1_y": 61.9224447,
+               "LKCGPathPoint2_x": 53.1879272,
+               "LKCGPathPoint2_y": 63.2902832,
+               "LKCGPathType": 3
+              },
+              {
+               "$class": "CACGPathCodingSegment",
+               "LKCGPathPoint0_x": 52.3710734,
+               "LKCGPathPoint0_y": 66.102946,
+               "LKCGPathPoint1_x": 50.8800354,
+               "LKCGPathPoint1_y": 68.48055017,
+               "LKCGPathPoint2_x": 48.7148132,
+               "LKCGPathPoint2_y": 70.42309574,
+               "LKCGPathType": 3
+              },
+              {
+               "$class": "CACGPathCodingSegment",
+               "LKCGPathPoint0_x": 46.5495911,
+               "LKCGPathPoint0_y": 72.365641314,
+               "LKCGPathPoint1_x": 43.8766886,
+               "LKCGPathPoint1_y": 73.3369141,
+               "LKCGPathPoint2_x": 40.696106,
+               "LKCGPathPoint2_y": 73.3369141,
+               "LKCGPathType": 3
+              },
+              {
+               "$class": "CACGPathCodingSegment",
+               "LKCGPathPoint0_x": 37.5441691,
+               "LKCGPathPoint0_y": 73.3369141,
+               "LKCGPathPoint1_x": 34.8852539,
+               "LKCGPathPoint1_y": 72.365641314,
+               "LKCGPathPoint2_x": 32.7193604,
+               "LKCGPathPoint2_y": 70.42309574,
+               "LKCGPathType": 3
+              },
+              {
+               "$class": "CACGPathCodingSegment",
+               "LKCGPathPoint0_x": 30.5534668,
+               "LKCGPathPoint0_y": 68.48055017,
+               "LKCGPathPoint1_x": 29.0627645,
+               "LKCGPathPoint1_y": 66.102946,
+               "LKCGPathPoint2_x": 28.2472534,
+               "LKCGPathPoint2_y": 63.2902832,
+               "LKCGPathType": 3
+              },
+              {
+               "$class": "CACGPathCodingSegment",
+               "LKCGPathPoint0_x": 24.4561564,
+               "LKCGPathPoint0_y": 61.9224447,
+               "LKCGPathPoint1_x": 21.3925069,
+               "LKCGPathPoint1_y": 59.7845256,
+               "LKCGPathPoint2_x": 19.0563049,
+               "LKCGPathPoint2_y": 56.8765259,
+               "LKCGPathType": 3
+              },
+              {
+               "$class": "CACGPathCodingSegment",
+               "LKCGPathPoint0_x": 16.7201029,
+               "LKCGPathPoint0_y": 53.9685262,
+               "LKCGPathPoint1_x": 15.0003459,
+               "LKCGPathPoint1_y": 50.3791809,
+               "LKCGPathPoint2_x": 13.8970337,
+               "LKCGPathPoint2_y": 46.10849,
+               "LKCGPathType": 3
+              },
+              {
+               "$class": "CACGPathCodingSegment",
+               "LKCGPathPoint0_x": 12.7937215,
+               "LKCGPathPoint0_y": 41.8377991,
+               "LKCGPathPoint1_x": 12.1885783,
+               "LKCGPathPoint1_y": 36.9755046,
+               "LKCGPathPoint2_x": 12.081604,
+               "LKCGPathPoint2_y": 31.5216065,
+               "LKCGPathType": 3
+              },
+              {
+               "$class": "CACGPathCodingSegment",
+               "LKCGPathPoint0_x": 11.9535929,
+               "LKCGPathPoint0_y": 29.8162842,
+               "LKCGPathPoint1_x": 11.7583313,
+               "LKCGPathPoint1_y": 28.0650839,
+               "LKCGPathPoint2_x": 11.4958191,
+               "LKCGPathPoint2_y": 26.2680054,
+               "LKCGPathType": 3
+              },
+              {
+               "$class": "CACGPathCodingSegment",
+               "LKCGPathPoint0_x": 11.2333069,
+               "LKCGPathPoint0_y": 24.470927,
+               "LKCGPathPoint1_x": 10.8349508,
+               "LKCGPathPoint1_y": 22.7825013,
+               "LKCGPathPoint2_x": 10.3007507,
+               "LKCGPathPoint2_y": 21.2027283,
+               "LKCGPathType": 3
+              },
+              {
+               "$class": "CACGPathCodingSegment",
+               "LKCGPathPoint0_x": 9.7665507,
+               "LKCGPathPoint0_y": 19.6229554,
+               "LKCGPathPoint1_x": 9.02097575,
+               "LKCGPathPoint1_y": 18.3472087,
+               "LKCGPathPoint2_x": 8.06402588,
+               "LKCGPathPoint2_y": 17.3754883,
+               "LKCGPathType": 3
+              },
+              {
+               "$class": "CACGPathCodingSegment",
+               "LKCGPathPoint0_x": 6.82375081,
+               "LKCGPathPoint0_y": 16.0935873,
+               "LKCGPathPoint1_x": 5.58213298,
+               "LKCGPathPoint1_y": 14.8083293,
+               "LKCGPathPoint2_x": 4.33917236,
+               "LKCGPathPoint2_y": 13.5197144,
+               "LKCGPathType": 3
+              },
+              {
+               "$class": "CACGPathCodingSegment",
+               "LKCGPathPoint0_x": 3.09621175,
+               "LKCGPathPoint0_y": 12.2310995,
+               "LKCGPathPoint1_x": 2.0622762,
+               "LKCGPathPoint1_y": 10.910258,
+               "LKCGPathPoint2_x": 1.2373657200000001,
+               "LKCGPathPoint2_y": 9.55719,
+               "LKCGPathType": 3
+              },
+              {
+               "$class": "CACGPathCodingSegment",
+               "LKCGPathPoint0_x": 0.412455241,
+               "LKCGPathPoint0_y": 8.2041219,
+               "LKCGPathPoint1_x": 0.0,
+               "LKCGPathPoint1_y": 6.8036092,
+               "LKCGPathPoint2_x": 0.0,
+               "LKCGPathPoint2_y": 5.3556519,
+               "LKCGPathType": 3
+              },
+              {
+               "$class": "CACGPathCodingSegment",
+               "LKCGPathPoint0_x": 0.0,
+               "LKCGPathPoint0_y": 3.7349244,
+               "LKCGPathPoint1_x": 0.585225423,
+               "LKCGPathPoint1_y": 2.4371338,
+               "LKCGPathPoint2_x": 1.75567627,
+               "LKCGPathPoint2_y": 1.4622803,
+               "LKCGPathType": 3
+              },
+              {
+               "$class": "CACGPathCodingSegment",
+               "LKCGPathPoint0_x": 2.92612712,
+               "LKCGPathPoint0_y": 0.4874268,
+               "LKCGPathPoint1_x": 4.54528809,
+               "LKCGPathPoint1_y": 0.0,
+               "LKCGPathPoint2_x": 6.61315918,
+               "LKCGPathPoint2_y": 0.0,
+               "LKCGPathType": 3
+              },
+              {
+               "$class": "CACGPathCodingSegment",
+               "LKCGPathType": 4
+              }
+             ]
+            },
+            "position": {
+             "type": "CGPoint",
+             "x": 23.700000762939453,
+             "y": 27.0
+            },
+            "remoteEffects": [],
+            "strokeColor": {
+             "r": 0.0,
+             "g": 0.0,
+             "b": 0.0,
+             "a": 0.0,
+             "hex": "#000000",
+             "rgba255": [
+              0,
+              0,
+              0,
+              0
+             ]
+            },
+            "transform": {
+             "type": "CATransform3D",
+             "m11": 0.30000001192092896,
+             "m12": 0.0,
+             "m13": 0.0,
+             "m14": 0.0,
+             "m21": 0.0,
+             "m22": 0.30000001192092896,
+             "m23": 0.0,
+             "m24": 0.0,
+             "m31": 0.0,
+             "m32": 0.0,
+             "m33": 1.0,
+             "m34": 0.0,
+             "m41": 0.0,
+             "m42": 0.0,
+             "m43": 0.0,
+             "m44": 1.0
+            },
+            "_frame": {
+             "x": -17.0176,
+             "y": -9.6685,
+             "width": 81.4351806640625,
+             "height": 73.3369140625
+            },
+            "_name": "unmuted bell new",
+            "_path": "ringer/br1/br2/dynamic bell holder/dynamic bell/unmuted bell new"
+           },
+           {
+            "uid": 141,
+            "class": "CALayer",
+            "allowsEdgeAntialiasing": true,
+            "allowsGroupOpacity": true,
+            "anchorPoint": {
+             "type": "CGPoint",
+             "x": 0.5,
+             "y": 1.000044584274292
+            },
+            "backgroundColor": {
+             "r": 1.0,
+             "g": 1.0,
+             "b": 1.0,
+             "a": 1.0,
+             "hex": "#FFFFFF",
+             "rgba255": [
+              255,
+              255,
+              255,
+              255
+             ]
+            },
+            "bounds": {
+             "type": "CGRect",
+             "x": 0.0,
+             "y": -56.39630126953125,
+             "width": 2.5309906005859375,
+             "height": 2.5309998989105225
+            },
+            "compositingFilter": {
+             "type": "CAFilter",
+             "filterType": "destOut",
+             "name": "destOut",
+             "inputs": null
+            },
+            "contentsFormat": "RGBA8",
+            "cornerCurve": "circular",
+            "cornerRadius": 1.3,
+            "hidden": false,
+            "name": "strike hole",
+            "opacity": 0.0,
+            "position": {
+             "type": "CGPoint",
+             "x": 11.661764144897461,
+             "y": 36.79999923706055
+            },
+            "remoteEffects": [],
+            "transform": {
+             "type": "CATransform3D",
+             "m11": 1.4057283401489258,
+             "m12": 1.4057283401489258,
+             "m13": 0.0,
+             "m14": 0.0,
+             "m21": -1.4057283401489258,
+             "m22": 1.4057283401489258,
+             "m23": 0.0,
+             "m24": 0.0,
+             "m31": 0.0,
+             "m32": 0.0,
+             "m33": 1.0,
+             "m34": 0.0,
+             "m41": 0.0,
+             "m42": 0.0,
+             "m43": 0.0,
+             "m44": 1.0
+            },
+            "_frame": {
+             "x": 10.3963,
+             "y": 34.2689,
+             "width": 2.5309906005859375,
+             "height": 2.5309998989105225
+            },
+            "_name": "strike hole",
+            "_path": "ringer/br1/br2/dynamic bell holder/dynamic bell/strike hole"
+           }
+          ],
+          "_path": "ringer/br1/br2/dynamic bell holder/dynamic bell"
+         }
+        ],
+        "_path": "ringer/br1/br2/dynamic bell holder"
+       },
+       {
+        "uid": 167,
+        "class": "CALayer",
+        "allowsEdgeAntialiasing": true,
+        "allowsGroupOpacity": true,
+        "anchorPoint": {
+         "type": "CGPoint",
+         "x": 0.5,
+         "y": 1.0
+        },
+        "backgroundColor": {
+         "r": 0.9961,
+         "g": 0.3765,
+         "b": 0.3922,
+         "a": 1.0,
+         "hex": "#FE6064",
+         "rgba255": [
+          254,
+          96,
+          100,
+          255
+         ]
+        },
+        "bounds": {
+         "type": "CGRect",
+         "x": 0.0,
+         "y": -3302.0,
+         "width": 2.069999933242798,
+         "height": 2.069999933242798
+        },
+        "contentsFormat": "RGBA8",
+        "cornerCurve": "circular",
+        "cornerRadius": 1.035,
+        "hidden": false,
+        "name": "strike",
+        "opacity": 0.0,
+        "position": {
+         "type": "CGPoint",
+         "x": 12.0,
+         "y": 36.70000076293945
+        },
+        "remoteEffects": [],
+        "transform": {
+         "type": "CATransform3D",
+         "m11": 0.7071067690849304,
+         "m12": 0.7071067690849304,
+         "m13": 0.0,
+         "m14": 0.0,
+         "m21": -0.7071067690849304,
+         "m22": 0.7071067690849304,
+         "m23": 0.0,
+         "m24": 0.0,
+         "m31": 0.0,
+         "m32": 0.0,
+         "m33": 1.0,
+         "m34": 0.0,
+         "m41": 0.0,
+         "m42": 0.0,
+         "m43": 0.0,
+         "m44": 1.0
+        },
+        "_frame": {
+         "x": 10.965,
+         "y": 34.63,
+         "width": 2.069999933242798,
+         "height": 2.069999933242798
+        },
+        "_name": "strike",
+        "_path": "ringer/br1/br2/strike"
+       },
+       {
+        "uid": 178,
+        "class": "CATransformLayer",
+        "allowsEdgeAntialiasing": true,
+        "allowsGroupOpacity": true,
+        "bounds": {
+         "type": "CGRect",
+         "x": 0.0,
+         "y": 0.0,
+         "width": 25.800003051757812,
+         "height": 4.4074249267578125
+        },
+        "contentsFormat": "RGBA8",
+        "cornerCurve": "circular",
+        "name": "cl1",
+        "position": {
+         "type": "CGPoint",
+         "x": 24.0,
+         "y": 12.0
+        },
+        "remoteEffects": [],
+        "_frame": {
+         "x": 11.1,
+         "y": 9.7963,
+         "width": 25.800003051757812,
+         "height": 4.4074249267578125
+        },
+        "_name": "cl1",
+        "sublayers": [
+         {
+          "uid": 186,
+          "class": "CATransformLayer",
+          "allowsEdgeAntialiasing": true,
+          "allowsGroupOpacity": true,
+          "bounds": {
+           "type": "CGRect",
+           "x": 0.0,
+           "y": 0.0,
+           "width": 25.800003051757812,
+           "height": 4.4074249267578125
+          },
+          "contentsFormat": "RGBA8",
+          "cornerCurve": "circular",
+          "name": "cl2",
+          "position": {
+           "type": "CGPoint",
+           "x": 12.899999618530273,
+           "y": 2.2037124633789062
+          },
+          "remoteEffects": [],
+          "_frame": {
+           "x": -0.0,
+           "y": 0.0,
+           "width": 25.800003051757812,
+           "height": 4.4074249267578125
+          },
+          "_name": "cl2",
+          "sublayers": [
+           {
+            "uid": 194,
+            "class": "CALayer",
+            "allowsEdgeAntialiasing": true,
+            "allowsGroupOpacity": true,
+            "bounds": {
+             "type": "CGRect",
+             "x": 0.0,
+             "y": 0.0,
+             "width": 9.121246337890625,
+             "height": 4.4074249267578125
+            },
+            "contentsFormat": "RGBA8",
+            "cornerCurve": "circular",
+            "name": "clanger",
+            "position": {
+             "type": "CGPoint",
+             "x": 12.900001525878906,
+             "y": 2.2037124633789062
+            },
+            "remoteEffects": [],
+            "_frame": {
+             "x": 8.3394,
+             "y": 0.0,
+             "width": 9.121246337890625,
+             "height": 4.4074249267578125
+            },
+            "_name": "clanger",
+            "sublayers": [
+             {
+              "uid": 202,
+              "class": "CAShapeLayer",
+              "allowsEdgeAntialiasing": true,
+              "allowsGroupOpacity": true,
+              "bounds": {
+               "type": "CGRect",
+               "x": 0.0,
+               "y": 0.0,
+               "width": 26.5452880859375,
+               "height": 11.41357421875
+              },
+              "contentsFormat": "RGBA8",
+              "cornerCurve": "circular",
+              "fillColor": {
+               "r": 1.0,
+               "g": 1.0,
+               "b": 1.0,
+               "a": 1.0,
+               "hex": "#FFFFFF",
+               "rgba255": [
+                255,
+                255,
+                255,
+                255
+               ]
+              },
+              "name": "clanger vector new",
+              "path": {
+               "$class": "CACGPathCodingProxy",
+               "LKCGPathSegments": [
+                {
+                 "$class": "CACGPathCodingSegment",
+                 "LKCGPathPoint0_x": 13.2511597,
+                 "LKCGPathPoint0_y": 0.0,
+                 "LKCGPathType": 0
+                },
+                {
+                 "$class": "CACGPathCodingSegment",
+                 "LKCGPathPoint0_x": 15.7061971,
+                 "LKCGPathPoint0_y": 0.0,
+                 "LKCGPathPoint1_x": 17.901184100000002,
+                 "LKCGPathPoint1_y": 0.5322978,
+                 "LKCGPathPoint2_x": 19.8361206,
+                 "LKCGPathPoint2_y": 1.5968932900000001,
+                 "LKCGPathType": 3
+                },
+                {
+                 "$class": "CACGPathCodingSegment",
+                 "LKCGPathPoint0_x": 21.7710571,
+                 "LKCGPathPoint0_y": 2.66148883,
+                 "LKCGPathPoint1_x": 23.3230794,
+                 "LKCGPathPoint1_y": 4.0584208,
+                 "LKCGPathPoint2_x": 24.4921875,
+                 "LKCGPathPoint2_y": 5.78768919,
+                 "LKCGPathType": 3
+                },
+                {
+                 "$class": "CACGPathCodingSegment",
+                 "LKCGPathPoint0_x": 25.6612956,
+                 "LKCGPathPoint0_y": 7.51695758,
+                 "LKCGPathPoint1_x": 26.3456624,
+                 "LKCGPathPoint1_y": 9.39225259,
+                 "LKCGPathPoint2_x": 26.5452881,
+                 "LKCGPathPoint2_y": 11.4135742,
+                 "LKCGPathType": 3
+                },
+                {
+                 "$class": "CACGPathCodingSegment",
+                 "LKCGPathPoint0_x": 0.0,
+                 "LKCGPathPoint0_y": 11.4135742,
+                 "LKCGPathType": 1
+                },
+                {
+                 "$class": "CACGPathCodingSegment",
+                 "LKCGPathPoint0_x": 0.171875,
+                 "LKCGPathPoint0_y": 9.39225259,
+                 "LKCGPathPoint1_x": 0.8493041990000001,
+                 "LKCGPathPoint1_y": 7.51695758,
+                 "LKCGPathPoint2_x": 2.0322876,
+                 "LKCGPathPoint2_y": 5.78768919,
+                 "LKCGPathType": 3
+                },
+                {
+                 "$class": "CACGPathCodingSegment",
+                 "LKCGPathPoint0_x": 3.215271,
+                 "LKCGPathPoint0_y": 4.0584208,
+                 "LKCGPathPoint1_x": 4.774230960000001,
+                 "LKCGPathPoint1_y": 2.66148883,
+                 "LKCGPathPoint2_x": 6.70916748,
+                 "LKCGPathPoint2_y": 1.5968932900000001,
+                 "LKCGPathType": 3
+                },
+                {
+                 "$class": "CACGPathCodingSegment",
+                 "LKCGPathPoint0_x": 8.644104,
+                 "LKCGPathPoint0_y": 0.5322978,
+                 "LKCGPathPoint1_x": 10.8247681,
+                 "LKCGPathPoint1_y": 0.0,
+                 "LKCGPathPoint2_x": 13.2511597,
+                 "LKCGPathPoint2_y": 0.0,
+                 "LKCGPathType": 3
+                },
+                {
+                 "$class": "CACGPathCodingSegment",
+                 "LKCGPathType": 4
+                }
+               ]
+              },
+              "position": {
+               "type": "CGPoint",
+               "x": 4.199999809265137,
+               "y": 2.5999999046325684
+              },
+              "remoteEffects": [],
+              "strokeColor": {
+               "r": 0.0,
+               "g": 0.0,
+               "b": 0.0,
+               "a": 0.0,
+               "hex": "#000000",
+               "rgba255": [
+                0,
+                0,
+                0,
+                0
+               ]
+              },
+              "transform": {
+               "type": "CATransform3D",
+               "m11": 0.30000001192092896,
+               "m12": 0.0,
+               "m13": 0.0,
+               "m14": 0.0,
+               "m21": 0.0,
+               "m22": 0.30000001192092896,
+               "m23": 0.0,
+               "m24": 0.0,
+               "m31": 0.0,
+               "m32": 0.0,
+               "m33": 1.0,
+               "m34": 0.0,
+               "m41": 0.0,
+               "m42": 0.0,
+               "m43": 0.0,
+               "m44": 1.0
+              },
+              "_frame": {
+               "x": -9.0726,
+               "y": -3.1068,
+               "width": 26.5452880859375,
+               "height": 11.41357421875
+              },
+              "_name": "clanger vector new",
+              "_path": "ringer/br1/br2/cl1/cl2/clanger/clanger vector new"
+             }
+            ],
+            "_path": "ringer/br1/br2/cl1/cl2/clanger"
+           }
+          ],
+          "_path": "ringer/br1/br2/cl1/cl2"
+         }
+        ],
+        "_path": "ringer/br1/br2/cl1"
+       },
+       {
+        "uid": 226,
+        "class": "CAShapeLayer",
+        "allowsEdgeAntialiasing": true,
+        "allowsGroupOpacity": true,
+        "bounds": {
+         "type": "CGRect",
+         "x": 0.0,
+         "y": 0.0,
+         "width": 84.08984375,
+         "height": 90.62109375
+        },
+        "contentsFormat": "RGBA8",
+        "cornerCurve": "circular",
+        "fillColor": {
+         "r": 1.0,
+         "g": 1.0,
+         "b": 1.0,
+         "a": 1.0,
+         "hex": "#FFFFFF",
+         "rgba255": [
+          255,
+          255,
+          255,
+          255
+         ]
+        },
+        "hidden": true,
+        "name": "static muted bell new",
+        "path": {
+         "$class": "CACGPathCodingProxy",
+         "LKCGPathSegments": [
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 40.734375,
+           "LKCGPathPoint0_y": 0.0,
+           "LKCGPathType": 0
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 43.1979167,
+           "LKCGPathPoint0_y": 0.0,
+           "LKCGPathPoint1_x": 45.3893229,
+           "LKCGPathPoint1_y": 0.529948,
+           "LKCGPathPoint2_x": 47.3085938,
+           "LKCGPathPoint2_y": 1.5898438000000001,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 49.2278646,
+           "LKCGPathPoint0_y": 2.6497396,
+           "LKCGPathPoint1_x": 50.7747396,
+           "LKCGPathPoint1_y": 4.046224,
+           "LKCGPathPoint2_x": 51.9492188,
+           "LKCGPathPoint2_y": 5.7792969,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 53.1236979,
+           "LKCGPathPoint0_y": 7.5123698,
+           "LKCGPathPoint1_x": 53.8111979,
+           "LKCGPathPoint1_y": 9.3815105,
+           "LKCGPathPoint2_x": 54.0117188,
+           "LKCGPathPoint2_y": 11.3867188,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 27.4570312,
+           "LKCGPathPoint0_y": 11.3867188,
+           "LKCGPathType": 1
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 27.6575521,
+           "LKCGPathPoint0_y": 9.3815105,
+           "LKCGPathPoint1_x": 28.3378906,
+           "LKCGPathPoint1_y": 7.5123698,
+           "LKCGPathPoint2_x": 29.4980469,
+           "LKCGPathPoint2_y": 5.7792969,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 30.6582031,
+           "LKCGPathPoint0_y": 4.046224,
+           "LKCGPathPoint1_x": 32.2050781,
+           "LKCGPathPoint1_y": 2.6497396,
+           "LKCGPathPoint2_x": 34.1386719,
+           "LKCGPathPoint2_y": 1.5898438000000001,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 36.0722656,
+           "LKCGPathPoint0_y": 0.529948,
+           "LKCGPathPoint1_x": 38.2708333,
+           "LKCGPathPoint1_y": 0.0,
+           "LKCGPathPoint2_x": 40.734375,
+           "LKCGPathPoint2_y": 0.0,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathType": 4
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 6.6171875,
+           "LKCGPathPoint0_y": 17.3164063,
+           "LKCGPathType": 0
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 58.3945312,
+           "LKCGPathPoint0_y": 17.3164063,
+           "LKCGPathType": 1
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 13.578125,
+           "LKCGPathPoint0_y": 62.1757813,
+           "LKCGPathType": 1
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 13.0911458,
+           "LKCGPathPoint0_y": 60.1992188,
+           "LKCGPathPoint1_x": 12.7259115,
+           "LKCGPathPoint1_y": 58.09375,
+           "LKCGPathPoint2_x": 12.4824219,
+           "LKCGPathPoint2_y": 55.859375,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 12.2389323,
+           "LKCGPathPoint0_y": 53.625,
+           "LKCGPathPoint1_x": 12.1028646,
+           "LKCGPathPoint1_y": 51.2760417,
+           "LKCGPathPoint2_x": 12.0742188,
+           "LKCGPathPoint2_y": 48.8125,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 11.9596354,
+           "LKCGPathPoint0_y": 47.1223959,
+           "LKCGPathPoint1_x": 11.7734375,
+           "LKCGPathPoint1_y": 45.375,
+           "LKCGPathPoint2_x": 11.515625,
+           "LKCGPathPoint2_y": 43.5703126,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 11.2578125,
+           "LKCGPathPoint0_y": 41.765625,
+           "LKCGPathPoint1_x": 10.8639323,
+           "LKCGPathPoint1_y": 40.0755209,
+           "LKCGPathPoint2_x": 10.3339844,
+           "LKCGPathPoint2_y": 38.5,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 9.80403646,
+           "LKCGPathPoint0_y": 36.9244792,
+           "LKCGPathPoint1_x": 9.06640625,
+           "LKCGPathPoint1_y": 35.6497396,
+           "LKCGPathPoint2_x": 8.12109375,
+           "LKCGPathPoint2_y": 34.6757813,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 6.83203125,
+           "LKCGPathPoint0_y": 33.3867188,
+           "LKCGPathPoint1_x": 5.57161458,
+           "LKCGPathPoint1_y": 32.0976563,
+           "LKCGPathPoint2_x": 4.33984375,
+           "LKCGPathPoint2_y": 30.8085938,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 3.10807292,
+           "LKCGPathPoint0_y": 29.5195313,
+           "LKCGPathPoint1_x": 2.07682292,
+           "LKCGPathPoint1_y": 28.201823,
+           "LKCGPathPoint2_x": 1.24609375,
+           "LKCGPathPoint2_y": 26.8554688,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 0.41536458300000006,
+           "LKCGPathPoint0_y": 25.5091146,
+           "LKCGPathPoint1_x": 0.0,
+           "LKCGPathPoint1_y": 24.1054688,
+           "LKCGPathPoint2_x": 0.0,
+           "LKCGPathPoint2_y": 22.6445313,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 0.0,
+           "LKCGPathPoint0_y": 21.0403646,
+           "LKCGPathPoint1_x": 0.587239583,
+           "LKCGPathPoint1_y": 19.7513021,
+           "LKCGPathPoint2_x": 1.76171875,
+           "LKCGPathPoint2_y": 18.7773438,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 2.93619792,
+           "LKCGPathPoint0_y": 17.8033855,
+           "LKCGPathPoint1_x": 4.5546875,
+           "LKCGPathPoint1_y": 17.3164063,
+           "LKCGPathPoint2_x": 6.6171875,
+           "LKCGPathPoint2_y": 17.3164063,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathType": 4
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 40.734375,
+           "LKCGPathPoint0_y": 90.6210938,
+           "LKCGPathType": 0
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 37.5546875,
+           "LKCGPathPoint0_y": 90.6210938,
+           "LKCGPathPoint1_x": 34.8834635,
+           "LKCGPathPoint1_y": 89.654296925,
+           "LKCGPathPoint2_x": 32.7207031,
+           "LKCGPathPoint2_y": 87.72070318,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 30.5579427,
+           "LKCGPathPoint0_y": 85.78710942,
+           "LKCGPathPoint1_x": 29.0611979,
+           "LKCGPathPoint1_y": 83.41666672,
+           "LKCGPathPoint2_x": 28.2304688,
+           "LKCGPathPoint2_y": 80.609375,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 27.1419271,
+           "LKCGPathPoint0_y": 80.2369792,
+           "LKCGPathPoint1_x": 26.1035156,
+           "LKCGPathPoint1_y": 79.7786459,
+           "LKCGPathPoint2_x": 25.1152344,
+           "LKCGPathPoint2_y": 79.234375,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 24.1269531,
+           "LKCGPathPoint0_y": 78.6901042,
+           "LKCGPathPoint1_x": 23.203125,
+           "LKCGPathPoint1_y": 78.0742188,
+           "LKCGPathPoint2_x": 22.34375,
+           "LKCGPathPoint2_y": 77.3867188,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 80.265625,
+           "LKCGPathPoint0_y": 19.3789063,
+           "LKCGPathType": 1
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 81.0390625,
+           "LKCGPathPoint0_y": 20.2382813,
+           "LKCGPathPoint1_x": 81.4257812,
+           "LKCGPathPoint1_y": 21.326823,
+           "LKCGPathPoint2_x": 81.4257812,
+           "LKCGPathPoint2_y": 22.6445313,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 81.4257812,
+           "LKCGPathPoint0_y": 24.1054688,
+           "LKCGPathPoint1_x": 81.0175781,
+           "LKCGPathPoint1_y": 25.5091146,
+           "LKCGPathPoint2_x": 80.2011719,
+           "LKCGPathPoint2_y": 26.8554688,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 79.3847656,
+           "LKCGPathPoint0_y": 28.201823,
+           "LKCGPathPoint1_x": 78.3535156,
+           "LKCGPathPoint1_y": 29.5195313,
+           "LKCGPathPoint2_x": 77.1074219,
+           "LKCGPathPoint2_y": 30.8085938,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 75.8613281,
+           "LKCGPathPoint0_y": 32.0976563,
+           "LKCGPathPoint1_x": 74.6223958,
+           "LKCGPathPoint1_y": 33.3867188,
+           "LKCGPathPoint2_x": 73.390625,
+           "LKCGPathPoint2_y": 34.6757813,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 72.4166667,
+           "LKCGPathPoint0_y": 35.6497396,
+           "LKCGPathPoint1_x": 71.6647135,
+           "LKCGPathPoint1_y": 36.9244792,
+           "LKCGPathPoint2_x": 71.1347656,
+           "LKCGPathPoint2_y": 38.5,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 70.6048177,
+           "LKCGPathPoint0_y": 40.0755209,
+           "LKCGPathPoint1_x": 70.203776,
+           "LKCGPathPoint1_y": 41.765625,
+           "LKCGPathPoint2_x": 69.9316406,
+           "LKCGPathPoint2_y": 43.5703126,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 69.6595052,
+           "LKCGPathPoint0_y": 45.375,
+           "LKCGPathPoint1_x": 69.4804688,
+           "LKCGPathPoint1_y": 47.1223959,
+           "LKCGPathPoint2_x": 69.3945312,
+           "LKCGPathPoint2_y": 48.8125,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 69.2513021,
+           "LKCGPathPoint0_y": 54.2838542,
+           "LKCGPathPoint1_x": 68.6282552,
+           "LKCGPathPoint1_y": 59.1536459,
+           "LKCGPathPoint2_x": 67.5253906,
+           "LKCGPathPoint2_y": 63.421875,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 66.422526,
+           "LKCGPathPoint0_y": 67.6901042,
+           "LKCGPathPoint1_x": 64.7109375,
+           "LKCGPathPoint1_y": 71.2779948,
+           "LKCGPathPoint2_x": 62.390625,
+           "LKCGPathPoint2_y": 74.1855469,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 60.0703125,
+           "LKCGPathPoint0_y": 77.093099,
+           "LKCGPathPoint1_x": 57.0195312,
+           "LKCGPathPoint1_y": 79.234375,
+           "LKCGPathPoint2_x": 53.2382812,
+           "LKCGPathPoint2_y": 80.609375,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 52.3789062,
+           "LKCGPathPoint0_y": 83.41666672,
+           "LKCGPathPoint1_x": 50.8678385,
+           "LKCGPathPoint1_y": 85.78710942,
+           "LKCGPathPoint2_x": 48.7050781,
+           "LKCGPathPoint2_y": 87.72070318,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 46.5423177,
+           "LKCGPathPoint0_y": 89.654296925,
+           "LKCGPathPoint1_x": 43.8854167,
+           "LKCGPathPoint1_y": 90.6210938,
+           "LKCGPathPoint2_x": 40.734375,
+           "LKCGPathPoint2_y": 90.6210938,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathType": 4
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 1.03125,
+           "LKCGPathPoint0_y": 81.8554688,
+           "LKCGPathType": 0
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 78.4179688,
+           "LKCGPathPoint0_y": 4.5546876,
+           "LKCGPathType": 1
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 79.0481771,
+           "LKCGPathPoint0_y": 3.9244792,
+           "LKCGPathPoint1_x": 79.8359375,
+           "LKCGPathPoint1_y": 3.609375,
+           "LKCGPathPoint2_x": 80.78125,
+           "LKCGPathPoint2_y": 3.609375,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 81.7265625,
+           "LKCGPathPoint0_y": 3.609375,
+           "LKCGPathPoint1_x": 82.5143229,
+           "LKCGPathPoint1_y": 3.9244792,
+           "LKCGPathPoint2_x": 83.1445312,
+           "LKCGPathPoint2_y": 4.5546876,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 83.7747396,
+           "LKCGPathPoint0_y": 5.2135417,
+           "LKCGPathPoint1_x": 84.0898438,
+           "LKCGPathPoint1_y": 6.0013021,
+           "LKCGPathPoint2_x": 84.0898438,
+           "LKCGPathPoint2_y": 6.917968800000001,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 84.0898438,
+           "LKCGPathPoint0_y": 7.8346355,
+           "LKCGPathPoint1_x": 83.7747396,
+           "LKCGPathPoint1_y": 8.6223959,
+           "LKCGPathPoint2_x": 83.1445312,
+           "LKCGPathPoint2_y": 9.28125,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 5.80078125,
+           "LKCGPathPoint0_y": 86.5820313,
+           "LKCGPathType": 1
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 5.17057292,
+           "LKCGPathPoint0_y": 87.21223963,
+           "LKCGPathPoint1_x": 4.3828125,
+           "LKCGPathPoint1_y": 87.5273438,
+           "LKCGPathPoint2_x": 3.4375,
+           "LKCGPathPoint2_y": 87.5273438,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 2.4921875,
+           "LKCGPathPoint0_y": 87.5273438,
+           "LKCGPathPoint1_x": 1.6901041700000001,
+           "LKCGPathPoint1_y": 87.21223963,
+           "LKCGPathPoint2_x": 1.03125,
+           "LKCGPathPoint2_y": 86.5820313,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 0.401041667,
+           "LKCGPathPoint0_y": 85.92317713,
+           "LKCGPathPoint1_x": 0.0859375,
+           "LKCGPathPoint1_y": 85.12825526,
+           "LKCGPathPoint2_x": 0.0859375,
+           "LKCGPathPoint2_y": 84.19726568,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 0.0859375,
+           "LKCGPathPoint0_y": 83.26627609,
+           "LKCGPathPoint1_x": 0.401041667,
+           "LKCGPathPoint1_y": 82.48567713,
+           "LKCGPathPoint2_x": 1.03125,
+           "LKCGPathPoint2_y": 81.8554688,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathType": 4
+          }
+         ]
+        },
+        "position": {
+         "type": "CGPoint",
+         "x": 24.044921875,
+         "y": 24.310546875
+        },
+        "remoteEffects": [],
+        "strokeColor": {
+         "r": 0.0,
+         "g": 0.0,
+         "b": 0.0,
+         "a": 0.0,
+         "hex": "#000000",
+         "rgba255": [
+          0,
+          0,
+          0,
+          0
+         ]
+        },
+        "transform": {
+         "type": "CATransform3D",
+         "m11": 0.30000001192092896,
+         "m12": 0.0,
+         "m13": 0.0,
+         "m14": 0.0,
+         "m21": 0.0,
+         "m22": 0.30000001192092896,
+         "m23": 0.0,
+         "m24": 0.0,
+         "m31": 0.0,
+         "m32": 0.0,
+         "m33": 1.0,
+         "m34": 0.0,
+         "m41": 0.0,
+         "m42": 0.0,
+         "m43": 0.0,
+         "m44": 1.0
+        },
+        "_frame": {
+         "x": -18.0,
+         "y": -21.0,
+         "width": 84.08984375,
+         "height": 90.62109375
+        },
+        "_name": "static muted bell new",
+        "_path": "ringer/br1/br2/static muted bell new"
+       },
+       {
+        "uid": 292,
+        "class": "CAShapeLayer",
+        "allowsEdgeAntialiasing": true,
+        "allowsGroupOpacity": true,
+        "bounds": {
+         "type": "CGRect",
+         "x": 0.0,
+         "y": 0.0,
+         "width": 81.4351806640625,
+         "height": 73.3369140625
+        },
+        "contentsFormat": "RGBA8",
+        "cornerCurve": "circular",
+        "fillColor": {
+         "r": 1.0,
+         "g": 1.0,
+         "b": 1.0,
+         "a": 1.0,
+         "hex": "#FFFFFF",
+         "rgba255": [
+          255,
+          255,
+          255,
+          255
+         ]
+        },
+        "hidden": false,
+        "name": "static unmuted bell new",
+        "path": {
+         "$class": "CACGPathCodingProxy",
+         "LKCGPathSegments": [
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 6.61315918,
+           "LKCGPathPoint0_y": 0.0,
+           "LKCGPathType": 0
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 74.8220215,
+           "LKCGPathPoint0_y": 0.0,
+           "LKCGPathType": 1
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 76.8898926,
+           "LKCGPathPoint0_y": 0.0,
+           "LKCGPathPoint1_x": 78.5090535,
+           "LKCGPathPoint1_y": 0.4874268,
+           "LKCGPathPoint2_x": 79.6795044,
+           "LKCGPathPoint2_y": 1.4622803,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 80.8499552,
+           "LKCGPathPoint0_y": 2.4371338,
+           "LKCGPathPoint1_x": 81.4351807,
+           "LKCGPathPoint1_y": 3.7349244,
+           "LKCGPathPoint2_x": 81.4351807,
+           "LKCGPathPoint2_y": 5.3556519,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 81.4351807,
+           "LKCGPathPoint0_y": 6.8036092,
+           "LKCGPathPoint1_x": 81.0227254,
+           "LKCGPathPoint1_y": 8.2041219,
+           "LKCGPathPoint2_x": 80.1978149,
+           "LKCGPathPoint2_y": 9.55719,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 79.3729045,
+           "LKCGPathPoint0_y": 10.910258,
+           "LKCGPathPoint1_x": 78.3389689,
+           "LKCGPathPoint1_y": 12.2310995,
+           "LKCGPathPoint2_x": 77.0960083,
+           "LKCGPathPoint2_y": 13.5197144,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 75.8530477,
+           "LKCGPathPoint0_y": 14.8083293,
+           "LKCGPathPoint1_x": 74.6114299,
+           "LKCGPathPoint1_y": 16.0935873,
+           "LKCGPathPoint2_x": 73.3711548,
+           "LKCGPathPoint2_y": 17.3754883,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 72.4142049,
+           "LKCGPathPoint0_y": 18.3472087,
+           "LKCGPathPoint1_x": 71.66863,
+           "LKCGPathPoint1_y": 19.6229554,
+           "LKCGPathPoint2_x": 71.1344299,
+           "LKCGPathPoint2_y": 21.2027283,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 70.6002299,
+           "LKCGPathPoint0_y": 22.7825013,
+           "LKCGPathPoint1_x": 70.2018738,
+           "LKCGPathPoint1_y": 24.470927,
+           "LKCGPathPoint2_x": 69.9393616,
+           "LKCGPathPoint2_y": 26.2680054,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 69.6768494,
+           "LKCGPathPoint0_y": 28.0650839,
+           "LKCGPathPoint1_x": 69.4815877,
+           "LKCGPathPoint1_y": 29.8162842,
+           "LKCGPathPoint2_x": 69.3535767,
+           "LKCGPathPoint2_y": 31.5216065,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 69.2466024,
+           "LKCGPathPoint0_y": 36.9755046,
+           "LKCGPathPoint1_x": 68.6345215,
+           "LKCGPathPoint1_y": 41.8377991,
+           "LKCGPathPoint2_x": 67.517334,
+           "LKCGPathPoint2_y": 46.10849,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 66.4001465,
+           "LKCGPathPoint0_y": 50.3791809,
+           "LKCGPathPoint1_x": 64.6803894,
+           "LKCGPathPoint1_y": 53.9685262,
+           "LKCGPathPoint2_x": 62.3580627,
+           "LKCGPathPoint2_y": 56.8765259,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 60.0357361,
+           "LKCGPathPoint0_y": 59.7845256,
+           "LKCGPathPoint1_x": 56.9790243,
+           "LKCGPathPoint1_y": 61.9224447,
+           "LKCGPathPoint2_x": 53.1879272,
+           "LKCGPathPoint2_y": 63.2902832,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 52.3710734,
+           "LKCGPathPoint0_y": 66.102946,
+           "LKCGPathPoint1_x": 50.8800354,
+           "LKCGPathPoint1_y": 68.48055017,
+           "LKCGPathPoint2_x": 48.7148132,
+           "LKCGPathPoint2_y": 70.42309574,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 46.5495911,
+           "LKCGPathPoint0_y": 72.365641314,
+           "LKCGPathPoint1_x": 43.8766886,
+           "LKCGPathPoint1_y": 73.3369141,
+           "LKCGPathPoint2_x": 40.696106,
+           "LKCGPathPoint2_y": 73.3369141,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 37.5441691,
+           "LKCGPathPoint0_y": 73.3369141,
+           "LKCGPathPoint1_x": 34.8852539,
+           "LKCGPathPoint1_y": 72.365641314,
+           "LKCGPathPoint2_x": 32.7193604,
+           "LKCGPathPoint2_y": 70.42309574,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 30.5534668,
+           "LKCGPathPoint0_y": 68.48055017,
+           "LKCGPathPoint1_x": 29.0627645,
+           "LKCGPathPoint1_y": 66.102946,
+           "LKCGPathPoint2_x": 28.2472534,
+           "LKCGPathPoint2_y": 63.2902832,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 24.4561564,
+           "LKCGPathPoint0_y": 61.9224447,
+           "LKCGPathPoint1_x": 21.3925069,
+           "LKCGPathPoint1_y": 59.7845256,
+           "LKCGPathPoint2_x": 19.0563049,
+           "LKCGPathPoint2_y": 56.8765259,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 16.7201029,
+           "LKCGPathPoint0_y": 53.9685262,
+           "LKCGPathPoint1_x": 15.0003459,
+           "LKCGPathPoint1_y": 50.3791809,
+           "LKCGPathPoint2_x": 13.8970337,
+           "LKCGPathPoint2_y": 46.10849,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 12.7937215,
+           "LKCGPathPoint0_y": 41.8377991,
+           "LKCGPathPoint1_x": 12.1885783,
+           "LKCGPathPoint1_y": 36.9755046,
+           "LKCGPathPoint2_x": 12.081604,
+           "LKCGPathPoint2_y": 31.5216065,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 11.9535929,
+           "LKCGPathPoint0_y": 29.8162842,
+           "LKCGPathPoint1_x": 11.7583313,
+           "LKCGPathPoint1_y": 28.0650839,
+           "LKCGPathPoint2_x": 11.4958191,
+           "LKCGPathPoint2_y": 26.2680054,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 11.2333069,
+           "LKCGPathPoint0_y": 24.470927,
+           "LKCGPathPoint1_x": 10.8349508,
+           "LKCGPathPoint1_y": 22.7825013,
+           "LKCGPathPoint2_x": 10.3007507,
+           "LKCGPathPoint2_y": 21.2027283,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 9.7665507,
+           "LKCGPathPoint0_y": 19.6229554,
+           "LKCGPathPoint1_x": 9.02097575,
+           "LKCGPathPoint1_y": 18.3472087,
+           "LKCGPathPoint2_x": 8.06402588,
+           "LKCGPathPoint2_y": 17.3754883,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 6.82375081,
+           "LKCGPathPoint0_y": 16.0935873,
+           "LKCGPathPoint1_x": 5.58213298,
+           "LKCGPathPoint1_y": 14.8083293,
+           "LKCGPathPoint2_x": 4.33917236,
+           "LKCGPathPoint2_y": 13.5197144,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 3.09621175,
+           "LKCGPathPoint0_y": 12.2310995,
+           "LKCGPathPoint1_x": 2.0622762,
+           "LKCGPathPoint1_y": 10.910258,
+           "LKCGPathPoint2_x": 1.2373657200000001,
+           "LKCGPathPoint2_y": 9.55719,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 0.412455241,
+           "LKCGPathPoint0_y": 8.2041219,
+           "LKCGPathPoint1_x": 0.0,
+           "LKCGPathPoint1_y": 6.8036092,
+           "LKCGPathPoint2_x": 0.0,
+           "LKCGPathPoint2_y": 5.3556519,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 0.0,
+           "LKCGPathPoint0_y": 3.7349244,
+           "LKCGPathPoint1_x": 0.585225423,
+           "LKCGPathPoint1_y": 2.4371338,
+           "LKCGPathPoint2_x": 1.75567627,
+           "LKCGPathPoint2_y": 1.4622803,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 2.92612712,
+           "LKCGPathPoint0_y": 0.4874268,
+           "LKCGPathPoint1_x": 4.54528809,
+           "LKCGPathPoint1_y": 0.0,
+           "LKCGPathPoint2_x": 6.61315918,
+           "LKCGPathPoint2_y": 0.0,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathType": 4
+          }
+         ]
+        },
+        "position": {
+         "type": "CGPoint",
+         "x": 23.700000762939453,
+         "y": 27.0
+        },
+        "remoteEffects": [],
+        "strokeColor": {
+         "r": 0.0,
+         "g": 0.0,
+         "b": 0.0,
+         "a": 0.0,
+         "hex": "#000000",
+         "rgba255": [
+          0,
+          0,
+          0,
+          0
+         ]
+        },
+        "transform": {
+         "type": "CATransform3D",
+         "m11": 0.30000001192092896,
+         "m12": 0.0,
+         "m13": 0.0,
+         "m14": 0.0,
+         "m21": 0.0,
+         "m22": 0.30000001192092896,
+         "m23": 0.0,
+         "m24": 0.0,
+         "m31": 0.0,
+         "m32": 0.0,
+         "m33": 1.0,
+         "m34": 0.0,
+         "m41": 0.0,
+         "m42": 0.0,
+         "m43": 0.0,
+         "m44": 1.0
+        },
+        "_frame": {
+         "x": -17.0176,
+         "y": -9.6685,
+         "width": 81.4351806640625,
+         "height": 73.3369140625
+        },
+        "_name": "static unmuted bell new",
+        "_path": "ringer/br1/br2/static unmuted bell new"
+       },
+       {
+        "uid": 333,
+        "class": "CAShapeLayer",
+        "allowsEdgeAntialiasing": true,
+        "allowsGroupOpacity": true,
+        "anchorPoint": {
+         "type": "CGPoint",
+         "x": 0.5,
+         "y": 1.0
+        },
+        "bounds": {
+         "type": "CGRect",
+         "x": 0.0,
+         "y": 0.0,
+         "width": 30.444900512695312,
+         "height": 33.40412139892578
+        },
+        "contentsFormat": "RGBA8",
+        "cornerCurve": "circular",
+        "fillColor": {
+         "r": 0.9961,
+         "g": 0.3765,
+         "b": 0.3922,
+         "a": 1.0,
+         "hex": "#FE6064",
+         "rgba255": [
+          254,
+          96,
+          100,
+          255
+         ]
+        },
+        "hidden": true,
+        "name": "static muted bell new2",
+        "path": {
+         "$class": "CACGPathCodingProxy",
+         "LKCGPathSegments": [
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 20.241,
+           "LKCGPathPoint0_y": 4.2535,
+           "LKCGPathType": 0
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 20.0118,
+           "LKCGPathPoint0_y": 1.9653,
+           "LKCGPathPoint1_x": 17.9966,
+           "LKCGPathPoint1_y": 0.0,
+           "LKCGPathPoint2_x": 15.2224,
+           "LKCGPathPoint2_y": 0.0,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 12.4438,
+           "LKCGPathPoint0_y": 0.0,
+           "LKCGPathPoint1_x": 10.4286,
+           "LKCGPathPoint1_y": 1.9653,
+           "LKCGPathPoint2_x": 10.207699999999999,
+           "LKCGPathPoint2_y": 4.2535,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathType": 4
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 5.13785522,
+           "LKCGPathPoint0_y": 22.9807558,
+           "LKCGPathType": 0
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 21.787,
+           "LKCGPathPoint0_y": 6.346121,
+           "LKCGPathType": 1
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 2.48442,
+           "LKCGPathPoint0_y": 6.3458,
+           "LKCGPathType": 1
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 1.02279875,
+           "LKCGPathPoint0_y": 6.3458,
+           "LKCGPathPoint1_x": 0.08092000000000002,
+           "LKCGPathPoint1_y": 7.1441675,
+           "LKCGPathPoint2_x": 0.0049676400000000015,
+           "LKCGPathPoint2_y": 8.3479219,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 0.0,
+           "LKCGPathPoint0_y": 8.5072,
+           "LKCGPathType": 1
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 0.0,
+           "LKCGPathPoint0_y": 9.9816348,
+           "LKCGPathPoint1_x": 1.11354253,
+           "LKCGPathPoint1_y": 11.246769,
+           "LKCGPathPoint2_x": 2.3328722,
+           "LKCGPathPoint2_y": 12.4335799,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 2.7008369500000002,
+           "LKCGPathPoint0_y": 12.7874044,
+           "LKCGPathType": 1
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 2.88531,
+           "LKCGPathPoint0_y": 12.9628,
+           "LKCGPathType": 1
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 3.9016266699999997,
+           "LKCGPathPoint0_y": 13.950050000000001,
+           "LKCGPathPoint1_x": 4.20895028,
+           "LKCGPathPoint1_y": 15.8450778,
+           "LKCGPathPoint2_x": 4.44144171,
+           "LKCGPathPoint2_y": 17.8386819,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 4.50957834,
+           "LKCGPathPoint0_y": 18.4389113,
+           "LKCGPathType": 1
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 4.57703,
+           "LKCGPathPoint0_y": 19.0402,
+           "LKCGPathType": 1
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 4.66217506,
+           "LKCGPathPoint0_y": 20.4633685,
+           "LKCGPathPoint1_x": 4.84397901,
+           "LKCGPathPoint1_y": 21.7832021,
+           "LKCGPathPoint2_x": 5.13785522,
+           "LKCGPathPoint2_y": 22.9807558,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathType": 4
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 15.2224,
+           "LKCGPathPoint0_y": 33.404121,
+           "LKCGPathType": 0
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 17.499,
+           "LKCGPathPoint0_y": 33.404121,
+           "LKCGPathPoint1_x": 19.2224,
+           "LKCGPathPoint1_y": 31.8527,
+           "LKCGPathPoint2_x": 19.8443,
+           "LKCGPathPoint2_y": 29.75366,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 23.8244,
+           "LKCGPathPoint0_y": 28.37426,
+           "LKCGPathPoint1_x": 25.5355,
+           "LKCGPathPoint1_y": 24.45524,
+           "LKCGPathPoint2_x": 25.8678,
+           "LKCGPathPoint2_y": 19.0402,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 25.8909167,
+           "LKCGPathPoint0_y": 18.8401333,
+           "LKCGPathPoint1_x": 25.9134597,
+           "LKCGPathPoint1_y": 18.639434,
+           "LKCGPathPoint2_x": 25.93607,
+           "LKCGPathPoint2_y": 18.4389113,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 26.0047435,
+           "LKCGPathPoint0_y": 17.8386819,
+           "LKCGPathType": 1
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 26.2386,
+           "LKCGPathPoint0_y": 15.8450778,
+           "LKCGPathPoint1_x": 26.5432667,
+           "LKCGPathPoint1_y": 13.950050000000001,
+           "LKCGPathPoint2_x": 27.5596,
+           "LKCGPathPoint2_y": 12.9628,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 28.9678,
+           "LKCGPathPoint0_y": 11.6216,
+           "LKCGPathPoint1_x": 30.4449,
+           "LKCGPathPoint1_y": 10.2028,
+           "LKCGPathPoint2_x": 30.4449,
+           "LKCGPathPoint2_y": 8.5072,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 30.4449,
+           "LKCGPathPoint0_y": 7.8815351,
+           "LKCGPathPoint1_x": 30.2199708,
+           "LKCGPathPoint1_y": 7.355005,
+           "LKCGPathPoint2_x": 29.8142783,
+           "LKCGPathPoint2_y": 6.978304,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 8.29374943,
+           "LKCGPathPoint0_y": 28.48689434,
+           "LKCGPathType": 1
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 8.9585613,
+           "LKCGPathPoint0_y": 29.02448191,
+           "LKCGPathPoint1_x": 9.723005,
+           "LKCGPathPoint1_y": 29.45043242,
+           "LKCGPathPoint2_x": 10.5961,
+           "LKCGPathPoint2_y": 29.75366,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 11.2181,
+           "LKCGPathPoint0_y": 31.8527,
+           "LKCGPathPoint1_x": 12.9414,
+           "LKCGPathPoint1_y": 33.404121,
+           "LKCGPathPoint2_x": 15.2224,
+           "LKCGPathPoint2_y": 33.404121,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathType": 4
+          }
+         ]
+        },
+        "position": {
+         "type": "CGPoint",
+         "x": 23.600000381469727,
+         "y": 38.012001037597656
+        },
+        "strokeColor": {
+         "r": 0.0,
+         "g": 0.0,
+         "b": 0.0,
+         "a": 0.0,
+         "hex": "#000000",
+         "rgba255": [
+          0,
+          0,
+          0,
+          0
+         ]
+        },
+        "transform": {
+         "type": "CATransform3D",
+         "m11": 0.7960000038146973,
+         "m12": 0.0,
+         "m13": 0.0,
+         "m14": 0.0,
+         "m21": 0.0,
+         "m22": 0.8180000185966492,
+         "m23": 0.0,
+         "m24": 0.0,
+         "m31": 0.0,
+         "m32": 0.0,
+         "m33": 1.0,
+         "m34": 0.0,
+         "m41": 0.0,
+         "m42": 0.0,
+         "m43": 0.0,
+         "m44": 1.0
+        },
+        "_frame": {
+         "x": 8.3776,
+         "y": 4.6079,
+         "width": 30.444900512695312,
+         "height": 33.40412139892578
+        },
+        "_name": "static muted bell new2",
+        "_path": "ringer/br1/br2/static muted bell new2"
+       }
+      ],
+      "_path": "ringer/br1/br2"
+     }
+    ],
+    "_path": "ringer/br1"
+   },
+   {
+    "uid": 377,
+    "class": "CALayer",
+    "allowsEdgeAntialiasing": true,
+    "allowsGroupOpacity": true,
+    "backgroundColor": {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 0.0,
+     "hex": "#000000",
+     "rgba255": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "bounds": {
+     "type": "CGRect",
+     "x": 0.0,
+     "y": 0.0,
+     "width": 48.0,
+     "height": 48.0
+    },
+    "contentsFormat": "RGBA8",
+    "cornerCurve": "circular",
+    "hidden": true,
+    "masksToBounds": true,
+    "name": "REF",
+    "position": {
+     "type": "CGPoint",
+     "x": 24.0,
+     "y": 24.0
+    },
+    "_frame": {
+     "x": 0.0,
+     "y": 0.0,
+     "width": 48.0,
+     "height": 48.0
+    },
+    "_name": "REF",
+    "sublayers": [
+     {
+      "uid": 384,
+      "class": "CALayer",
+      "allowsEdgeAntialiasing": true,
+      "allowsGroupOpacity": true,
+      "bounds": {
+       "type": "CGRect",
+       "x": 0.0,
+       "y": 0.0,
+       "width": 35.0,
+       "height": 36.0
+      },
+      "contentsFormat": "RGBA8",
+      "cornerCurve": "circular",
+      "name": "bell.slash.fill",
+      "position": {
+       "type": "CGPoint",
+       "x": 24.5,
+       "y": 24.0
+      },
+      "_frame": {
+       "x": 7.0,
+       "y": 6.0,
+       "width": 35.0,
+       "height": 36.0
+      },
+      "_name": "bell.slash.fill",
+      "sublayers": [
+       {
+        "uid": 390,
+        "class": "CALayer",
+        "allowsEdgeAntialiasing": true,
+        "allowsGroupOpacity": true,
+        "bounds": {
+         "type": "CGRect",
+         "x": 0.0,
+         "y": 0.0,
+         "width": 34.96839904785156,
+         "height": 35.02579879760742
+        },
+        "contentsFormat": "RGBA8",
+        "cornerCurve": "circular",
+        "name": "Page-1",
+        "position": {
+         "type": "CGPoint",
+         "x": 17.48419952392578,
+         "y": 18.48710060119629
+        },
+        "_frame": {
+         "x": 0.0,
+         "y": 0.9742,
+         "width": 34.96839904785156,
+         "height": 35.02579879760742
+        },
+        "_name": "Page-1",
+        "sublayers": [
+         {
+          "uid": 396,
+          "class": "CALayer",
+          "allowsEdgeAntialiasing": true,
+          "allowsGroupOpacity": true,
+          "bounds": {
+           "type": "CGRect",
+           "x": 0.0,
+           "y": 0.0,
+           "width": 34.96839904785156,
+           "height": 35.02579879760742
+          },
+          "contentsFormat": "RGBA8",
+          "cornerCurve": "circular",
+          "name": "timer-copy",
+          "position": {
+           "type": "CGPoint",
+           "x": 24.48419952392578,
+           "y": 23.51289939880371
+          },
+          "transform": {
+           "type": "CATransform3D",
+           "m11": 1.0,
+           "m12": 0.0,
+           "m13": 0.0,
+           "m14": 0.0,
+           "m21": 0.0,
+           "m22": 1.0,
+           "m23": 0.0,
+           "m24": 0.0,
+           "m31": 0.0,
+           "m32": 0.0,
+           "m33": 1.0,
+           "m34": 0.0,
+           "m41": -7.0,
+           "m42": -6.0,
+           "m43": 0.0,
+           "m44": 1.0
+          },
+          "_frame": {
+           "x": 7.0,
+           "y": 6.0,
+           "width": 34.96839904785156,
+           "height": 35.02579879760742
+          },
+          "_name": "timer-copy",
+          "sublayers": [
+           {
+            "uid": 402,
+            "class": "CALayer",
+            "allowsEdgeAntialiasing": true,
+            "allowsGroupOpacity": true,
+            "bounds": {
+             "type": "CGRect",
+             "x": 0.0,
+             "y": 0.0,
+             "width": 34.96839904785156,
+             "height": 35.02579879760742
+            },
+            "contentsFormat": "RGBA8",
+            "cornerCurve": "circular",
+            "name": "bell.slash.fill",
+            "position": {
+             "type": "CGPoint",
+             "x": 10.484199523925781,
+             "y": 11.512900352478027
+            },
+            "transform": {
+             "type": "CATransform3D",
+             "m11": 1.0,
+             "m12": 0.0,
+             "m13": 0.0,
+             "m14": 0.0,
+             "m21": 0.0,
+             "m22": 1.0,
+             "m23": 0.0,
+             "m24": 0.0,
+             "m31": 0.0,
+             "m32": 0.0,
+             "m33": 1.0,
+             "m34": 0.0,
+             "m41": 7.0,
+             "m42": 6.0,
+             "m43": 0.0,
+             "m44": 1.0
+            },
+            "_frame": {
+             "x": -7.0,
+             "y": -6.0,
+             "width": 34.96839904785156,
+             "height": 35.02579879760742
+            },
+            "_name": "bell.slash.fill",
+            "sublayers": [
+             {
+              "uid": 408,
+              "class": "CAShapeLayer",
+              "allowsEdgeAntialiasing": true,
+              "allowsGroupOpacity": true,
+              "bounds": {
+               "type": "CGRect",
+               "x": 0.0,
+               "y": 0.0,
+               "width": 34.96839904785156,
+               "height": 35.02579879760742
+              },
+              "contentsFormat": "RGBA8",
+              "cornerCurve": "circular",
+              "fillColor": {
+               "r": 0.0,
+               "g": 0.0,
+               "b": 0.0,
+               "a": 0.0,
+               "hex": "#000000",
+               "rgba255": [
+                0,
+                0,
+                0,
+                0
+               ]
+              },
+              "name": "Rectangle",
+              "path": {
+               "$class": "CACGPathCodingProxy",
+               "LKCGPathSegments": [
+                {
+                 "$class": "CACGPathCodingSegment",
+                 "LKCGPathPoint0_x": 0.0,
+                 "LKCGPathPoint0_y": 35.0258,
+                 "LKCGPathType": 0
+                },
+                {
+                 "$class": "CACGPathCodingSegment",
+                 "LKCGPathPoint0_x": 34.9684,
+                 "LKCGPathPoint0_y": 35.0258,
+                 "LKCGPathType": 1
+                },
+                {
+                 "$class": "CACGPathCodingSegment",
+                 "LKCGPathPoint0_x": 34.9684,
+                 "LKCGPathPoint0_y": 0.0,
+                 "LKCGPathType": 1
+                },
+                {
+                 "$class": "CACGPathCodingSegment",
+                 "LKCGPathPoint0_x": 0.0,
+                 "LKCGPathPoint0_y": 0.0,
+                 "LKCGPathType": 1
+                },
+                {
+                 "$class": "CACGPathCodingSegment",
+                 "LKCGPathType": 4
+                }
+               ]
+              },
+              "position": {
+               "type": "CGPoint",
+               "x": 17.48419952392578,
+               "y": 17.51289939880371
+              },
+              "strokeColor": {
+               "r": 0.0,
+               "g": 0.0,
+               "b": 0.0,
+               "a": 0.0,
+               "hex": "#000000",
+               "rgba255": [
+                0,
+                0,
+                0,
+                0
+               ]
+              },
+              "_frame": {
+               "x": 0.0,
+               "y": 0.0,
+               "width": 34.96839904785156,
+               "height": 35.02579879760742
+              },
+              "_name": "Rectangle",
+              "_path": "ringer/REF/bell.slash.fill/Page-1/timer-copy/bell.slash.fill/Rectangle"
+             },
+             {
+              "uid": 422,
+              "class": "CAShapeLayer",
+              "allowsEdgeAntialiasing": true,
+              "allowsGroupOpacity": true,
+              "bounds": {
+               "type": "CGRect",
+               "x": 0.0,
+               "y": 0.0,
+               "width": 30.444900512695312,
+               "height": 33.40412139892578
+              },
+              "contentsFormat": "RGBA8",
+              "cornerCurve": "circular",
+              "fillColor": {
+               "r": 1.0,
+               "g": 0.0,
+               "b": 1.0,
+               "a": 1.0,
+               "hex": "#FF00FF",
+               "rgba255": [
+                255,
+                0,
+                255,
+                255
+               ]
+              },
+              "name": "Combined-Shape",
+              "path": {
+               "$class": "CACGPathCodingProxy",
+               "LKCGPathSegments": [
+                {
+                 "$class": "CACGPathCodingSegment",
+                 "LKCGPathPoint0_x": 20.241,
+                 "LKCGPathPoint0_y": 4.2535,
+                 "LKCGPathType": 0
+                },
+                {
+                 "$class": "CACGPathCodingSegment",
+                 "LKCGPathPoint0_x": 20.0118,
+                 "LKCGPathPoint0_y": 1.9653,
+                 "LKCGPathPoint1_x": 17.9966,
+                 "LKCGPathPoint1_y": 0.0,
+                 "LKCGPathPoint2_x": 15.2224,
+                 "LKCGPathPoint2_y": 0.0,
+                 "LKCGPathType": 3
+                },
+                {
+                 "$class": "CACGPathCodingSegment",
+                 "LKCGPathPoint0_x": 12.4438,
+                 "LKCGPathPoint0_y": 0.0,
+                 "LKCGPathPoint1_x": 10.4286,
+                 "LKCGPathPoint1_y": 1.9653,
+                 "LKCGPathPoint2_x": 10.207699999999999,
+                 "LKCGPathPoint2_y": 4.2535,
+                 "LKCGPathType": 3
+                },
+                {
+                 "$class": "CACGPathCodingSegment",
+                 "LKCGPathType": 4
+                },
+                {
+                 "$class": "CACGPathCodingSegment",
+                 "LKCGPathPoint0_x": 5.13785522,
+                 "LKCGPathPoint0_y": 22.9807558,
+                 "LKCGPathType": 0
+                },
+                {
+                 "$class": "CACGPathCodingSegment",
+                 "LKCGPathPoint0_x": 21.787,
+                 "LKCGPathPoint0_y": 6.346121,
+                 "LKCGPathType": 1
+                },
+                {
+                 "$class": "CACGPathCodingSegment",
+                 "LKCGPathPoint0_x": 2.48442,
+                 "LKCGPathPoint0_y": 6.3458,
+                 "LKCGPathType": 1
+                },
+                {
+                 "$class": "CACGPathCodingSegment",
+                 "LKCGPathPoint0_x": 1.02279875,
+                 "LKCGPathPoint0_y": 6.3458,
+                 "LKCGPathPoint1_x": 0.08092000000000002,
+                 "LKCGPathPoint1_y": 7.1441675,
+                 "LKCGPathPoint2_x": 0.0049676400000000015,
+                 "LKCGPathPoint2_y": 8.3479219,
+                 "LKCGPathType": 3
+                },
+                {
+                 "$class": "CACGPathCodingSegment",
+                 "LKCGPathPoint0_x": 0.0,
+                 "LKCGPathPoint0_y": 8.5072,
+                 "LKCGPathType": 1
+                },
+                {
+                 "$class": "CACGPathCodingSegment",
+                 "LKCGPathPoint0_x": 0.0,
+                 "LKCGPathPoint0_y": 9.9816348,
+                 "LKCGPathPoint1_x": 1.11354253,
+                 "LKCGPathPoint1_y": 11.246769,
+                 "LKCGPathPoint2_x": 2.3328722,
+                 "LKCGPathPoint2_y": 12.4335799,
+                 "LKCGPathType": 3
+                },
+                {
+                 "$class": "CACGPathCodingSegment",
+                 "LKCGPathPoint0_x": 2.7008369500000002,
+                 "LKCGPathPoint0_y": 12.7874044,
+                 "LKCGPathType": 1
+                },
+                {
+                 "$class": "CACGPathCodingSegment",
+                 "LKCGPathPoint0_x": 2.88531,
+                 "LKCGPathPoint0_y": 12.9628,
+                 "LKCGPathType": 1
+                },
+                {
+                 "$class": "CACGPathCodingSegment",
+                 "LKCGPathPoint0_x": 3.9016266699999997,
+                 "LKCGPathPoint0_y": 13.950050000000001,
+                 "LKCGPathPoint1_x": 4.20895028,
+                 "LKCGPathPoint1_y": 15.8450778,
+                 "LKCGPathPoint2_x": 4.44144171,
+                 "LKCGPathPoint2_y": 17.8386819,
+                 "LKCGPathType": 3
+                },
+                {
+                 "$class": "CACGPathCodingSegment",
+                 "LKCGPathPoint0_x": 4.50957834,
+                 "LKCGPathPoint0_y": 18.4389113,
+                 "LKCGPathType": 1
+                },
+                {
+                 "$class": "CACGPathCodingSegment",
+                 "LKCGPathPoint0_x": 4.57703,
+                 "LKCGPathPoint0_y": 19.0402,
+                 "LKCGPathType": 1
+                },
+                {
+                 "$class": "CACGPathCodingSegment",
+                 "LKCGPathPoint0_x": 4.66217506,
+                 "LKCGPathPoint0_y": 20.4633685,
+                 "LKCGPathPoint1_x": 4.84397901,
+                 "LKCGPathPoint1_y": 21.7832021,
+                 "LKCGPathPoint2_x": 5.13785522,
+                 "LKCGPathPoint2_y": 22.9807558,
+                 "LKCGPathType": 3
+                },
+                {
+                 "$class": "CACGPathCodingSegment",
+                 "LKCGPathType": 4
+                },
+                {
+                 "$class": "CACGPathCodingSegment",
+                 "LKCGPathPoint0_x": 15.2224,
+                 "LKCGPathPoint0_y": 33.404121,
+                 "LKCGPathType": 0
+                },
+                {
+                 "$class": "CACGPathCodingSegment",
+                 "LKCGPathPoint0_x": 17.499,
+                 "LKCGPathPoint0_y": 33.404121,
+                 "LKCGPathPoint1_x": 19.2224,
+                 "LKCGPathPoint1_y": 31.8527,
+                 "LKCGPathPoint2_x": 19.8443,
+                 "LKCGPathPoint2_y": 29.75366,
+                 "LKCGPathType": 3
+                },
+                {
+                 "$class": "CACGPathCodingSegment",
+                 "LKCGPathPoint0_x": 23.8244,
+                 "LKCGPathPoint0_y": 28.37426,
+                 "LKCGPathPoint1_x": 25.5355,
+                 "LKCGPathPoint1_y": 24.45524,
+                 "LKCGPathPoint2_x": 25.8678,
+                 "LKCGPathPoint2_y": 19.0402,
+                 "LKCGPathType": 3
+                },
+                {
+                 "$class": "CACGPathCodingSegment",
+                 "LKCGPathPoint0_x": 25.8909167,
+                 "LKCGPathPoint0_y": 18.8401333,
+                 "LKCGPathPoint1_x": 25.9134597,
+                 "LKCGPathPoint1_y": 18.639434,
+                 "LKCGPathPoint2_x": 25.93607,
+                 "LKCGPathPoint2_y": 18.4389113,
+                 "LKCGPathType": 3
+                },
+                {
+                 "$class": "CACGPathCodingSegment",
+                 "LKCGPathPoint0_x": 26.0047435,
+                 "LKCGPathPoint0_y": 17.8386819,
+                 "LKCGPathType": 1
+                },
+                {
+                 "$class": "CACGPathCodingSegment",
+                 "LKCGPathPoint0_x": 26.2386,
+                 "LKCGPathPoint0_y": 15.8450778,
+                 "LKCGPathPoint1_x": 26.5432667,
+                 "LKCGPathPoint1_y": 13.950050000000001,
+                 "LKCGPathPoint2_x": 27.5596,
+                 "LKCGPathPoint2_y": 12.9628,
+                 "LKCGPathType": 3
+                },
+                {
+                 "$class": "CACGPathCodingSegment",
+                 "LKCGPathPoint0_x": 28.9678,
+                 "LKCGPathPoint0_y": 11.6216,
+                 "LKCGPathPoint1_x": 30.4449,
+                 "LKCGPathPoint1_y": 10.2028,
+                 "LKCGPathPoint2_x": 30.4449,
+                 "LKCGPathPoint2_y": 8.5072,
+                 "LKCGPathType": 3
+                },
+                {
+                 "$class": "CACGPathCodingSegment",
+                 "LKCGPathPoint0_x": 30.4449,
+                 "LKCGPathPoint0_y": 7.8815351,
+                 "LKCGPathPoint1_x": 30.2199708,
+                 "LKCGPathPoint1_y": 7.355005,
+                 "LKCGPathPoint2_x": 29.8142783,
+                 "LKCGPathPoint2_y": 6.978304,
+                 "LKCGPathType": 3
+                },
+                {
+                 "$class": "CACGPathCodingSegment",
+                 "LKCGPathPoint0_x": 8.29374943,
+                 "LKCGPathPoint0_y": 28.48689434,
+                 "LKCGPathType": 1
+                },
+                {
+                 "$class": "CACGPathCodingSegment",
+                 "LKCGPathPoint0_x": 8.9585613,
+                 "LKCGPathPoint0_y": 29.02448191,
+                 "LKCGPathPoint1_x": 9.723005,
+                 "LKCGPathPoint1_y": 29.45043242,
+                 "LKCGPathPoint2_x": 10.5961,
+                 "LKCGPathPoint2_y": 29.75366,
+                 "LKCGPathType": 3
+                },
+                {
+                 "$class": "CACGPathCodingSegment",
+                 "LKCGPathPoint0_x": 11.2181,
+                 "LKCGPathPoint0_y": 31.8527,
+                 "LKCGPathPoint1_x": 12.9414,
+                 "LKCGPathPoint1_y": 33.404121,
+                 "LKCGPathPoint2_x": 15.2224,
+                 "LKCGPathPoint2_y": 33.404121,
+                 "LKCGPathType": 3
+                },
+                {
+                 "$class": "CACGPathCodingSegment",
+                 "LKCGPathType": 4
+                }
+               ]
+              },
+              "position": {
+               "type": "CGPoint",
+               "x": 16.919450759887695,
+               "y": 17.51095962524414
+              },
+              "strokeColor": {
+               "r": 0.0,
+               "g": 0.0,
+               "b": 0.0,
+               "a": 0.0,
+               "hex": "#000000",
+               "rgba255": [
+                0,
+                0,
+                0,
+                0
+               ]
+              },
+              "_frame": {
+               "x": 1.697,
+               "y": 0.8089,
+               "width": 30.444900512695312,
+               "height": 33.40412139892578
+              },
+              "_name": "Combined-Shape",
+              "_path": "ringer/REF/bell.slash.fill/Page-1/timer-copy/bell.slash.fill/Combined-Shape"
+             },
+             {
+              "uid": 460,
+              "class": "CAShapeLayer",
+              "allowsEdgeAntialiasing": true,
+              "allowsGroupOpacity": true,
+              "bounds": {
+               "type": "CGRect",
+               "x": 0.0,
+               "y": 0.0,
+               "width": 31.415529251098633,
+               "height": 31.399490356445312
+              },
+              "contentsFormat": "RGBA8",
+              "cornerCurve": "circular",
+              "fillColor": {
+               "r": 1.0,
+               "g": 1.0,
+               "b": 1.0,
+               "a": 0.5,
+               "hex": "#FFFFFF",
+               "rgba255": [
+                255,
+                255,
+                255,
+                128
+               ]
+              },
+              "name": "Path",
+              "path": {
+               "$class": "CACGPathCodingProxy",
+               "LKCGPathSegments": [
+                {
+                 "$class": "CACGPathCodingSegment",
+                 "LKCGPathPoint0_x": 0.44553000000000004,
+                 "LKCGPathPoint0_y": 29.28226,
+                 "LKCGPathType": 0
+                },
+                {
+                 "$class": "CACGPathCodingSegment",
+                 "LKCGPathPoint0_x": 29.30663,
+                 "LKCGPathPoint0_y": 0.45330000000000004,
+                 "LKCGPathType": 1
+                },
+                {
+                 "$class": "CACGPathCodingSegment",
+                 "LKCGPathPoint0_x": 29.75993,
+                 "LKCGPathPoint0_y": 0.0,
+                 "LKCGPathPoint1_x": 30.51283,
+                 "LKCGPathPoint1_y": 0.0,
+                 "LKCGPathPoint2_x": 30.950029999999998,
+                 "LKCGPathPoint2_y": 0.45330000000000004,
+                 "LKCGPathType": 3
+                },
+                {
+                 "$class": "CACGPathCodingSegment",
+                 "LKCGPathPoint0_x": 31.39943,
+                 "LKCGPathPoint0_y": 0.915,
+                 "LKCGPathPoint1_x": 31.41553,
+                 "LKCGPathPoint1_y": 1.6434000000000002,
+                 "LKCGPathPoint2_x": 30.950029999999998,
+                 "LKCGPathPoint2_y": 2.1051,
+                 "LKCGPathType": 3
+                },
+                {
+                 "$class": "CACGPathCodingSegment",
+                 "LKCGPathPoint0_x": 2.10502,
+                 "LKCGPathPoint0_y": 30.93787,
+                 "LKCGPathType": 1
+                },
+                {
+                 "$class": "CACGPathCodingSegment",
+                 "LKCGPathPoint0_x": 1.6517300000000001,
+                 "LKCGPathPoint0_y": 31.39116,
+                 "LKCGPathPoint1_x": 0.9110300000000001,
+                 "LKCGPathPoint1_y": 31.39949,
+                 "LKCGPathPoint2_x": 0.44553000000000004,
+                 "LKCGPathPoint2_y": 30.93787,
+                 "LKCGPathType": 3
+                },
+                {
+                 "$class": "CACGPathCodingSegment",
+                 "LKCGPathPoint0_x": 0.0,
+                 "LKCGPathPoint0_y": 30.48846,
+                 "LKCGPathPoint1_x": 0.0,
+                 "LKCGPathPoint1_y": 29.73167,
+                 "LKCGPathPoint2_x": 0.44553000000000004,
+                 "LKCGPathPoint2_y": 29.28226,
+                 "LKCGPathType": 3
+                },
+                {
+                 "$class": "CACGPathCodingSegment",
+                 "LKCGPathType": 4
+                }
+               ]
+              },
+              "position": {
+               "type": "CGPoint",
+               "x": 17.488435745239258,
+               "y": 17.483545303344727
+              },
+              "strokeColor": {
+               "r": 0.0,
+               "g": 0.0,
+               "b": 0.0,
+               "a": 0.0,
+               "hex": "#000000",
+               "rgba255": [
+                0,
+                0,
+                0,
+                0
+               ]
+              },
+              "_frame": {
+               "x": 1.7807,
+               "y": 1.7838,
+               "width": 31.415529251098633,
+               "height": 31.399490356445312
+              },
+              "_name": "Path",
+              "_path": "ringer/REF/bell.slash.fill/Page-1/timer-copy/bell.slash.fill/Path"
+             }
+            ],
+            "_path": "ringer/REF/bell.slash.fill/Page-1/timer-copy/bell.slash.fill"
+           }
+          ],
+          "_path": "ringer/REF/bell.slash.fill/Page-1/timer-copy"
+         }
+        ],
+        "_path": "ringer/REF/bell.slash.fill/Page-1"
+       }
+      ],
+      "_path": "ringer/REF/bell.slash.fill"
+     }
+    ],
+    "_path": "ringer/REF"
+   },
+   {
+    "uid": 485,
+    "class": "CAShapeLayer",
+    "allowsEdgeAntialiasing": true,
+    "allowsGroupOpacity": true,
+    "bounds": {
+     "type": "CGRect",
+     "x": 0.0,
+     "y": 0.0,
+     "width": 31.415529251098633,
+     "height": 31.399490356445312
+    },
+    "contentsFormat": "RGBA8",
+    "cornerCurve": "circular",
+    "fillColor": {
+     "r": 1.0,
+     "g": 1.0,
+     "b": 1.0,
+     "a": 0.5,
+     "hex": "#FFFFFF",
+     "rgba255": [
+      255,
+      255,
+      255,
+      128
+     ]
+    },
+    "hidden": true,
+    "name": "REF SLASH",
+    "path": {
+     "$class": "CACGPathCodingProxy",
+     "LKCGPathSegments": [
+      {
+       "$class": "CACGPathCodingSegment",
+       "LKCGPathPoint0_x": 0.44553000000000004,
+       "LKCGPathPoint0_y": 29.28226,
+       "LKCGPathType": 0
+      },
+      {
+       "$class": "CACGPathCodingSegment",
+       "LKCGPathPoint0_x": 29.30663,
+       "LKCGPathPoint0_y": 0.45330000000000004,
+       "LKCGPathType": 1
+      },
+      {
+       "$class": "CACGPathCodingSegment",
+       "LKCGPathPoint0_x": 29.75993,
+       "LKCGPathPoint0_y": 0.0,
+       "LKCGPathPoint1_x": 30.51283,
+       "LKCGPathPoint1_y": 0.0,
+       "LKCGPathPoint2_x": 30.950029999999998,
+       "LKCGPathPoint2_y": 0.45330000000000004,
+       "LKCGPathType": 3
+      },
+      {
+       "$class": "CACGPathCodingSegment",
+       "LKCGPathPoint0_x": 31.39943,
+       "LKCGPathPoint0_y": 0.915,
+       "LKCGPathPoint1_x": 31.41553,
+       "LKCGPathPoint1_y": 1.6434000000000002,
+       "LKCGPathPoint2_x": 30.950029999999998,
+       "LKCGPathPoint2_y": 2.1051,
+       "LKCGPathType": 3
+      },
+      {
+       "$class": "CACGPathCodingSegment",
+       "LKCGPathPoint0_x": 2.10502,
+       "LKCGPathPoint0_y": 30.93787,
+       "LKCGPathType": 1
+      },
+      {
+       "$class": "CACGPathCodingSegment",
+       "LKCGPathPoint0_x": 1.6517300000000001,
+       "LKCGPathPoint0_y": 31.39116,
+       "LKCGPathPoint1_x": 0.9110300000000001,
+       "LKCGPathPoint1_y": 31.39949,
+       "LKCGPathPoint2_x": 0.44553000000000004,
+       "LKCGPathPoint2_y": 30.93787,
+       "LKCGPathType": 3
+      },
+      {
+       "$class": "CACGPathCodingSegment",
+       "LKCGPathPoint0_x": 0.0,
+       "LKCGPathPoint0_y": 30.48846,
+       "LKCGPathPoint1_x": 0.0,
+       "LKCGPathPoint1_y": 29.73167,
+       "LKCGPathPoint2_x": 0.44553000000000004,
+       "LKCGPathPoint2_y": 29.28226,
+       "LKCGPathType": 3
+      },
+      {
+       "$class": "CACGPathCodingSegment",
+       "LKCGPathType": 4
+      }
+     ]
+    },
+    "position": {
+     "type": "CGPoint",
+     "x": 24.488435745239258,
+     "y": 24.483545303344727
+    },
+    "strokeColor": {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 0.0,
+     "hex": "#000000",
+     "rgba255": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "_frame": {
+     "x": 8.7807,
+     "y": 8.7838,
+     "width": 31.415529251098633,
+     "height": 31.399490356445312
+    },
+    "_name": "REF SLASH",
+    "_path": "ringer/REF SLASH"
+   }
+  ],
+  "states": [
+   {
+    "type": "LKState",
+    "uid": 504,
+    "elements": [
+     {
+      "type": "LKStateSetValue",
+      "keyPath": "bounds.size.height",
+      "target": {
+       "uid": 141,
+       "name": "strike hole",
+       "path": "ringer/br1/br2/dynamic bell holder/dynamic bell/strike hole"
+      },
+      "value": 18.131
+     },
+     {
+      "type": "LKStateSetValue",
+      "keyPath": "position.y",
+      "target": {
+       "uid": 186,
+       "name": "cl2",
+       "path": "ringer/br1/br2/cl1/cl2"
+      },
+      "value": 2.2037
+     },
+     {
+      "type": "LKStateSetValue",
+      "keyPath": "hidden",
+      "target": {
+       "uid": 77,
+       "name": "dynamic bell",
+       "path": "ringer/br1/br2/dynamic bell holder/dynamic bell"
+      },
+      "value": 0
+     },
+     {
+      "type": "LKStateSetValue",
+      "keyPath": "transform.rotation.z",
+      "target": {
+       "uid": 60,
+       "name": "br2",
+       "path": "ringer/br1/br2"
+      },
+      "value": -0.523599
+     },
+     {
+      "type": "LKStateSetValue",
+      "keyPath": "transform.rotation.z",
+      "target": {
+       "uid": 51,
+       "name": "br1",
+       "path": "ringer/br1"
+      },
+      "value": 0.523599
+     },
+     {
+      "type": "LKStateSetValue",
+      "keyPath": "position.x",
+      "target": {
+       "uid": 186,
+       "name": "cl2",
+       "path": "ringer/br1/br2/cl1/cl2"
+      },
+      "value": 17.9
+     },
+     {
+      "type": "LKStateSetValue",
+      "keyPath": "position.x",
+      "target": {
+       "uid": 178,
+       "name": "cl1",
+       "path": "ringer/br1/br2/cl1"
+      },
+      "value": 19
+     },
+     {
+      "type": "LKStateSetValue",
+      "keyPath": "opacity",
+      "target": {
+       "uid": 141,
+       "name": "strike hole",
+       "path": "ringer/br1/br2/dynamic bell holder/dynamic bell/strike hole"
+      },
+      "value": 1
+     },
+     {
+      "type": "LKStateSetValue",
+      "keyPath": "backgroundColor",
+      "target": {
+       "uid": 167,
+       "name": "strike",
+       "path": "ringer/br1/br2/strike"
+      },
+      "value": {
+       "r": 1.0,
+       "g": 0.3765,
+       "b": 0.3922,
+       "a": 1.0,
+       "hex": "#FF6064",
+       "rgba255": [
+        255,
+        96,
+        100,
+        255
+       ]
+      }
+     },
+     {
+      "type": "LKStateSetValue",
+      "keyPath": "position.x",
+      "target": {
+       "uid": 167,
+       "name": "strike",
+       "path": "ringer/br1/br2/strike"
+      },
+      "value": 11.8
+     },
+     {
+      "type": "LKStateSetValue",
+      "keyPath": "position.y",
+      "target": {
+       "uid": 167,
+       "name": "strike",
+       "path": "ringer/br1/br2/strike"
+      },
+      "value": 36.7
+     },
+     {
+      "type": "LKStateSetValue",
+      "keyPath": "bounds.size.width",
+      "target": {
+       "uid": 167,
+       "name": "strike",
+       "path": "ringer/br1/br2/strike"
+      },
+      "value": 2.07001
+     },
+     {
+      "type": "LKStateSetValue",
+      "keyPath": "hidden",
+      "target": {
+       "uid": 292,
+       "name": "static unmuted bell new",
+       "path": "ringer/br1/br2/static unmuted bell new"
+      },
+      "value": 1
+     },
+     {
+      "type": "LKStateSetValue",
+      "keyPath": "bounds.size.height",
+      "target": {
+       "uid": 167,
+       "name": "strike",
+       "path": "ringer/br1/br2/strike"
+      },
+      "value": 34.8
+     },
+     {
+      "type": "LKStateSetValue",
+      "keyPath": "fillColor",
+      "target": {
+       "uid": 226,
+       "name": "static muted bell new",
+       "path": "ringer/br1/br2/static muted bell new"
+      },
+      "value": {
+       "r": 0.9961,
+       "g": 0.3765,
+       "b": 0.3922,
+       "a": 1.0,
+       "hex": "#FE6064",
+       "rgba255": [
+        254,
+        96,
+        100,
+        255
+       ]
+      }
+     },
+     {
+      "type": "LKStateSetValue",
+      "keyPath": "opacity",
+      "target": {
+       "uid": 167,
+       "name": "strike",
+       "path": "ringer/br1/br2/strike"
+      },
+      "value": 0.5
+     },
+     {
+      "type": "LKStateSetValue",
+      "keyPath": "fillColor",
+      "target": {
+       "uid": 85,
+       "name": "unmuted bell new",
+       "path": "ringer/br1/br2/dynamic bell holder/dynamic bell/unmuted bell new"
+      },
+      "value": {
+       "r": 0.9961,
+       "g": 0.3765,
+       "b": 0.3922,
+       "a": 1.0,
+       "hex": "#FE6064",
+       "rgba255": [
+        254,
+        96,
+        100,
+        255
+       ]
+      }
+     },
+     {
+      "type": "LKStateSetValue",
+      "keyPath": "fillColor",
+      "target": {
+       "uid": 202,
+       "name": "clanger vector new",
+       "path": "ringer/br1/br2/cl1/cl2/clanger/clanger vector new"
+      },
+      "value": {
+       "r": 0.9961,
+       "g": 0.3765,
+       "b": 0.3922,
+       "a": 1.0,
+       "hex": "#FE6064",
+       "rgba255": [
+        254,
+        96,
+        100,
+        255
+       ]
+      }
+     }
+    ],
+    "name": "silent"
+   },
+   {
+    "type": "LKState",
+    "uid": 552,
+    "elements": [
+     {
+      "type": "LKStateSetValue",
+      "keyPath": "fillColor",
+      "target": {
+       "uid": 202,
+       "name": "clanger vector new",
+       "path": "ringer/br1/br2/cl1/cl2/clanger/clanger vector new"
+      },
+      "value": {
+       "r": 1.0,
+       "g": 1.0,
+       "b": 1.0,
+       "a": 1.0,
+       "hex": "#FFFFFF",
+       "rgba255": [
+        255,
+        255,
+        255,
+        255
+       ]
+      }
+     },
+     {
+      "type": "LKStateSetValue",
+      "keyPath": "fillColor",
+      "target": {
+       "uid": 85,
+       "name": "unmuted bell new",
+       "path": "ringer/br1/br2/dynamic bell holder/dynamic bell/unmuted bell new"
+      },
+      "value": {
+       "r": 1.0,
+       "g": 1.0,
+       "b": 1.0,
+       "a": 1.0,
+       "hex": "#FFFFFF",
+       "rgba255": [
+        255,
+        255,
+        255,
+        255
+       ]
+      }
+     },
+     {
+      "type": "LKStateSetValue",
+      "keyPath": "hidden",
+      "target": {
+       "uid": 292,
+       "name": "static unmuted bell new",
+       "path": "ringer/br1/br2/static unmuted bell new"
+      },
+      "value": 0
+     }
+    ],
+    "name": "ringer"
+   }
+  ],
+  "stateTransitions": [
+   {
+    "type": "LKStateTransition",
+    "uid": 561,
+    "elements": [
+     {
+      "type": "LKStateTransitionElement",
+      "target": {
+       "uid": 167,
+       "name": "strike",
+       "path": "ringer/br1/br2/strike"
+      },
+      "key": "bounds.size.height",
+      "animation": {
+       "type": "CASpringAnimation",
+       "uid": 564,
+       "damping": 39.0,
+       "duration": 1.0,
+       "fillMode": "backwards",
+       "keyPath": "bounds.size.height",
+       "mass": 2.0,
+       "stiffness": 400.0,
+       "derived": {
+        "omega0": 14.14214,
+        "dampingRatio": 0.68943,
+        "criticalDamping": 56.56854,
+        "dampingRatioNote": "1=critically damped, <1 underdamped, >1 overdamped"
+       }
+      }
+     },
+     {
+      "type": "LKStateTransitionElement",
+      "target": {
+       "uid": 167,
+       "name": "strike",
+       "path": "ringer/br1/br2/strike"
+      },
+      "key": "opacity",
+      "animation": {
+       "type": "CABasicAnimation",
+       "uid": 582,
+       "beginTime": 0.0,
+       "duration": 0.0460093,
+       "fillMode": "backwards",
+       "keyPath": "opacity",
+       "timingFunction": {
+        "type": "CAMediaTimingFunction",
+        "c1x": 0.25,
+        "c1y": 0.10000000149011612,
+        "c2x": 0.25,
+        "c2y": 1.0
+       }
+      }
+     },
+     {
+      "type": "LKStateTransitionElement",
+      "target": {
+       "uid": 141,
+       "name": "strike hole",
+       "path": "ringer/br1/br2/dynamic bell holder/dynamic bell/strike hole"
+      },
+      "key": "bounds.size.height",
+      "animation": {
+       "type": "CASpringAnimation",
+       "uid": 591,
+       "damping": 39.0,
+       "duration": 1.0,
+       "fillMode": "backwards",
+       "keyPath": "bounds.size.height",
+       "mass": 2.0,
+       "stiffness": 400.0,
+       "derived": {
+        "omega0": 14.14214,
+        "dampingRatio": 0.68943,
+        "criticalDamping": 56.56854,
+        "dampingRatioNote": "1=critically damped, <1 underdamped, >1 overdamped"
+       }
+      }
+     },
+     {
+      "type": "LKStateTransitionElement",
+      "target": {
+       "uid": 186,
+       "name": "cl2",
+       "path": "ringer/br1/br2/cl1/cl2"
+      },
+      "key": "position.x",
+      "animation": {
+       "type": "CASpringAnimation",
+       "uid": 596,
+       "beginTime": 0.0,
+       "damping": 15.0,
+       "duration": 3.0,
+       "fillMode": "backwards",
+       "keyPath": "position.x",
+       "mass": 1.25,
+       "stiffness": 300.0,
+       "derived": {
+        "omega0": 15.49193,
+        "dampingRatio": 0.3873,
+        "criticalDamping": 38.72983,
+        "dampingRatioNote": "1=critically damped, <1 underdamped, >1 overdamped"
+       }
+      }
+     },
+     {
+      "type": "LKStateTransitionElement",
+      "target": {
+       "uid": 178,
+       "name": "cl1",
+       "path": "ringer/br1/br2/cl1"
+      },
+      "key": "position.x",
+      "animation": {
+       "type": "CASpringAnimation",
+       "uid": 603,
+       "beginTime": 0.0125,
+       "damping": 25.0,
+       "duration": 3.0,
+       "fillMode": "backwards",
+       "keyPath": "position.x",
+       "mass": 2.0,
+       "stiffness": 300.0,
+       "derived": {
+        "omega0": 12.24745,
+        "dampingRatio": 0.51031,
+        "criticalDamping": 48.98979,
+        "dampingRatioNote": "1=critically damped, <1 underdamped, >1 overdamped"
+       }
+      }
+     },
+     {
+      "type": "LKStateTransitionElement",
+      "target": {
+       "uid": 51,
+       "name": "br1",
+       "path": "ringer/br1"
+      },
+      "key": "transform.rotation.z",
+      "animation": {
+       "type": "CASpringAnimation",
+       "uid": 608,
+       "beginTime": 0.0,
+       "damping": 25.0,
+       "duration": 3.0,
+       "fillMode": "backwards",
+       "keyPath": "transform.rotation.z",
+       "mass": 1.25,
+       "stiffness": 300.0,
+       "derived": {
+        "omega0": 15.49193,
+        "dampingRatio": 0.6455,
+        "criticalDamping": 38.72983,
+        "dampingRatioNote": "1=critically damped, <1 underdamped, >1 overdamped"
+       }
+      }
+     },
+     {
+      "type": "LKStateTransitionElement",
+      "target": {
+       "uid": 60,
+       "name": "br2",
+       "path": "ringer/br1/br2"
+      },
+      "key": "transform.rotation.z",
+      "animation": {
+       "type": "CASpringAnimation",
+       "uid": 614,
+       "beginTime": 0.04750000000000001,
+       "damping": 25.0,
+       "duration": 3.0,
+       "fillMode": "backwards",
+       "keyPath": "transform.rotation.z",
+       "mass": 2.0,
+       "stiffness": 300.0,
+       "derived": {
+        "omega0": 12.24745,
+        "dampingRatio": 0.51031,
+        "criticalDamping": 48.98979,
+        "dampingRatioNote": "1=critically damped, <1 underdamped, >1 overdamped"
+       }
+      }
+     },
+     {
+      "type": "LKStateTransitionElement",
+      "target": {
+       "uid": 186,
+       "name": "cl2",
+       "path": "ringer/br1/br2/cl1/cl2"
+      },
+      "key": "position.y",
+      "animation": {
+       "type": "CABasicAnimation",
+       "uid": 620,
+       "duration": 0.25,
+       "fillMode": "backwards",
+       "keyPath": "position.y",
+       "timingFunction": {
+        "type": "CAMediaTimingFunction",
+        "c1x": 0.25,
+        "c1y": 0.10000000149011612,
+        "c2x": 0.25,
+        "c2y": 1.0
+       }
+      }
+     },
+     {
+      "type": "LKStateTransitionElement",
+      "target": {
+       "uid": 77,
+       "name": "dynamic bell",
+       "path": "ringer/br1/br2/dynamic bell holder/dynamic bell"
+      },
+      "key": "hidden",
+      "animation": {
+       "type": "CABasicAnimation",
+       "uid": 626,
+       "duration": 0.0,
+       "fillMode": "backwards",
+       "keyPath": "hidden",
+       "timingFunction": {
+        "type": "CAMediaTimingFunction",
+        "c1x": 0.25,
+        "c1y": 0.10000000149011612,
+        "c2x": 0.25,
+        "c2y": 1.0
+       }
+      }
+     },
+     {
+      "type": "LKStateTransitionElement",
+      "target": {
+       "uid": 141,
+       "name": "strike hole",
+       "path": "ringer/br1/br2/dynamic bell holder/dynamic bell/strike hole"
+      },
+      "key": "opacity",
+      "animation": {
+       "type": "CABasicAnimation",
+       "uid": 629,
+       "duration": 0.0,
+       "fillMode": "backwards",
+       "keyPath": "opacity",
+       "timingFunction": {
+        "type": "CAMediaTimingFunction",
+        "c1x": 0.25,
+        "c1y": 0.10000000149011612,
+        "c2x": 0.25,
+        "c2y": 1.0
+       }
+      }
+     },
+     {
+      "type": "LKStateTransitionElement",
+      "target": {
+       "uid": 292,
+       "name": "static unmuted bell new",
+       "path": "ringer/br1/br2/static unmuted bell new"
+      },
+      "key": "hidden",
+      "animation": {
+       "type": "CABasicAnimation",
+       "uid": 632,
+       "duration": 0.0,
+       "fillMode": "backwards",
+       "keyPath": "hidden",
+       "timingFunction": {
+        "type": "CAMediaTimingFunction",
+        "c1x": 0.25,
+        "c1y": 0.10000000149011612,
+        "c2x": 0.25,
+        "c2y": 1.0
+       }
+      }
+     },
+     {
+      "type": "LKStateTransitionElement",
+      "target": {
+       "uid": 85,
+       "name": "unmuted bell new",
+       "path": "ringer/br1/br2/dynamic bell holder/dynamic bell/unmuted bell new"
+      },
+      "key": "fillColor",
+      "animation": {
+       "type": "CABasicAnimation",
+       "uid": 635,
+       "beginTime": 0.0,
+       "duration": 0.21549700000000002,
+       "fillMode": "backwards",
+       "keyPath": "fillColor",
+       "timingFunction": {
+        "type": "CAMediaTimingFunction",
+        "c1x": 0.25,
+        "c1y": 0.10000000149011612,
+        "c2x": 0.25,
+        "c2y": 1.0
+       }
+      }
+     },
+     {
+      "type": "LKStateTransitionElement",
+      "target": {
+       "uid": 202,
+       "name": "clanger vector new",
+       "path": "ringer/br1/br2/cl1/cl2/clanger/clanger vector new"
+      },
+      "key": "fillColor",
+      "animation": {
+       "type": "CABasicAnimation",
+       "uid": 639,
+       "beginTime": 0.0,
+       "duration": 0.21549700000000002,
+       "fillMode": "backwards",
+       "keyPath": "fillColor",
+       "timingFunction": {
+        "type": "CAMediaTimingFunction",
+        "c1x": 0.25,
+        "c1y": 0.10000000149011612,
+        "c2x": 0.25,
+        "c2y": 1.0
+       }
+      }
+     }
+    ],
+    "fromState": "ringer",
+    "toState": "silent"
+   },
+   {
+    "type": "LKStateTransition",
+    "uid": 643,
+    "elements": [
+     {
+      "type": "LKStateTransitionElement",
+      "target": {
+       "uid": 167,
+       "name": "strike",
+       "path": "ringer/br1/br2/strike"
+      },
+      "key": "bounds.size.height",
+      "animation": {
+       "type": "CABasicAnimation",
+       "uid": 646,
+       "duration": 0.25,
+       "fillMode": "backwards",
+       "keyPath": "bounds.size.height",
+       "timingFunction": {
+        "type": "CAMediaTimingFunction",
+        "c1x": 0.25,
+        "c1y": 0.10000000149011612,
+        "c2x": 0.25,
+        "c2y": 1.0
+       }
+      }
+     },
+     {
+      "type": "LKStateTransitionElement",
+      "target": {
+       "uid": 167,
+       "name": "strike",
+       "path": "ringer/br1/br2/strike"
+      },
+      "key": "opacity",
+      "animation": {
+       "type": "CABasicAnimation",
+       "uid": 652,
+       "duration": 0.25,
+       "fillMode": "backwards",
+       "keyPath": "opacity",
+       "timingFunction": {
+        "type": "CAMediaTimingFunction",
+        "c1x": 0.25,
+        "c1y": 0.10000000149011612,
+        "c2x": 0.25,
+        "c2y": 1.0
+       }
+      }
+     },
+     {
+      "type": "LKStateTransitionElement",
+      "target": {
+       "uid": 141,
+       "name": "strike hole",
+       "path": "ringer/br1/br2/dynamic bell holder/dynamic bell/strike hole"
+      },
+      "key": "bounds.size.height",
+      "animation": {
+       "type": "CABasicAnimation",
+       "uid": 656,
+       "duration": 0.25,
+       "fillMode": "backwards",
+       "keyPath": "bounds.size.height",
+       "timingFunction": {
+        "type": "CAMediaTimingFunction",
+        "c1x": 0.25,
+        "c1y": 0.10000000149011612,
+        "c2x": 0.25,
+        "c2y": 1.0
+       }
+      }
+     },
+     {
+      "type": "LKStateTransitionElement",
+      "target": {
+       "uid": 51,
+       "name": "br1",
+       "path": "ringer/br1"
+      },
+      "key": "transform.rotation.z",
+      "animation": {
+       "type": "CASpringAnimation",
+       "uid": 662,
+       "beginTime": 0.0,
+       "damping": 400.0,
+       "duration": 3.0,
+       "fillMode": "backwards",
+       "keyPath": "transform.rotation.z",
+       "mass": 2.0,
+       "stiffness": 300.0,
+       "derived": {
+        "omega0": 12.24745,
+        "dampingRatio": 8.16497,
+        "criticalDamping": 48.98979,
+        "dampingRatioNote": "1=critically damped, <1 underdamped, >1 overdamped"
+       }
+      }
+     },
+     {
+      "type": "LKStateTransitionElement",
+      "target": {
+       "uid": 60,
+       "name": "br2",
+       "path": "ringer/br1/br2"
+      },
+      "key": "transform.rotation.z",
+      "animation": {
+       "type": "CASpringAnimation",
+       "uid": 667,
+       "beginTime": 0.15500000000000003,
+       "damping": 8.0,
+       "duration": 3.0,
+       "fillMode": "backwards",
+       "keyPath": "transform.rotation.z",
+       "mass": 1.0,
+       "stiffness": 800.0,
+       "derived": {
+        "omega0": 28.28427,
+        "dampingRatio": 0.14142,
+        "criticalDamping": 56.56854,
+        "dampingRatioNote": "1=critically damped, <1 underdamped, >1 overdamped"
+       }
+      }
+     },
+     {
+      "type": "LKStateTransitionElement",
+      "target": {
+       "uid": 186,
+       "name": "cl2",
+       "path": "ringer/br1/br2/cl1/cl2"
+      },
+      "key": "position.y",
+      "animation": {
+       "type": "CABasicAnimation",
+       "uid": 675,
+       "duration": 0.25,
+       "fillMode": "backwards",
+       "keyPath": "position.y",
+       "timingFunction": {
+        "type": "CAMediaTimingFunction",
+        "c1x": 0.25,
+        "c1y": 0.10000000149011612,
+        "c2x": 0.25,
+        "c2y": 1.0
+       }
+      }
+     },
+     {
+      "type": "LKStateTransitionElement",
+      "target": {
+       "uid": 186,
+       "name": "cl2",
+       "path": "ringer/br1/br2/cl1/cl2"
+      },
+      "key": "position.x",
+      "animation": {
+       "type": "CASpringAnimation",
+       "uid": 681,
+       "beginTime": 0.195,
+       "damping": 8.0,
+       "duration": 3.0,
+       "fillMode": "backwards",
+       "keyPath": "position.x",
+       "mass": 1.0,
+       "stiffness": 800.0,
+       "derived": {
+        "omega0": 28.28427,
+        "dampingRatio": 0.14142,
+        "criticalDamping": 56.56854,
+        "dampingRatioNote": "1=critically damped, <1 underdamped, >1 overdamped"
+       }
+      }
+     },
+     {
+      "type": "LKStateTransitionElement",
+      "target": {
+       "uid": 178,
+       "name": "cl1",
+       "path": "ringer/br1/br2/cl1"
+      },
+      "key": "position.x",
+      "animation": {
+       "type": "CASpringAnimation",
+       "uid": 685,
+       "beginTime": 0.0,
+       "damping": 5.0,
+       "duration": 3.0,
+       "fillMode": "backwards",
+       "keyPath": "position.x",
+       "mass": 1.6,
+       "stiffness": 800.0,
+       "derived": {
+        "omega0": 22.36068,
+        "dampingRatio": 0.06988,
+        "criticalDamping": 71.55418,
+        "dampingRatioNote": "1=critically damped, <1 underdamped, >1 overdamped"
+       }
+      }
+     },
+     {
+      "type": "LKStateTransitionElement",
+      "target": {
+       "uid": 77,
+       "name": "dynamic bell",
+       "path": "ringer/br1/br2/dynamic bell holder/dynamic bell"
+      },
+      "key": "hidden",
+      "animation": {
+       "type": "CABasicAnimation",
+       "uid": 690,
+       "beginTime": 0.452415,
+       "duration": 0.1232,
+       "fillMode": "backwards",
+       "keyPath": "hidden",
+       "timingFunction": {
+        "type": "CAMediaTimingFunction",
+        "c1x": 0.25,
+        "c1y": 0.10000000149011612,
+        "c2x": 0.25,
+        "c2y": 1.0
+       }
+      }
+     },
+     {
+      "type": "LKStateTransitionElement",
+      "target": {
+       "uid": 141,
+       "name": "strike hole",
+       "path": "ringer/br1/br2/dynamic bell holder/dynamic bell/strike hole"
+      },
+      "key": "opacity",
+      "animation": {
+       "type": "CABasicAnimation",
+       "uid": 695,
+       "beginTime": 0.580372,
+       "duration": 0.25,
+       "fillMode": "backwards",
+       "keyPath": "opacity",
+       "timingFunction": {
+        "type": "CAMediaTimingFunction",
+        "c1x": 0.25,
+        "c1y": 0.10000000149011612,
+        "c2x": 0.25,
+        "c2y": 1.0
+       }
+      }
+     },
+     {
+      "type": "LKStateTransitionElement",
+      "target": {
+       "uid": 202,
+       "name": "clanger vector new",
+       "path": "ringer/br1/br2/cl1/cl2/clanger/clanger vector new"
+      },
+      "key": "fillColor",
+      "animation": {
+       "type": "CABasicAnimation",
+       "uid": 700,
+       "beginTime": 0.0,
+       "duration": 0.21549700000000002,
+       "fillMode": "backwards",
+       "keyPath": "fillColor",
+       "timingFunction": {
+        "type": "CAMediaTimingFunction",
+        "c1x": 0.25,
+        "c1y": 0.10000000149011612,
+        "c2x": 0.25,
+        "c2y": 1.0
+       }
+      }
+     },
+     {
+      "type": "LKStateTransitionElement",
+      "target": {
+       "uid": 292,
+       "name": "static unmuted bell new",
+       "path": "ringer/br1/br2/static unmuted bell new"
+      },
+      "key": "hidden",
+      "animation": {
+       "type": "CABasicAnimation",
+       "uid": 704,
+       "beginTime": 0.452415,
+       "duration": 0.1232,
+       "fillMode": "backwards",
+       "keyPath": "hidden",
+       "timingFunction": {
+        "type": "CAMediaTimingFunction",
+        "c1x": 0.25,
+        "c1y": 0.10000000149011612,
+        "c2x": 0.25,
+        "c2y": 1.0
+       }
+      }
+     },
+     {
+      "type": "LKStateTransitionElement",
+      "target": {
+       "uid": 85,
+       "name": "unmuted bell new",
+       "path": "ringer/br1/br2/dynamic bell holder/dynamic bell/unmuted bell new"
+      },
+      "key": "fillColor",
+      "animation": {
+       "type": "CABasicAnimation",
+       "uid": 709,
+       "beginTime": 0.0,
+       "duration": 0.21549700000000002,
+       "fillMode": "backwards",
+       "keyPath": "fillColor",
+       "timingFunction": {
+        "type": "CAMediaTimingFunction",
+        "c1x": 0.25,
+        "c1y": 0.10000000149011612,
+        "c2x": 0.25,
+        "c2y": 1.0
+       }
+      }
+     },
+     {
+      "type": "LKStateTransitionElement",
+      "target": {
+       "uid": 202,
+       "name": "clanger vector new",
+       "path": "ringer/br1/br2/cl1/cl2/clanger/clanger vector new"
+      },
+      "key": "fillColor",
+      "animation": {
+       "type": "CABasicAnimation",
+       "uid": 713,
+       "beginTime": 0.0,
+       "duration": 0.21549700000000002,
+       "fillMode": "backwards",
+       "keyPath": "fillColor",
+       "timingFunction": {
+        "type": "CAMediaTimingFunction",
+        "c1x": 0.25,
+        "c1y": 0.10000000149011612,
+        "c2x": 0.25,
+        "c2y": 1.0
+       }
+      }
+     }
+    ],
+    "fromState": "silent",
+    "toState": "ringer"
+   },
+   {
+    "type": "LKStateTransition",
+    "uid": 716,
+    "elements": [
+     {
+      "type": "LKStateTransitionElement",
+      "target": {
+       "uid": 85,
+       "name": "unmuted bell new",
+       "path": "ringer/br1/br2/dynamic bell holder/dynamic bell/unmuted bell new"
+      },
+      "key": "fillColor",
+      "animation": {
+       "type": "CASpringAnimation",
+       "uid": 720,
+       "damping": 50.0,
+       "duration": 0.8,
+       "fillMode": "backwards",
+       "keyPath": "fillColor",
+       "mass": 2.0,
+       "mica_autorecalculatesDuration": true,
+       "stiffness": 300.0,
+       "velocity": 0.0,
+       "derived": {
+        "omega0": 12.24745,
+        "dampingRatio": 1.02062,
+        "criticalDamping": 48.98979,
+        "dampingRatioNote": "1=critically damped, <1 underdamped, >1 overdamped"
+       }
+      }
+     },
+     {
+      "type": "LKStateTransitionElement",
+      "target": {
+       "uid": 202,
+       "name": "clanger vector new",
+       "path": "ringer/br1/br2/cl1/cl2/clanger/clanger vector new"
+      },
+      "key": "fillColor",
+      "animation": {
+       "type": "CASpringAnimation",
+       "uid": 727,
+       "damping": 50.0,
+       "duration": 0.8,
+       "fillMode": "backwards",
+       "keyPath": "fillColor",
+       "mass": 2.0,
+       "mica_autorecalculatesDuration": true,
+       "stiffness": 300.0,
+       "velocity": 0.0,
+       "derived": {
+        "omega0": 12.24745,
+        "dampingRatio": 1.02062,
+        "criticalDamping": 48.98979,
+        "dampingRatioNote": "1=critically damped, <1 underdamped, >1 overdamped"
+       }
+      }
+     }
+    ],
+    "fromState": "*",
+    "toState": "silent"
+   },
+   {
+    "type": "LKStateTransition",
+    "uid": 730,
+    "elements": [
+     {
+      "type": "LKStateTransitionElement",
+      "target": {
+       "uid": 85,
+       "name": "unmuted bell new",
+       "path": "ringer/br1/br2/dynamic bell holder/dynamic bell/unmuted bell new"
+      },
+      "key": "fillColor",
+      "animation": {
+       "type": "CABasicAnimation",
+       "uid": 733,
+       "beginTime": 0.0,
+       "duration": 0.21549700000000002,
+       "fillMode": "backwards",
+       "keyPath": "fillColor",
+       "timingFunction": {
+        "type": "CAMediaTimingFunction",
+        "c1x": 0.25,
+        "c1y": 0.10000000149011612,
+        "c2x": 0.25,
+        "c2y": 1.0
+       }
+      }
+     },
+     {
+      "type": "LKStateTransitionElement",
+      "target": {
+       "uid": 202,
+       "name": "clanger vector new",
+       "path": "ringer/br1/br2/cl1/cl2/clanger/clanger vector new"
+      },
+      "key": "fillColor",
+      "animation": {
+       "type": "CABasicAnimation",
+       "uid": 737,
+       "beginTime": 0.0,
+       "duration": 0.21549700000000002,
+       "fillMode": "backwards",
+       "keyPath": "fillColor",
+       "timingFunction": {
+        "type": "CAMediaTimingFunction",
+        "c1x": 0.25,
+        "c1y": 0.10000000149011612,
+        "c2x": 0.25,
+        "c2y": 1.0
+       }
+      }
+     }
+    ],
+    "fromState": "silent",
+    "toState": "*"
+   }
+  ],
+  "_path": "ringer"
+ },
+ "document": {
+  "dynamicGuidesEnabled": true,
+  "multitouchEnabled": false,
+  "showsTouches": true,
+  "plugins": [],
+  "loopStart": 0.0,
+  "presentationMouseEventsEnabled": false,
+  "presentationTouchEventsEnabled": false,
+  "interactiveMouseEventsEnabled": true,
+  "unitsInPixelsInPlayer": true,
+  "geometryFlipped": false,
+  "touchesColor": "1 1 0 0.8",
+  "assetManifest": "assetManifest.caml",
+  "guidesEnabled": true,
+  "documentWidth": 48.0,
+  "multitouchDisablesMouse": false,
+  "loopingEnabled": true,
+  "rootDocument": "main.caml",
+  "savesWindowFrame": false,
+  "documentHeight": 48.0,
+  "interactiveTouchEventsEnabled": false,
+  "scalesToFitInPlayer": false,
+  "documentResizesToView": false,
+  "snappingEnabled": true,
+  "loopEnd": "inf",
+  "timelineMarkers": "[(null)]"
+ },
+ "states": [
+  {
+   "type": "LKState",
+   "uid": 504,
+   "elements": [
+    {
+     "type": "LKStateSetValue",
+     "keyPath": "bounds.size.height",
+     "target": {
+      "uid": 141,
+      "name": "strike hole",
+      "path": "ringer/br1/br2/dynamic bell holder/dynamic bell/strike hole"
+     },
+     "value": 18.131
+    },
+    {
+     "type": "LKStateSetValue",
+     "keyPath": "position.y",
+     "target": {
+      "uid": 186,
+      "name": "cl2",
+      "path": "ringer/br1/br2/cl1/cl2"
+     },
+     "value": 2.2037
+    },
+    {
+     "type": "LKStateSetValue",
+     "keyPath": "hidden",
+     "target": {
+      "uid": 77,
+      "name": "dynamic bell",
+      "path": "ringer/br1/br2/dynamic bell holder/dynamic bell"
+     },
+     "value": 0
+    },
+    {
+     "type": "LKStateSetValue",
+     "keyPath": "transform.rotation.z",
+     "target": {
+      "uid": 60,
+      "name": "br2",
+      "path": "ringer/br1/br2"
+     },
+     "value": -0.523599
+    },
+    {
+     "type": "LKStateSetValue",
+     "keyPath": "transform.rotation.z",
+     "target": {
+      "uid": 51,
+      "name": "br1",
+      "path": "ringer/br1"
+     },
+     "value": 0.523599
+    },
+    {
+     "type": "LKStateSetValue",
+     "keyPath": "position.x",
+     "target": {
+      "uid": 186,
+      "name": "cl2",
+      "path": "ringer/br1/br2/cl1/cl2"
+     },
+     "value": 17.9
+    },
+    {
+     "type": "LKStateSetValue",
+     "keyPath": "position.x",
+     "target": {
+      "uid": 178,
+      "name": "cl1",
+      "path": "ringer/br1/br2/cl1"
+     },
+     "value": 19
+    },
+    {
+     "type": "LKStateSetValue",
+     "keyPath": "opacity",
+     "target": {
+      "uid": 141,
+      "name": "strike hole",
+      "path": "ringer/br1/br2/dynamic bell holder/dynamic bell/strike hole"
+     },
+     "value": 1
+    },
+    {
+     "type": "LKStateSetValue",
+     "keyPath": "backgroundColor",
+     "target": {
+      "uid": 167,
+      "name": "strike",
+      "path": "ringer/br1/br2/strike"
+     },
+     "value": {
+      "r": 1.0,
+      "g": 0.3765,
+      "b": 0.3922,
+      "a": 1.0,
+      "hex": "#FF6064",
+      "rgba255": [
+       255,
+       96,
+       100,
+       255
+      ]
+     }
+    },
+    {
+     "type": "LKStateSetValue",
+     "keyPath": "position.x",
+     "target": {
+      "uid": 167,
+      "name": "strike",
+      "path": "ringer/br1/br2/strike"
+     },
+     "value": 11.8
+    },
+    {
+     "type": "LKStateSetValue",
+     "keyPath": "position.y",
+     "target": {
+      "uid": 167,
+      "name": "strike",
+      "path": "ringer/br1/br2/strike"
+     },
+     "value": 36.7
+    },
+    {
+     "type": "LKStateSetValue",
+     "keyPath": "bounds.size.width",
+     "target": {
+      "uid": 167,
+      "name": "strike",
+      "path": "ringer/br1/br2/strike"
+     },
+     "value": 2.07001
+    },
+    {
+     "type": "LKStateSetValue",
+     "keyPath": "hidden",
+     "target": {
+      "uid": 292,
+      "name": "static unmuted bell new",
+      "path": "ringer/br1/br2/static unmuted bell new"
+     },
+     "value": 1
+    },
+    {
+     "type": "LKStateSetValue",
+     "keyPath": "bounds.size.height",
+     "target": {
+      "uid": 167,
+      "name": "strike",
+      "path": "ringer/br1/br2/strike"
+     },
+     "value": 34.8
+    },
+    {
+     "type": "LKStateSetValue",
+     "keyPath": "fillColor",
+     "target": {
+      "uid": 226,
+      "name": "static muted bell new",
+      "path": "ringer/br1/br2/static muted bell new"
+     },
+     "value": {
+      "r": 0.9961,
+      "g": 0.3765,
+      "b": 0.3922,
+      "a": 1.0,
+      "hex": "#FE6064",
+      "rgba255": [
+       254,
+       96,
+       100,
+       255
+      ]
+     }
+    },
+    {
+     "type": "LKStateSetValue",
+     "keyPath": "opacity",
+     "target": {
+      "uid": 167,
+      "name": "strike",
+      "path": "ringer/br1/br2/strike"
+     },
+     "value": 0.5
+    },
+    {
+     "type": "LKStateSetValue",
+     "keyPath": "fillColor",
+     "target": {
+      "uid": 85,
+      "name": "unmuted bell new",
+      "path": "ringer/br1/br2/dynamic bell holder/dynamic bell/unmuted bell new"
+     },
+     "value": {
+      "r": 0.9961,
+      "g": 0.3765,
+      "b": 0.3922,
+      "a": 1.0,
+      "hex": "#FE6064",
+      "rgba255": [
+       254,
+       96,
+       100,
+       255
+      ]
+     }
+    },
+    {
+     "type": "LKStateSetValue",
+     "keyPath": "fillColor",
+     "target": {
+      "uid": 202,
+      "name": "clanger vector new",
+      "path": "ringer/br1/br2/cl1/cl2/clanger/clanger vector new"
+     },
+     "value": {
+      "r": 0.9961,
+      "g": 0.3765,
+      "b": 0.3922,
+      "a": 1.0,
+      "hex": "#FE6064",
+      "rgba255": [
+       254,
+       96,
+       100,
+       255
+      ]
+     }
+    }
+   ],
+   "name": "silent",
+   "owner": "ringer"
+  },
+  {
+   "type": "LKState",
+   "uid": 552,
+   "elements": [
+    {
+     "type": "LKStateSetValue",
+     "keyPath": "fillColor",
+     "target": {
+      "uid": 202,
+      "name": "clanger vector new",
+      "path": "ringer/br1/br2/cl1/cl2/clanger/clanger vector new"
+     },
+     "value": {
+      "r": 1.0,
+      "g": 1.0,
+      "b": 1.0,
+      "a": 1.0,
+      "hex": "#FFFFFF",
+      "rgba255": [
+       255,
+       255,
+       255,
+       255
+      ]
+     }
+    },
+    {
+     "type": "LKStateSetValue",
+     "keyPath": "fillColor",
+     "target": {
+      "uid": 85,
+      "name": "unmuted bell new",
+      "path": "ringer/br1/br2/dynamic bell holder/dynamic bell/unmuted bell new"
+     },
+     "value": {
+      "r": 1.0,
+      "g": 1.0,
+      "b": 1.0,
+      "a": 1.0,
+      "hex": "#FFFFFF",
+      "rgba255": [
+       255,
+       255,
+       255,
+       255
+      ]
+     }
+    },
+    {
+     "type": "LKStateSetValue",
+     "keyPath": "hidden",
+     "target": {
+      "uid": 292,
+      "name": "static unmuted bell new",
+      "path": "ringer/br1/br2/static unmuted bell new"
+     },
+     "value": 0
+    }
+   ],
+   "name": "ringer",
+   "owner": "ringer"
+  }
+ ],
+ "stateTransitions": [
+  {
+   "type": "LKStateTransition",
+   "uid": 561,
+   "elements": [
+    {
+     "type": "LKStateTransitionElement",
+     "target": {
+      "uid": 167,
+      "name": "strike",
+      "path": "ringer/br1/br2/strike"
+     },
+     "key": "bounds.size.height",
+     "animation": {
+      "type": "CASpringAnimation",
+      "uid": 564,
+      "damping": 39.0,
+      "duration": 1.0,
+      "fillMode": "backwards",
+      "keyPath": "bounds.size.height",
+      "mass": 2.0,
+      "stiffness": 400.0,
+      "derived": {
+       "omega0": 14.14214,
+       "dampingRatio": 0.68943,
+       "criticalDamping": 56.56854,
+       "dampingRatioNote": "1=critically damped, <1 underdamped, >1 overdamped"
+      }
+     }
+    },
+    {
+     "type": "LKStateTransitionElement",
+     "target": {
+      "uid": 167,
+      "name": "strike",
+      "path": "ringer/br1/br2/strike"
+     },
+     "key": "opacity",
+     "animation": {
+      "type": "CABasicAnimation",
+      "uid": 582,
+      "beginTime": 0.0,
+      "duration": 0.0460093,
+      "fillMode": "backwards",
+      "keyPath": "opacity",
+      "timingFunction": {
+       "type": "CAMediaTimingFunction",
+       "c1x": 0.25,
+       "c1y": 0.10000000149011612,
+       "c2x": 0.25,
+       "c2y": 1.0
+      }
+     }
+    },
+    {
+     "type": "LKStateTransitionElement",
+     "target": {
+      "uid": 141,
+      "name": "strike hole",
+      "path": "ringer/br1/br2/dynamic bell holder/dynamic bell/strike hole"
+     },
+     "key": "bounds.size.height",
+     "animation": {
+      "type": "CASpringAnimation",
+      "uid": 591,
+      "damping": 39.0,
+      "duration": 1.0,
+      "fillMode": "backwards",
+      "keyPath": "bounds.size.height",
+      "mass": 2.0,
+      "stiffness": 400.0,
+      "derived": {
+       "omega0": 14.14214,
+       "dampingRatio": 0.68943,
+       "criticalDamping": 56.56854,
+       "dampingRatioNote": "1=critically damped, <1 underdamped, >1 overdamped"
+      }
+     }
+    },
+    {
+     "type": "LKStateTransitionElement",
+     "target": {
+      "uid": 186,
+      "name": "cl2",
+      "path": "ringer/br1/br2/cl1/cl2"
+     },
+     "key": "position.x",
+     "animation": {
+      "type": "CASpringAnimation",
+      "uid": 596,
+      "beginTime": 0.0,
+      "damping": 15.0,
+      "duration": 3.0,
+      "fillMode": "backwards",
+      "keyPath": "position.x",
+      "mass": 1.25,
+      "stiffness": 300.0,
+      "derived": {
+       "omega0": 15.49193,
+       "dampingRatio": 0.3873,
+       "criticalDamping": 38.72983,
+       "dampingRatioNote": "1=critically damped, <1 underdamped, >1 overdamped"
+      }
+     }
+    },
+    {
+     "type": "LKStateTransitionElement",
+     "target": {
+      "uid": 178,
+      "name": "cl1",
+      "path": "ringer/br1/br2/cl1"
+     },
+     "key": "position.x",
+     "animation": {
+      "type": "CASpringAnimation",
+      "uid": 603,
+      "beginTime": 0.0125,
+      "damping": 25.0,
+      "duration": 3.0,
+      "fillMode": "backwards",
+      "keyPath": "position.x",
+      "mass": 2.0,
+      "stiffness": 300.0,
+      "derived": {
+       "omega0": 12.24745,
+       "dampingRatio": 0.51031,
+       "criticalDamping": 48.98979,
+       "dampingRatioNote": "1=critically damped, <1 underdamped, >1 overdamped"
+      }
+     }
+    },
+    {
+     "type": "LKStateTransitionElement",
+     "target": {
+      "uid": 51,
+      "name": "br1",
+      "path": "ringer/br1"
+     },
+     "key": "transform.rotation.z",
+     "animation": {
+      "type": "CASpringAnimation",
+      "uid": 608,
+      "beginTime": 0.0,
+      "damping": 25.0,
+      "duration": 3.0,
+      "fillMode": "backwards",
+      "keyPath": "transform.rotation.z",
+      "mass": 1.25,
+      "stiffness": 300.0,
+      "derived": {
+       "omega0": 15.49193,
+       "dampingRatio": 0.6455,
+       "criticalDamping": 38.72983,
+       "dampingRatioNote": "1=critically damped, <1 underdamped, >1 overdamped"
+      }
+     }
+    },
+    {
+     "type": "LKStateTransitionElement",
+     "target": {
+      "uid": 60,
+      "name": "br2",
+      "path": "ringer/br1/br2"
+     },
+     "key": "transform.rotation.z",
+     "animation": {
+      "type": "CASpringAnimation",
+      "uid": 614,
+      "beginTime": 0.04750000000000001,
+      "damping": 25.0,
+      "duration": 3.0,
+      "fillMode": "backwards",
+      "keyPath": "transform.rotation.z",
+      "mass": 2.0,
+      "stiffness": 300.0,
+      "derived": {
+       "omega0": 12.24745,
+       "dampingRatio": 0.51031,
+       "criticalDamping": 48.98979,
+       "dampingRatioNote": "1=critically damped, <1 underdamped, >1 overdamped"
+      }
+     }
+    },
+    {
+     "type": "LKStateTransitionElement",
+     "target": {
+      "uid": 186,
+      "name": "cl2",
+      "path": "ringer/br1/br2/cl1/cl2"
+     },
+     "key": "position.y",
+     "animation": {
+      "type": "CABasicAnimation",
+      "uid": 620,
+      "duration": 0.25,
+      "fillMode": "backwards",
+      "keyPath": "position.y",
+      "timingFunction": {
+       "type": "CAMediaTimingFunction",
+       "c1x": 0.25,
+       "c1y": 0.10000000149011612,
+       "c2x": 0.25,
+       "c2y": 1.0
+      }
+     }
+    },
+    {
+     "type": "LKStateTransitionElement",
+     "target": {
+      "uid": 77,
+      "name": "dynamic bell",
+      "path": "ringer/br1/br2/dynamic bell holder/dynamic bell"
+     },
+     "key": "hidden",
+     "animation": {
+      "type": "CABasicAnimation",
+      "uid": 626,
+      "duration": 0.0,
+      "fillMode": "backwards",
+      "keyPath": "hidden",
+      "timingFunction": {
+       "type": "CAMediaTimingFunction",
+       "c1x": 0.25,
+       "c1y": 0.10000000149011612,
+       "c2x": 0.25,
+       "c2y": 1.0
+      }
+     }
+    },
+    {
+     "type": "LKStateTransitionElement",
+     "target": {
+      "uid": 141,
+      "name": "strike hole",
+      "path": "ringer/br1/br2/dynamic bell holder/dynamic bell/strike hole"
+     },
+     "key": "opacity",
+     "animation": {
+      "type": "CABasicAnimation",
+      "uid": 629,
+      "duration": 0.0,
+      "fillMode": "backwards",
+      "keyPath": "opacity",
+      "timingFunction": {
+       "type": "CAMediaTimingFunction",
+       "c1x": 0.25,
+       "c1y": 0.10000000149011612,
+       "c2x": 0.25,
+       "c2y": 1.0
+      }
+     }
+    },
+    {
+     "type": "LKStateTransitionElement",
+     "target": {
+      "uid": 292,
+      "name": "static unmuted bell new",
+      "path": "ringer/br1/br2/static unmuted bell new"
+     },
+     "key": "hidden",
+     "animation": {
+      "type": "CABasicAnimation",
+      "uid": 632,
+      "duration": 0.0,
+      "fillMode": "backwards",
+      "keyPath": "hidden",
+      "timingFunction": {
+       "type": "CAMediaTimingFunction",
+       "c1x": 0.25,
+       "c1y": 0.10000000149011612,
+       "c2x": 0.25,
+       "c2y": 1.0
+      }
+     }
+    },
+    {
+     "type": "LKStateTransitionElement",
+     "target": {
+      "uid": 85,
+      "name": "unmuted bell new",
+      "path": "ringer/br1/br2/dynamic bell holder/dynamic bell/unmuted bell new"
+     },
+     "key": "fillColor",
+     "animation": {
+      "type": "CABasicAnimation",
+      "uid": 635,
+      "beginTime": 0.0,
+      "duration": 0.21549700000000002,
+      "fillMode": "backwards",
+      "keyPath": "fillColor",
+      "timingFunction": {
+       "type": "CAMediaTimingFunction",
+       "c1x": 0.25,
+       "c1y": 0.10000000149011612,
+       "c2x": 0.25,
+       "c2y": 1.0
+      }
+     }
+    },
+    {
+     "type": "LKStateTransitionElement",
+     "target": {
+      "uid": 202,
+      "name": "clanger vector new",
+      "path": "ringer/br1/br2/cl1/cl2/clanger/clanger vector new"
+     },
+     "key": "fillColor",
+     "animation": {
+      "type": "CABasicAnimation",
+      "uid": 639,
+      "beginTime": 0.0,
+      "duration": 0.21549700000000002,
+      "fillMode": "backwards",
+      "keyPath": "fillColor",
+      "timingFunction": {
+       "type": "CAMediaTimingFunction",
+       "c1x": 0.25,
+       "c1y": 0.10000000149011612,
+       "c2x": 0.25,
+       "c2y": 1.0
+      }
+     }
+    }
+   ],
+   "fromState": "ringer",
+   "toState": "silent",
+   "owner": "ringer"
+  },
+  {
+   "type": "LKStateTransition",
+   "uid": 643,
+   "elements": [
+    {
+     "type": "LKStateTransitionElement",
+     "target": {
+      "uid": 167,
+      "name": "strike",
+      "path": "ringer/br1/br2/strike"
+     },
+     "key": "bounds.size.height",
+     "animation": {
+      "type": "CABasicAnimation",
+      "uid": 646,
+      "duration": 0.25,
+      "fillMode": "backwards",
+      "keyPath": "bounds.size.height",
+      "timingFunction": {
+       "type": "CAMediaTimingFunction",
+       "c1x": 0.25,
+       "c1y": 0.10000000149011612,
+       "c2x": 0.25,
+       "c2y": 1.0
+      }
+     }
+    },
+    {
+     "type": "LKStateTransitionElement",
+     "target": {
+      "uid": 167,
+      "name": "strike",
+      "path": "ringer/br1/br2/strike"
+     },
+     "key": "opacity",
+     "animation": {
+      "type": "CABasicAnimation",
+      "uid": 652,
+      "duration": 0.25,
+      "fillMode": "backwards",
+      "keyPath": "opacity",
+      "timingFunction": {
+       "type": "CAMediaTimingFunction",
+       "c1x": 0.25,
+       "c1y": 0.10000000149011612,
+       "c2x": 0.25,
+       "c2y": 1.0
+      }
+     }
+    },
+    {
+     "type": "LKStateTransitionElement",
+     "target": {
+      "uid": 141,
+      "name": "strike hole",
+      "path": "ringer/br1/br2/dynamic bell holder/dynamic bell/strike hole"
+     },
+     "key": "bounds.size.height",
+     "animation": {
+      "type": "CABasicAnimation",
+      "uid": 656,
+      "duration": 0.25,
+      "fillMode": "backwards",
+      "keyPath": "bounds.size.height",
+      "timingFunction": {
+       "type": "CAMediaTimingFunction",
+       "c1x": 0.25,
+       "c1y": 0.10000000149011612,
+       "c2x": 0.25,
+       "c2y": 1.0
+      }
+     }
+    },
+    {
+     "type": "LKStateTransitionElement",
+     "target": {
+      "uid": 51,
+      "name": "br1",
+      "path": "ringer/br1"
+     },
+     "key": "transform.rotation.z",
+     "animation": {
+      "type": "CASpringAnimation",
+      "uid": 662,
+      "beginTime": 0.0,
+      "damping": 400.0,
+      "duration": 3.0,
+      "fillMode": "backwards",
+      "keyPath": "transform.rotation.z",
+      "mass": 2.0,
+      "stiffness": 300.0,
+      "derived": {
+       "omega0": 12.24745,
+       "dampingRatio": 8.16497,
+       "criticalDamping": 48.98979,
+       "dampingRatioNote": "1=critically damped, <1 underdamped, >1 overdamped"
+      }
+     }
+    },
+    {
+     "type": "LKStateTransitionElement",
+     "target": {
+      "uid": 60,
+      "name": "br2",
+      "path": "ringer/br1/br2"
+     },
+     "key": "transform.rotation.z",
+     "animation": {
+      "type": "CASpringAnimation",
+      "uid": 667,
+      "beginTime": 0.15500000000000003,
+      "damping": 8.0,
+      "duration": 3.0,
+      "fillMode": "backwards",
+      "keyPath": "transform.rotation.z",
+      "mass": 1.0,
+      "stiffness": 800.0,
+      "derived": {
+       "omega0": 28.28427,
+       "dampingRatio": 0.14142,
+       "criticalDamping": 56.56854,
+       "dampingRatioNote": "1=critically damped, <1 underdamped, >1 overdamped"
+      }
+     }
+    },
+    {
+     "type": "LKStateTransitionElement",
+     "target": {
+      "uid": 186,
+      "name": "cl2",
+      "path": "ringer/br1/br2/cl1/cl2"
+     },
+     "key": "position.y",
+     "animation": {
+      "type": "CABasicAnimation",
+      "uid": 675,
+      "duration": 0.25,
+      "fillMode": "backwards",
+      "keyPath": "position.y",
+      "timingFunction": {
+       "type": "CAMediaTimingFunction",
+       "c1x": 0.25,
+       "c1y": 0.10000000149011612,
+       "c2x": 0.25,
+       "c2y": 1.0
+      }
+     }
+    },
+    {
+     "type": "LKStateTransitionElement",
+     "target": {
+      "uid": 186,
+      "name": "cl2",
+      "path": "ringer/br1/br2/cl1/cl2"
+     },
+     "key": "position.x",
+     "animation": {
+      "type": "CASpringAnimation",
+      "uid": 681,
+      "beginTime": 0.195,
+      "damping": 8.0,
+      "duration": 3.0,
+      "fillMode": "backwards",
+      "keyPath": "position.x",
+      "mass": 1.0,
+      "stiffness": 800.0,
+      "derived": {
+       "omega0": 28.28427,
+       "dampingRatio": 0.14142,
+       "criticalDamping": 56.56854,
+       "dampingRatioNote": "1=critically damped, <1 underdamped, >1 overdamped"
+      }
+     }
+    },
+    {
+     "type": "LKStateTransitionElement",
+     "target": {
+      "uid": 178,
+      "name": "cl1",
+      "path": "ringer/br1/br2/cl1"
+     },
+     "key": "position.x",
+     "animation": {
+      "type": "CASpringAnimation",
+      "uid": 685,
+      "beginTime": 0.0,
+      "damping": 5.0,
+      "duration": 3.0,
+      "fillMode": "backwards",
+      "keyPath": "position.x",
+      "mass": 1.6,
+      "stiffness": 800.0,
+      "derived": {
+       "omega0": 22.36068,
+       "dampingRatio": 0.06988,
+       "criticalDamping": 71.55418,
+       "dampingRatioNote": "1=critically damped, <1 underdamped, >1 overdamped"
+      }
+     }
+    },
+    {
+     "type": "LKStateTransitionElement",
+     "target": {
+      "uid": 77,
+      "name": "dynamic bell",
+      "path": "ringer/br1/br2/dynamic bell holder/dynamic bell"
+     },
+     "key": "hidden",
+     "animation": {
+      "type": "CABasicAnimation",
+      "uid": 690,
+      "beginTime": 0.452415,
+      "duration": 0.1232,
+      "fillMode": "backwards",
+      "keyPath": "hidden",
+      "timingFunction": {
+       "type": "CAMediaTimingFunction",
+       "c1x": 0.25,
+       "c1y": 0.10000000149011612,
+       "c2x": 0.25,
+       "c2y": 1.0
+      }
+     }
+    },
+    {
+     "type": "LKStateTransitionElement",
+     "target": {
+      "uid": 141,
+      "name": "strike hole",
+      "path": "ringer/br1/br2/dynamic bell holder/dynamic bell/strike hole"
+     },
+     "key": "opacity",
+     "animation": {
+      "type": "CABasicAnimation",
+      "uid": 695,
+      "beginTime": 0.580372,
+      "duration": 0.25,
+      "fillMode": "backwards",
+      "keyPath": "opacity",
+      "timingFunction": {
+       "type": "CAMediaTimingFunction",
+       "c1x": 0.25,
+       "c1y": 0.10000000149011612,
+       "c2x": 0.25,
+       "c2y": 1.0
+      }
+     }
+    },
+    {
+     "type": "LKStateTransitionElement",
+     "target": {
+      "uid": 202,
+      "name": "clanger vector new",
+      "path": "ringer/br1/br2/cl1/cl2/clanger/clanger vector new"
+     },
+     "key": "fillColor",
+     "animation": {
+      "type": "CABasicAnimation",
+      "uid": 700,
+      "beginTime": 0.0,
+      "duration": 0.21549700000000002,
+      "fillMode": "backwards",
+      "keyPath": "fillColor",
+      "timingFunction": {
+       "type": "CAMediaTimingFunction",
+       "c1x": 0.25,
+       "c1y": 0.10000000149011612,
+       "c2x": 0.25,
+       "c2y": 1.0
+      }
+     }
+    },
+    {
+     "type": "LKStateTransitionElement",
+     "target": {
+      "uid": 292,
+      "name": "static unmuted bell new",
+      "path": "ringer/br1/br2/static unmuted bell new"
+     },
+     "key": "hidden",
+     "animation": {
+      "type": "CABasicAnimation",
+      "uid": 704,
+      "beginTime": 0.452415,
+      "duration": 0.1232,
+      "fillMode": "backwards",
+      "keyPath": "hidden",
+      "timingFunction": {
+       "type": "CAMediaTimingFunction",
+       "c1x": 0.25,
+       "c1y": 0.10000000149011612,
+       "c2x": 0.25,
+       "c2y": 1.0
+      }
+     }
+    },
+    {
+     "type": "LKStateTransitionElement",
+     "target": {
+      "uid": 85,
+      "name": "unmuted bell new",
+      "path": "ringer/br1/br2/dynamic bell holder/dynamic bell/unmuted bell new"
+     },
+     "key": "fillColor",
+     "animation": {
+      "type": "CABasicAnimation",
+      "uid": 709,
+      "beginTime": 0.0,
+      "duration": 0.21549700000000002,
+      "fillMode": "backwards",
+      "keyPath": "fillColor",
+      "timingFunction": {
+       "type": "CAMediaTimingFunction",
+       "c1x": 0.25,
+       "c1y": 0.10000000149011612,
+       "c2x": 0.25,
+       "c2y": 1.0
+      }
+     }
+    },
+    {
+     "type": "LKStateTransitionElement",
+     "target": {
+      "uid": 202,
+      "name": "clanger vector new",
+      "path": "ringer/br1/br2/cl1/cl2/clanger/clanger vector new"
+     },
+     "key": "fillColor",
+     "animation": {
+      "type": "CABasicAnimation",
+      "uid": 713,
+      "beginTime": 0.0,
+      "duration": 0.21549700000000002,
+      "fillMode": "backwards",
+      "keyPath": "fillColor",
+      "timingFunction": {
+       "type": "CAMediaTimingFunction",
+       "c1x": 0.25,
+       "c1y": 0.10000000149011612,
+       "c2x": 0.25,
+       "c2y": 1.0
+      }
+     }
+    }
+   ],
+   "fromState": "silent",
+   "toState": "ringer",
+   "owner": "ringer"
+  },
+  {
+   "type": "LKStateTransition",
+   "uid": 716,
+   "elements": [
+    {
+     "type": "LKStateTransitionElement",
+     "target": {
+      "uid": 85,
+      "name": "unmuted bell new",
+      "path": "ringer/br1/br2/dynamic bell holder/dynamic bell/unmuted bell new"
+     },
+     "key": "fillColor",
+     "animation": {
+      "type": "CASpringAnimation",
+      "uid": 720,
+      "damping": 50.0,
+      "duration": 0.8,
+      "fillMode": "backwards",
+      "keyPath": "fillColor",
+      "mass": 2.0,
+      "mica_autorecalculatesDuration": true,
+      "stiffness": 300.0,
+      "velocity": 0.0,
+      "derived": {
+       "omega0": 12.24745,
+       "dampingRatio": 1.02062,
+       "criticalDamping": 48.98979,
+       "dampingRatioNote": "1=critically damped, <1 underdamped, >1 overdamped"
+      }
+     }
+    },
+    {
+     "type": "LKStateTransitionElement",
+     "target": {
+      "uid": 202,
+      "name": "clanger vector new",
+      "path": "ringer/br1/br2/cl1/cl2/clanger/clanger vector new"
+     },
+     "key": "fillColor",
+     "animation": {
+      "type": "CASpringAnimation",
+      "uid": 727,
+      "damping": 50.0,
+      "duration": 0.8,
+      "fillMode": "backwards",
+      "keyPath": "fillColor",
+      "mass": 2.0,
+      "mica_autorecalculatesDuration": true,
+      "stiffness": 300.0,
+      "velocity": 0.0,
+      "derived": {
+       "omega0": 12.24745,
+       "dampingRatio": 1.02062,
+       "criticalDamping": 48.98979,
+       "dampingRatioNote": "1=critically damped, <1 underdamped, >1 overdamped"
+      }
+     }
+    }
+   ],
+   "fromState": "*",
+   "toState": "silent",
+   "owner": "ringer"
+  },
+  {
+   "type": "LKStateTransition",
+   "uid": 730,
+   "elements": [
+    {
+     "type": "LKStateTransitionElement",
+     "target": {
+      "uid": 85,
+      "name": "unmuted bell new",
+      "path": "ringer/br1/br2/dynamic bell holder/dynamic bell/unmuted bell new"
+     },
+     "key": "fillColor",
+     "animation": {
+      "type": "CABasicAnimation",
+      "uid": 733,
+      "beginTime": 0.0,
+      "duration": 0.21549700000000002,
+      "fillMode": "backwards",
+      "keyPath": "fillColor",
+      "timingFunction": {
+       "type": "CAMediaTimingFunction",
+       "c1x": 0.25,
+       "c1y": 0.10000000149011612,
+       "c2x": 0.25,
+       "c2y": 1.0
+      }
+     }
+    },
+    {
+     "type": "LKStateTransitionElement",
+     "target": {
+      "uid": 202,
+      "name": "clanger vector new",
+      "path": "ringer/br1/br2/cl1/cl2/clanger/clanger vector new"
+     },
+     "key": "fillColor",
+     "animation": {
+      "type": "CABasicAnimation",
+      "uid": 737,
+      "beginTime": 0.0,
+      "duration": 0.21549700000000002,
+      "fillMode": "backwards",
+      "keyPath": "fillColor",
+      "timingFunction": {
+       "type": "CAMediaTimingFunction",
+       "c1x": 0.25,
+       "c1y": 0.10000000149011612,
+       "c2x": 0.25,
+       "c2y": 1.0
+      }
+     }
+    }
+   ],
+   "fromState": "silent",
+   "toState": "*",
+   "owner": "ringer"
+  }
+ ],
+ "summary": {
+  "documentWidth": 48.0,
+  "documentHeight": 48.0,
+  "layers": [
+   {
+    "depth": 0,
+    "path": "ringer",
+    "uid": 36,
+    "class": "CALayer",
+    "name": "ringer",
+    "bounds": {
+     "type": "CGRect",
+     "x": 0.0,
+     "y": 0.0,
+     "width": 48.0,
+     "height": 48.0
+    },
+    "position": {
+     "type": "CGPoint",
+     "x": 24.0,
+     "y": 24.0
+    },
+    "_frame": {
+     "x": 0.0,
+     "y": 0.0,
+     "width": 48.0,
+     "height": 48.0
+    },
+    "cornerCurve": "circular",
+    "backgroundColor": {
+     "r": 0.9797,
+     "g": 0.06809,
+     "b": 0.3118,
+     "a": 0.0,
+     "hex": "#FA1150",
+     "rgba255": [
+      250,
+      17,
+      80,
+      0
+     ]
+    },
+    "hidden": false,
+    "allowsGroupOpacity": true,
+    "contentsFormat": "RGBA8"
+   },
+   {
+    "depth": 1,
+    "path": "ringer/br1",
+    "uid": 51,
+    "class": "CATransformLayer",
+    "name": "br1",
+    "bounds": {
+     "type": "CGRect",
+     "x": 0.0,
+     "y": 0.0,
+     "width": 48.0,
+     "height": 48.0
+    },
+    "position": {
+     "type": "CGPoint",
+     "x": 24.0,
+     "y": 38.70000076293945
+    },
+    "_frame": {
+     "x": 0.0,
+     "y": 0.7,
+     "width": 48.0,
+     "height": 48.0
+    },
+    "anchorPoint": {
+     "type": "CGPoint",
+     "x": 0.5,
+     "y": 0.7916666865348816
+    },
+    "cornerCurve": "circular",
+    "transform": {
+     "type": "CATransform3D",
+     "m11": 1.0499999523162842,
+     "m12": 0.0,
+     "m13": 0.0,
+     "m14": 0.0,
+     "m21": -7.848511336307291e-18,
+     "m22": 1.0499999523162842,
+     "m23": 0.0,
+     "m24": 0.0,
+     "m31": 0.0,
+     "m32": 0.0,
+     "m33": 1.0,
+     "m34": 0.0,
+     "m41": 0.0,
+     "m42": 0.0,
+     "m43": 0.0,
+     "m44": 1.0
+    },
+    "allowsGroupOpacity": true,
+    "contentsFormat": "RGBA8"
+   },
+   {
+    "depth": 2,
+    "path": "ringer/br1/br2",
+    "uid": 60,
+    "class": "CATransformLayer",
+    "name": "br2",
+    "bounds": {
+     "type": "CGRect",
+     "x": 0.0,
+     "y": 0.0,
+     "width": 48.0,
+     "height": 48.0
+    },
+    "position": {
+     "type": "CGPoint",
+     "x": 24.0,
+     "y": 38.0
+    },
+    "_frame": {
+     "x": 0.0,
+     "y": -0.0,
+     "width": 48.0,
+     "height": 48.0
+    },
+    "anchorPoint": {
+     "type": "CGPoint",
+     "x": 0.5,
+     "y": 0.7916666865348816
+    },
+    "cornerCurve": "circular",
+    "hidden": false,
+    "transform": {
+     "type": "CATransform3D",
+     "m11": 1.0,
+     "m12": 0.0,
+     "m13": 0.0,
+     "m14": 0.0,
+     "m21": -3.4274528534106752e-18,
+     "m22": 1.0,
+     "m23": 0.0,
+     "m24": 0.0,
+     "m31": 0.0,
+     "m32": 0.0,
+     "m33": 1.0,
+     "m34": 0.0,
+     "m41": 0.0,
+     "m42": 0.0,
+     "m43": 0.0,
+     "m44": 1.0
+    },
+    "allowsGroupOpacity": true,
+    "contentsFormat": "RGBA8"
+   },
+   {
+    "depth": 3,
+    "path": "ringer/br1/br2/dynamic bell holder",
+    "uid": 69,
+    "class": "CATransformLayer",
+    "name": "dynamic bell holder",
+    "bounds": {
+     "type": "CGRect",
+     "x": 0.0,
+     "y": 0.0,
+     "width": 48.0,
+     "height": 48.0
+    },
+    "position": {
+     "type": "CGPoint",
+     "x": 24.0,
+     "y": 24.0
+    },
+    "_frame": {
+     "x": 0.0,
+     "y": 0.0,
+     "width": 48.0,
+     "height": 48.0
+    },
+    "cornerCurve": "circular",
+    "hidden": false,
+    "allowsGroupOpacity": true,
+    "contentsFormat": "RGBA8"
+   },
+   {
+    "depth": 4,
+    "path": "ringer/br1/br2/dynamic bell holder/dynamic bell",
+    "uid": 77,
+    "class": "CALayer",
+    "name": "dynamic bell",
+    "bounds": {
+     "type": "CGRect",
+     "x": 0.0,
+     "y": 0.0,
+     "width": 48.0,
+     "height": 48.0
+    },
+    "position": {
+     "type": "CGPoint",
+     "x": 24.0,
+     "y": 24.0
+    },
+    "_frame": {
+     "x": 0.0,
+     "y": 0.0,
+     "width": 48.0,
+     "height": 48.0
+    },
+    "cornerCurve": "circular",
+    "hidden": true,
+    "allowsGroupOpacity": true,
+    "contentsFormat": "RGBA8"
+   },
+   {
+    "depth": 5,
+    "path": "ringer/br1/br2/dynamic bell holder/dynamic bell/unmuted bell new",
+    "uid": 85,
+    "class": "CAShapeLayer",
+    "name": "unmuted bell new",
+    "bounds": {
+     "type": "CGRect",
+     "x": 0.0,
+     "y": 0.0,
+     "width": 81.4351806640625,
+     "height": 73.3369140625
+    },
+    "position": {
+     "type": "CGPoint",
+     "x": 23.700000762939453,
+     "y": 27.0
+    },
+    "_frame": {
+     "x": -17.0176,
+     "y": -9.6685,
+     "width": 81.4351806640625,
+     "height": 73.3369140625
+    },
+    "cornerCurve": "circular",
+    "transform": {
+     "type": "CATransform3D",
+     "m11": 0.30000001192092896,
+     "m12": 0.0,
+     "m13": 0.0,
+     "m14": 0.0,
+     "m21": 0.0,
+     "m22": 0.30000001192092896,
+     "m23": 0.0,
+     "m24": 0.0,
+     "m31": 0.0,
+     "m32": 0.0,
+     "m33": 1.0,
+     "m34": 0.0,
+     "m41": 0.0,
+     "m42": 0.0,
+     "m43": 0.0,
+     "m44": 1.0
+    },
+    "allowsGroupOpacity": true,
+    "contentsFormat": "RGBA8"
+   },
+   {
+    "depth": 5,
+    "path": "ringer/br1/br2/dynamic bell holder/dynamic bell/strike hole",
+    "uid": 141,
+    "class": "CALayer",
+    "name": "strike hole",
+    "bounds": {
+     "type": "CGRect",
+     "x": 0.0,
+     "y": -56.39630126953125,
+     "width": 2.5309906005859375,
+     "height": 2.5309998989105225
+    },
+    "position": {
+     "type": "CGPoint",
+     "x": 11.661764144897461,
+     "y": 36.79999923706055
+    },
+    "_frame": {
+     "x": 10.3963,
+     "y": 34.2689,
+     "width": 2.5309906005859375,
+     "height": 2.5309998989105225
+    },
+    "anchorPoint": {
+     "type": "CGPoint",
+     "x": 0.5,
+     "y": 1.000044584274292
+    },
+    "cornerRadius": 1.3,
+    "cornerCurve": "circular",
+    "backgroundColor": {
+     "r": 1.0,
+     "g": 1.0,
+     "b": 1.0,
+     "a": 1.0,
+     "hex": "#FFFFFF",
+     "rgba255": [
+      255,
+      255,
+      255,
+      255
+     ]
+    },
+    "opacity": 0.0,
+    "hidden": false,
+    "transform": {
+     "type": "CATransform3D",
+     "m11": 1.4057283401489258,
+     "m12": 1.4057283401489258,
+     "m13": 0.0,
+     "m14": 0.0,
+     "m21": -1.4057283401489258,
+     "m22": 1.4057283401489258,
+     "m23": 0.0,
+     "m24": 0.0,
+     "m31": 0.0,
+     "m32": 0.0,
+     "m33": 1.0,
+     "m34": 0.0,
+     "m41": 0.0,
+     "m42": 0.0,
+     "m43": 0.0,
+     "m44": 1.0
+    },
+    "allowsGroupOpacity": true,
+    "contentsFormat": "RGBA8"
+   },
+   {
+    "depth": 3,
+    "path": "ringer/br1/br2/strike",
+    "uid": 167,
+    "class": "CALayer",
+    "name": "strike",
+    "bounds": {
+     "type": "CGRect",
+     "x": 0.0,
+     "y": -3302.0,
+     "width": 2.069999933242798,
+     "height": 2.069999933242798
+    },
+    "position": {
+     "type": "CGPoint",
+     "x": 12.0,
+     "y": 36.70000076293945
+    },
+    "_frame": {
+     "x": 10.965,
+     "y": 34.63,
+     "width": 2.069999933242798,
+     "height": 2.069999933242798
+    },
+    "anchorPoint": {
+     "type": "CGPoint",
+     "x": 0.5,
+     "y": 1.0
+    },
+    "cornerRadius": 1.035,
+    "cornerCurve": "circular",
+    "backgroundColor": {
+     "r": 0.9961,
+     "g": 0.3765,
+     "b": 0.3922,
+     "a": 1.0,
+     "hex": "#FE6064",
+     "rgba255": [
+      254,
+      96,
+      100,
+      255
+     ]
+    },
+    "opacity": 0.0,
+    "hidden": false,
+    "transform": {
+     "type": "CATransform3D",
+     "m11": 0.7071067690849304,
+     "m12": 0.7071067690849304,
+     "m13": 0.0,
+     "m14": 0.0,
+     "m21": -0.7071067690849304,
+     "m22": 0.7071067690849304,
+     "m23": 0.0,
+     "m24": 0.0,
+     "m31": 0.0,
+     "m32": 0.0,
+     "m33": 1.0,
+     "m34": 0.0,
+     "m41": 0.0,
+     "m42": 0.0,
+     "m43": 0.0,
+     "m44": 1.0
+    },
+    "allowsGroupOpacity": true,
+    "contentsFormat": "RGBA8"
+   },
+   {
+    "depth": 3,
+    "path": "ringer/br1/br2/cl1",
+    "uid": 178,
+    "class": "CATransformLayer",
+    "name": "cl1",
+    "bounds": {
+     "type": "CGRect",
+     "x": 0.0,
+     "y": 0.0,
+     "width": 25.800003051757812,
+     "height": 4.4074249267578125
+    },
+    "position": {
+     "type": "CGPoint",
+     "x": 24.0,
+     "y": 12.0
+    },
+    "_frame": {
+     "x": 11.1,
+     "y": 9.7963,
+     "width": 25.800003051757812,
+     "height": 4.4074249267578125
+    },
+    "cornerCurve": "circular",
+    "allowsGroupOpacity": true,
+    "contentsFormat": "RGBA8"
+   },
+   {
+    "depth": 4,
+    "path": "ringer/br1/br2/cl1/cl2",
+    "uid": 186,
+    "class": "CATransformLayer",
+    "name": "cl2",
+    "bounds": {
+     "type": "CGRect",
+     "x": 0.0,
+     "y": 0.0,
+     "width": 25.800003051757812,
+     "height": 4.4074249267578125
+    },
+    "position": {
+     "type": "CGPoint",
+     "x": 12.899999618530273,
+     "y": 2.2037124633789062
+    },
+    "_frame": {
+     "x": -0.0,
+     "y": 0.0,
+     "width": 25.800003051757812,
+     "height": 4.4074249267578125
+    },
+    "cornerCurve": "circular",
+    "allowsGroupOpacity": true,
+    "contentsFormat": "RGBA8"
+   },
+   {
+    "depth": 5,
+    "path": "ringer/br1/br2/cl1/cl2/clanger",
+    "uid": 194,
+    "class": "CALayer",
+    "name": "clanger",
+    "bounds": {
+     "type": "CGRect",
+     "x": 0.0,
+     "y": 0.0,
+     "width": 9.121246337890625,
+     "height": 4.4074249267578125
+    },
+    "position": {
+     "type": "CGPoint",
+     "x": 12.900001525878906,
+     "y": 2.2037124633789062
+    },
+    "_frame": {
+     "x": 8.3394,
+     "y": 0.0,
+     "width": 9.121246337890625,
+     "height": 4.4074249267578125
+    },
+    "cornerCurve": "circular",
+    "allowsGroupOpacity": true,
+    "contentsFormat": "RGBA8"
+   },
+   {
+    "depth": 6,
+    "path": "ringer/br1/br2/cl1/cl2/clanger/clanger vector new",
+    "uid": 202,
+    "class": "CAShapeLayer",
+    "name": "clanger vector new",
+    "bounds": {
+     "type": "CGRect",
+     "x": 0.0,
+     "y": 0.0,
+     "width": 26.5452880859375,
+     "height": 11.41357421875
+    },
+    "position": {
+     "type": "CGPoint",
+     "x": 4.199999809265137,
+     "y": 2.5999999046325684
+    },
+    "_frame": {
+     "x": -9.0726,
+     "y": -3.1068,
+     "width": 26.5452880859375,
+     "height": 11.41357421875
+    },
+    "cornerCurve": "circular",
+    "transform": {
+     "type": "CATransform3D",
+     "m11": 0.30000001192092896,
+     "m12": 0.0,
+     "m13": 0.0,
+     "m14": 0.0,
+     "m21": 0.0,
+     "m22": 0.30000001192092896,
+     "m23": 0.0,
+     "m24": 0.0,
+     "m31": 0.0,
+     "m32": 0.0,
+     "m33": 1.0,
+     "m34": 0.0,
+     "m41": 0.0,
+     "m42": 0.0,
+     "m43": 0.0,
+     "m44": 1.0
+    },
+    "allowsGroupOpacity": true,
+    "contentsFormat": "RGBA8"
+   },
+   {
+    "depth": 3,
+    "path": "ringer/br1/br2/static muted bell new",
+    "uid": 226,
+    "class": "CAShapeLayer",
+    "name": "static muted bell new",
+    "bounds": {
+     "type": "CGRect",
+     "x": 0.0,
+     "y": 0.0,
+     "width": 84.08984375,
+     "height": 90.62109375
+    },
+    "position": {
+     "type": "CGPoint",
+     "x": 24.044921875,
+     "y": 24.310546875
+    },
+    "_frame": {
+     "x": -18.0,
+     "y": -21.0,
+     "width": 84.08984375,
+     "height": 90.62109375
+    },
+    "cornerCurve": "circular",
+    "hidden": true,
+    "transform": {
+     "type": "CATransform3D",
+     "m11": 0.30000001192092896,
+     "m12": 0.0,
+     "m13": 0.0,
+     "m14": 0.0,
+     "m21": 0.0,
+     "m22": 0.30000001192092896,
+     "m23": 0.0,
+     "m24": 0.0,
+     "m31": 0.0,
+     "m32": 0.0,
+     "m33": 1.0,
+     "m34": 0.0,
+     "m41": 0.0,
+     "m42": 0.0,
+     "m43": 0.0,
+     "m44": 1.0
+    },
+    "allowsGroupOpacity": true,
+    "contentsFormat": "RGBA8"
+   },
+   {
+    "depth": 3,
+    "path": "ringer/br1/br2/static unmuted bell new",
+    "uid": 292,
+    "class": "CAShapeLayer",
+    "name": "static unmuted bell new",
+    "bounds": {
+     "type": "CGRect",
+     "x": 0.0,
+     "y": 0.0,
+     "width": 81.4351806640625,
+     "height": 73.3369140625
+    },
+    "position": {
+     "type": "CGPoint",
+     "x": 23.700000762939453,
+     "y": 27.0
+    },
+    "_frame": {
+     "x": -17.0176,
+     "y": -9.6685,
+     "width": 81.4351806640625,
+     "height": 73.3369140625
+    },
+    "cornerCurve": "circular",
+    "hidden": false,
+    "transform": {
+     "type": "CATransform3D",
+     "m11": 0.30000001192092896,
+     "m12": 0.0,
+     "m13": 0.0,
+     "m14": 0.0,
+     "m21": 0.0,
+     "m22": 0.30000001192092896,
+     "m23": 0.0,
+     "m24": 0.0,
+     "m31": 0.0,
+     "m32": 0.0,
+     "m33": 1.0,
+     "m34": 0.0,
+     "m41": 0.0,
+     "m42": 0.0,
+     "m43": 0.0,
+     "m44": 1.0
+    },
+    "allowsGroupOpacity": true,
+    "contentsFormat": "RGBA8"
+   },
+   {
+    "depth": 3,
+    "path": "ringer/br1/br2/static muted bell new2",
+    "uid": 333,
+    "class": "CAShapeLayer",
+    "name": "static muted bell new2",
+    "bounds": {
+     "type": "CGRect",
+     "x": 0.0,
+     "y": 0.0,
+     "width": 30.444900512695312,
+     "height": 33.40412139892578
+    },
+    "position": {
+     "type": "CGPoint",
+     "x": 23.600000381469727,
+     "y": 38.012001037597656
+    },
+    "_frame": {
+     "x": 8.3776,
+     "y": 4.6079,
+     "width": 30.444900512695312,
+     "height": 33.40412139892578
+    },
+    "anchorPoint": {
+     "type": "CGPoint",
+     "x": 0.5,
+     "y": 1.0
+    },
+    "cornerCurve": "circular",
+    "hidden": true,
+    "transform": {
+     "type": "CATransform3D",
+     "m11": 0.7960000038146973,
+     "m12": 0.0,
+     "m13": 0.0,
+     "m14": 0.0,
+     "m21": 0.0,
+     "m22": 0.8180000185966492,
+     "m23": 0.0,
+     "m24": 0.0,
+     "m31": 0.0,
+     "m32": 0.0,
+     "m33": 1.0,
+     "m34": 0.0,
+     "m41": 0.0,
+     "m42": 0.0,
+     "m43": 0.0,
+     "m44": 1.0
+    },
+    "allowsGroupOpacity": true,
+    "contentsFormat": "RGBA8"
+   },
+   {
+    "depth": 1,
+    "path": "ringer/REF",
+    "uid": 377,
+    "class": "CALayer",
+    "name": "REF",
+    "bounds": {
+     "type": "CGRect",
+     "x": 0.0,
+     "y": 0.0,
+     "width": 48.0,
+     "height": 48.0
+    },
+    "position": {
+     "type": "CGPoint",
+     "x": 24.0,
+     "y": 24.0
+    },
+    "_frame": {
+     "x": 0.0,
+     "y": 0.0,
+     "width": 48.0,
+     "height": 48.0
+    },
+    "cornerCurve": "circular",
+    "backgroundColor": {
+     "r": 0.0,
+     "g": 0.0,
+     "b": 0.0,
+     "a": 0.0,
+     "hex": "#000000",
+     "rgba255": [
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    "hidden": true,
+    "masksToBounds": true,
+    "allowsGroupOpacity": true,
+    "contentsFormat": "RGBA8"
+   },
+   {
+    "depth": 2,
+    "path": "ringer/REF/bell.slash.fill",
+    "uid": 384,
+    "class": "CALayer",
+    "name": "bell.slash.fill",
+    "bounds": {
+     "type": "CGRect",
+     "x": 0.0,
+     "y": 0.0,
+     "width": 35.0,
+     "height": 36.0
+    },
+    "position": {
+     "type": "CGPoint",
+     "x": 24.5,
+     "y": 24.0
+    },
+    "_frame": {
+     "x": 7.0,
+     "y": 6.0,
+     "width": 35.0,
+     "height": 36.0
+    },
+    "cornerCurve": "circular",
+    "allowsGroupOpacity": true,
+    "contentsFormat": "RGBA8"
+   },
+   {
+    "depth": 3,
+    "path": "ringer/REF/bell.slash.fill/Page-1",
+    "uid": 390,
+    "class": "CALayer",
+    "name": "Page-1",
+    "bounds": {
+     "type": "CGRect",
+     "x": 0.0,
+     "y": 0.0,
+     "width": 34.96839904785156,
+     "height": 35.02579879760742
+    },
+    "position": {
+     "type": "CGPoint",
+     "x": 17.48419952392578,
+     "y": 18.48710060119629
+    },
+    "_frame": {
+     "x": 0.0,
+     "y": 0.9742,
+     "width": 34.96839904785156,
+     "height": 35.02579879760742
+    },
+    "cornerCurve": "circular",
+    "allowsGroupOpacity": true,
+    "contentsFormat": "RGBA8"
+   },
+   {
+    "depth": 4,
+    "path": "ringer/REF/bell.slash.fill/Page-1/timer-copy",
+    "uid": 396,
+    "class": "CALayer",
+    "name": "timer-copy",
+    "bounds": {
+     "type": "CGRect",
+     "x": 0.0,
+     "y": 0.0,
+     "width": 34.96839904785156,
+     "height": 35.02579879760742
+    },
+    "position": {
+     "type": "CGPoint",
+     "x": 24.48419952392578,
+     "y": 23.51289939880371
+    },
+    "_frame": {
+     "x": 7.0,
+     "y": 6.0,
+     "width": 34.96839904785156,
+     "height": 35.02579879760742
+    },
+    "cornerCurve": "circular",
+    "transform": {
+     "type": "CATransform3D",
+     "m11": 1.0,
+     "m12": 0.0,
+     "m13": 0.0,
+     "m14": 0.0,
+     "m21": 0.0,
+     "m22": 1.0,
+     "m23": 0.0,
+     "m24": 0.0,
+     "m31": 0.0,
+     "m32": 0.0,
+     "m33": 1.0,
+     "m34": 0.0,
+     "m41": -7.0,
+     "m42": -6.0,
+     "m43": 0.0,
+     "m44": 1.0
+    },
+    "allowsGroupOpacity": true,
+    "contentsFormat": "RGBA8"
+   },
+   {
+    "depth": 5,
+    "path": "ringer/REF/bell.slash.fill/Page-1/timer-copy/bell.slash.fill",
+    "uid": 402,
+    "class": "CALayer",
+    "name": "bell.slash.fill",
+    "bounds": {
+     "type": "CGRect",
+     "x": 0.0,
+     "y": 0.0,
+     "width": 34.96839904785156,
+     "height": 35.02579879760742
+    },
+    "position": {
+     "type": "CGPoint",
+     "x": 10.484199523925781,
+     "y": 11.512900352478027
+    },
+    "_frame": {
+     "x": -7.0,
+     "y": -6.0,
+     "width": 34.96839904785156,
+     "height": 35.02579879760742
+    },
+    "cornerCurve": "circular",
+    "transform": {
+     "type": "CATransform3D",
+     "m11": 1.0,
+     "m12": 0.0,
+     "m13": 0.0,
+     "m14": 0.0,
+     "m21": 0.0,
+     "m22": 1.0,
+     "m23": 0.0,
+     "m24": 0.0,
+     "m31": 0.0,
+     "m32": 0.0,
+     "m33": 1.0,
+     "m34": 0.0,
+     "m41": 7.0,
+     "m42": 6.0,
+     "m43": 0.0,
+     "m44": 1.0
+    },
+    "allowsGroupOpacity": true,
+    "contentsFormat": "RGBA8"
+   },
+   {
+    "depth": 6,
+    "path": "ringer/REF/bell.slash.fill/Page-1/timer-copy/bell.slash.fill/Rectangle",
+    "uid": 408,
+    "class": "CAShapeLayer",
+    "name": "Rectangle",
+    "bounds": {
+     "type": "CGRect",
+     "x": 0.0,
+     "y": 0.0,
+     "width": 34.96839904785156,
+     "height": 35.02579879760742
+    },
+    "position": {
+     "type": "CGPoint",
+     "x": 17.48419952392578,
+     "y": 17.51289939880371
+    },
+    "_frame": {
+     "x": 0.0,
+     "y": 0.0,
+     "width": 34.96839904785156,
+     "height": 35.02579879760742
+    },
+    "cornerCurve": "circular",
+    "allowsGroupOpacity": true,
+    "contentsFormat": "RGBA8"
+   },
+   {
+    "depth": 6,
+    "path": "ringer/REF/bell.slash.fill/Page-1/timer-copy/bell.slash.fill/Combined-Shape",
+    "uid": 422,
+    "class": "CAShapeLayer",
+    "name": "Combined-Shape",
+    "bounds": {
+     "type": "CGRect",
+     "x": 0.0,
+     "y": 0.0,
+     "width": 30.444900512695312,
+     "height": 33.40412139892578
+    },
+    "position": {
+     "type": "CGPoint",
+     "x": 16.919450759887695,
+     "y": 17.51095962524414
+    },
+    "_frame": {
+     "x": 1.697,
+     "y": 0.8089,
+     "width": 30.444900512695312,
+     "height": 33.40412139892578
+    },
+    "cornerCurve": "circular",
+    "allowsGroupOpacity": true,
+    "contentsFormat": "RGBA8"
+   },
+   {
+    "depth": 6,
+    "path": "ringer/REF/bell.slash.fill/Page-1/timer-copy/bell.slash.fill/Path",
+    "uid": 460,
+    "class": "CAShapeLayer",
+    "name": "Path",
+    "bounds": {
+     "type": "CGRect",
+     "x": 0.0,
+     "y": 0.0,
+     "width": 31.415529251098633,
+     "height": 31.399490356445312
+    },
+    "position": {
+     "type": "CGPoint",
+     "x": 17.488435745239258,
+     "y": 17.483545303344727
+    },
+    "_frame": {
+     "x": 1.7807,
+     "y": 1.7838,
+     "width": 31.415529251098633,
+     "height": 31.399490356445312
+    },
+    "cornerCurve": "circular",
+    "allowsGroupOpacity": true,
+    "contentsFormat": "RGBA8"
+   },
+   {
+    "depth": 1,
+    "path": "ringer/REF SLASH",
+    "uid": 485,
+    "class": "CAShapeLayer",
+    "name": "REF SLASH",
+    "bounds": {
+     "type": "CGRect",
+     "x": 0.0,
+     "y": 0.0,
+     "width": 31.415529251098633,
+     "height": 31.399490356445312
+    },
+    "position": {
+     "type": "CGPoint",
+     "x": 24.488435745239258,
+     "y": 24.483545303344727
+    },
+    "_frame": {
+     "x": 8.7807,
+     "y": 8.7838,
+     "width": 31.415529251098633,
+     "height": 31.399490356445312
+    },
+    "cornerCurve": "circular",
+    "hidden": true,
+    "allowsGroupOpacity": true,
+    "contentsFormat": "RGBA8"
+   }
+  ],
+  "stateNames": [
+   "silent",
+   "ringer"
+  ],
+  "transitionCount": 4
+ }
+}

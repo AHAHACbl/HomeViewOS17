@@ -1,0 +1,805 @@
+
+// ===== FUNCTION glass_background_cr_lpf =====
+// args: <4 x float> %0, <2 x float> %1, <2 x float> %2, ptr addrspace(1) %3, ptr addrspace(1) %4, ptr addrspace(2) noundef align 16 dereferenceable(320) "air-buffer-no-alias" %5, ptr addrspace(2) noundef align 4 dereferenceable(28) "air-buffer-no-alias" %6, ptr addrspace(2) noundef align 4 dereferenceable(4) "air-buffer-no-alias" %7
+  %9 = _Z25glass_background_base_texILb1ELb1ELb0EEDv4_fDv2_fS1_N5metal9textur...(noundef %1, noundef %2, %3, %4, noundef align 16 dereferenceable(320) %5, noundef align 4 dereferenceable(28) %6, noundef align 4 dereferenceable(4) %7)
+  ret <4 x float> %9
+
+// ===== FUNCTION _Z25glass_background_base_texILb1ELb1ELb0EEDv4_fDv2_fS1_N5metal9texture2dIfLNS2_6accessE0ELNS2_16memory_coherenceE0EvEES6_RU11MTLconstantK23GlassBackgroundUniformsRU11MTLconstantK26GlassBackgroundUniformsExtRU11MTLconstantKf =====
+// args: <2 x float> noundef %0, <2 x float> noundef %1, ptr addrspace(1) %2, ptr addrspace(1) %3, ptr addrspace(2) noundef align 16 dereferenceable(320) %4, ptr addrspace(2) noundef align 4 dereferenceable(28) %5, ptr addrspace(2) noundef align 4 dereferenceable(4) %6
+  %8 = sample_texture_2d.v4f32(readonly captures(none) %3, readonly captures(none) @__air_sampler_state.1, %1, true, zeroinitializer, false, 0.000000e+00, 0.000000e+00, 0)
+  %9 = %8.f0
+  %10 = %9[0]
+  %11 = fwidth.f32(%10)
+  %12 = fmax(%11, 1.000000e-04)
+  %13 = %10 / %12
+  %14 = 5.000000e-01 - %13
+  %15 = saturate(%14)
+  %16 = %9[3]
+  %17 = %15 * %16
+  %18 = %17 olt 1.000000e+00
+  br i1 %18, label %19, label %26
+
+19:
+  %21 = u.shadow_offset  // <2 x float> @64
+  %22 = %21 + %1
+  %23 = sample_texture_2d.v4f32(readonly captures(none) %3, readonly captures(none) @__air_sampler_state.1, %22, true, zeroinitializer, false, 0.000000e+00, 0.000000e+00, 0)
+  %24 = %23.f0
+  %25 = shufflevector <4 x float> %24, <4 x float> undef, <2 x i32> <i32 0, i32 3>
+  br label %26
+
+26:
+  %27 = phi(<2 x float> [ %25, %19 ], [ zeroinitializer, %7 ])
+  %29 = u.ring_shadow_opacity  // float @256
+  %30 = %29 ogt 0.000000e+00
+  br i1 %30, label %31, label %44
+
+31:
+  %32 = %17 ogt 0.000000e+00
+  br i1 %32, label %37, label %33
+
+33:
+  %35 = u.ring_shadow_mask  // float @260
+  %36 = %35 olt 1.000000e+00
+  br i1 %36, label %37, label %44
+
+37:
+  %39 = u.ring_shadow_offset  // <2 x float> @240
+  %40 = %39 + %1
+  %41 = sample_texture_2d.v4f32(readonly captures(none) %3, readonly captures(none) @__air_sampler_state.1, %40, true, zeroinitializer, false, 0.000000e+00, 0.000000e+00, 0)
+  %42 = %41.f0
+  %43 = shufflevector <4 x float> %42, <4 x float> undef, <2 x i32> <i32 0, i32 3>
+  br label %44
+
+44:
+  %45 = phi(<2 x float> [ %43, %37 ], [ zeroinitializer, %33 ], [ zeroinitializer, %26 ])
+  %46 = shufflevector <4 x float> %9, <4 x float> undef, <2 x i32> <i32 1, i32 2>
+  %47 = _Z21glass_background_baseILb1ELb1ELb0EEDv4_fDv2_fS1_S1_ffS1_ffN5metal9...(noundef %0, noundef %27, noundef %45, %10, %12, noundef %46, %17, %16, %2, noundef align 16 dereferenceable(320) %4, noundef align 4 dereferenceable(28) %5, noundef align 4 dereferenceable(4) %6)
+  ret <4 x float> %47
+
+// ===== FUNCTION _Z21glass_background_baseILb1ELb1ELb0EEDv4_fDv2_fS1_S1_ffS1_ffN5metal9texture2dIfLNS2_6accessE0ELNS2_16memory_coherenceE0EvEERU11MTLconstantK23GlassBackgroundUniformsRU11MTLconstantK26GlassBackgroundUniformsExtRU11MTLconstantKf =====
+// args: <2 x float> noundef %0, <2 x float> noundef %1, <2 x float> noundef %2, float noundef %3, float noundef %4, <2 x float> noundef %5, float noundef %6, float noundef %7, ptr addrspace(1) %8, ptr addrspace(2) noundef align 16 dereferenceable(320) %9, ptr addrspace(2) noundef align 4 dereferenceable(28) %10, ptr addrspace(2) noundef align 4 dereferenceable(4) %11
+  %14 = u.displacement_mat  // <4 x float> @0
+  %15 = shufflevector <4 x float> %14, <4 x float> undef, <2 x i32> <i32 0, i32 1>
+  %16 = dot(%5, %15)
+  %17 = ins(undef, [0]=%16)
+  %18 = shufflevector <4 x float> %14, <4 x float> undef, <2 x i32> <i32 2, i32 3>
+  %19 = dot(%5, %18)
+  %20 = ins(%17, [1]=%19)
+  %21 = get_width_texture_2d(readonly captures(none) %8, 0)
+  %22 = cast<air.convert.f.f32.u.i32>(%21)
+  %23 = ins(undef, [0]=%22)
+  %24 = get_height_texture_2d(readonly captures(none) %8, 0)
+  %25 = cast<air.convert.f.f32.u.i32>(%24)
+  %26 = ins(%23, [1]=%25)
+  %28 = u.key_fill_highlight_height  // float @272
+  %29 = %28 ogt 0.000000e+00
+  br i1 %29, label %30, label %104
+
+30:
+  %32 = u.key_fill_highlight_effect_offset  // float @284
+  %33 = %32 + %3
+  %34 = -%33
+  %35 = %4 * 5.000000e-01
+  %37 = u.stroke_mode  // i8 @22
+  %38 = %37 eq 0
+  %39 = %6 uge 1.000000e+00
+  %40 = %28 + %35
+  %41 = %40 ule %34
+  %42 = %38 ? %41 : %39
+  %43 = %33 uge %35
+  %44 = %43 ? true : %42
+  br i1 %44, label %104, label %45
+
+45:
+  %46 = cast<air.convert.u.i1.f.f32>(%7)
+  br i1 %46, label %47, label %104
+
+47:
+  %48 = 1.000000e+00 / %4
+  br i1 %38, label %49, label %56
+
+49:
+  %50 = %34 / %28
+  %51 = saturate(%50)
+  %52 = 1.000000e+00 - %51
+  %53 = cast<air.convert.u.i1.f.f32>(%52)
+  %54 = %53 ? 1.000000e+00 : 0.000000e+00
+  %55 = mix(%54, %52, 7.500000e-01)
+  br label %56
+
+56:
+  %57 = phi(fast float [ %55, %49 ], [ 1.000000e+00, %47 ])
+  br i1 %38, label %60, label %58
+
+58:
+  %59 = 1.000000e+00 - %6
+  br label %64
+
+60:
+  %61 = %33 + %28
+  %62 = fma(%61, %48, 5.000000e-01)
+  %63 = saturate(%62)
+  br label %64
+
+64:
+  %65 = phi(fast float [ %59, %58 ], [ %63, %60 ])
+  %66 = %57 * %7
+  %67 = fma(%34, %48, 5.000000e-01)
+  %68 = saturate(%67)
+  %69 = %66 * %65
+  %70 = %69 * %68
+  %72 = u.key_fill_highlight_spread  // float @276
+  %73 = 1.000000e+00 - %72
+  %74 = fmax(%73, 1.000000e-06)
+  %75 = 1.000000e+00 / %74
+  %77 = u.key_fill_highlight_dir  // <2 x float> @264
+  %78 = dot(%77, %5)
+  %79 = ins(undef, [0]=%70)
+  %80 = shufflevector <2 x float> %79, <2 x float> undef, <2 x i32> zeroinitializer
+  %81 = ins(undef, [0]=%78)
+  %82 = -%78
+  %83 = ins(%81, [1]=%82)
+  %84 = ins(undef, [0]=%72)
+  %85 = shufflevector <2 x float> %84, <2 x float> undef, <2 x i32> zeroinitializer
+  %86 = %83 - %85
+  %87 = ins(undef, [0]=%75)
+  %88 = shufflevector <2 x float> %87, <2 x float> undef, <2 x i32> zeroinitializer
+  %89 = %86 * %88
+  %90 = saturate(%89)
+  %91 = %90 * %80
+  %93 = u.key_fill_highlight_amount  // float @280
+  %94 = ins(undef, [0]=%93)
+  %95 = shufflevector <2 x float> %94, <2 x float> undef, <2 x i32> zeroinitializer
+  %96 = splat (float 1.000000e+00) - %91
+  %97 = %95 * %96
+  %98 = %97 + splat (float 1.000000e+00)
+  %99 = fmax(%98, splat (float 1.000000e-06))
+  %100 = %91 / %99
+  %101 = %100[0]
+  %102 = %100[1]
+  %103 = %101 + %102
+  br label %104
+
+104:
+  %105 = phi(float [ 0.000000e+00, %12 ], [ %103, %64 ], [ 0.000000e+00, %45 ], [ 0.000000e+00, %30 ])
+  %107 = u.ring_shadow_opacity  // float @256
+  %108 = %107 ogt 0.000000e+00
+  br i1 %108, label %109, label %158
+
+109:
+  %110 = %6 ogt 0.000000e+00
+  %112 = u.ring_shadow_mask  // float @260
+  %113 = %112 olt 1.000000e+00
+  %114 = %110 ? true : %113
+  br i1 %114, label %115, label %158
+
+115:
+  %116 = %2[0]
+  %118 = u.ring_shadow_radius  // float @252
+  %119 = fmax(%118, 1.000000e-06)
+  %120 = 1.000000e+00 / %119
+  %121 = %120 * %116
+  %123 = u.ring_shadow_stroke_width  // float @248
+  %124 = %123 * %120
+  %125 = %121 + %124
+  %126 = %121 * 0.7071
+  %127 = fptrunc float %126 to half
+  %128 = %127 * 0.25
+  %129 = %128 + 0.5
+  %130 = saturate(%129)
+  %131 = %130 * 4
+  %132 = %131 + -2
+  %133 = %132 * %132
+  %134 = fma(0.002954483, %133, -0.03445435)
+  %135 = fma(%134, %133, 0.1682129)
+  %136 = fma(%135, %133, -0.5605469)
+  %137 = fma(%136, %132, 0.5)
+  %138 = %125 * 0.7071
+  %139 = fptrunc float %138 to half
+  %140 = %139 * 0.25
+  %141 = %140 + 0.5
+  %142 = saturate(%141)
+  %143 = %142 * 4
+  %144 = %143 + -2
+  %145 = %144 * %144
+  %146 = fma(0.002954483, %145, -0.03445435)
+  %147 = fma(%146, %145, 0.1682129)
+  %148 = fma(%147, %145, -0.5605469)
+  %149 = fma(%148, %144, 0.5)
+  %150 = %137 - %149
+  %151 = saturate(%150)
+  %152 = fpext half %151 to float
+  %153 = mix(1.000000e+00, %6, %112)
+  %154 = %2[1]
+  %155 = %107 * %154
+  %156 = %155 * %152
+  %157 = %156 * %153
+  br label %158
+
+158:
+  %159 = phi(float [ %157, %115 ], [ 0.000000e+00, %104 ], [ 0.000000e+00, %109 ])
+  %160 = %6 olt 1.000000e+00
+  br i1 %160, label %161, label %213
+
+161:
+  %162 = %1[0]
+  %164 = u.shadow_inv_radius  // float @76
+  %165 = %164 * %162
+  %166 = fptrunc float %165 to half
+  %167 = %166 * 0.25
+  %168 = %167 + 0.5
+  %169 = saturate(%168)
+  %170 = %169 * 4
+  %171 = %170 + -2
+  %172 = %171 * %171
+  %173 = fma(0.002954483, %172, -0.03445435)
+  %174 = fma(%173, %172, 0.1682129)
+  %175 = fma(%174, %172, -0.5605469)
+  %176 = fma(%175, %171, 0.5)
+  %177 = fpext half %176 to float
+  %178 = %1[1]
+  %180 = u.shadow_opacity  // float @220
+  %181 = %180 * %178
+  %182 = %181 * %177
+  %183 = %6 oeq 0.000000e+00
+  %184 = %182 olt 1.000000e-06
+  %185 = %183 ? %184 : false
+  %186 = %105 olt 1.000000e-06
+  %187 = %185 ? %186 : false
+  %188 = %159 olt 1.000000e-06
+  %189 = %187 ? %188 : false
+  br i1 %189, label %190, label %191
+
+190:
+  tail call void @air.discard_fragment() #12
+  br label %191
+
+191:
+  %193 = u.shadow_cm0  // <4 x half> @128
+  %194 = %193[3]
+  %195 = fpext half %194 to float
+  %196 = ins(undef, [0]=%195)
+  %198 = u.shadow_cm1  // <4 x half> @136
+  %199 = %198[3]
+  %200 = fpext half %199 to float
+  %201 = ins(%196, [1]=%200)
+  %203 = u.shadow_cm2  // <4 x half> @144
+  %204 = %203[3]
+  %205 = fpext half %204 to float
+  %206 = ins(%201, [2]=%205)
+  %208 = u.shadow_face_opacity  // float @156
+  %209 = ins(%206, [3]=%208)
+  %210 = ins(undef, [0]=%182)
+  %211 = shufflevector <4 x float> %210, <4 x float> undef, <4 x i32> zeroinitializer
+  %212 = %209 * %211
+  br label %213
+
+213:
+  %214 = phi(<4 x float> [ %212, %191 ], [ zeroinitializer, %158 ])
+  %215 = %6 ogt 0.000000e+00
+  br i1 %215, label %216, label %487
+
+216:
+  %217 = -%3
+  %219 = u.inner_refraction_inv_height  // float @20
+  %221 = u.inner_refraction_amount  // float @16
+  %222 = %219 * %217
+  %223 = saturate(%222)
+  %224 = 2.000000e+00 - %223
+  %225 = %224 * %223
+  %226 = sqrt(%225)
+  %227 = saturate(%226)
+  %228 = %227 * %221
+  %229 = %221 - %228
+  %230 = %229 + %3
+  %232 = u.blur_dist0  // float @176
+  %233 = ins(undef, [0]=%232)
+  %235 = u.blur_dist1  // float @180
+  %236 = ins(%233, [1]=%235)
+  %238 = u.blur_dist2  // float @184
+  %239 = ins(%236, [2]=%238)
+  %240 = ins(undef, [0]=%235)
+  %241 = ins(%240, [1]=%238)
+  %243 = u.blur_dist3  // float @188
+  %244 = ins(%241, [2]=%243)
+  %245 = ins(undef, [0]=%230)
+  %246 = shufflevector <3 x float> %245, <3 x float> undef, <3 x i32> zeroinitializer
+  %247 = %244 - %239
+  %248 = splat (float 1.000000e+00) / %247
+  %249 = -%239
+  %250 = %249 / %247
+  %251 = fma(%246, %248, %250)
+  %252 = saturate(%251)
+  %254 = u.blur_alpha1  // float @164
+  %255 = ins(undef, [0]=%254)
+  %257 = u.blur_alpha2  // float @168
+  %258 = ins(%255, [1]=%257)
+  %260 = u.blur_alpha3  // float @172
+  %261 = ins(%258, [2]=%260)
+  %262 = %261 * %252
+  %264 = u.blur_alpha0  // float @160
+  %265 = %262[0]
+  %266 = %262[1]
+  %267 = %262[2]
+  %268 = %265 + %266
+  %269 = %268 + %267
+  %270 = %264 - %269
+  %272 = u.blur_radius  // float @40
+  %273 = %270 * %272
+  %274 = ins(undef, [0]=%229)
+  %275 = shufflevector <2 x float> %274, <2 x float> undef, <2 x i32> zeroinitializer
+  %276 = %275 * %20
+  %277 = %276 + %0
+  %278 = %273 olt 2.000000e+00
+  %279 = %273 * 5.000000e-01
+  %280 = %279 + 1.000000e+00
+  %281 = %278 ? %280 : %273
+  %282 = log2(%281)
+  %283 = fmax(0.000000e+00, %282)
+  %284 = sample_texture_2d.v4f32(readonly captures(none) %8, readonly captures(none) @__air_sampler_state.4, %277, true, zeroinitializer, true, %283, 0.000000e+00, 0)
+  %285 = %284.f0
+  %286 = shufflevector <4 x float> %285, <4 x float> undef, <3 x i32> <i32 0, i32 1, i32 2>
+  %287 = fabs(%286)
+  %288 = %287 olt splat (float 1.000000e-06)
+  %289 = select reassoc nsz arcp contract afn <3 x i1> %288, <3 x float> zeroinitializer, <3 x float> %286
+  %290 = %285[3]
+  %291 = fmax(%290, 1.000000e-06)
+  %292 = ins(undef, [0]=%291)
+  %293 = shufflevector <3 x float> %292, <3 x float> undef, <3 x i32> zeroinitializer
+  %294 = %289 / %293
+  %295 = shufflevector <3 x float> %294, <3 x float> undef, <4 x i32> <i32 0, i32 1, i32 2, i32 undef>
+  %296 = ins(%295, [3]=1.000000e+00)
+  %298 = u.blur_fill_enabled  // i8 @21
+  %299 = %298 eq 0
+  br i1 %299, label %362, label %300
+
+300:
+  %302 = u.blur_fill_blur_radius  // float @292
+  %303 = %302 olt 2.000000e+00
+  %304 = %302 * 5.000000e-01
+  %305 = %304 + 1.000000e+00
+  %306 = %303 ? %305 : %302
+  %307 = log2(%306)
+  %308 = fmax(0.000000e+00, %307)
+  %309 = ins(undef, [0]=%308)
+  %310 = %309 * <float 2.500000e-01, float undef>
+  %311 = shufflevector <2 x float> %310, <2 x float> undef, <2 x i32> zeroinitializer
+  %312 = %311 / %26
+  %313 = %312[0]
+  %314 = %312[1]
+  %315 = %312 + %0
+  %316 = sample_texture_2d.v4f32(readonly captures(none) %8, readonly captures(none) @__air_sampler_state.4, %315, true, zeroinitializer, true, %308, 0.000000e+00, 0)
+  %317 = %316.f0
+  %318 = -%313
+  %319 = ins(undef, [0]=%318)
+  %320 = -%314
+  %321 = ins(%319, [1]=%320)
+  %322 = %321 + %0
+  %323 = sample_texture_2d.v4f32(readonly captures(none) %8, readonly captures(none) @__air_sampler_state.4, %322, true, zeroinitializer, true, %308, 0.000000e+00, 0)
+  %324 = %323.f0
+  %325 = %324 + %317
+  %326 = %325 * splat (float 5.000000e-01)
+  %327 = %326[3]
+  %328 = fmax(%327, 1.000000e-06)
+  %329 = ins(undef, [0]=%328)
+  %330 = shufflevector <3 x float> %329, <3 x float> undef, <3 x i32> zeroinitializer
+  %331 = shufflevector <4 x float> %326, <4 x float> undef, <3 x i32> <i32 0, i32 1, i32 2>
+  %332 = %331 / %330
+  %333 = fabs(%332)
+  %334 = %333 olt splat (float 1.000000e-06)
+  %335 = select reassoc nsz arcp contract afn <3 x i1> %334, <3 x float> zeroinitializer, <3 x float> %332
+  %336 = fmin(%294, %335)
+  %337 = fmax(%294, %335)
+  %339 = u.blur_fill_darken_opacity  // float @300
+  %340 = ins(undef, [0]=%339)
+  %341 = shufflevector <3 x float> %340, <3 x float> undef, <3 x i32> zeroinitializer
+  %342 = %341 * %336
+  %344 = u.blur_fill_lighten_opacity  // float @296
+  %345 = ins(undef, [0]=%344)
+  %346 = shufflevector <3 x float> %345, <3 x float> undef, <3 x i32> zeroinitializer
+  %347 = %346 * %337
+  %348 = %347 + %342
+  %349 = %339 + %344
+  %350 = 1.000000e+00 - %349
+  %351 = ins(undef, [0]=%350)
+  %352 = shufflevector <3 x float> %351, <3 x float> undef, <3 x i32> zeroinitializer
+  %353 = %352 * %294
+  %354 = %348 + %353
+  %356 = u.blur_fill_normal_opacity  // float @304
+  %357 = ins(undef, [0]=%356)
+  %358 = shufflevector <3 x float> %357, <3 x float> undef, <3 x i32> zeroinitializer
+  %359 = mix(%354, %335, %358)
+  %360 = shufflevector <3 x float> %359, <3 x float> undef, <4 x i32> <i32 0, i32 1, i32 2, i32 undef>
+  %361 = ins(%360, [3]=1.000000e+00)
+  br label %362
+
+362:
+  %363 = phi(<4 x float> [ %361, %300 ], [ %296, %216 ])
+  %365 = u.refraction_opacity  // float @224
+  %366 = %365 ogt 0.000000e+00
+  br i1 %366, label %367, label %425
+
+367:
+  %369 = u.outer_refraction_inv_height  // float @28
+  %371 = u.outer_refraction_amount  // float @24
+  %372 = %369 * %217
+  %373 = saturate(%372)
+  %374 = 2.000000e+00 - %373
+  %375 = %374 * %373
+  %376 = sqrt(%375)
+  %377 = saturate(%376)
+  %378 = %377 * %371
+  %379 = %371 - %378
+  %380 = %379 + %3
+  %381 = ins(undef, [0]=%380)
+  %382 = shufflevector <3 x float> %381, <3 x float> undef, <3 x i32> zeroinitializer
+  %383 = fma(%382, %248, %250)
+  %384 = saturate(%383)
+  %385 = %384 * %261
+  %386 = %385[0]
+  %387 = %385[1]
+  %388 = %385[2]
+  %389 = %386 + %387
+  %390 = %389 + %388
+  %391 = %264 - %390
+  %392 = %391 * %272
+  %393 = ins(undef, [0]=%379)
+  %394 = shufflevector <2 x float> %393, <2 x float> undef, <2 x i32> zeroinitializer
+  %395 = %394 * %20
+  %396 = %395 + %0
+  %397 = %392 olt 2.000000e+00
+  %398 = %392 * 5.000000e-01
+  %399 = %398 + 1.000000e+00
+  %400 = %397 ? %399 : %392
+  %401 = log2(%400)
+  %402 = fmax(0.000000e+00, %401)
+  %403 = sample_texture_2d.v4f32(readonly captures(none) %8, readonly captures(none) @__air_sampler_state.4, %396, true, zeroinitializer, true, %402, 0.000000e+00, 0)
+  %404 = %403.f0
+  %405 = shufflevector <4 x float> %404, <4 x float> undef, <3 x i32> <i32 0, i32 1, i32 2>
+  %406 = fabs(%405)
+  %407 = %406 olt splat (float 1.000000e-06)
+  %408 = select reassoc nsz arcp contract afn <3 x i1> %407, <3 x float> zeroinitializer, <3 x float> %405
+  %409 = shufflevector <3 x float> %408, <3 x float> undef, <4 x i32> <i32 0, i32 1, i32 2, i32 undef>
+  %410 = shufflevector <4 x float> %409, <4 x float> %404, <4 x i32> <i32 0, i32 1, i32 2, i32 7>
+  %412 = u.refraction_threshold0  // float @32
+  %414 = u.refraction_threshold1  // float @36
+  %415 = %414 - %412
+  %416 = 1.000000e+00 / %415
+  %417 = -%412
+  %418 = %417 / %415
+  %419 = fma(%3, %416, %418)
+  %420 = saturate(%419)
+  %421 = %420 * %365
+  %422 = ins(undef, [0]=%421)
+  %423 = shufflevector <4 x float> %422, <4 x float> undef, <4 x i32> zeroinitializer
+  %424 = mix(%363, %410, %423)
+  br label %425
+
+425:
+  %426 = phi(<4 x float> [ %424, %367 ], [ %363, %362 ])
+  %428 = u.face_opacity  // float @204
+  %429 = %428 ogt 0.000000e+00
+  br i1 %429, label %430, label %487
+
+430:
+  %431 = shufflevector <4 x float> %426, <4 x float> undef, <3 x i32> <i32 0, i32 1, i32 2>
+  %433 = u.face_color_matrix_max_luma_complement  // float @16
+  %434 = %433 ogt 0.000000e+00
+  br i1 %434, label %435, label %452
+
+435:
+  %436 = dot(<float 0.2126, float 0.7152, float 0.0722>, %431)
+  %437 = %436 * %433
+  %438 = 1.000000e+00 - %437
+  %439 = saturate(%438)
+  %440 = ins(undef, [0]=%439)
+  %441 = shufflevector <3 x float> %440, <3 x float> undef, <3 x i32> zeroinitializer
+  %442 = %441 * %431
+  %443 = 1.000000e+00 - %439
+  %444 = %443 * 0.3
+  %445 = %444 + 1.000000e+00
+  %446 = %439 * %436
+  %447 = ins(undef, [0]=%446)
+  %448 = shufflevector <3 x float> %447, <3 x float> undef, <3 x i32> zeroinitializer
+  %449 = ins(undef, [0]=%445)
+  %450 = shufflevector <3 x float> %449, <3 x float> undef, <3 x i32> zeroinitializer
+  %451 = mix(%448, %442, %450)
+  br label %452
+
+452:
+  %453 = phi(<3 x float> [ %451, %435 ], [ %431, %430 ])
+  %455 = u.face_cm0  // <4 x half> @80
+  %456 = shufflevector <4 x half> %455, <4 x half> undef, <3 x i32> <i32 0, i32 1, i32 2>
+  %457 = cast<air.convert.f.v3f32.f.v3f16>(%456)
+  %458 = dot(%453, %457)
+  %459 = ins(undef, [0]=%458)
+  %461 = u.face_cm1  // <4 x half> @88
+  %462 = shufflevector <4 x half> %461, <4 x half> undef, <3 x i32> <i32 0, i32 1, i32 2>
+  %463 = cast<air.convert.f.v3f32.f.v3f16>(%462)
+  %464 = dot(%453, %463)
+  %465 = ins(%459, [1]=%464)
+  %467 = u.face_cm2  // <4 x half> @96
+  %468 = shufflevector <4 x half> %467, <4 x half> undef, <3 x i32> <i32 0, i32 1, i32 2>
+  %469 = cast<air.convert.f.v3f32.f.v3f16>(%468)
+  %470 = dot(%453, %469)
+  %471 = ins(%465, [2]=%470)
+  %472 = %455[3]
+  %473 = fpext half %472 to float
+  %474 = ins(undef, [0]=%473)
+  %475 = %461[3]
+  %476 = fpext half %475 to float
+  %477 = ins(%474, [1]=%476)
+  %478 = %467[3]
+  %479 = fpext half %478 to float
+  %480 = ins(%477, [2]=%479)
+  %481 = %471 + %480
+  %482 = ins(undef, [0]=%428)
+  %483 = shufflevector <3 x float> %482, <3 x float> undef, <3 x i32> zeroinitializer
+  %484 = mix(%431, %481, %483)
+  %485 = shufflevector <3 x float> %484, <3 x float> undef, <4 x i32> <i32 0, i32 1, i32 2, i32 undef>
+  %486 = shufflevector <4 x float> %485, <4 x float> %426, <4 x i32> <i32 0, i32 1, i32 2, i32 7>
+  br label %487
+
+487:
+  %488 = phi(<4 x float> [ %486, %452 ], [ %426, %425 ], [ zeroinitializer, %213 ])
+  %489 = ins(undef, [0]=%6)
+  %490 = shufflevector <4 x float> %489, <4 x float> undef, <4 x i32> zeroinitializer
+  %491 = mix(%214, %488, %490)
+  %492 = ins(<4 x float> <float 0.000000e+00, float 0.000000e+00, float 0.000000e+00, float undef>, [3]=%159)
+  %493 = 1.000000e+00 - %159
+  %494 = ins(undef, [0]=%493)
+  %495 = shufflevector <4 x float> %494, <4 x float> undef, <4 x i32> zeroinitializer
+  %496 = %491 * %495
+  %497 = %496 + %492
+  %498 = %105 ogt 1.000000e-06
+  br i1 %498, label %499, label %626
+
+499:
+  %500 = shufflevector <4 x float> %497, <4 x float> undef, <3 x i32> <i32 0, i32 1, i32 2>
+  %501 = %497[3]
+  %502 = %501 olt 1.000000e+00
+  br i1 %502, label %505, label %503
+
+503:
+  %504 = 1.000000e+00 - %501
+  br label %599
+
+505:
+  %506 = log2(1.000000e+00)
+  %507 = fmax(0.000000e+00, %506)
+  %508 = sample_texture_2d.v4f32(readonly captures(none) %8, readonly captures(none) @__air_sampler_state.4, %0, true, zeroinitializer, true, %507, 0.000000e+00, 0)
+  %509 = %508.f0
+  %510 = %509[3]
+  %511 = fmax(%510, 1.000000e-06)
+  %512 = ins(undef, [0]=%511)
+  %513 = shufflevector <3 x float> %512, <3 x float> undef, <3 x i32> zeroinitializer
+  %514 = shufflevector <4 x float> %509, <4 x float> undef, <3 x i32> <i32 0, i32 1, i32 2>
+  %515 = %514 / %513
+  %516 = fabs(%515)
+  %517 = %516 olt splat (float 1.000000e-06)
+  %518 = select reassoc nsz arcp contract afn <3 x i1> %517, <3 x float> zeroinitializer, <3 x float> %515
+  %519 = shufflevector <3 x float> %518, <3 x float> undef, <4 x i32> <i32 0, i32 1, i32 2, i32 undef>
+  %520 = ins(%519, [3]=1.000000e+00)
+  %522 = u.face_opacity  // float @204
+  %523 = %522 ogt 0.000000e+00
+  br i1 %523, label %524, label %592
+
+524:
+  %526 = u.face_color_matrix_max_luma_complement  // float @16
+  %527 = %526 ogt 0.000000e+00
+  br i1 %527, label %528, label %545
+
+528:
+  %529 = dot(<float 0.2126, float 0.7152, float 0.0722>, %518)
+  %530 = %529 * %526
+  %531 = 1.000000e+00 - %530
+  %532 = saturate(%531)
+  %533 = ins(undef, [0]=%532)
+  %534 = shufflevector <3 x float> %533, <3 x float> undef, <3 x i32> zeroinitializer
+  %535 = %534 * %518
+  %536 = 1.000000e+00 - %532
+  %537 = %536 * 0.3
+  %538 = %537 + 1.000000e+00
+  %539 = %532 * %529
+  %540 = ins(undef, [0]=%539)
+  %541 = shufflevector <3 x float> %540, <3 x float> undef, <3 x i32> zeroinitializer
+  %542 = ins(undef, [0]=%538)
+  %543 = shufflevector <3 x float> %542, <3 x float> undef, <3 x i32> zeroinitializer
+  %544 = mix(%541, %535, %543)
+  br label %545
+
+545:
+  %546 = phi(<3 x float> [ %544, %528 ], [ %518, %524 ])
+  %548 = u.face_cm0  // <4 x half> @80
+  %549 = shufflevector <4 x half> %548, <4 x half> undef, <3 x i32> <i32 0, i32 1, i32 2>
+  %550 = cast<air.convert.f.v3f32.f.v3f16>(%549)
+  %551 = dot(%546, %550)
+  %552 = ins(undef, [0]=%551)
+  %554 = u.face_cm1  // <4 x half> @88
+  %555 = shufflevector <4 x half> %554, <4 x half> undef, <3 x i32> <i32 0, i32 1, i32 2>
+  %556 = cast<air.convert.f.v3f32.f.v3f16>(%555)
+  %557 = dot(%546, %556)
+  %558 = ins(%552, [1]=%557)
+  %560 = u.face_cm2  // <4 x half> @96
+  %561 = shufflevector <4 x half> %560, <4 x half> undef, <3 x i32> <i32 0, i32 1, i32 2>
+  %562 = cast<air.convert.f.v3f32.f.v3f16>(%561)
+  %563 = dot(%546, %562)
+  %564 = ins(%558, [2]=%563)
+  %565 = %548[3]
+  %566 = fpext half %565 to float
+  %567 = ins(undef, [0]=%566)
+  %568 = %554[3]
+  %569 = fpext half %568 to float
+  %570 = ins(%567, [1]=%569)
+  %571 = %560[3]
+  %572 = fpext half %571 to float
+  %573 = ins(%570, [2]=%572)
+  %574 = %564 + %573
+  %576 = u.wants_highlight_bias_correction  // i8 @24
+  %577 = %576 eq 0
+  br i1 %577, label %586, label %578
+
+578:
+  %580 = u.key_fill_highlight_color_bias  // float @288
+  %581 = %580 olt 0.000000e+00
+  br i1 %581, label %582, label %584
+
+582:
+  %583 = fmin(%574, %518)
+  br label %586
+
+584:
+  %585 = fmax(%574, %518)
+  br label %586
+
+586:
+  %587 = phi(<3 x float> [ %574, %545 ], [ %583, %582 ], [ %585, %584 ])
+  %588 = %522 * %105
+  %589 = ins(undef, [0]=%588)
+  %590 = shufflevector <3 x float> %589, <3 x float> undef, <3 x i32> zeroinitializer
+  %591 = mix(%518, %587, %590)
+  br label %592
+
+592:
+  %593 = phi(<3 x float> [ %591, %586 ], [ %518, %505 ])
+  %594 = 1.000000e+00 - %501
+  %595 = ins(undef, [0]=%594)
+  %596 = shufflevector <3 x float> %595, <3 x float> undef, <3 x i32> zeroinitializer
+  %597 = %593 * %596
+  %598 = %597 + %500
+  br label %599
+
+599:
+  %600 = phi(float [ %504, %503 ], [ %594, %592 ])
+  %601 = phi(<4 x float> [ zeroinitializer, %503 ], [ %520, %592 ])
+  %602 = phi(<3 x float> [ %500, %503 ], [ %598, %592 ])
+  %604 = u.key_fill_highlight_color_bias  // float @288
+  %605 = %604 * %105
+  %606 = ins(undef, [0]=%605)
+  %607 = shufflevector <3 x float> %606, <3 x float> undef, <3 x i32> zeroinitializer
+  %608 = fma(splat (float -2.000000e+00), %602, splat (float 3.000000e+00))
+  %609 = fma(%607, %608, splat (float 1.000000e+00))
+  %610 = %609 * %602
+  %612 = u.highlight_extension  // i8 @23
+  %613 = zext i8 %612 to i32
+  %614 = cast<air.convert.f.f32.s.i32>(%613)
+  %615 = %600 * %105
+  %616 = %615 * %614
+  %617 = %616 + %501
+  %618 = shufflevector <4 x float> %601, <4 x float> undef, <3 x i32> <i32 0, i32 1, i32 2>
+  %619 = 1.000000e+00 - %617
+  %620 = ins(undef, [0]=%619)
+  %621 = shufflevector <3 x float> %620, <3 x float> undef, <3 x i32> zeroinitializer
+  %622 = %621 * %618
+  %623 = %610 - %622
+  %624 = shufflevector <3 x float> %623, <3 x float> undef, <4 x i32> <i32 0, i32 1, i32 2, i32 undef>
+  %625 = ins(%624, [3]=%617)
+  br label %626
+
+626:
+  %627 = phi(<4 x float> [ %625, %599 ], [ %497, %487 ])
+  %629 = u.holding_tone_opacity  // float @228
+  %630 = %629 ogt 0.000000e+00
+  br i1 %630, label %631, label %661
+
+631:
+  %633 = u.sdr_shadow_dist0  // float @232
+  %634 = %3 - %633
+  %636 = u.sdr_shadow_inv  // float @236
+  %637 = %634 * %636
+  %638 = saturate(%637)
+  %639 = 1.000000e+00 - %638
+  %641 = u.sdr_white_value  // float @8
+  %642 = %627[3]
+  %643 = fmax(%642, 1.000000e-06)
+  %644 = ins(undef, [0]=%643)
+  %645 = shufflevector <3 x float> %644, <3 x float> undef, <3 x i32> zeroinitializer
+  %646 = shufflevector <4 x float> %627, <4 x float> undef, <3 x i32> <i32 0, i32 1, i32 2>
+  %647 = ins(undef, [0]=%641)
+  %648 = shufflevector <3 x float> %647, <3 x float> undef, <3 x i32> zeroinitializer
+  %649 = %648 * %646
+  %650 = saturate(%642)
+  %651 = ins(undef, [0]=%650)
+  %652 = shufflevector <3 x float> %651, <3 x float> undef, <3 x i32> zeroinitializer
+  %653 = %649 * %652
+  %654 = %653 / %645
+  %655 = shufflevector <3 x float> %654, <3 x float> undef, <4 x i32> <i32 0, i32 1, i32 2, i32 undef>
+  %656 = ins(%655, [3]=%650)
+  %657 = %639 * %629
+  %658 = ins(undef, [0]=%657)
+  %659 = shufflevector <4 x float> %658, <4 x float> undef, <4 x i32> zeroinitializer
+  %660 = mix(%627, %656, %659)
+  br label %661
+
+661:
+  %662 = phi(<4 x float> [ %660, %631 ], [ %627, %626 ])
+  %664 = u.clamp_limit  // float @12
+  %665 = %664 ogt 0.000000e+00
+  br i1 %665, label %666, label %713
+
+666:
+  %668 = u.preserve_hue  // i8 @20
+  %669 = %668 eq 0
+  br i1 %669, label %699, label %670
+
+670:
+  %671 = shufflevector <4 x float> %662, <4 x float> undef, <3 x i32> <i32 0, i32 1, i32 2>
+  %672 = %662[3]
+  %673 = fmax(%672, 1.000000e-06)
+  %674 = ins(undef, [0]=%673)
+  %675 = shufflevector <3 x float> %674, <3 x float> undef, <3 x i32> zeroinitializer
+  %676 = %671 / %675
+  %677 = shufflevector <3 x float> %676, <3 x float> undef, <4 x i32> <i32 0, i32 1, i32 2, i32 undef>
+  %678 = shufflevector <4 x float> %677, <4 x float> %662, <4 x i32> <i32 0, i32 1, i32 2, i32 7>
+  %679 = %676[0]
+  %680 = %676[1]
+  %681 = fmax(%679, %680)
+  %682 = %676[2]
+  %683 = fmax(%681, %682)
+  %684 = %683 ogt %664
+  br i1 %684, label %685, label %692
+
+685:
+  %686 = %664 / %683
+  %687 = ins(undef, [0]=%686)
+  %688 = shufflevector <3 x float> %687, <3 x float> undef, <3 x i32> zeroinitializer
+  %689 = %688 * %676
+  %690 = shufflevector <3 x float> %689, <3 x float> undef, <4 x i32> <i32 0, i32 1, i32 2, i32 undef>
+  %691 = shufflevector <4 x float> %690, <4 x float> %678, <4 x i32> <i32 0, i32 1, i32 2, i32 7>
+  br label %692
+
+692:
+  %693 = phi(<4 x float> [ %691, %685 ], [ %678, %670 ])
+  %694 = shufflevector <4 x float> %662, <4 x float> undef, <3 x i32> <i32 3, i32 3, i32 3>
+  %695 = shufflevector <4 x float> %693, <4 x float> undef, <3 x i32> <i32 0, i32 1, i32 2>
+  %696 = %695 * %694
+  %697 = shufflevector <3 x float> %696, <3 x float> undef, <4 x i32> <i32 0, i32 1, i32 2, i32 undef>
+  %698 = shufflevector <4 x float> %697, <4 x float> %693, <4 x i32> <i32 0, i32 1, i32 2, i32 7>
+  br label %713
+
+699:
+  %700 = %662[3]
+  %701 = fmax(%700, 1.000000e-06)
+  %702 = ins(undef, [0]=%701)
+  %703 = shufflevector <3 x float> %702, <3 x float> undef, <3 x i32> zeroinitializer
+  %704 = shufflevector <4 x float> %662, <4 x float> undef, <3 x i32> <i32 0, i32 1, i32 2>
+  %705 = %704 / %703
+  %706 = ins(undef, [0]=%664)
+  %707 = shufflevector <3 x float> %706, <3 x float> undef, <3 x i32> zeroinitializer
+  %708 = clamp(%705, splat (float -7.500000e-01), %707)
+  %709 = shufflevector <4 x float> %662, <4 x float> undef, <3 x i32> <i32 3, i32 3, i32 3>
+  %710 = %708 * %709
+  %711 = shufflevector <3 x float> %710, <3 x float> undef, <4 x i32> <i32 0, i32 1, i32 2, i32 undef>
+  %712 = shufflevector <4 x float> %711, <4 x float> %662, <4 x i32> <i32 0, i32 1, i32 2, i32 7>
+  br label %713
+
+713:
+  %714 = phi(<4 x float> [ %698, %692 ], [ %712, %699 ], [ %662, %661 ])
+  %715 = load float, ptr addrspace(2) %11, align 4
+  %716 = ins(undef, [0]=%715)
+  %717 = shufflevector <3 x float> %716, <3 x float> undef, <3 x i32> zeroinitializer
+  %718 = shufflevector <4 x float> %714, <4 x float> undef, <3 x i32> <i32 0, i32 1, i32 2>
+  %719 = %717 * %718
+  %720 = shufflevector <3 x float> %719, <3 x float> undef, <4 x i32> <i32 0, i32 1, i32 2, i32 undef>
+  %721 = shufflevector <4 x float> %720, <4 x float> %714, <4 x i32> <i32 0, i32 1, i32 2, i32 7>
+  ret <4 x float> %721

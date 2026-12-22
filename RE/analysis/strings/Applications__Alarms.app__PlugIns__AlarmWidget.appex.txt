@@ -1,0 +1,39 @@
+# Bundle: Applications/Alarms.app/PlugIns/AlarmWidget.appex
+# Files: Localizable.strings
+# Keys: 36
+Add a clock for a city to check the time at that location. = Add a clock for a city to check the time at that location.
+Alarm = Alarm
+Alarms Off = Alarms Off
+City = City
+City Analog = City Analog
+City Digital = City Digital
+City I = City I
+City II = City II
+City III = City III
+Clock = Clock
+Clock Digital = Clock Digital
+Clock I = Clock I
+Clock II = Clock II
+Clock III = Clock III
+Date Time = Date Time
+Display the current time. = Display the current time.
+Display upcoming alarm. = Display upcoming alarm.
+Dog Walk = Dog Walk
+HRS = HRS
+MINS = MINS
+Next Alarm = Next Alarm
+No Alarms = No Alarms
+Now = Now
+OFF = OFF
+Simple = Simple
+Snoozed = Snoozed
+Snoozed Alarm = Snoozed Alarm
+Snoozed Sleep Alarm = Snoozed Sleep Alarm
+Today = Today
+Tomorrow = Tomorrow
+Upcoming Alarm = Upcoming Alarm
+View system time = View system time
+View the time in multiple cities around the world. = View the time in multiple cities around the world.
+Wake Up = Wake Up
+World Clock = World Clock
+Yesterday = Yesterday

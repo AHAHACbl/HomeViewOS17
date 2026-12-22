@@ -1,0 +1,697 @@
+{
+ "file": "System/Library/PrivateFrameworks/TVSystemUI.framework/Pad_Static.caar",
+ "archiver": "NSKeyedArchiver",
+ "version": 100000,
+ "rootLayer": {
+  "uid": 38,
+  "class": "CALayer",
+  "allowsEdgeAntialiasing": true,
+  "allowsGroupOpacity": true,
+  "bounds": {
+   "type": "CGRect",
+   "x": 0.0,
+   "y": 0.0,
+   "width": 80.0,
+   "height": 80.0
+  },
+  "contentsFormat": "RGBA8",
+  "name": "Root Layer",
+  "position": {
+   "type": "CGPoint",
+   "x": 40.0,
+   "y": 40.0
+  },
+  "_frame": {
+   "x": 0.0,
+   "y": 0.0,
+   "width": 80.0,
+   "height": 80.0
+  },
+  "_name": "Root Layer",
+  "sublayers": [
+   {
+    "uid": 46,
+    "class": "CALayer",
+    "allowsEdgeAntialiasing": true,
+    "allowsGroupOpacity": true,
+    "bounds": {
+     "type": "CGRect",
+     "x": 0.0,
+     "y": 0.0,
+     "width": 295.89801025390625,
+     "height": 229.78500366210938
+    },
+    "contentsFormat": "RGBA8",
+    "name": "ipad.landscape",
+    "position": {
+     "type": "CGPoint",
+     "x": 39.94900131225586,
+     "y": 40.89250183105469
+    },
+    "transform": {
+     "type": "CATransform3D",
+     "m11": 0.23000000417232513,
+     "m12": 0.0,
+     "m13": 0.0,
+     "m14": 0.0,
+     "m21": 0.0,
+     "m22": 0.23000000417232513,
+     "m23": 0.0,
+     "m24": 0.0,
+     "m31": 0.0,
+     "m32": 0.0,
+     "m33": 1.0,
+     "m34": 0.0,
+     "m41": 0.0,
+     "m42": 0.0,
+     "m43": 0.0,
+     "m44": 1.0
+    },
+    "_frame": {
+     "x": -108.0,
+     "y": -74.0,
+     "width": 295.89801025390625,
+     "height": 229.78500366210938
+    },
+    "_name": "ipad.landscape",
+    "sublayers": [
+     {
+      "uid": 52,
+      "class": "CALayer",
+      "allowsEdgeAntialiasing": true,
+      "allowsGroupOpacity": true,
+      "bounds": {
+       "type": "CGRect",
+       "x": 0.0,
+       "y": 0.0,
+       "width": 295.89801025390625,
+       "height": 229.78500366210938
+      },
+      "contentsFormat": "RGBA8",
+      "name": "Group",
+      "position": {
+       "type": "CGPoint",
+       "x": 147.94900512695312,
+       "y": 108.89250183105469
+      },
+      "_frame": {
+       "x": 0.0,
+       "y": -6.0,
+       "width": 295.89801025390625,
+       "height": 229.78500366210938
+      },
+      "_name": "Group",
+      "sublayers": [
+       {
+        "uid": 58,
+        "class": "CAShapeLayer",
+        "allowsEdgeAntialiasing": true,
+        "allowsGroupOpacity": true,
+        "bounds": {
+         "type": "CGRect",
+         "x": 0.0,
+         "y": 0.0,
+         "width": 261.2308044433594,
+         "height": 194.92190551757812
+        },
+        "contentsFormat": "RGBA8",
+        "fillColor": {
+         "r": 1.0,
+         "g": 1.0,
+         "b": 1.0,
+         "a": 0.0,
+         "hex": "#FFFFFF",
+         "rgba255": [
+          255,
+          255,
+          255,
+          0
+         ]
+        },
+        "name": "path",
+        "path": {
+         "$class": "CACGPathCodingProxy",
+         "LKCGPathSegments": [
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 21.0937,
+           "LKCGPathPoint0_y": 0.0,
+           "LKCGPathType": 0
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 7.4218,
+           "LKCGPathPoint0_y": 0.0,
+           "LKCGPathPoint1_x": 0.0,
+           "LKCGPathPoint1_y": 7.227,
+           "LKCGPathPoint2_x": 0.0,
+           "LKCGPathPoint2_y": 21.191,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 0.0,
+           "LKCGPathPoint0_y": 173.7305,
+           "LKCGPathType": 1
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 0.0,
+           "LKCGPathPoint0_y": 187.6953,
+           "LKCGPathPoint1_x": 7.4218,
+           "LKCGPathPoint1_y": 194.9219,
+           "LKCGPathPoint2_x": 21.0937,
+           "LKCGPathPoint2_y": 194.9219,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 240.2348,
+           "LKCGPathPoint0_y": 194.9219,
+           "LKCGPathType": 1
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 253.6128,
+           "LKCGPathPoint0_y": 194.9219,
+           "LKCGPathPoint1_x": 261.2308,
+           "LKCGPathPoint1_y": 187.6953,
+           "LKCGPathPoint2_x": 261.2308,
+           "LKCGPathPoint2_y": 173.7305,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 261.2308,
+           "LKCGPathPoint0_y": 21.191,
+           "LKCGPathType": 1
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 261.2308,
+           "LKCGPathPoint0_y": 7.227,
+           "LKCGPathPoint1_x": 253.6128,
+           "LKCGPathPoint1_y": 0.0,
+           "LKCGPathPoint2_x": 240.2348,
+           "LKCGPathPoint2_y": 0.0,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathType": 4
+          }
+         ]
+        },
+        "position": {
+         "type": "CGPoint",
+         "x": 147.90060424804688,
+         "y": 114.7459487915039
+        },
+        "strokeColor": {
+         "r": 0.0,
+         "g": 0.0,
+         "b": 0.0,
+         "a": 0.0,
+         "hex": "#000000",
+         "rgba255": [
+          0,
+          0,
+          0,
+          0
+         ]
+        },
+        "_frame": {
+         "x": 17.2852,
+         "y": 17.285,
+         "width": 261.2308044433594,
+         "height": 194.92190551757812
+        },
+        "_name": "path",
+        "_path": "Root Layer/ipad.landscape/Group/path"
+       },
+       {
+        "uid": 89,
+        "class": "CAShapeLayer",
+        "allowsEdgeAntialiasing": true,
+        "allowsGroupOpacity": true,
+        "bounds": {
+         "type": "CGRect",
+         "x": 0.0,
+         "y": 0.0,
+         "width": 295.89801025390625,
+         "height": 229.49203491210938
+        },
+        "contentsFormat": "RGBA8",
+        "fillColor": {
+         "r": 1.0,
+         "g": 1.0,
+         "b": 1.0,
+         "a": 1.0,
+         "hex": "#FFFFFF",
+         "rgba255": [
+          255,
+          255,
+          255,
+          255
+         ]
+        },
+        "name": "path",
+        "path": {
+         "$class": "CACGPathCodingProxy",
+         "LKCGPathSegments": [
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 37.9883,
+           "LKCGPathPoint0_y": 0.0,
+           "LKCGPathType": 0
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 257.812,
+           "LKCGPathPoint0_y": 0.0,
+           "LKCGPathType": 1
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 283.105,
+           "LKCGPathPoint0_y": 0.0,
+           "LKCGPathPoint1_x": 295.898,
+           "LKCGPathPoint1_y": 12.695,
+           "LKCGPathPoint2_x": 295.898,
+           "LKCGPathPoint2_y": 37.597,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 295.898,
+           "LKCGPathPoint0_y": 191.8944,
+           "LKCGPathType": 1
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 295.898,
+           "LKCGPathPoint0_y": 216.7967,
+           "LKCGPathPoint1_x": 283.105,
+           "LKCGPathPoint1_y": 229.492031,
+           "LKCGPathPoint2_x": 257.812,
+           "LKCGPathPoint2_y": 229.492031,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 37.9883,
+           "LKCGPathPoint0_y": 229.492031,
+           "LKCGPathType": 1
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 12.793,
+           "LKCGPathPoint0_y": 229.492031,
+           "LKCGPathPoint1_x": 0.0,
+           "LKCGPathPoint1_y": 216.8944,
+           "LKCGPathPoint2_x": 0.0,
+           "LKCGPathPoint2_y": 191.8944,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 0.0,
+           "LKCGPathPoint0_y": 37.597,
+           "LKCGPathType": 1
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 0.0,
+           "LKCGPathPoint0_y": 12.597,
+           "LKCGPathPoint1_x": 12.793,
+           "LKCGPathPoint1_y": 0.0,
+           "LKCGPathPoint2_x": 37.9883,
+           "LKCGPathPoint2_y": 0.0,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathType": 4
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 38.3789,
+           "LKCGPathPoint0_y": 17.285,
+           "LKCGPathType": 0
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 24.707,
+           "LKCGPathPoint0_y": 17.285,
+           "LKCGPathPoint1_x": 17.2852,
+           "LKCGPathPoint1_y": 24.512,
+           "LKCGPathPoint2_x": 17.2852,
+           "LKCGPathPoint2_y": 38.476,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 17.2852,
+           "LKCGPathPoint0_y": 191.0155,
+           "LKCGPathType": 1
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 17.2852,
+           "LKCGPathPoint0_y": 204.9803,
+           "LKCGPathPoint1_x": 24.707,
+           "LKCGPathPoint1_y": 212.2069,
+           "LKCGPathPoint2_x": 38.3789,
+           "LKCGPathPoint2_y": 212.2069,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 257.52,
+           "LKCGPathPoint0_y": 212.2069,
+           "LKCGPathType": 1
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 270.898,
+           "LKCGPathPoint0_y": 212.2069,
+           "LKCGPathPoint1_x": 278.516,
+           "LKCGPathPoint1_y": 204.9803,
+           "LKCGPathPoint2_x": 278.516,
+           "LKCGPathPoint2_y": 191.0155,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 278.516,
+           "LKCGPathPoint0_y": 38.476,
+           "LKCGPathType": 1
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 278.516,
+           "LKCGPathPoint0_y": 24.512,
+           "LKCGPathPoint1_x": 270.898,
+           "LKCGPathPoint1_y": 17.285,
+           "LKCGPathPoint2_x": 257.52,
+           "LKCGPathPoint2_y": 17.285,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathType": 4
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 97.2656,
+           "LKCGPathPoint0_y": 26.953,
+           "LKCGPathType": 0
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 198.633,
+           "LKCGPathPoint0_y": 26.953,
+           "LKCGPathType": 1
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 201.66,
+           "LKCGPathPoint0_y": 26.953,
+           "LKCGPathPoint1_x": 203.906,
+           "LKCGPathPoint1_y": 29.101,
+           "LKCGPathPoint2_x": 203.906,
+           "LKCGPathPoint2_y": 32.226,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 203.906,
+           "LKCGPathPoint0_y": 35.351,
+           "LKCGPathPoint1_x": 201.66,
+           "LKCGPathPoint1_y": 37.5,
+           "LKCGPathPoint2_x": 198.633,
+           "LKCGPathPoint2_y": 37.5,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 97.2656,
+           "LKCGPathPoint0_y": 37.5,
+           "LKCGPathType": 1
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 94.1406,
+           "LKCGPathPoint0_y": 37.5,
+           "LKCGPathPoint1_x": 91.9922,
+           "LKCGPathPoint1_y": 35.351,
+           "LKCGPathPoint2_x": 91.9922,
+           "LKCGPathPoint2_y": 32.226,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathPoint0_x": 91.9922,
+           "LKCGPathPoint0_y": 29.101,
+           "LKCGPathPoint1_x": 94.1406,
+           "LKCGPathPoint1_y": 26.953,
+           "LKCGPathPoint2_x": 97.2656,
+           "LKCGPathPoint2_y": 26.953,
+           "LKCGPathType": 3
+          },
+          {
+           "$class": "CACGPathCodingSegment",
+           "LKCGPathType": 4
+          }
+         ]
+        },
+        "position": {
+         "type": "CGPoint",
+         "x": 147.94900512695312,
+         "y": 114.74601745605469
+        },
+        "strokeColor": {
+         "r": 0.0,
+         "g": 0.0,
+         "b": 0.0,
+         "a": 0.0,
+         "hex": "#000000",
+         "rgba255": [
+          0,
+          0,
+          0,
+          0
+         ]
+        },
+        "_frame": {
+         "x": 0.0,
+         "y": 0.0,
+         "width": 295.89801025390625,
+         "height": 229.49203491210938
+        },
+        "_name": "path",
+        "_path": "Root Layer/ipad.landscape/Group/path"
+       }
+      ],
+      "_path": "Root Layer/ipad.landscape/Group"
+     }
+    ],
+    "_path": "Root Layer/ipad.landscape"
+   }
+  ],
+  "_path": "Root Layer"
+ },
+ "document": {
+  "dynamicGuidesEnabled": true,
+  "multitouchEnabled": false,
+  "showsTouches": true,
+  "plugins": [],
+  "loopStart": 0.0,
+  "presentationMouseEventsEnabled": true,
+  "presentationTouchEventsEnabled": false,
+  "interactiveShowsCursor": true,
+  "interactiveMouseEventsEnabled": true,
+  "unitsInPixelsInPlayer": true,
+  "geometryFlipped": false,
+  "touchesColor": "1 1 0 0.8",
+  "assetManifest": "assetManifest.caml",
+  "guidesEnabled": true,
+  "presentationShowsCursor": true,
+  "documentWidth": 80.0,
+  "multitouchDisablesMouse": false,
+  "loopingEnabled": true,
+  "rootDocument": "main.caml",
+  "documentHeight": 80.0,
+  "interactiveTouchEventsEnabled": false,
+  "savesWindowFrame": false,
+  "scalesToFitInPlayer": false,
+  "documentResizesToView": false,
+  "snappingEnabled": true,
+  "loopEnd": "inf",
+  "timelineMarkers": "[(null)]"
+ },
+ "states": [],
+ "stateTransitions": [],
+ "summary": {
+  "documentWidth": 80.0,
+  "documentHeight": 80.0,
+  "layers": [
+   {
+    "depth": 0,
+    "path": "Root Layer",
+    "uid": 38,
+    "class": "CALayer",
+    "name": "Root Layer",
+    "bounds": {
+     "type": "CGRect",
+     "x": 0.0,
+     "y": 0.0,
+     "width": 80.0,
+     "height": 80.0
+    },
+    "position": {
+     "type": "CGPoint",
+     "x": 40.0,
+     "y": 40.0
+    },
+    "_frame": {
+     "x": 0.0,
+     "y": 0.0,
+     "width": 80.0,
+     "height": 80.0
+    },
+    "allowsGroupOpacity": true,
+    "contentsFormat": "RGBA8"
+   },
+   {
+    "depth": 1,
+    "path": "Root Layer/ipad.landscape",
+    "uid": 46,
+    "class": "CALayer",
+    "name": "ipad.landscape",
+    "bounds": {
+     "type": "CGRect",
+     "x": 0.0,
+     "y": 0.0,
+     "width": 295.89801025390625,
+     "height": 229.78500366210938
+    },
+    "position": {
+     "type": "CGPoint",
+     "x": 39.94900131225586,
+     "y": 40.89250183105469
+    },
+    "_frame": {
+     "x": -108.0,
+     "y": -74.0,
+     "width": 295.89801025390625,
+     "height": 229.78500366210938
+    },
+    "transform": {
+     "type": "CATransform3D",
+     "m11": 0.23000000417232513,
+     "m12": 0.0,
+     "m13": 0.0,
+     "m14": 0.0,
+     "m21": 0.0,
+     "m22": 0.23000000417232513,
+     "m23": 0.0,
+     "m24": 0.0,
+     "m31": 0.0,
+     "m32": 0.0,
+     "m33": 1.0,
+     "m34": 0.0,
+     "m41": 0.0,
+     "m42": 0.0,
+     "m43": 0.0,
+     "m44": 1.0
+    },
+    "allowsGroupOpacity": true,
+    "contentsFormat": "RGBA8"
+   },
+   {
+    "depth": 2,
+    "path": "Root Layer/ipad.landscape/Group",
+    "uid": 52,
+    "class": "CALayer",
+    "name": "Group",
+    "bounds": {
+     "type": "CGRect",
+     "x": 0.0,
+     "y": 0.0,
+     "width": 295.89801025390625,
+     "height": 229.78500366210938
+    },
+    "position": {
+     "type": "CGPoint",
+     "x": 147.94900512695312,
+     "y": 108.89250183105469
+    },
+    "_frame": {
+     "x": 0.0,
+     "y": -6.0,
+     "width": 295.89801025390625,
+     "height": 229.78500366210938
+    },
+    "allowsGroupOpacity": true,
+    "contentsFormat": "RGBA8"
+   },
+   {
+    "depth": 3,
+    "path": "Root Layer/ipad.landscape/Group/path",
+    "uid": 58,
+    "class": "CAShapeLayer",
+    "name": "path",
+    "bounds": {
+     "type": "CGRect",
+     "x": 0.0,
+     "y": 0.0,
+     "width": 261.2308044433594,
+     "height": 194.92190551757812
+    },
+    "position": {
+     "type": "CGPoint",
+     "x": 147.90060424804688,
+     "y": 114.7459487915039
+    },
+    "_frame": {
+     "x": 17.2852,
+     "y": 17.285,
+     "width": 261.2308044433594,
+     "height": 194.92190551757812
+    },
+    "allowsGroupOpacity": true,
+    "contentsFormat": "RGBA8"
+   },
+   {
+    "depth": 3,
+    "path": "Root Layer/ipad.landscape/Group/path",
+    "uid": 89,
+    "class": "CAShapeLayer",
+    "name": "path",
+    "bounds": {
+     "type": "CGRect",
+     "x": 0.0,
+     "y": 0.0,
+     "width": 295.89801025390625,
+     "height": 229.49203491210938
+    },
+    "position": {
+     "type": "CGPoint",
+     "x": 147.94900512695312,
+     "y": 114.74601745605469
+    },
+    "_frame": {
+     "x": 0.0,
+     "y": 0.0,
+     "width": 295.89801025390625,
+     "height": 229.49203491210938
+    },
+    "allowsGroupOpacity": true,
+    "contentsFormat": "RGBA8"
+   }
+  ],
+  "stateNames": [],
+  "transitionCount": 0
+ }
+}

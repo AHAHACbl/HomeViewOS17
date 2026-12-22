@@ -1,0 +1,213 @@
+{
+ "dir": "System/Library/PrivateFrameworks/ConversationKit.framework/ft-videocall.ca",
+ "index": {
+  "assetManifest": "assetManifest.caml",
+  "documentHeight": 18.0,
+  "documentResizesToView": false,
+  "documentWidth": 21.0,
+  "dynamicGuidesEnabled": true,
+  "geometryFlipped": false,
+  "guidesEnabled": true,
+  "interactiveMouseEventsEnabled": true,
+  "interactiveShowsCursor": true,
+  "interactiveTouchEventsEnabled": false,
+  "loopEnd": Infinity,
+  "loopStart": 0.0,
+  "loopingEnabled": true,
+  "multitouchDisablesMouse": false,
+  "multitouchEnabled": false,
+  "plugins": [],
+  "presentationMouseEventsEnabled": true,
+  "presentationShowsCursor": true,
+  "presentationTouchEventsEnabled": false,
+  "rootDocument": "main.caml",
+  "savesWindowFrame": false,
+  "scalesToFitInPlayer": false,
+  "showsTouches": true,
+  "snappingEnabled": true,
+  "timelineMarkers": "[(null)]",
+  "touchesColor": "1 1 0 0.8",
+  "unitsInPixelsInPlayer": true
+ },
+ "root": {
+  "_tag": "CALayer",
+  "attrs": {
+   "allowsEdgeAntialiasing": "1",
+   "allowsGroupOpacity": "1",
+   "bounds": "0 0 21 18",
+   "contentsFormat": "RGBA8",
+   "name": "Root Layer",
+   "position": "10.5 9"
+  },
+  "props": {
+   "backgroundColor": {
+    "opacity": "0",
+    "value": "0 0 0"
+   }
+  },
+  "sublayers": [
+   {
+    "_tag": "CALayer",
+    "attrs": {
+     "allowsEdgeAntialiasing": "1",
+     "allowsGroupOpacity": "1",
+     "bounds": "0 0 69 66",
+     "contentsFormat": "RGBA8",
+     "name": "scaler",
+     "position": "9.8 8.3",
+     "transform": "scale(0.33333, 0.33333, 1)"
+    },
+    "props": {},
+    "sublayers": [
+     {
+      "_tag": "CALayer",
+      "attrs": {
+       "id": "#1",
+       "allowsEdgeAntialiasing": "1",
+       "allowsGroupOpacity": "1",
+       "bounds": "0 0 57 66",
+       "contentsFormat": "RGBA8",
+       "name": "fader",
+       "opacity": "1",
+       "position": "28.5 33.7"
+      },
+      "props": {},
+      "sublayers": [
+       {
+        "_tag": "CALayer",
+        "attrs": {
+         "allowsEdgeAntialiasing": "1",
+         "allowsGroupOpacity": "1",
+         "bounds": "0 0 102.957412719727 75.6163",
+         "contentsFormat": "RGBA8",
+         "hidden": "0",
+         "name": "videocall",
+         "position": "48.215728759766 25.838882446289",
+         "transform": "scale(1.403, 1.403, 1)"
+        },
+        "props": {},
+        "sublayers": []
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "states": [
+   {
+    "name": "breathe",
+    "elements": [
+     {
+      "_tag": "LKStateSetValue",
+      "targetId": "#1",
+      "keyPath": "opacity",
+      "value": {
+       "_tag": "value",
+       "type": "real",
+       "value": "0.7"
+      }
+     }
+    ]
+   }
+  ],
+  "stateTransitions": [
+   {
+    "fromState": "*",
+    "toState": "breathe",
+    "elements": [
+     {
+      "_tag": "LKStateTransitionElement",
+      "key": "opacity",
+      "targetId": "#1",
+      "animation": {
+       "_tag": "animation",
+       "type": "CABasicAnimation",
+       "keyPath": "opacity",
+       "autoreverses": "1",
+       "duration": "1",
+       "fillMode": "backwards",
+       "repeatCount": "inf",
+       "timingFunction": "easeInEaseOut",
+       "CUI_autoreversingDuration": "2",
+       "_children": {
+        "animationType": {
+         "_tag": "animationType"
+        }
+       }
+      }
+     }
+    ]
+   },
+   {
+    "fromState": "breathe",
+    "toState": "*",
+    "elements": [
+     {
+      "_tag": "LKStateTransitionElement",
+      "key": "opacity",
+      "targetId": "#1",
+      "animation": {
+       "_tag": "animation",
+       "type": "CASpringAnimation",
+       "damping": "50",
+       "mass": "2",
+       "stiffness": "300",
+       "velocity": "0",
+       "mica_autorecalculatesDuration": "1",
+       "keyPath": "opacity",
+       "duration": "0.8",
+       "fillMode": "backwards"
+      }
+     }
+    ]
+   }
+  ]
+ },
+ "summary": {
+  "documentWidth": 21.0,
+  "documentHeight": 18.0,
+  "layers": [
+   {
+    "depth": 0,
+    "path": "Root Layer",
+    "tag": "CALayer",
+    "name": "Root Layer",
+    "bounds": "0 0 21 18",
+    "position": "10.5 9",
+    "backgroundColor": {
+     "opacity": "0",
+     "value": "0 0 0"
+    }
+   },
+   {
+    "depth": 1,
+    "path": "Root Layer/scaler",
+    "tag": "CALayer",
+    "name": "scaler",
+    "bounds": "0 0 69 66",
+    "position": "9.8 8.3",
+    "transform": "scale(0.33333, 0.33333, 1)"
+   },
+   {
+    "depth": 2,
+    "path": "Root Layer/scaler/fader",
+    "tag": "CALayer",
+    "id": "#1",
+    "name": "fader",
+    "bounds": "0 0 57 66",
+    "position": "28.5 33.7",
+    "opacity": "1"
+   },
+   {
+    "depth": 3,
+    "path": "Root Layer/scaler/fader/videocall",
+    "tag": "CALayer",
+    "name": "videocall",
+    "bounds": "0 0 102.957412719727 75.6163",
+    "position": "48.215728759766 25.838882446289",
+    "hidden": "0",
+    "transform": "scale(1.403, 1.403, 1)"
+   }
+  ]
+ }
+}

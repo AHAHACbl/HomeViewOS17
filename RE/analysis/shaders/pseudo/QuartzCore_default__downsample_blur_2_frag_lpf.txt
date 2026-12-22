@@ -1,0 +1,49 @@
+
+// ===== FUNCTION downsample_blur_2_frag_lpf =====
+// args: <4 x float> %0, <2 x float> %1, ptr addrspace(1) %2, ptr addrspace(2) readonly captures(none) %3, ptr addrspace(2) noundef readonly align 16 captures(none) dereferenceable(96) "air-buffer-no-alias" %4, ptr addrspace(2) noundef readonly align 4 captures(none) dereferenceable(4) "air-buffer-no-alias" %5
+  %8 = u.offset  // <2 x float> @0
+  %9 = %1 - %8
+  %10 = sample_texture_2d.v4f32(readonly captures(none) %2, readonly captures(none) %3, %9, true, zeroinitializer, false, 0.000000e+00, 0.000000e+00, 0)
+  %11 = %10.f0
+  %13 = u.offset  // <2 x float> @0
+  %14 = %1 - %13
+  %15 = sample_texture_2d.v4f32(readonly captures(none) %2, readonly captures(none) %3, %14, true, zeroinitializer, false, 0.000000e+00, 0.000000e+00, 0)
+  %16 = %15.f0
+  %18 = u.offset  // <2 x float> @0
+  %19 = %1 - %18
+  %20 = sample_texture_2d.v4f32(readonly captures(none) %2, readonly captures(none) %3, %19, true, zeroinitializer, false, 0.000000e+00, 0.000000e+00, 0)
+  %21 = %20.f0
+  %22 = sample_texture_2d.v4f32(readonly captures(none) %2, readonly captures(none) %3, %1, true, zeroinitializer, false, 0.000000e+00, 0.000000e+00, 0)
+  %23 = %22.f0
+  %24 = %18 + %1
+  %25 = sample_texture_2d.v4f32(readonly captures(none) %2, readonly captures(none) %3, %24, true, zeroinitializer, false, 0.000000e+00, 0.000000e+00, 0)
+  %26 = %25.f0
+  %27 = %13 + %1
+  %28 = sample_texture_2d.v4f32(readonly captures(none) %2, readonly captures(none) %3, %27, true, zeroinitializer, false, 0.000000e+00, 0.000000e+00, 0)
+  %29 = %28.f0
+  %30 = %8 + %1
+  %31 = sample_texture_2d.v4f32(readonly captures(none) %2, readonly captures(none) %3, %30, true, zeroinitializer, false, 0.000000e+00, 0.000000e+00, 0)
+  %32 = %31.f0
+  %34 = u.weight  // <4 x float> @64
+  %35 = shufflevector <4 x float> %34, <4 x float> undef, <4 x i32> zeroinitializer
+  %36 = %35 * %23
+  %37 = shufflevector <4 x float> %34, <4 x float> undef, <4 x i32> <i32 1, i32 1, i32 1, i32 1>
+  %38 = shufflevector <4 x float> %34, <4 x float> undef, <4 x i32> <i32 2, i32 2, i32 2, i32 2>
+  %39 = shufflevector <4 x float> %34, <4 x float> undef, <4 x i32> <i32 3, i32 3, i32 3, i32 3>
+  %40 = %32 + %11
+  %41 = %40 * %39
+  %42 = %29 + %16
+  %43 = %38 * %42
+  %44 = %26 + %21
+  %45 = %37 * %44
+  %46 = %41 + %36
+  %47 = %46 + %43
+  %48 = %47 + %45
+  %49 = load float, ptr addrspace(2) %5, align 4
+  %50 = ins(undef, [0]=%49)
+  %51 = shufflevector <3 x float> %50, <3 x float> undef, <3 x i32> zeroinitializer
+  %52 = shufflevector <4 x float> %48, <4 x float> undef, <3 x i32> <i32 0, i32 1, i32 2>
+  %53 = %52 * %51
+  %54 = shufflevector <3 x float> %53, <3 x float> undef, <4 x i32> <i32 0, i32 1, i32 2, i32 undef>
+  %55 = shufflevector <4 x float> %54, <4 x float> %48, <4 x i32> <i32 0, i32 1, i32 2, i32 7>
+  ret <4 x float> %55

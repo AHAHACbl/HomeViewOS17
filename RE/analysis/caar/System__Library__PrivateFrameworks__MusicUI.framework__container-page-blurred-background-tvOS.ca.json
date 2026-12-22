@@ -1,0 +1,332 @@
+{
+ "dir": "System/Library/PrivateFrameworks/MusicUI.framework/container-page-blurred-background-tvOS.ca",
+ "index": {
+  "assetManifest": "assetManifest.caml",
+  "documentHeight": 1080.0,
+  "documentResizesToView": false,
+  "documentWidth": 1920.0,
+  "dynamicGuidesEnabled": true,
+  "geometryFlipped": false,
+  "guidesEnabled": true,
+  "interactiveMouseEventsEnabled": true,
+  "interactiveShowsCursor": true,
+  "interactiveTouchEventsEnabled": false,
+  "loopEnd": Infinity,
+  "loopStart": 0.0,
+  "loopingEnabled": true,
+  "multitouchDisablesMouse": false,
+  "multitouchEnabled": false,
+  "plugins": [],
+  "presentationMouseEventsEnabled": true,
+  "presentationShowsCursor": true,
+  "presentationTouchEventsEnabled": false,
+  "publishedObjectNames": [
+   "LightScrim",
+   "BackgroundImage",
+   "DarkScrim",
+   "FlippedBackgroundImage"
+  ],
+  "rootDocument": "main.caml",
+  "savesWindowFrame": false,
+  "scalesToFitInPlayer": false,
+  "showsTouches": true,
+  "snappingEnabled": true,
+  "timelineMarkers": "[]",
+  "touchesColor": "1 1 0 0.8",
+  "unitsInPixelsInPlayer": true
+ },
+ "root": {
+  "_tag": "CALayer",
+  "attrs": {
+   "allowsEdgeAntialiasing": "1",
+   "allowsGroupOpacity": "1",
+   "backgroundColor": "0 0 0",
+   "bounds": "0 0 1920 1080",
+   "contentsFormat": "RGBA8",
+   "cornerCurve": "circular",
+   "hidden": "0",
+   "name": "Root Layer",
+   "position": "960 540",
+   "shouldRasterize": "1"
+  },
+  "props": {},
+  "sublayers": [
+   {
+    "_tag": "CALayer",
+    "attrs": {
+     "allowsEdgeAntialiasing": "1",
+     "allowsGroupOpacity": "1",
+     "bounds": "0 0 320 180",
+     "contentsFormat": "RGBA8",
+     "contentsScale": "3",
+     "cornerCurve": "circular",
+     "hidden": "0",
+     "name": "Image Wrapper",
+     "position": "960 540",
+     "transform": "scale(6.6, 6.6, 1)"
+    },
+    "props": {
+     "backgroundColor": {
+      "opacity": "0",
+      "value": "0 0 0"
+     }
+    },
+    "sublayers": [
+     {
+      "_tag": "CALayer",
+      "attrs": {
+       "id": "BackgroundImage",
+       "allowsEdgeAntialiasing": "1",
+       "allowsGroupOpacity": "1",
+       "anchorPoint": "0 1",
+       "bounds": "0 0 180 180",
+       "contentsFormat": "RGBA8",
+       "contentsScale": "3",
+       "cornerCurve": "continuous",
+       "hidden": "0",
+       "masksToBounds": "0",
+       "name": "BackgroundImage",
+       "position": "-20 180"
+      },
+      "props": {
+       "backgroundColor": {
+        "opacity": "0",
+        "value": "0 0 0"
+       }
+      }
+     },
+     {
+      "_tag": "CALayer",
+      "attrs": {
+       "id": "FlippedBackgroundImage",
+       "allowsEdgeAntialiasing": "1",
+       "allowsGroupOpacity": "1",
+       "bounds": "0 0 180 180",
+       "contentsFormat": "RGBA8",
+       "contentsScale": "3",
+       "cornerCurve": "continuous",
+       "hidden": "0",
+       "masksToBounds": "0",
+       "name": "FlippedBackgroundImage",
+       "position": "250 90",
+       "transform": "rotate(-180deg, 1, 0, 0) scale(-1)"
+      },
+      "props": {
+       "backgroundColor": {
+        "opacity": "0",
+        "value": "0 0 0"
+       }
+      }
+     }
+    ]
+   },
+   {
+    "_tag": "CABackdropLayer",
+    "attrs": {
+     "allowsEdgeAntialiasing": "1",
+     "allowsGroupOpacity": "1",
+     "bounds": "0 0 1920 1080",
+     "contentsFormat": "RGBA8",
+     "cornerCurve": "circular",
+     "hidden": "0",
+     "name": "Saturation and Contrast 1",
+     "position": "960 540"
+    },
+    "props": {},
+    "filters": [
+     {
+      "filter": "colorContrast",
+      "name": "colorContrast",
+      "inputAmount": "1.5",
+      "_tag": "CAFilter"
+     },
+     {
+      "filter": "colorSaturate",
+      "name": "colorSaturate",
+      "inputAmount": "1.1",
+      "_tag": "CAFilter"
+     }
+    ]
+   },
+   {
+    "_tag": "CABackdropLayer",
+    "attrs": {
+     "allowsEdgeAntialiasing": "1",
+     "allowsGroupOpacity": "1",
+     "bounds": "0 0 1920 1080",
+     "contentsFormat": "RGBA8",
+     "cornerCurve": "circular",
+     "hidden": "0",
+     "name": "Blur",
+     "position": "960 540"
+    },
+    "props": {},
+    "filters": [
+     {
+      "filter": "gaussianBlur",
+      "name": "gaussianBlur",
+      "inputRadius": "250",
+      "inputQuality": "default",
+      "inputNormalizeEdges": "1",
+      "inputHardEdges": "0",
+      "_tag": "CAFilter"
+     }
+    ]
+   },
+   {
+    "_tag": "CALayer",
+    "attrs": {
+     "id": "LightScrim",
+     "allowsEdgeAntialiasing": "1",
+     "allowsGroupOpacity": "1",
+     "bounds": "0 0 1920 1080",
+     "contentsFormat": "RGBA8",
+     "contentsScale": "3",
+     "cornerCurve": "circular",
+     "hidden": "0",
+     "name": "LightScrim",
+     "position": "960 540"
+    },
+    "props": {
+     "backgroundColor": {
+      "opacity": "0.08",
+      "value": "1 1 1"
+     }
+    }
+   },
+   {
+    "_tag": "CALayer",
+    "attrs": {
+     "id": "DarkScrim",
+     "allowsEdgeAntialiasing": "1",
+     "allowsGroupOpacity": "1",
+     "bounds": "0 0 1920 1080",
+     "contentsFormat": "RGBA8",
+     "contentsScale": "3",
+     "cornerCurve": "circular",
+     "hidden": "0",
+     "name": "DarkScrim",
+     "position": "960 540"
+    },
+    "props": {
+     "backgroundColor": {
+      "opacity": "0.5",
+      "value": "0 0 0"
+     }
+    }
+   }
+  ]
+ },
+ "summary": {
+  "documentWidth": 1920.0,
+  "documentHeight": 1080.0,
+  "layers": [
+   {
+    "depth": 0,
+    "path": "Root Layer",
+    "tag": "CALayer",
+    "name": "Root Layer",
+    "bounds": "0 0 1920 1080",
+    "position": "960 540",
+    "cornerCurve": "circular",
+    "hidden": "0"
+   },
+   {
+    "depth": 1,
+    "path": "Root Layer/Image Wrapper",
+    "tag": "CALayer",
+    "name": "Image Wrapper",
+    "bounds": "0 0 320 180",
+    "position": "960 540",
+    "cornerCurve": "circular",
+    "backgroundColor": {
+     "opacity": "0",
+     "value": "0 0 0"
+    },
+    "hidden": "0",
+    "transform": "scale(6.6, 6.6, 1)"
+   },
+   {
+    "depth": 2,
+    "path": "Root Layer/Image Wrapper/BackgroundImage",
+    "tag": "CALayer",
+    "id": "BackgroundImage",
+    "name": "BackgroundImage",
+    "bounds": "0 0 180 180",
+    "position": "-20 180",
+    "cornerCurve": "continuous",
+    "backgroundColor": {
+     "opacity": "0",
+     "value": "0 0 0"
+    },
+    "hidden": "0"
+   },
+   {
+    "depth": 2,
+    "path": "Root Layer/Image Wrapper/FlippedBackgroundImage",
+    "tag": "CALayer",
+    "id": "FlippedBackgroundImage",
+    "name": "FlippedBackgroundImage",
+    "bounds": "0 0 180 180",
+    "position": "250 90",
+    "cornerCurve": "continuous",
+    "backgroundColor": {
+     "opacity": "0",
+     "value": "0 0 0"
+    },
+    "hidden": "0",
+    "transform": "rotate(-180deg, 1, 0, 0) scale(-1)"
+   },
+   {
+    "depth": 1,
+    "path": "Root Layer/Saturation and Contrast 1",
+    "tag": "CABackdropLayer",
+    "name": "Saturation and Contrast 1",
+    "bounds": "0 0 1920 1080",
+    "position": "960 540",
+    "cornerCurve": "circular",
+    "hidden": "0"
+   },
+   {
+    "depth": 1,
+    "path": "Root Layer/Blur",
+    "tag": "CABackdropLayer",
+    "name": "Blur",
+    "bounds": "0 0 1920 1080",
+    "position": "960 540",
+    "cornerCurve": "circular",
+    "hidden": "0"
+   },
+   {
+    "depth": 1,
+    "path": "Root Layer/LightScrim",
+    "tag": "CALayer",
+    "id": "LightScrim",
+    "name": "LightScrim",
+    "bounds": "0 0 1920 1080",
+    "position": "960 540",
+    "cornerCurve": "circular",
+    "backgroundColor": {
+     "opacity": "0.08",
+     "value": "1 1 1"
+    },
+    "hidden": "0"
+   },
+   {
+    "depth": 1,
+    "path": "Root Layer/DarkScrim",
+    "tag": "CALayer",
+    "id": "DarkScrim",
+    "name": "DarkScrim",
+    "bounds": "0 0 1920 1080",
+    "position": "960 540",
+    "cornerCurve": "circular",
+    "backgroundColor": {
+     "opacity": "0.5",
+     "value": "0 0 0"
+    },
+    "hidden": "0"
+   }
+  ]
+ }
+}

@@ -1,0 +1,747 @@
+"A9jB
+$__lazy_storage_$__cupertino
+$__lazy_storage_$_baseModel
+$__lazy_storage_$_heatAdvisory
+$__lazy_storage_$_posterView
+$__lazy_storage_$_severeAlertsStringsBuilder
+$__lazy_storage_$_startDate
+$__lazy_storage_$_timeZone
+(AA9
+(CA9
+, Low, 51
+.cxx_destruct
+4kh8>u
+5Truth
+5zr@
+6hr@
+8location_SdSg6maxAget
+9AA9(
+9TeaBreeze6Source_px5TruthAaBPRts_XP
+:AA9I
+;AA9h
+<AA9
+=hBC9hB
+=wj@
+=ybL
+?ffffff
+@"NSString"16@0:8
+@(#)PROGRAM:WeatherFace  PROJECT:PebbleWeather-1601
+@9hb
+@ffffff
+@yIA
+@yjA
+AA9(
+AAyAAy
+AAyAAyAAy
+AAyAB
+AAyAD
+AAyAG
+AByAC
+ACyACy
+ACyAD
+ACyAG
+ACyAoPy
+ADyADy
+ADyAH
+ADyApQy
+AEyAqRy
+AFG_G
+AGGG_G
+Accessibility description for the close button
+Accessibility label for high and low temperature when data is loading or unavailable
+Accessibility label to communicate high and low temperatures in the face
+Air quality category label shown in the face gallery preview
+Air quality scale name shown in the face gallery preview
+AllCases
+America/Los_Angeles
+AnimatableData
+ArrayLiteralElement
+Asked to schedule next refresh without timer.
+Automatic complication updating to %s
+Ay(A
+B24@0:8@"Protocol"16
+BA9(C
+BA9*
+Body
+BundleLookup
+CA9(A
+CA9*
+CLAuthorizationStatus
+Cache
+CodingKeys
+CommandType
+Complication
+Condition
+Condition Details
+ConditionState
+ConditionVariation
+Conditions for the next 12 hours
+Conditions for the next four days
+Coordinator
+CoreLocation
+Creating demo weather data!
+Creating descriptor: %{public}s
+CurrentLocationWeatherDataCache
+Daily Forecast
+Demo mode is on!
+DemoModeDependencyKey
+DemoSlideProvider
+Describes that precipitation is ongoing in the condition details complication of the face
+DisplayStyle
+EPA_NowCast.2302
+Encoding WeatherFaceStorageModel...
+Encountered unknown switch case in FaceWeatherDataSource. Please add the missing case here.
+FaceAllConditionDetailsView
+FaceAutomaticCycleSource
+FaceAutomaticCycleView
+FaceAutomaticCycleViewModel
+FaceAutomaticCycleViewModelDependencyKey
+FaceBackgroundVFXView
+FaceClockKitTimeView
+FaceComplicationPickerRow
+FaceComplicationPickerRowViewModel
+FaceComplicationPickerView
+FaceComplicationView
+FaceConditionDetailsSource
+FaceConditionDetailsViewModel
+FaceConditionDetailsViewModelDependencyKey
+FaceConditionLabel
+FaceConfigurationComplication
+FaceConfigurationStyle
+FaceCurrentLocationCache
+FaceCurrentLocationCacheType
+FaceCurrentLocationSource
+FaceCurrentTemperatureModel
+FaceCurrentTemperatureModelDependencyKey
+FaceCurrentTemperatureSource
+FaceCurrentTemperatureView
+FaceDailyForecastSource
+FaceDailyForecastView
+FaceDailyForecastViewModel
+FaceDailyForecastViewModelDependencyKey
+FaceData
+FaceDataError
+FaceDataModel
+FaceDayForecastViewModel
+FaceDeepLinkModifier
+FaceDemoData
+FaceDemoModeSlideCommand
+FaceDemoModeSource
+FaceDemoModeViewModel
+FaceDemoOverlayModifier
+FaceDemoTimeSource
+FaceDemoWeatherDataSource
+FaceDisplayStyleDependencyKey
+FaceFontMetrics
+FaceGradientBackgroundView
+FaceHeaderModel
+FaceHeaderModelDependencyKey
+FaceHeaderSource
+FaceHeaderView
+FaceNextHourPrecipitationSource
+FaceNextHourPrecipitationView
+FaceNextHourPrecipitationViewModel
+FaceNextHourPrecipitationViewModelDependencyKey
+FaceRenderingEnvironment
+FaceRenderingEnvironmentDependencyKey
+FaceRenderingEnvironmentSource
+FaceReverseGeocodedLocationSource
+FaceSingleConditionView
+FaceSingleConditionViewModel
+FaceTimeSource
+FaceTimeView
+FaceTimeViewModel
+FaceTimeViewModelDependencyKey
+FaceTwelveHourForecastSource
+FaceTwelveHourForecastView
+FaceTwelveHourForecastViewModel
+FaceTwelveHourForecastViewModelDependencyKey
+FaceUnitsDependencyKey
+FaceUnitsSource
+FaceWeatherDataCacheType
+FaceWeatherDataSource
+FaceWeatherRequestFactoryType
+FaceWeatherServiceFetchOptionsProvider
+Failed to decode weather data for face cache, removing it, error=%@
+Failed to encode weather data for face cache, error=%@
+Failed to generate minute date.
+Failed to store posterData for %{public}s: %@
+Fatal error
+FillProposedSize
+Foundation
+GAByACyADyAK_AeByABy
+GGACGQPGAHyAAyAAyAjEGAMG_AiAyAAy
+GGAEGQPGAByACyACyAkGGANG_AjCyACy
+GGAFGQPGACyADyADyAlHGAOG_AkDyADy
+GGAIGQPGAFyAGyAGyAoKGARG_AnGyAGy
+GGAIGQPGAGyAAyAAyAoKGARG_AnAyAAy
+GGAQySbGG_Qo__Qo__Qo_AQy
+GGGSg
+GGGSgG
+GGG_AAyAByAdeFyAFy
+GGG_ACyADyAfgHyAHy
+GGG_ADyAEyAghAyAAy
+GGG_ADyAEyAghIyAIy
+GGG_G
+GGQPGG_
+GGQo_
+GGQo_ADy
+GGQo_AEy
+GGQo_AFy
+GGQo_Qo__Qo__Qo_G
+GGSg
+GGSgQPGG
+GGSgQPGG_Qo_
+GGSgt
+GGSi
+GG_ACQPGGQPGG
+GG_ADQPGGQPGG
+GG_AEQPGGQPGG
+GG_G
+GG_Qo_
+GG_Qo__Qo_
+GQo_
+GQo_AQy
+GSgAAyAByACyAD_ADQPGG
+GSgAAyAIyAHyAJ_AJQPGG
+GSgABy
+GSgAByACyAAyAD_ADQPGG
+GSgACyADyAByAE_AEQPGG
+GSgAEy
+GSgAHyAIyAGyAJ_AJQPGG
+GSgAIyAJyAHyAK_AKQPGG
+GSgG
+GSgGG
+GSiG
+GSiGGG
+GSiGIegygr_
+G_AAy
+G_AAyAAy
+G_AAyAAyAByACy
+G_ACy
+G_ACyACy
+G_ACyACyAAyABy
+G_ADy
+G_ADyADy
+G_AEyAEy
+G_Qo_
+G_Qo_ATG
+G_Qo_ATGSg
+GeocodeWeatherService
+High and low temperatures are unavailable
+High, 76
+Hourly Forecast
+Hourly condition view models count mismatch. Count should be 4 but is %ld
+Iegn_
+Image
+Incorrect actor executor assumption; Expected same executor as 
+Info customization not available for this style.
+Initializing new WeatherFaceStorageModel
+Invalidating periodic refresh timer.
+Item
+Kind
+LegacyPeriodicPayload
+Localizers may choose to change their order, or spacing between the elements.
+Localizers may choose to change their order, the arrows, or spacing between the elements.
+Location Access Needed
+LongSlides
+Message in the face indicating location services are off
+Message in the face indicating the device doesn't have a network connection
+Message in the face indicating the weather data service is unavailable
+MinuteBoundaryTimer
+Missing air quality glyph
+Missing hours in hourly forecast
+Missing periodic forecast
+NNSAttributedStringKey
+NSObject
+NSUIDisplayStyle
+No Internet Connection
+No cached current location found for face, waiting for updated location to load
+No minute forecast for NHP view
+Not updating VFX because rendering environment is %s
+Optional<String>
+PRRenderingMode
+PRUpdatingDelegate
+Pausing VFX
+Pausing VFX because face is obscured
+PeriodicRefreshTimer
+Placeholder for the high temperature when data is loading or unavailable
+Placeholder for the low temperature when data is loading or unavailable
+PosterKit
+PosterView
+Precipitation description for hail
+Precipitation description for rain
+Precipitation description for sleet
+Precipitation description for snow
+Precipitation description for wintry mix
+Property
+Qo__
+Qo__ADQo_
+Qyd__
+RandomSlides
+RawValue
+Received locale update notification - signaling potential units change
+Received request to update dynamic descriptors
+Refreshing face time from periodic rule; time=%{public}s
+Refreshing weather data now.
+Relevant details update throughout the day
+Rendering for gallery
+RenderingContext
+ResourceBundleClass
+Reusing descriptor: %{public}s
+Rij(8
+Rij(8(
+SS5title_
+SS5title_SS6symbolt
+SSSg
+SS_SSt
+SaySay
+SaySi6offset_
+ScA_pSg
+ScPSg
+ScTyyt
+Scene phase changed from %s to %s
+Scheduling weather data refresh in %lds.
+Sdyc
+SelectionDimModifier
+SgGG
+SgGGACy
+SgGGADy
+SgGGAEy
+SgGGAFy
+SgGGAGy
+SgGGAHy
+SgGGAJy
+SgGGAKy
+SgGGALy
+SgGGAMy
+SgGGSg
+SgGGSgQPGG
+SgGGSgQPGG_
+SgGGSgt
+SgGG_Qo_ACG
+SgGG_Qo_AC_G
+SgGG_Qo_ADGG
+SgQPG
+SgQPGGG
+SgQPGIegynr_
+SgQo_
+SgXw
+Sg_A2At
+Sg_A2AtSg
+Sg_A2Bt
+Sg_ABt
+Sgyc
+ShortSlides
+Si6offset_
+SiSg
+Simple
+So10CLLocationC
+So14CLKUITimeLabelC
+So14CLKUITimeLabelCSgXw
+So15NSRecursiveLockC
+So16NSDateComponentsCSg
+So21BSContinuousMachTimerCSg
+So8NSBundleC
+So8NSObjectC
+So8NSObjectCSg
+So8NSStringC
+StandBy-MostlyClear
+Starting MaterialMotionTracking
+Starting VFX
+Stopping MaterialMotionTracking
+Stopping MaterialMotionTracking because face is obscured
+Stopping MaterialMotionTracking because night mode
+Stopping VFX
+Stopping VFX because night mode
+Storage
+Successfully decoded WeatherFaceStorageModel to: %s
+Suggested Details
+SwatchView
+SystemUITraits
+T@"NSString",?,R,C
+T@"NSString",R,C
+TC@9
+TQ,R
+TXg@
+Tbs@
+Th"@9
+The Feels Like label in the condition details complication
+The Sunrise label in the condition details complication
+The Sunset label in the condition details complication
+The UVI label in the condition details complication
+The day's high and low temperature on the face in long form (e.g. 'H:96
+The day's high and low temperature on the face in short form (e.g. '
+The humidity label in the condition details complication
+The subtitle for the "Daily Details" row when configuring the face in the Info tab
+The subtitle for the "Daily Forecast" row when configuring the face in the Info tab
+The subtitle for the "Hourly Forecast" row when configuring the face in the Info tab
+The subtitle for the "Suggested Details" row when configuring the face in the Info tab
+The title for the "Daily Details" row when configuring the face in the Info tab
+The title for the "Daily Forecast" row when configuring the face in the Info tab
+The title for the "Hourly Forecast" row when configuring the face in the Info tab
+The title for the "Suggested Details" row when configuring the face in the Info tab
+The wind label in the condition details complication
+ThreeHourViewModel
+TieredFaceWeatherDataCache
+Title when editing the face in the info tab
+TracksDisplayStyleModifier
+Truth
+Ttyj
+TuZ@
+Tvj4x
+Tzn@
+Tzr@
+UIViewType
+Unable to build next hour precip forecast string
+Unable to format precipitation duration string
+Unknown case encountered while switching over CurrentLocation. Please handle this case here.
+Unknown type for ResolvedCurrentLocation
+Unknown weatherData case
+Unkown case in nextEvent
+UpdateFaceTimePeriodicallyRule
+UpdateFaceVFXRule
+UpdateFaceWeatherDataPeriodicallyRule
+Updating PosterKit environment with nil values because poster is invalidating
+Updating PosterKit environment, rendering mode: %s, isPreview: %s, isSnapshot: %s, isEditorPreview: %s
+Updating WeatherFaceStorageModel to: %s
+Updating face condition state to: %s
+Updating face data to: %s
+UserDefaultsFaceWeatherDataCache
+Using cached current location for face while updated location is loading
+Value
+Vv16@0:8
+WEATHER_FACE_DESCRIPTOR
+Weather Unavailable
+WeatherFace
+WeatherFace.WeatherFace
+WeatherFace/FaceCurrentLocationSource.swift
+WeatherFace/FaceWeatherDataSource.swift
+WeatherFace/UpdateFaceTimePeriodicallyRule.swift
+WeatherFace/WeatherFace.swift
+WeatherFace/WeatherFaceAssembly.swift
+WeatherFace/WeatherFaceExtension.swift
+WeatherFaceAssembly
+WeatherFaceAutomaticComplication
+WeatherFaceExtension
+WeatherFaceSource
+WeatherFaceStorageModel
+WeatherFaceUpdatingDelegate
+WeatherFaceView
+WeatherFaceViewModel
+WeatherFaceViewModelDependencyKey
+Wind, chance of precipitation, and more
+Yi38s
+\CA9
+^{_NSZone=}16@0:8
+_$observationRegistrar
+_$scope
+_AAt
+_AAy
+_AAyAAy
+_ABy
+_ACQPGG
+_ACy
+_ACyACy
+_ACyACyACyAW
+_ADQPGG
+_ADy
+_ADyADy
+_ADyADyADyAX
+_AEQPGG
+_AEyAEyAEyAY
+_AFQPGG
+_AFy
+_AGQPGG
+_AGyAGy
+_AHQPGG
+_AHy
+_AIy
+_ObjectiveCType
+_Qo_
+_Qo__Qo_
+_Qo__Qo__
+__Key_configComplication
+__Key_configStyle
+__Key_demoMode
+_accessibilityHighLowTemperature
+_backgroundGradient
+_calendar
+_complication
+_conditionState
+_conditionVariations
+_configStyle
+_context
+_currentDate
+_currentLocation
+_days
+_demoMode
+_demoModel
+_demoTime
+_displayStyle
+_dynamicTypeSize
+_faceData
+_fontResolutionContext
+_formattedCurrentTemperature
+_formattedHighTemperature
+_formattedLowTemperature
+_idealizedDateComponents
+_invertColorsEnabled
+_item
+_locationAuthorization
+_locationIdentifer
+_mode
+_model
+_networkState
+_nextHourPrecipitationChartViewModel
+_openURL
+_os_unfair_lock_opaque
+_pIegg_
+_pIgrzo_
+_pSg
+_precipitationDetail
+_ptG
+_rawValue
+_renderingEnvironment
+_scenePhase
+_selectedPropertyIdentifier
+_selection
+_style
+_symbolPointSize
+_temperatureXOffset
+_textPointSize
+_threeHourViewModels
+_time
+_timeZone
+_titleSize
+_units
+_version
+_viewModel
+_weatherData
+_weatherFaceViewModel
+_ypt
+_yptG
+`jh8
+appConfigManager
+aqiLong
+backgroundGradient
+baseCache
+bundleForClass:
+cachedWeatherData
+cloud.heavyrain.fill
+cloud.sun.fill
+cloud.sun.moon.fill
+collisionMetrics
+com.apple.weather.face
+conditionDetails
+conditionGlyph
+conformsToProtocol:
+currentCalendar
+currentLocationMonitor
+currentLocationStore
+dailyForecast
+debugDescription
+defaultCenter
+demoData
+demoMode
+exclamationmark.triangle.fill
+faceDataModel
+fallbackOptions
+feelsLike
+fontMetrics
+fourDayForecast
+h@yK
+h@yc
+h@yf
+h@yj
+h@yn
+h@yqT
+h@yt
+h@yv
+hB@9
+hb@9
+hb@9_
+hc@9
+hf@9
+hf@9i
+highTemperature
+hourlyForecast
+https://apple.com
+https://www.apple.com
+iAA9*
+init()
+initWithIdentifier:
+initWithLatitude:longitude:
+initWithSupportedDataLayout:creationBehavior:editingBehavior:deletionBehavior:
+intervalProvider
+intrinsicSize
+invalidateIntrinsicContentSize
+isEditorPreview
+isEnabled
+isEqual:
+isKindOfClass:
+isMemberOfClass:
+isPreview
+isProxy
+isSnapshot
+isTestingPerformance
+keyValueStore
+kilometersPerHour
+localeUpdateNotificationListenerTask
+location.slash.fill
+locationManager
+locationUnauthorized
+lockedState
+lowTemperature
+migrateConfiguration:withSessionInfo:completion:
+milesPerHour
+minuteForecastStringBuilder
+minuteTimer
+mutableDescriptorWithIdentifier:role:
+nextHourPrecipitation
+nextHourPrecipitationFactory
+noLocation
+noNetworkConnection
+objectForUserInfoKey:
+os_unfair_lock_s
+overrideDate
+performSelector:
+performSelector:withObject:
+performSelector:withObject:withObject:
+periodicForecasts
+pointSize
+preferredFontForTextStyle:
+qd__
+rectangle.2.swap
+refreshTimer
+renderer:didInitializeWithEnvironment:
+renderer:didUpdateEnvironment:withTransition:
+rendererDidInitializeWith
+rendererDidInvalidate
+rendererDidInvalidate:
+rendererDidUpdate
+renderingEnvironment
+renderingEnvironmentDisposable
+resolveLock
+respondsToSelector:
+retainCount
+scheduleWithFireInterval:leewayInterval:queue:handler:
+setAmbientConfiguration:
+setDidResizeHandler:
+setDisplayNameLocalizationKey:
+setFont:
+setLocalizedDateFormatFromTemplate:
+setObject:forUserInfoKey:
+setOverrideDate:
+setStringAttributes:
+setTextColor:
+setTimeZone:
+severeAlert
+shouldHighlight
+showNextHourPrecipitation
+simulationController
+simulationCoordinator
+slideIndex
+startTime
+storageModel
+stringFromDate:
+sun.max.fill
+systemImage
+tB@9
+tB@9)
+tC@9
+thermometer.medium
+timeFormatter
+title symbol 
+title url 
+twelveHourForecast
+ub@9`
+updateConfiguration:completion:
+updateConfiguration:withSessionInfo:completion:
+updateDescriptors:completion:
+updateDescriptors:withSessionInfo:completion:
+updateSuggestionDescriptors:forConfiguration:withSessionInfo:completion:
+updatingDelegate
+v16@?0@"BSContinuousMachTimer"8
+v32@0:8@"NSDictionary"16@?<v@?@"NSArray"@"NSError">24
+v32@0:8@"PRPosterConfiguration"16@?<v@?@"PRPosterConfiguration"@"NSError">24
+v40@0:8@"NSDictionary"16@"PRUpdatingSessionInfo"24@?<v@?@"NSArray"@"NSError">32
+v40@0:8@"PRPosterConfiguration"16@"PRUpdatingSessionInfo"24@?<v@?@"PRPosterConfiguration"@"NSError">32
+v48@0:8@"NSArray"16@"PRPosterConfiguration"24@"PRUpdatingSessionInfo"32@?<v@?@"NSArray"@"NSError">40
+viewModel
+weather-face-data-updater
+weather-face-time-updater
+weatherData
+weatherDataCache
+weatherDataController
+weatherDataError
+weatherDataModel
+weatherService
+whiteColor
+yA14_GG
+yA14_GGA22_y
+yAA_AAQPGG
+yAAy
+yAAyAAy
+yAAyAAyAAy
+yAAyAAyAAyAAy
+yABGG_Qo_
+yABGG_Qo__AJt
+yABy
+yAByABy
+yABySay
+yACy
+yACyAAy
+yACyACy
+yACyAD_ADQPGG
+yACySay
+yADy
+yADyABy
+yADyADy
+yADyADyAC
+yAEGG_Qo__AMQPGG
+yAEGG_Qo__AMQPGGG
+yAEy
+yAEyAEy
+yAFGG_Qo__ANQPGGG
+yAF_Qo_G
+yAF_Qo_GAFG
+yAF_Qo__G
+yAFy
+yAFyAFy
+yAG_Qo_GAG_G
+yAGy
+yAHy
+yAHyAHy
+yAIGG_Qo__AQQPGGG
+yAIy
+yAIyAIy
+ySSSgG
+ySS_
+ySay
+ySaySi6offset_
+ySbG
+ySbGG
+ySdG
+ySi6offset_
+ySiSgG
+ySiSgGG
+ySiSgGGACy
+ySiSgGGADy
+ySiSgGGAEy
+ySiSgGGAGy
+ySiSgGGAHy
+ySiSgGGAJy
+ySiSgGGAKy
+ySo11NSUnitSpeedCG
+ySo16NSDateComponentsCSgG
+ySo17NSUnitTemperatureCG
+ySo17NSUnitTemperatureCGSg
+ypSg
+ytIeAgHr_
+ytSg
+yxGGG_
+yxSgG
+{"version":0.1,"style":"Complication","complication":"Daily Forecast"}
+{"version":0.1,"style":"Complication","complication":"Hourly Forecast"}
+{"version":0.1,"style":"Simple","complication":"automatic"}

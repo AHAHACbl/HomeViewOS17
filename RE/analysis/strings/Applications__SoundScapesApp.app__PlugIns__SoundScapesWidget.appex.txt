@@ -1,0 +1,22 @@
+# Bundle: Applications/SoundScapesApp.app/PlugIns/SoundScapesWidget.appex
+# Files: Localizable.strings
+# Keys: 19
+%@ = %@
+ERROR_ASSET_NOT_FOUND = Asset not found
+FAVORITE_WIDGET_DESCRIPTION = Create ambiance by playing your favorite soundscape.
+FAVORITE_WIDGET_TITLE = Favorite Soundscape
+Favorite Soundscape = Favorite Soundscape
+INTENT_PAUSE_DESCRIPTION = Pauses the currently playing soundscape
+INTENT_PAUSE_TITLE = Pause Soundscape
+INTENT_PLAY_DESCRIPTION = Plays a soundscape
+INTENT_PLAY_PARAMETER = Soundscape ID
+INTENT_PLAY_TITLE = Play Soundscape
+INTENT_RESUME_DESCRIPTION = Resumes the paused soundscape
+INTENT_RESUME_TITLE = Resume Soundscape
+RECENT_WIDGET_DESCRIPTION = See your recently played soundscapes or what’s currently playing.
+RECENT_WIDGET_TITLE = Recently Played
+Soundscape = Soundscape
+Soundscapes = Soundscapes
+WIDGET_PAUSE = Pause
+WIDGET_PLAY = Play
+WIDGET_TITLE = Soundscapes

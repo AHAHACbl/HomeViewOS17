@@ -1,0 +1,10 @@
+# Bundle: Applications/TVUserProfileService.app
+# Files: Localizable.strings
+# Keys: 7
+GroupRecommendationsAddUserActionTitle = Add Profiles to Apple TV
+GroupRecommendationsCurrentUserTooltip = The current user profile can be switched in Control Center.
+GroupRecommendationsDoneButtonTitle = OK
+GroupRecommendationsPickerSubtitle = Add or remove user profiles and get recommendations for everyone included.
+GroupRecommendationsPickerTitle = For All of You
+GroupRecommendationsUserIncludedTooltip = %@ is included in the recommendations.
+GroupRecommendationsUserNotIncludedTooltip = %@ is not included in the recommendations.

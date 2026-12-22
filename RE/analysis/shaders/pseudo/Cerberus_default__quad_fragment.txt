@@ -1,0 +1,18 @@
+
+// ===== FUNCTION quad_fragment =====
+// args: <4 x float> %0, ptr addrspace(2) noundef readonly align 8 captures(none) dereferenceable(8) "air-buffer-no-alias" %1, ptr addrspace(1) %2
+  %4 = get_width_texture_2d(readonly captures(none) %2, 0)
+  %5 = ins(undef, [0]=%4)
+  %6 = get_height_texture_2d(readonly captures(none) %2, 0)
+  %7 = ins(%5, [1]=%6)
+  %8 = load <2 x i32>, ptr addrspace(2) %1, align 8
+  %9 = %7 - %8
+  %10 = cast<air.convert.f.v2f32.s.v2i32>(%9)
+  %11 = %10 * splat (float 5.000000e-01)
+  %12 = shufflevector <4 x float> %0, <4 x float> undef, <2 x i32> <i32 0, i32 1>
+  %13 = %11 + %12
+  %14 = cast<air.convert.f.v2f32.s.v2i32>(%7)
+  %15 = %13 / %14
+  %16 = sample_texture_2d.v4f16(readonly captures(none) %2, readonly captures(none) @__air_sampler_state, %15, true, zeroinitializer, false, 0.000000e+00, 0.000000e+00, 0)
+  %17 = %16.f0
+  ret <4 x half> %17

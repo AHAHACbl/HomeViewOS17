@@ -1,0 +1,3929 @@
+{
+ "Applications/AMSEngagementViewService.app": [
+  "InfoPlist.strings",
+  "Localizable.strings"
+ ],
+ "Applications/AXRemoteViewService.app": [
+  "InfoPlist.strings"
+ ],
+ "Applications/AirPlaySenderUIApp.app": [
+  "InfoPlist.strings",
+  "Localizable.strings",
+  "Localizable.stringsdict"
+ ],
+ "Applications/Alarms.app": [
+  "Localizable.strings",
+  "Localizable.stringsdict"
+ ],
+ "Applications/Alarms.app/Frameworks/AlarmAppIntents.framework": [
+  "AppIntents.strings"
+ ],
+ "Applications/Alarms.app/PlugIns/AlarmWidget.appex": [
+  "Localizable.strings"
+ ],
+ "Applications/CalendarPebble.app": [
+  "Localizable.strings",
+  "Localizable.stringsdict"
+ ],
+ "Applications/CalendarPebble.app/Extensions/CalendarPosterExtension.appex": [
+  "Localizable.strings"
+ ],
+ "Applications/CalendarPebbleNonPersonal.app/PlugIns/CalendarWidgetExtension.appex": [
+  "Localizable.strings"
+ ],
+ "Applications/Cerberus.app": [
+  "Localizable.strings"
+ ],
+ "Applications/Check In.app": [
+  "Localizable.strings"
+ ],
+ "Applications/ClimateProxy.app": [
+  "InfoPlist.strings"
+ ],
+ "Applications/ClimateProxy.app/PlugIns/WeatherWidget.appex": [
+  "Localizable.strings"
+ ],
+ "Applications/CompanionUIService.app": [
+  "Localizable.strings"
+ ],
+ "Applications/CompanionViewService.app": [
+  "Localizable-tvOS.strings"
+ ],
+ "Applications/Contacts-tvOS.app": [
+  "AppIntents.strings"
+ ],
+ "Applications/CupBoard.app": [
+  "Localizable.strings"
+ ],
+ "Applications/DiagnosticsService.app/PlugIns/Diagnostic-3903.appex": [
+  "Localizable.strings"
+ ],
+ "Applications/DiagnosticsService.app/PlugIns/Diagnostic-3904.appex": [
+  "Localizable.strings"
+ ],
+ "Applications/DiagnosticsService.app/PlugIns/Diagnostic-3905.appex": [
+  "Localizable.strings"
+ ],
+ "Applications/DiagnosticsService.app/PlugIns/Diagnostic-3906.appex": [
+  "Localizable.strings"
+ ],
+ "Applications/DiagnosticsService.app/PlugIns/Diagnostic-4153.appex": [
+  "Localizable.strings"
+ ],
+ "Applications/FaceTime.app": [
+  "FaceTime.stringsdict",
+  "General.strings",
+  "InfoPlist.strings",
+  "Localizable.strings",
+  "Pebble.strings",
+  "Recents.strings"
+ ],
+ "Applications/FindMy.app": [
+  "InfoPlist.strings",
+  "Localizable.strings"
+ ],
+ "Applications/GameTrampoline.app": [
+  "InfoPlist.strings",
+  "Localizable.strings"
+ ],
+ "Applications/Home.app": [
+  "HAILocalizable.strings",
+  "HFLocalizable.strings",
+  "HFLocalizable.stringsdict",
+  "HFUserFriendlyNameLocalizable.strings",
+  "HO2Localizable.strings",
+  "HO2Localizable.stringsdict",
+  "HO2SensitiveStrings-J490.strings",
+  "HOLocalizable.strings",
+  "HOLocalizable.stringsdict",
+  "HULocalizable.strings",
+  "HULocalizable.stringsdict"
+ ],
+ "Applications/Home.app/Extensions/CameraFace.appex": [
+  "InfoPlist.strings",
+  "Localizable.strings",
+  "Localizable.stringsdict"
+ ],
+ "Applications/Home.app/Extensions/HomeFace.appex": [
+  "InfoPlist.strings",
+  "Localizable-Argentium.strings",
+  "Localizable.strings"
+ ],
+ "Applications/Home.app/PlugIns/HomeWidgetTV.appex": [
+  "HomeWidgetTV.strings"
+ ],
+ "Applications/HomeCaptiveViewService.app": [
+  "Localizable.strings"
+ ],
+ "Applications/InCallService.app": [
+  "Localizable.strings",
+  "Pebble.strings"
+ ],
+ "Applications/Intercom.app": [
+  "Localizable.strings"
+ ],
+ "Applications/MediaRemoteUI.app": [
+  "Localizable.strings"
+ ],
+ "Applications/Messages.app": [
+  "InfoPlist.strings",
+  "Localizable.strings"
+ ],
+ "Applications/MobileSafari.app": [
+  "InfoPlist.strings",
+  "Localizable.strings",
+  "Localizable.stringsdict"
+ ],
+ "Applications/Music.app": [
+  "InfoPlist.strings",
+  "Localizable.strings",
+  "Localizable.stringsdict"
+ ],
+ "Applications/Music.app/LyricsX_LyricsX.bundle": [
+  "Localizable.strings"
+ ],
+ "Applications/MusicNonPersonal.app": [
+  "InfoPlist.strings"
+ ],
+ "Applications/MusicNonPersonal.app/PlugIns/MusicWidgets.appex": [
+  "Localizable.strings"
+ ],
+ "Applications/NowCooking.app": [
+  "Localizable.strings"
+ ],
+ "Applications/PebbleSettingsApp.app": [
+  "HomekitFeatures-Localizable.strings",
+  "Localizable.strings"
+ ],
+ "Applications/PodcastsPebble.app": [
+  "Localizable.strings",
+  "Localizable.stringsdict"
+ ],
+ "Applications/PodcastsPebble.app/Frameworks/PodcastsAppEntities.framework": [
+  "Localizable.strings",
+  "Localizable.stringsdict"
+ ],
+ "Applications/PodcastsPebble.app/Frameworks/PodcastsAppIntents.framework": [
+  "Localizable.strings",
+  "Localizable.stringsdict"
+ ],
+ "Applications/PodcastsPebble.app/Frameworks/PodcastsPlayback.framework": [
+  "Localizable.strings",
+  "Localizable.stringsdict"
+ ],
+ "Applications/PodcastsPebble.app/Frameworks/PodcastsWidgetKit.framework": [
+  "Localizable.strings",
+  "Localizable.stringsdict"
+ ],
+ "Applications/PodcastsPebble.app/Frameworks/SWAIPodcastsAppIntents.framework": [
+  "Localizable.strings",
+  "Localizable.stringsdict"
+ ],
+ "Applications/PodcastsPebbleNonPersonal.app": [
+  "Localizable.strings",
+  "Localizable.stringsdict"
+ ],
+ "Applications/PodcastsPebbleNonPersonal.app/Frameworks/PodcastsAppEntities.framework": [
+  "Localizable.strings",
+  "Localizable.stringsdict"
+ ],
+ "Applications/PodcastsPebbleNonPersonal.app/Frameworks/PodcastsAppIntents.framework": [
+  "Localizable.strings",
+  "Localizable.stringsdict"
+ ],
+ "Applications/PodcastsPebbleNonPersonal.app/Frameworks/PodcastsPlayback.framework": [
+  "Localizable.strings",
+  "Localizable.stringsdict"
+ ],
+ "Applications/PodcastsPebbleNonPersonal.app/Frameworks/PodcastsWidgetKit.framework": [
+  "Localizable.strings",
+  "Localizable.stringsdict"
+ ],
+ "Applications/PodcastsPebbleNonPersonal.app/Frameworks/SWAIPodcastsAppIntents.framework": [
+  "Localizable.strings",
+  "Localizable.stringsdict"
+ ],
+ "Applications/PodcastsPebbleNonPersonal.app/PlugIns/PebblePodcastsWidgetExtension.appex": [
+  "Localizable.strings",
+  "Localizable.stringsdict"
+ ],
+ "Applications/PosterBoard.app": [
+  "Localizable.strings"
+ ],
+ "Applications/PreBoard.app": [
+  "Localizable.strings"
+ ],
+ "Applications/PumpkinSiriSystemUI.app": [
+  "Localizable.strings"
+ ],
+ "Applications/Reminders.app": [
+  "Localizable.strings",
+  "Localizable.stringsdict"
+ ],
+ "Applications/Setup.app": [
+  "InfoPlist.strings",
+  "Localizable-J265.strings",
+  "Localizable-Linwood.strings",
+  "Localizable.strings"
+ ],
+ "Applications/Sing.app": [
+  "InfoPlist.strings"
+ ],
+ "Applications/Siri AI.app": [
+  "InfoPlist.strings",
+  "Localizable.strings"
+ ],
+ "Applications/Siri.app": [
+  "Localizable.strings"
+ ],
+ "Applications/SoundScapesApp.app": [
+  "Localizable.strings"
+ ],
+ "Applications/SoundScapesApp.app/PlugIns/SoundScapesWidget.appex": [
+  "Localizable.strings"
+ ],
+ "Applications/SpeakerGroupSetup.app": [
+  "Localizable.strings"
+ ],
+ "Applications/StoreDemoScreenSaver.app": [
+  "Localizable.strings"
+ ],
+ "Applications/StoreDemoViewServiceHa.app": [
+  "Localizable.strings"
+ ],
+ "Applications/StoreKitUISceneService.app": [
+  "Localizable.strings",
+  "Localizable.stringsdict"
+ ],
+ "Applications/SymbolProxy.app": [
+  "InfoPlist.strings"
+ ],
+ "Applications/SymbolProxy.app/PlugIns/StocksWidget.appex": [
+  "Localizable.strings",
+  "Localizable.stringsdict"
+ ],
+ "Applications/TVAirPlay.app": [
+  "InfoPlist.strings",
+  "Localizable.strings"
+ ],
+ "Applications/TVCRDService.app": [
+  "Localizable.strings"
+ ],
+ "Applications/TVDiagnostics.app": [
+  "InfoPlist.strings",
+  "Localizable-J490.strings",
+  "Localizable.strings"
+ ],
+ "Applications/TVDisplayAssistant.app": [
+  "Localizable-J255.strings",
+  "Localizable-J305.strings",
+  "Localizable-QMS.strings",
+  "Localizable.strings",
+  "LocalizableSeed.strings"
+ ],
+ "Applications/TVGameCenterUIService.app": [
+  "Localizable.strings",
+  "Localizable.stringsdict"
+ ],
+ "Applications/TVHomeSharing.app": [
+  "AccountSetupLocalizable.strings",
+  "InfoPlist.strings",
+  "Localizable.strings",
+  "Localizable.stringsdict"
+ ],
+ "Applications/TVMirror.app": [
+  "InfoPlist.strings",
+  "Localizable.strings"
+ ],
+ "Applications/TVNowPlayingService.app": [
+  "Localizable.strings",
+  "eARC.strings"
+ ],
+ "Applications/TVRestrictionPINService.app": [
+  "Localizable.strings"
+ ],
+ "Applications/TVScreenSaver.app": [
+  "InfoPlist.strings",
+  "Localizable.strings"
+ ],
+ "Applications/TVSystemHomeUIService.app": [
+  "Localizable.strings"
+ ],
+ "Applications/TVUserProfileService.app": [
+  "Localizable.strings"
+ ],
+ "Applications/TVWhatsNew.app": [
+  "InfoPlist.strings",
+  "Localizable.strings"
+ ],
+ "Applications/TermsAndConditionsViewService.app": [
+  "Localizable.strings"
+ ],
+ "Applications/Timers.app": [
+  "Localizable.strings",
+  "Localizable.stringsdict"
+ ],
+ "Applications/Timers.app/Frameworks/TimerAppIntents.framework": [
+  "AppIntents.strings"
+ ],
+ "Applications/VideoSubscriberAccountViewService.app": [
+  "InfoPlist.strings"
+ ],
+ "Applications/Weather.app": [
+  "Localizable.strings",
+  "Localizable.stringsdict"
+ ],
+ "Applications/Weather.app/PlugIns/WeatherFace.appex": [
+  "Localizable.strings"
+ ],
+ "Applications/World Clock.app": [
+  "Localizable.strings"
+ ],
+ "Applications/World Clock.app/Frameworks/WorldClockAppIntents.framework": [
+  "AppIntents.strings"
+ ],
+ "Applications/World Clock.app/PlugIns/WorldClockWidget.appex": [
+  "Localizable.strings"
+ ],
+ "System/Library/AccessibilityBundles/ASMessagesProvider.axbundle": [
+  "AppStore3Accessibility.strings",
+  "AppStore3Accessibility.stringsdict"
+ ],
+ "System/Library/AccessibilityBundles/ATVLegacyContentKit.axbundle": [
+  "Accessibility.strings",
+  "Accessibility.stringsdict"
+ ],
+ "System/Library/AccessibilityBundles/AVKit.axbundle": [
+  "Accessibility.strings",
+  "Accessibility.stringsdict"
+ ],
+ "System/Library/AccessibilityBundles/AXAssetAndDataServer.axuiservice": [
+  "Localizable.strings"
+ ],
+ "System/Library/AccessibilityBundles/AXGuestPassServer.axuiservice": [
+  "Localizable.strings"
+ ],
+ "System/Library/AccessibilityBundles/AcousticId-Assistant.axbundle": [
+  "AcousticIdAccessibility.strings"
+ ],
+ "System/Library/AccessibilityBundles/AppInstallExtension.axbundle": [
+  "AppStore3Accessibility.strings",
+  "AppStore3Accessibility.stringsdict"
+ ],
+ "System/Library/AccessibilityBundles/AppStore.axbundle": [
+  "AppStore3Accessibility.strings",
+  "AppStore3Accessibility.stringsdict"
+ ],
+ "System/Library/AccessibilityBundles/AppleIDSetupUI.axbundle": [
+  "Accessibility.strings"
+ ],
+ "System/Library/AccessibilityBundles/AppleMediaServicesUI.axbundle": [
+  "Accessibility.strings",
+  "Accessibility.stringsdict"
+ ],
+ "System/Library/AccessibilityBundles/AppleTV.axbundle": [
+  "Accessibility.strings"
+ ],
+ "System/Library/AccessibilityBundles/Arcade.axbundle": [
+  "AppStore3Accessibility.strings",
+  "AppStore3Accessibility.stringsdict"
+ ],
+ "System/Library/AccessibilityBundles/AssistantUI.axbundle": [
+  "AssistantUI.strings"
+ ],
+ "System/Library/AccessibilityBundles/AssistiveTouch.axuiservice": [
+  "HNDUIServer.strings"
+ ],
+ "System/Library/AccessibilityBundles/Audio Routing Module.axbundle": [
+  "Accessibility.strings"
+ ],
+ "System/Library/AccessibilityBundles/BackBoard.axbundle": [
+  "Accessibility.strings"
+ ],
+ "System/Library/AccessibilityBundles/BreadBoard.axbundle": [
+  "Accessibility.strings",
+  "Accessibility.stringsdict"
+ ],
+ "System/Library/AccessibilityBundles/BridgeStoreExtension.axbundle": [
+  "AppStore3Accessibility.strings",
+  "AppStore3Accessibility.stringsdict"
+ ],
+ "System/Library/AccessibilityBundles/ChatKitAssistantUI-Assistant.axbundle": [
+  "ChatKitAssistantUI.strings"
+ ],
+ "System/Library/AccessibilityBundles/ChatKitFramework.axbundle": [
+  "Accessibility.strings",
+  "Accessibility.stringsdict"
+ ],
+ "System/Library/AccessibilityBundles/DeviceDiscoveryUI.axbundle": [
+  "Accessibility.strings",
+  "Accessibility.stringsdict"
+ ],
+ "System/Library/AccessibilityBundles/Expanse Module.axbundle": [
+  "Accessibility.strings"
+ ],
+ "System/Library/AccessibilityBundles/FrontBoard.axbundle": [
+  "Accessibility.strings"
+ ],
+ "System/Library/AccessibilityBundles/GeneralKnowledge-Assistant.axbundle": [
+  "SiriGeneralKnowledgeAccessibility.strings"
+ ],
+ "System/Library/AccessibilityBundles/HeadBoard.axbundle": [
+  "Accessibility.strings",
+  "Accessibility.stringsdict"
+ ],
+ "System/Library/AccessibilityBundles/HeadBoardUI.axbundle": [
+  "Accessibility.strings",
+  "Accessibility.stringsdict"
+ ],
+ "System/Library/AccessibilityBundles/Home Module.axbundle": [
+  "Accessibility.strings"
+ ],
+ "System/Library/AccessibilityBundles/HoverTextUIServer.axuiservice": [
+  "Accessibility.strings"
+ ],
+ "System/Library/AccessibilityBundles/IdleScreenUI.axbundle": [
+  "Accessibility.strings",
+  "Accessibility.stringsdict"
+ ],
+ "System/Library/AccessibilityBundles/LiveSpeechUIService.axuiservice": [
+  "Accessibility-J490.strings",
+  "Accessibility.strings"
+ ],
+ "System/Library/AccessibilityBundles/MapsStreetNames.axbundle": [
+  "StreetNames-ca_ES.strings",
+  "StreetNames-cy_GB.strings",
+  "StreetNames-de_DE.strings",
+  "StreetNames-en_CA.strings",
+  "StreetNames-en_GB.strings",
+  "StreetNames-en_IE.strings",
+  "StreetNames-en_PR.strings",
+  "StreetNames-en_US.strings",
+  "StreetNames-es_ES.strings",
+  "StreetNames-es_PR.strings",
+  "StreetNames-eu_ES.strings",
+  "StreetNames-fr_CA.strings",
+  "StreetNames-fr_GB.strings",
+  "StreetNames-ga_GB.strings",
+  "StreetNames-ga_IE.strings",
+  "StreetNames-gd_GB.strings",
+  "StreetNames-gl_ES.strings",
+  "StreetNames-it_IT.strings",
+  "StreetNames-pt_PT.strings"
+ ],
+ "System/Library/AccessibilityBundles/Messages.axbundle": [
+  "ChatKitAssistantUI.strings",
+  "MessagesAccessibility.strings"
+ ],
+ "System/Library/AccessibilityBundles/Movies-Assistant.axbundle": [
+  "MoviesAccessibility.strings",
+  "MoviesAccessibility.stringsdict"
+ ],
+ "System/Library/AccessibilityBundles/Now Playing Module.axbundle": [
+  "Accessibility.strings"
+ ],
+ "System/Library/AccessibilityBundles/OnBoardingKit.axbundle": [
+  "Accessibility.strings",
+  "Accessibility.stringsdict"
+ ],
+ "System/Library/AccessibilityBundles/PebbleAccessibilityShortcutManager.axuiservice": [
+  "AccessibilityShortcutStrings-Pebble.strings"
+ ],
+ "System/Library/AccessibilityBundles/People Picker Module.axbundle": [
+  "Accessibility.strings"
+ ],
+ "System/Library/AccessibilityBundles/PineBoard.axbundle": [
+  "Accessibility.strings"
+ ],
+ "System/Library/AccessibilityBundles/PlasterBoardUI.axbundle": [
+  "Accessibility.strings",
+  "Accessibility.stringsdict"
+ ],
+ "System/Library/AccessibilityBundles/Podcasts.axbundle": [
+  "Accessibility.strings",
+  "Accessibility.stringsdict"
+ ],
+ "System/Library/AccessibilityBundles/ProductPageExtension.axbundle": [
+  "AppStore3Accessibility.strings",
+  "AppStore3Accessibility.stringsdict"
+ ],
+ "System/Library/AccessibilityBundles/Restaurants-Assistant.axbundle": [
+  "RestaurantsAccessibility.strings"
+ ],
+ "System/Library/AccessibilityBundles/SceneKit.axbundle": [
+  "Accessibility.strings"
+ ],
+ "System/Library/AccessibilityBundles/ScreenSharing.axuiservice": [
+  "InfoPlist.strings"
+ ],
+ "System/Library/AccessibilityBundles/Search Module.axbundle": [
+  "Accessibility.strings"
+ ],
+ "System/Library/AccessibilityBundles/Settings-Assistant.axbundle": [
+  "SiriSettingsAccessibility.strings"
+ ],
+ "System/Library/AccessibilityBundles/Setup.axbundle": [
+  "Accessibility.strings"
+ ],
+ "System/Library/AccessibilityBundles/SeymourUI.axbundle": [
+  "Accessibility-Seymour.strings",
+  "Accessibility-Seymour.stringsdict"
+ ],
+ "System/Library/AccessibilityBundles/ShareSheet.axbundle": [
+  "ShareSheetAccessibility.strings",
+  "ShareSheetAccessibility.stringsdict"
+ ],
+ "System/Library/AccessibilityBundles/SharingUI.axbundle": [
+  "Accessibility.strings"
+ ],
+ "System/Library/AccessibilityBundles/SharingViewService.axbundle": [
+  "SharingViewService-Accessibility.strings",
+  "SharingViewService-Accessibility.stringsdict",
+  "SharingViewService-Accessibility_b188.strings"
+ ],
+ "System/Library/AccessibilityBundles/Siri.axbundle": [
+  "SiriViewAccessibility.strings"
+ ],
+ "System/Library/AccessibilityBundles/SiriTV-Assistant.axbundle": [
+  "Accessibility.strings"
+ ],
+ "System/Library/AccessibilityBundles/SiriUI.axbundle": [
+  "SiriUIAccessibility.strings"
+ ],
+ "System/Library/AccessibilityBundles/SiriUICore.axbundle": [
+  "SiriUICoreAccessibility.strings"
+ ],
+ "System/Library/AccessibilityBundles/Sleep Module.axbundle": [
+  "Accessibility.strings"
+ ],
+ "System/Library/AccessibilityBundles/Sports-Assistant.axbundle": [
+  "SportsAccessibility.strings"
+ ],
+ "System/Library/AccessibilityBundles/SpriteKit.axbundle": [
+  "Accessibility.strings"
+ ],
+ "System/Library/AccessibilityBundles/SwiftUI.axbundle": [
+  "Accessibility.strings",
+  "Accessibility.stringsdict"
+ ],
+ "System/Library/AccessibilityBundles/System-Assistant.axbundle": [
+  "SiriSystemAccessibility.strings"
+ ],
+ "System/Library/AccessibilityBundles/TV.axbundle": [
+  "Accessibility.strings",
+  "Accessibility.stringsdict"
+ ],
+ "System/Library/AccessibilityBundles/TVAirPlay.axbundle": [
+  "Accessibility.strings"
+ ],
+ "System/Library/AccessibilityBundles/TVContentPartnerKitUI.axbundle": [
+  "Accessibility.strings",
+  "Accessibility.stringsdict"
+ ],
+ "System/Library/AccessibilityBundles/TVCoreSettings.axbundle": [
+  "Accessibility.strings"
+ ],
+ "System/Library/AccessibilityBundles/TVKit.axbundle": [
+  "Accessibility.strings",
+  "Accessibility.stringsdict"
+ ],
+ "System/Library/AccessibilityBundles/TVMLKit.axbundle": [
+  "Accessibility.strings",
+  "Accessibility.stringsdict"
+ ],
+ "System/Library/AccessibilityBundles/TVMusic.axbundle": [
+  "Accessibility-AQ.strings",
+  "Accessibility.strings"
+ ],
+ "System/Library/AccessibilityBundles/TVNowPlayingService.axbundle": [
+  "Accessibility.strings"
+ ],
+ "System/Library/AccessibilityBundles/TVPhotos.axbundle": [
+  "Accessibility.strings"
+ ],
+ "System/Library/AccessibilityBundles/TVPlayback.axbundle": [
+  "Accessibility.strings"
+ ],
+ "System/Library/AccessibilityBundles/TVPodcasts.axbundle": [
+  "Accessibility.strings"
+ ],
+ "System/Library/AccessibilityBundles/TVServices.axbundle": [
+  "Accessibility.strings"
+ ],
+ "System/Library/AccessibilityBundles/TVSettingKit.axbundle": [
+  "Accessibility.strings"
+ ],
+ "System/Library/AccessibilityBundles/TVSettings.axbundle": [
+  "Accessibility.strings"
+ ],
+ "System/Library/AccessibilityBundles/TVSystemBulletinService.axbundle": [
+  "Accessibility.strings"
+ ],
+ "System/Library/AccessibilityBundles/TVSystemMenuService.axbundle": [
+  "Accessibility.strings"
+ ],
+ "System/Library/AccessibilityBundles/TVSystemPanelUI.axbundle": [
+  "Accessibility.strings",
+  "Accessibility.stringsdict"
+ ],
+ "System/Library/AccessibilityBundles/TVSystemUI.axbundle": [
+  "Accessibility.strings"
+ ],
+ "System/Library/AccessibilityBundles/TVSystemUIService.axbundle": [
+  "Accessibility.strings",
+  "Accessibility.stringsdict"
+ ],
+ "System/Library/AccessibilityBundles/TVUIKit.axbundle": [
+  "Accessibility.strings",
+  "Accessibility.stringsdict"
+ ],
+ "System/Library/AccessibilityBundles/TextInputUI.axbundle": [
+  "Accessibility.strings",
+  "Accessibility.stringsdict"
+ ],
+ "System/Library/AccessibilityBundles/TouchAccommodations.axuiservice": [
+  "Localizable-Pebble.strings",
+  "Localizable.strings",
+  "Localizable.stringsdict"
+ ],
+ "System/Library/AccessibilityBundles/UIKit.axbundle": [
+  "Accessibility-iosmac.strings",
+  "Accessibility.strings",
+  "Accessibility.stringsdict"
+ ],
+ "System/Library/AccessibilityBundles/Videos.axbundle": [
+  "Accessibility.strings",
+  "Accessibility.stringsdict"
+ ],
+ "System/Library/AccessibilityBundles/VideosExtrasFramework.axbundle": [
+  "Accessibility.strings"
+ ],
+ "System/Library/AccessibilityBundles/VideosUIFramework.axbundle": [
+  "Accessibility.strings"
+ ],
+ "System/Library/AccessibilityBundles/VoiceOver.axuiservice": [
+  "VoiceOverUIService.strings",
+  "VoiceOverUIService.stringsdict"
+ ],
+ "System/Library/AccessibilityBundles/WebCore.axbundle": [
+  "Accessibility.strings"
+ ],
+ "System/Library/AccessibilityBundles/WebKit.axbundle": [
+  "WebKit.strings"
+ ],
+ "System/Library/AccessibilityBundles/ZoomWindow.axuiservice": [
+  "ZoomWindow.strings"
+ ],
+ "System/Library/CoreServices/AccessibilityUIServer.app": [
+  "InfoPlist.strings",
+  "NameRecognitionNotifications-InfoPlist.strings"
+ ],
+ "System/Library/CoreServices/AccessibilityUIServer.app/Extensions/AccessibilityAppIntents.appex": [
+  "Localizable.strings"
+ ],
+ "System/Library/CoreServices/AssistiveTouch.app": [
+  "InfoPlist.strings",
+  "LocalizedStrings-D94.strings",
+  "LocalizedStrings-DetectionMode.strings",
+  "LocalizedStrings-J490.strings",
+  "LocalizedStrings-Staccato.strings",
+  "LocalizedStrings-WheelchairControl.strings",
+  "LocalizedStrings-b288.strings",
+  "LocalizedStrings-hello.strings",
+  "LocalizedStrings-j3xx.strings",
+  "LocalizedStrings.strings",
+  "LocalizedStrings.stringsdict"
+ ],
+ "System/Library/CoreServices/BluetoothUIService.app": [
+  "Localizable-B494b.strings",
+  "Localizable.strings"
+ ],
+ "System/Library/CoreServices/BreadBoard.app": [
+  "Localizable.strings"
+ ],
+ "System/Library/CoreServices/CommandAndControl.app": [
+  "InfoPlist.strings"
+ ],
+ "System/Library/CoreServices/CoreServicesUIAgent.app": [
+  "Localizable.strings",
+  "Localizable.stringsdict"
+ ],
+ "System/Library/CoreServices/CoreTypes.bundle/Contents/Library/CoreTypes-0037.bundle": [
+  "InfoPlist.strings"
+ ],
+ "System/Library/CoreServices/CoreTypes.bundle/Contents/Library/CoreTypes-0039.bundle": [
+  "InfoPlist.strings"
+ ],
+ "System/Library/CoreServices/CoreTypes.bundle/Contents/Library/CoreTypes-0040.bundle": [
+  "InfoPlist.strings"
+ ],
+ "System/Library/CoreServices/CoreTypes.bundle/Contents/Library/CoreTypes-0041.bundle": [
+  "InfoPlist.strings"
+ ],
+ "System/Library/CoreServices/CoreTypes.bundle/Contents/Library/CoreTypes-0043.bundle": [
+  "InfoPlist.strings"
+ ],
+ "System/Library/CoreServices/CoreTypes.bundle/Contents/Library/CoreTypes-0045.bundle": [
+  "InfoPlist.strings"
+ ],
+ "System/Library/CoreServices/CoreTypes.bundle/Contents/Library/CoreTypes-0046.bundle": [
+  "InfoPlist.strings"
+ ],
+ "System/Library/CoreServices/CoreTypes.bundle/Contents/Library/MobileDevices.bundle": [
+  "InfoPlist.strings"
+ ],
+ "System/Library/CoreServices/CoreTypes.bundle/Contents/Library/RawCameraTypes.bundle": [
+  "InfoPlist.strings"
+ ],
+ "System/Library/CoreServices/CoreTypes.bundle/Contents/Resources": [
+  "ErrnoErrors.strings"
+ ],
+ "System/Library/CoreServices/FullKeyboardAccess.app": [
+  "Localizable.strings"
+ ],
+ "System/Library/CoreServices/MobileCoreTypes.bundle": [
+  "InfoPlist.strings"
+ ],
+ "System/Library/CoreServices/RawCamera.bundle": [
+  "InfoPlist.strings"
+ ],
+ "System/Library/CoreServices/RawCameraSupport.bundle": [
+  "InfoPlist.strings"
+ ],
+ "System/Library/CoreServices/ScreenSharingServer.app": [
+  "Localizable.strings"
+ ],
+ "System/Library/CoreServices/TimeZoneUpdates.bundle": [
+  "Localizable.strings"
+ ],
+ "System/Library/CoreServices/VoiceOverTouch.app": [
+  "InfoPlist.strings",
+  "UnitTestLocalizationFileNonLocalizable.strings",
+  "VOTElementInstructions-J490.strings",
+  "VOTElementInstructions-vision.strings",
+  "VOTElementInstructions.strings",
+  "VOTLocalizedStrings-J490.strings",
+  "VOTLocalizedStrings.strings",
+  "VOTLocalizedStrings.stringsdict",
+  "VOTMathStrings.strings",
+  "VOTOutputPunctuation.strings",
+  "VOTOutputPunctuation.stringsdict"
+ ],
+ "System/Library/ExtensionKit/Extensions/AccessibilityDiagnostics.appex": [
+  "InfoPlist.strings",
+  "Localizable.strings"
+ ],
+ "System/Library/ExtensionKit/Extensions/AvatarPosterExtension.appex": [
+  "Localizable.strings"
+ ],
+ "System/Library/ExtensionKit/Extensions/BreadBoardIntentsExtension.appex": [
+  "Localizable.strings"
+ ],
+ "System/Library/ExtensionKit/Extensions/KeyboardSettingsExtension.appex": [
+  "Localizable.strings"
+ ],
+ "System/Library/ExtensionKit/Extensions/MapsIntents.appex": [
+  "IntentsLocalizable.strings",
+  "MapsIntentsLocalizable.strings"
+ ],
+ "System/Library/ExtensionKit/Extensions/MediaRemoteAppIntentsExtension.appex": [
+  "Localizable.strings"
+ ],
+ "System/Library/ExtensionKit/Extensions/MusicNowPlayingContentExtension.appex": [
+  "Localizable.strings",
+  "Localizable.stringsdict"
+ ],
+ "System/Library/ExtensionKit/Extensions/MusicNowPlayingContentExtension.appex/LyricsX_LyricsX.bundle": [
+  "Localizable.strings"
+ ],
+ "System/Library/ExtensionKit/Extensions/PhotosClockPoster.appex": [
+  "Localizable.strings"
+ ],
+ "System/Library/ExtensionKit/Extensions/PhotosMemoriesPoster.appex": [
+  "Localizable.strings"
+ ],
+ "System/Library/ExtensionKit/Extensions/PhotosPosterProvider.appex": [
+  "Localizable.strings"
+ ],
+ "System/Library/ExtensionKit/Extensions/SafariNowPlayingContentExtension.appex": [
+  "Localizable.strings",
+  "Localizable.stringsdict"
+ ],
+ "System/Library/ExtensionKit/Extensions/SiriGeoAppIntentExtension.appex": [
+  "Localizable.strings"
+ ],
+ "System/Library/ExtensionKit/Extensions/SiriPhotosAppIntentsExtension.appex": [
+  "Localizable.strings"
+ ],
+ "System/Library/ExtensionKit/Extensions/VSAppIntents.appex": [
+  "Localizable.strings"
+ ],
+ "System/Library/ExtensionKit/Extensions/WidgetFaceExtension.appex": [
+  "InfoPlist.strings",
+  "Localizable.strings"
+ ],
+ "System/Library/ExtensionKit/Extensions/com.apple.DiagnosticExtensions.CrashLogs.appex": [
+  "InfoPlist.strings"
+ ],
+ "System/Library/Frameworks/AVKit.framework": [
+  "Localizable-J490.strings",
+  "Localizable.strings"
+ ],
+ "System/Library/Frameworks/Accelerate.framework/Frameworks/vecLib.framework": [
+  "InfoPlist.strings"
+ ],
+ "System/Library/Frameworks/Accessibility.framework": [
+  "Accessibility.strings"
+ ],
+ "System/Library/Frameworks/Accounts.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/Frameworks/AdSupport.framework": [
+  "InfoPlist.strings"
+ ],
+ "System/Library/Frameworks/AddressBook.framework": [
+  "Localized.strings"
+ ],
+ "System/Library/Frameworks/AppIntents.framework": [
+  "Localizable.strings",
+  "Localizable.stringsdict",
+  "PrebuiltAppIntentErrorMessages.strings"
+ ],
+ "System/Library/Frameworks/AppTrackingTransparency.framework": [
+  "Localizable.stringsdict"
+ ],
+ "System/Library/Frameworks/AssetsLibrary.framework": [
+  "AssetLibrary.strings"
+ ],
+ "System/Library/Frameworks/AudioToolbox.framework": [
+  "AudioChannelLabels.strings",
+  "AudioChannelLayouts.strings",
+  "AudioChannelShortLabels.strings",
+  "ConverterNames.strings",
+  "ConverterSettings.strings",
+  "FileTypeNames.strings",
+  "FormatNames.strings"
+ ],
+ "System/Library/Frameworks/AuthenticationServices.framework": [
+  "Localizable.strings",
+  "Localizable.stringsdict"
+ ],
+ "System/Library/Frameworks/BackgroundAssets.framework": [
+  "BAError.strings",
+  "BAURLDownloadError.strings",
+  "Localizable.strings"
+ ],
+ "System/Library/Frameworks/CFNetwork.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/Frameworks/CarPlay.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/Frameworks/Charts.framework": [
+  "Localizable.strings",
+  "Localizable.stringsdict"
+ ],
+ "System/Library/Frameworks/ClockKit.framework": [
+  "ClockKit.strings",
+  "WorldClockFormats.stringsdict"
+ ],
+ "System/Library/Frameworks/CloudKit.framework": [
+  "CloudKit.strings"
+ ],
+ "System/Library/Frameworks/ColorSync.framework": [
+  "InfoPlist.strings"
+ ],
+ "System/Library/Frameworks/Contacts.framework": [
+  "CNContact.strings",
+  "CNContactFormatter.strings",
+  "CNContainer.strings",
+  "CNDraggingContact.strings",
+  "CNGroup.strings",
+  "CNInstantMessageAddress.strings",
+  "CNLabeledValue.strings",
+  "CNPostalAddress.strings",
+  "CNSocialProfile.strings",
+  "ContactProvider.strings",
+  "ContactsVCards.strings",
+  "ContactsVCards.stringsdict",
+  "Errors.strings",
+  "MessagingServices.strings",
+  "SocialServices.strings"
+ ],
+ "System/Library/Frameworks/ContactsUI.framework": [
+  "Localizable.strings",
+  "Localized-GEMINI.strings",
+  "Localized-NARWHAL.strings",
+  "Localized.strings",
+  "Localized.stringsdict"
+ ],
+ "System/Library/Frameworks/ContactsUI.framework/PlugIns/MonogramPosterExtension.appex": [
+  "InfoPlist.strings",
+  "Localizable.strings"
+ ],
+ "System/Library/Frameworks/CoreBluetooth.framework": [
+  "CBLocalizable.strings"
+ ],
+ "System/Library/Frameworks/CoreData.framework": [
+  "CoreDataErrors.strings"
+ ],
+ "System/Library/Frameworks/CoreFoundation.framework": [
+  "Error.strings"
+ ],
+ "System/Library/Frameworks/CoreImage.framework": [
+  "Categories.strings",
+  "Descriptions.strings",
+  "Filters.strings",
+  "InfoPlist.strings",
+  "Keys.strings"
+ ],
+ "System/Library/Frameworks/CoreLocation.framework": [
+  "InfoPlist.strings",
+  "locationd-footprint.strings",
+  "locationd.strings",
+  "locationd.stringsdict"
+ ],
+ "System/Library/Frameworks/CoreMIDI.framework": [
+  "MIDIServerLocalizable.strings"
+ ],
+ "System/Library/Frameworks/CoreMediaIO.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/Frameworks/CoreMotion.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/Frameworks/CoreServices.framework": [
+  "AppLinks.strings",
+  "AppRemoval.strings",
+  "Localizable.strings",
+  "Localized.strings",
+  "OpenOperation.strings",
+  "SchemeApproval.strings"
+ ],
+ "System/Library/Frameworks/CoreSpotlight.framework": [
+  "CoreSpotlight.strings",
+  "schema.strings"
+ ],
+ "System/Library/Frameworks/CoreTelephony.framework": [
+  "CBMessage~applewatch.strings",
+  "DataUsage~applewatch.strings",
+  "InfoPlist~applewatch.strings"
+ ],
+ "System/Library/Frameworks/CoreText.framework": [
+  "AxisNames.strings",
+  "CTFontManagerErrors.strings",
+  "CTFontManagerErrors.stringsdict",
+  "FeatureSelectorNames.strings",
+  "FeatureTypeNames.strings",
+  "FontNames.strings",
+  "Localizable.strings",
+  "OpenType.strings",
+  "StyleNames.strings"
+ ],
+ "System/Library/Frameworks/CoreTransferable.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/Frameworks/CryptoTokenKit.framework": [
+  "Localizable.strings",
+  "Localizable.stringsdict"
+ ],
+ "System/Library/Frameworks/DeviceDiscoveryUI.framework": [
+  "Localizable.strings",
+  "Localizable.stringsdict"
+ ],
+ "System/Library/Frameworks/EventKit.framework": [
+  "InfoPlist.strings",
+  "Localizable.strings",
+  "iTIP.strings"
+ ],
+ "System/Library/Frameworks/ExternalAccessory.framework": [
+  "Localization.strings"
+ ],
+ "System/Library/Frameworks/ExternalAccessory.framework/PlugIns/com.apple.ExternalAccessory.WACUI.appex": [
+  "InfoPlist.strings"
+ ],
+ "System/Library/Frameworks/Foundation.framework": [
+  "Document.strings",
+  "DurationFormatting.strings",
+  "EncodingNames.strings",
+  "Extension.strings",
+  "FileSizeFormatting.strings",
+  "Formatter.strings",
+  "FoundationErrors.strings",
+  "Morphology.strings",
+  "Progress.strings",
+  "Progress.stringsdict",
+  "URL.strings",
+  "Undo.strings",
+  "UnitFormatting.strings"
+ ],
+ "System/Library/Frameworks/GLKit.framework": [
+  "InfoPlist.strings"
+ ],
+ "System/Library/Frameworks/GeoToolbox.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/Frameworks/GroupActivities.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/Frameworks/HealthKit.framework": [
+  "CDA.strings",
+  "InfoPlist.strings",
+  "Localizable-AFibBurden.strings",
+  "Localizable-AllDayHRV.strings",
+  "Localizable-Assessments.strings",
+  "Localizable-Assessments.stringsdict",
+  "Localizable-Balance.strings",
+  "Localizable-CardioFitness.strings",
+  "Localizable-CardioFitness.stringsdict",
+  "Localizable-Cinnamon.strings",
+  "Localizable-Clinical-Health-Records.strings",
+  "Localizable-Clinical-Health-Records.stringsdict",
+  "Localizable-Clinical-Notes.strings",
+  "Localizable-DataTypes.strings",
+  "Localizable-DateUtilities.strings",
+  "Localizable-Hermit.strings",
+  "Localizable-Kali.strings",
+  "Localizable-Meds.strings",
+  "Localizable-Menopause.strings",
+  "Localizable-Nebula.strings",
+  "Localizable-Nebula.stringsdict",
+  "Localizable-Pasadena.strings",
+  "Localizable-Selene.strings",
+  "Localizable-SleepDetails.strings",
+  "Localizable-VRX.strings",
+  "Localizable-tinker.strings",
+  "Localizable.strings"
+ ],
+ "System/Library/Frameworks/HomeKit.framework": [
+  "HMAccessoryCategory-stbss.strings",
+  "HMAccessoryCategory.strings",
+  "HMAccessorySetting-Sidekick.strings",
+  "HMAccessorySetting-b238.strings",
+  "HMAccessorySettingGroup-b238.strings",
+  "HMCharacteristicTypes-mp.strings",
+  "HMServiceTypes-mp.strings",
+  "HMUserSetting.strings",
+  "HomeKit-VCS.strings",
+  "HomeKit.strings",
+  "InfoPlist.strings"
+ ],
+ "System/Library/Frameworks/Intents.framework": [
+  "Localizable.strings",
+  "Localizable.stringsdict"
+ ],
+ "System/Library/Frameworks/IntentsUI.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/Frameworks/LinkPresentation.framework": [
+  "Localizable.strings",
+  "Localizable.stringsdict"
+ ],
+ "System/Library/Frameworks/LocalAuthentication.framework/Support/SharedUtils.framework": [
+  "Shared.strings"
+ ],
+ "System/Library/Frameworks/MapKit.framework": [
+  "InfoPlist.strings",
+  "Localizable.strings",
+  "Localizable.stringsdict",
+  "Offline.strings",
+  "Offline.stringsdict"
+ ],
+ "System/Library/Frameworks/MediaAccessibility.framework": [
+  "InfoPlist.strings",
+  "Localizable.strings",
+  "ProfileNames.strings"
+ ],
+ "System/Library/Frameworks/MediaPlayer.framework": [
+  "MediaPlayer.strings",
+  "MediaPlayer.stringsdict"
+ ],
+ "System/Library/Frameworks/MediaToolbox.framework": [
+  "Localizable.strings",
+  "MediaAndSubtypes.strings"
+ ],
+ "System/Library/Frameworks/MetricKit.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/Frameworks/MultipeerConnectivity.framework": [
+  "InfoPlist.strings",
+  "Localizable.strings"
+ ],
+ "System/Library/Frameworks/MusicKit.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/Frameworks/NetworkExtension.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/Frameworks/PDFKit.framework": [
+  "Localizable.strings",
+  "PDFDocumentPassword.strings"
+ ],
+ "System/Library/Frameworks/PassKit.framework": [
+  "AppleBalance_Localizable.strings",
+  "Aquaman_Localizable.strings",
+  "Aquaman_Localizable.stringsdict",
+  "Aurum_Localizable.strings",
+  "BankConnect_Localizable.strings",
+  "CCS_Localizable.strings",
+  "CCS_Localizable.stringsdict",
+  "CardNumbers_Localizable.strings",
+  "CashVPAN_Localizable.strings",
+  "Credential_Localizable.strings",
+  "Credential_Localizable.stringsdict",
+  "D5x_Localizable.strings",
+  "DeferredPayments_Localizable.strings",
+  "Deletable_Localizable.strings",
+  "Discovery_Localizable.strings",
+  "Flight_Localizable.strings",
+  "FundsTransfer_Localizable.strings",
+  "HomeKey_Localizable.strings",
+  "HomeKey_pass_localizable.strings",
+  "HomeKitUWB_Localizable.strings",
+  "Identity_Localizable.strings",
+  "Identity_Localizable.stringsdict",
+  "InfoPlist.strings",
+  "Localizable.strings",
+  "Localizable.stringsdict",
+  "MerchantTokens_Localizable.strings",
+  "MerchantTokens_Localizable.stringsdict",
+  "OrderManagement_Localizable.strings",
+  "PayWithRewards_Localizable.strings",
+  "PaymentOffers_Localizable.strings",
+  "PaymentOffers_Localizable.stringsdict",
+  "PaymentSheetHME_Localizable.strings",
+  "PaymentSheet_Localizable.strings",
+  "PaymentSheet_Localizable.stringsdict",
+  "Payment_Localizable-A222.strings",
+  "Payment_Localizable.strings",
+  "Payment_Localizable.stringsdict",
+  "Pearl_Localizable.strings",
+  "PeerPaymentReceipts_Localizable.strings",
+  "PeerPaymentReceipts_Localizable.stringsdict",
+  "PeerPaymentRecurring_Localizable.strings",
+  "PeerPaymentRecurring_Localizable.stringsdict",
+  "PeerPayment_Localizable.strings",
+  "PersonalizedInsights_Localizable.strings",
+  "PersonalizedInsights_Localizable.stringsdict",
+  "RemoteNetworkPaymentHost_Localizable.strings",
+  "RemoteNetworkPayment_Localizable.strings",
+  "Savings_Localizable.strings",
+  "Savings_Localizable.stringsdict",
+  "ShareableCredential_Localizable.strings",
+  "ShareableCredential_Localizable.stringsdict",
+  "Ticketing_Localizable.strings",
+  "Transit_Localizable.strings",
+  "Vienna_Localizable.strings",
+  "VirtualCard_Localizable.strings",
+  "WalletSettings_Localizable.strings",
+  "pass_localizable.strings",
+  "pass_localizable.stringsdict"
+ ],
+ "System/Library/Frameworks/ReplayKit.framework": [
+  "Localizable.strings",
+  "LocalizablePlural.stringsdict",
+  "Localizable_XROS.strings"
+ ],
+ "System/Library/Frameworks/SafariServices.framework": [
+  "InfoPlist.strings",
+  "Localizable.strings",
+  "Localizable.stringsdict"
+ ],
+ "System/Library/Frameworks/Security.framework": [
+  "Certificate.strings",
+  "CloudKeychain.strings",
+  "OID.strings",
+  "SecErrorMessages.strings",
+  "SharedWebCredentials.strings",
+  "Trust.strings"
+ ],
+ "System/Library/Frameworks/SecurityUI.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/Frameworks/SharedWithYou.framework": [
+  "SharedWithYou.strings"
+ ],
+ "System/Library/Frameworks/SharedWithYouCore.framework": [
+  "SharedWithYouCore.strings"
+ ],
+ "System/Library/Frameworks/ShazamKit.framework": [
+  "InfoPlist.strings",
+  "Localizable.strings",
+  "Localizable.stringsdict"
+ ],
+ "System/Library/Frameworks/Speech.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/Frameworks/Speech.framework/XPCServices/localspeechrecognition.xpc": [
+  "Localizable.strings"
+ ],
+ "System/Library/Frameworks/StoreKit.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/Frameworks/SwiftUI.framework": [
+  "DateProvider.strings",
+  "Localizable.strings",
+  "SystemFormatStyle.strings"
+ ],
+ "System/Library/Frameworks/SwiftUICore.framework": [
+  "Core.strings",
+  "SystemFormatStyle.strings"
+ ],
+ "System/Library/Frameworks/SystemConfiguration.framework": [
+  "Localizable.strings",
+  "NetworkInterface.strings"
+ ],
+ "System/Library/Frameworks/TVMLKit.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/Frameworks/TVServices.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/Frameworks/Translation.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/Frameworks/UIKit.framework": [
+  "InfoPlist.strings"
+ ],
+ "System/Library/Frameworks/UserNotifications.framework": [
+  "Localizable.strings",
+  "Localizable.stringsdict"
+ ],
+ "System/Library/Frameworks/VideoSubscriberAccount.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/Frameworks/WeatherKit.framework": [
+  "WeatherKitStrings.stringsdict"
+ ],
+ "System/Library/Frameworks/WebKit.framework": [
+  "InfoPlist.strings"
+ ],
+ "System/Library/Frameworks/_AppIntents_SwiftUI.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/Frameworks/_GeoToolbox_AppIntents.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/Frameworks/_MapKit_SwiftUI.framework": [
+  "MapStylePicker.strings"
+ ],
+ "System/Library/Frameworks/_MusicKit_SwiftUI.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/Frameworks/_Photos_AppIntents.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/Frameworks/_StoreKit_SwiftUI.framework": [
+  "Localizable.strings",
+  "Localizable.stringsdict"
+ ],
+ "System/Library/PreferenceBundles/AccessibilitySettings.bundle": [
+  "Accessibility-LCTV.strings",
+  "Accessibility-PSE.strings",
+  "Accessibility.strings",
+  "InfoPlist.strings"
+ ],
+ "System/Library/PreferenceBundles/DeveloperSettingsATV.bundle": [
+  "Localizable.strings"
+ ],
+ "System/Library/PreferenceBundles/DriverKitSettings.bundle": [
+  "DriverKitSettings.strings"
+ ],
+ "System/Library/PreferenceBundles/KeyboardSettings.bundle": [
+  "Dictation.strings",
+  "KeyboardLayouts.strings",
+  "Keyboard~applevision.strings",
+  "Preferences_pinyin.strings",
+  "Preferences_wubi.strings"
+ ],
+ "System/Library/PreferenceBundles/Managed Background Assets Development-Override Settings.bundle": [
+  "Localizable.strings",
+  "Localizable.stringsdict"
+ ],
+ "System/Library/PreferenceBundles/ManagedConfigurationUI-TV.bundle": [
+  "ManagedConfigurationUI.strings",
+  "ManagedConfigurationUI.stringsdict"
+ ],
+ "System/Library/PreferenceBundles/PebbleCoverageSettings.bundle": [
+  "Localizable.strings"
+ ],
+ "System/Library/PreferenceBundles/PebbleSettingsAccessibility.bundle": [
+  "Accessibility.strings",
+  "Localizable.strings",
+  "Localizable.stringsdict",
+  "VoiceOverBluetoothDevices.strings",
+  "VoiceOverBrailleOptions.strings",
+  "VoiceOverSettings.strings",
+  "VoiceOverSettings.stringsdict",
+  "VoiceOverTypingFeedback.strings"
+ ],
+ "System/Library/PreferenceBundles/PebbleSettingsHomeKitFeatures.bundle": [
+  "Localizable.strings",
+  "Localizable.stringsdict"
+ ],
+ "System/Library/PreferenceBundles/PebbleSettingsSoftwareUpdates.bundle": [
+  "Localizable.strings",
+  "Localizable.stringsdict"
+ ],
+ "System/Library/PreferenceBundles/TVAppSettings.bundle": [
+  "InfoPlist.strings",
+  "Localizable-SimpleProfiles.strings",
+  "TVAppSettings_tvOS.strings"
+ ],
+ "System/Library/PreferenceBundles/TVAudioRoutingSettings.bundle": [
+  "InfoPlist.strings",
+  "Localizable-J265.strings",
+  "Localizable.strings",
+  "Surround.strings",
+  "eARC.strings"
+ ],
+ "System/Library/PreferenceBundles/TVCoverageSettings.bundle": [
+  "InfoPlist.strings",
+  "Localizable.strings"
+ ],
+ "System/Library/PreferenceBundles/TVHomeSharingAccountSettings.bundle": [
+  "AccountSetupLocalizable.strings",
+  "InfoPlist.strings",
+  "Localizable.strings"
+ ],
+ "System/Library/PreferenceBundles/TVHomeSharingAppSettings.bundle": [
+  "InfoPlist.strings",
+  "Localizable.strings"
+ ],
+ "System/Library/PreferenceBundles/TVPhotosSettings.bundle": [
+  "Configuration.strings",
+  "Configuration.stringsdict",
+  "InfoPlist.strings"
+ ],
+ "System/Library/PreferenceBundles/VideoSubscriberAccountDeveloperSettings.bundle": [
+  "InfoPlist.strings"
+ ],
+ "System/Library/PreferenceBundles/VideoSubscriberAccountSettings.bundle": [
+  "InfoPlist.strings"
+ ],
+ "System/Library/PreferenceBundles/VideoSubscriberAccountTVAppDeveloperSettings.bundle": [
+  "InfoPlist.strings"
+ ],
+ "System/Library/PrivateFrameworks/AOSKit.framework": [
+  "InfoPlist.strings"
+ ],
+ "System/Library/PrivateFrameworks/ATFoundation.framework": [
+  "InfoPlist.strings"
+ ],
+ "System/Library/PrivateFrameworks/ATVLegacyContentKit.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/AVFCapture.framework": [
+  "AVCaptureDeviceNames.strings",
+  "AVCaptureSystemStylePicker.strings",
+  "AVCaptureSystemStylePickerUT6.strings",
+  "FlashMitigationNotification-A149.strings"
+ ],
+ "System/Library/PrivateFrameworks/AVFCore.framework": [
+  "AVError-2025.strings",
+  "AVError.strings",
+  "AVMediaSelectionOption.strings",
+  "AssetDownloadLiveActivity.strings",
+  "AssetDownloadLiveActivity.stringsdict"
+ ],
+ "System/Library/PrivateFrameworks/AXAssetLoader.framework": [
+  "AXAssetLocalizedStrings.strings"
+ ],
+ "System/Library/PrivateFrameworks/AXBreadBoardServer.framework": [
+  "Accessibility.strings"
+ ],
+ "System/Library/PrivateFrameworks/AXBreadBoardServerInstance.framework": [
+  "Accessibility.strings"
+ ],
+ "System/Library/PrivateFrameworks/AXCoreUtilities.framework": [
+  "AXCoreUtilities.strings",
+  "AXCoreUtilities.stringsdict",
+  "LocaleOverrides.strings"
+ ],
+ "System/Library/PrivateFrameworks/AXFrontBoardUtils.framework": [
+  "FrontBoardUtilsStrings.strings"
+ ],
+ "System/Library/PrivateFrameworks/AXMediaUtilities.framework": [
+  "Accessibility.strings",
+  "Accessibility.stringsdict"
+ ],
+ "System/Library/PrivateFrameworks/AXPineBoardServer.framework": [
+  "Accessibility.strings"
+ ],
+ "System/Library/PrivateFrameworks/AXPineBoardServerInstance.framework": [
+  "Accessibility.strings"
+ ],
+ "System/Library/PrivateFrameworks/AXSoundDetection.framework": [
+  "SoundDetectionSupport-N237.strings",
+  "SoundDetectionSupport.strings"
+ ],
+ "System/Library/PrivateFrameworks/AXSoundDetectionUI.framework": [
+  "SoundDetectionSupport-N237.strings",
+  "SoundDetectionSupport.strings"
+ ],
+ "System/Library/PrivateFrameworks/AXSpeakFingerManager.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/AXTapToSpeakTime.framework": [
+  "Localizable-unity25.strings",
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/AXWatchRemoteScreenServices.framework": [
+  "Accessibility-sting.strings",
+  "Accessibility.strings"
+ ],
+ "System/Library/PrivateFrameworks/AccessibilityPhysicalInteraction.framework": [
+  "AXPIStrings-J490.strings",
+  "AXPIStrings.strings"
+ ],
+ "System/Library/PrivateFrameworks/AccessibilityPlatformTranslation.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/AccessibilityRemoteServices.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/AccessibilitySettingsUI.framework": [
+  "AccessibilitySettingsUI.strings",
+  "AccessibilitySettingsUI.stringsdict",
+  "BrailleSettingsUI.strings",
+  "LiveSpeechCategorySymbolUI.strings"
+ ],
+ "System/Library/PrivateFrameworks/AccessibilitySharedSupport.framework": [
+  "AccessibilitySharedSupport.strings",
+  "AccessibilitySharedSupport.stringsdict",
+  "FullKeyboardAccess.strings",
+  "InfoPlist.strings",
+  "RemoteDesktop.strings",
+  "SymbolNameOverrides.strings",
+  "SymbolNamesAutoGenerated.strings",
+  "SymbolNamesLastResort.strings"
+ ],
+ "System/Library/PrivateFrameworks/AccessibilitySharedUISupport.framework": [
+  "Accessibility-AXAction.strings",
+  "Accessibility-BRUI.strings",
+  "Accessibility-ImageExplorer.strings",
+  "Accessibility-Intelligence.strings",
+  "Accessibility-VO.strings",
+  "AccessibilitySharedUISupport.strings",
+  "LocalizedStrings-AXAction.strings",
+  "LocalizedStrings-AXAction.stringsdict",
+  "Onboarding.strings",
+  "VoiceBanking.strings",
+  "VoiceOverTutorial.strings"
+ ],
+ "System/Library/PrivateFrameworks/AccessibilityUIUtilities.framework": [
+  "AXUILocalizedStrings-J490.strings",
+  "AXUILocalizedStrings.strings",
+  "AXUILocalizedStrings.stringsdict",
+  "Accessibility-D93.strings",
+  "Accessibility.strings",
+  "TouchAccommodations.strings",
+  "TouchAccommodations.stringsdict"
+ ],
+ "System/Library/PrivateFrameworks/AccessibilityUtilities.framework": [
+  "ARDescriptionFormatting.strings",
+  "AXAirPods-B494.strings",
+  "AXAirPods-B698.strings",
+  "AXAirPods.strings",
+  "AXBeats-B463.strings",
+  "AXWallpaperDescriptions-J490.strings",
+  "AXWallpaperDescriptions-StandByInfra.strings",
+  "AXWallpaperDescriptions-V159.strings",
+  "AXWallpaperDescriptions-V64.strings",
+  "AXWallpaperDescriptions-V68.strings",
+  "AXWallpaperDescriptions.strings",
+  "FullKeyboardAccess.strings",
+  "GeneralAccessibility-iOS.strings",
+  "GeneralAccessibility.strings",
+  "GeneralAccessibility.stringsdict",
+  "SwitchControl-D94.strings",
+  "SwitchControl-J490.strings",
+  "SwitchControl-UserProfiles.strings",
+  "SwitchControl-UserProfiles.stringsdict",
+  "SwitchControl-b288.strings",
+  "SwitchControl-iOS.strings",
+  "SwitchControl.strings",
+  "TeachableMomentItems-18.0-iOS.strings",
+  "TeachableMomentItems-2.0-visionOS.strings",
+  "TeachableMomentItems-26.0-iOS.strings",
+  "TeachableMomentItems-27.0-iOS.strings",
+  "TeachableMoments.strings",
+  "WatchControl-elton.strings"
+ ],
+ "System/Library/PrivateFrameworks/AccessibilityUtilities.framework/PlugIns/NameRecognitionNotificationsExtension.appex": [
+  "InfoPlist.strings"
+ ],
+ "System/Library/PrivateFrameworks/AccountNotification.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/AccountsUI.framework": [
+  "InfoPlist.strings",
+  "Localizable-Linwood.stringsdict",
+  "Localizable.strings",
+  "Localizable.stringsdict"
+ ],
+ "System/Library/PrivateFrameworks/AccountsUISettings.framework": [
+  "Localizable.strings",
+  "Localizable.stringsdict"
+ ],
+ "System/Library/PrivateFrameworks/ActionKit.framework": [
+  "AppIntents.strings",
+  "Localizable.strings",
+  "Localizable.stringsdict"
+ ],
+ "System/Library/PrivateFrameworks/ActionKit.framework/ENSDKResources.bundle": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/ActionPredictionHeuristicsInternal.framework": [
+  "Localizable.strings",
+  "Localizable.stringsdict"
+ ],
+ "System/Library/PrivateFrameworks/ActivityAchievements.framework": [
+  "Localizable+Strength.strings",
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/ActivityAchievementsUI.framework": [
+  "Localizable+Strength.strings",
+  "Localizable-tinker.stringsdict",
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/AdaptiveVoiceShortcuts.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/AddressBookLegacy.framework": [
+  "InfoPlist.strings",
+  "Localized.strings",
+  "LocalizedLowercaseProperties.strings",
+  "NonAbbreviated.strings"
+ ],
+ "System/Library/PrivateFrameworks/AgentCanvasModel.framework": [
+  "RichText.strings"
+ ],
+ "System/Library/PrivateFrameworks/AgentCanvasUI.framework": [
+  "Accessibility.strings",
+  "Actions.strings",
+  "Canvas.strings",
+  "Feedback.strings",
+  "Feedback.stringsdict"
+ ],
+ "System/Library/PrivateFrameworks/AgentCanvasUICore.framework": [
+  "Accessibility.strings",
+  "Accessibility.stringsdict",
+  "Canvas.strings",
+  "Localizable.strings",
+  "Media.strings",
+  "RichText.strings",
+  "RichText.stringsdict",
+  "Share.strings"
+ ],
+ "System/Library/PrivateFrameworks/AirTraffic.framework": [
+  "AirTraffic.strings",
+  "AirTraffic.stringsdict"
+ ],
+ "System/Library/PrivateFrameworks/AirTrafficDevice.framework": [
+  "InfoPlist.strings"
+ ],
+ "System/Library/PrivateFrameworks/AlarmAppIntents.framework": [
+  "AppIntents.strings"
+ ],
+ "System/Library/PrivateFrameworks/Announce.framework": [
+  "ANSensitiveStrings-Announce.strings",
+  "ANSensitiveStrings-Announce.stringsdict"
+ ],
+ "System/Library/PrivateFrameworks/AnnounceAppIntents.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/AppIntentSchemas.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/AppPredictionClient.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/AppPredictionInternal.framework": [
+  "Localizable-GalleryAmbient.strings",
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/AppPredictionUI.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/AppPredictionUIFoundation.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/AppPredictionUIWidget.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/AppStoreComponents.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/AppStoreDaemon.framework": [
+  "Localizable.strings",
+  "Localizable.stringsdict"
+ ],
+ "System/Library/PrivateFrameworks/AppStoreKit.framework": [
+  "Localizable.strings",
+  "Localizable.stringsdict"
+ ],
+ "System/Library/PrivateFrameworks/AppSupport.framework": [
+  "CPDiskSizes.strings",
+  "InfoPlist.strings",
+  "Localizable.strings",
+  "Localizable_Cities.strings",
+  "Localizable_Countries.strings"
+ ],
+ "System/Library/PrivateFrameworks/AppSystemSettingsUI.framework": [
+  "Localizable.strings",
+  "Localizable.stringsdict"
+ ],
+ "System/Library/PrivateFrameworks/AppleAccount.framework": [
+  "Localizable-AgeAttestation.strings",
+  "Localizable-AgeMigration.strings",
+  "Localizable-Confetti.strings",
+  "Localizable-Walrus.strings",
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/AppleAccountUI.framework": [
+  "Localizable.strings",
+  "Localizable.stringsdict"
+ ],
+ "System/Library/PrivateFrameworks/AppleIDAuthSupport.framework": [
+  "InfoPlist.strings"
+ ],
+ "System/Library/PrivateFrameworks/AppleIDSetup.framework": [
+  "Localizable-Age-Attestation.strings",
+  "Localizable-Age-Based-Account-Support.strings",
+  "Localizable-AgeMigration.strings",
+  "Localizable-TV.strings",
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/AppleLDAP.framework": [
+  "InfoPlist.strings"
+ ],
+ "System/Library/PrivateFrameworks/AppleMediaServices.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/AppleMediaServicesUI.framework": [
+  "Localizable.strings",
+  "Localizable.stringsdict"
+ ],
+ "System/Library/PrivateFrameworks/AppleMediaServicesUI.framework/PlugIns/AMSEngagementViewExtension.appex": [
+  "InfoPlist.strings",
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/AppleMediaServicesUIDynamic.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/AppleMediaServicesUIKitInternal.framework": [
+  "OnBoarding.strings"
+ ],
+ "System/Library/PrivateFrameworks/AppleMediaServicesUIPaymentSheets.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/AskPermission.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/AssistantCardServiceSupport.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/AssistantIsland.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/AssistantIslandClient.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/AssistantServices.framework": [
+  "InfoPlist.strings",
+  "Interstitials.strings",
+  "Localizable.strings",
+  "Ringtone.strings",
+  "SiriLanguages.strings",
+  "UIUtterances-JS-catalog.strings",
+  "UIUtterances-JS.strings",
+  "UIUtterances.strings"
+ ],
+ "System/Library/PrivateFrameworks/AssistantServices.framework/XPCServices/com.apple.siri.acousticsignature.xpc": [
+  "InfoPlist.strings"
+ ],
+ "System/Library/PrivateFrameworks/AssistantUI.framework": [
+  "Disable.strings",
+  "InfoPlist.strings",
+  "Localizable-D22.strings",
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/AudioAccessoryAssetManagement.framework": [
+  "Localizable-Translation.strings",
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/AudioAccessoryServices.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/AuthKit.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/AuthKitUI.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/AuthenticationServicesCore.framework": [
+  "Localizable.strings",
+  "Localizable.stringsdict"
+ ],
+ "System/Library/PrivateFrameworks/AutoFillCore.framework": [
+  "AXAFTextContentType.strings",
+  "SuggestionContent.strings"
+ ],
+ "System/Library/PrivateFrameworks/AutoFillUI.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/AutoUnlockDaemon.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/AutomationMode.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/AutomationMode.framework/AutomationModeUI.app": [
+  "Localizable.strings",
+  "Localizable.stringsdict"
+ ],
+ "System/Library/PrivateFrameworks/AvatarKit.framework": [
+  "memoji_editor.strings",
+  "memoji_palettes.strings",
+  "memoji_presets.strings",
+  "stickers.strings"
+ ],
+ "System/Library/PrivateFrameworks/AvatarUI.framework": [
+  "Localized.strings"
+ ],
+ "System/Library/PrivateFrameworks/BaseBoard.framework": [
+  "InfoPlist.strings"
+ ],
+ "System/Library/PrivateFrameworks/BaseBoardUI.framework": [
+  "Localizable.strings",
+  "Localizable.stringsdict"
+ ],
+ "System/Library/PrivateFrameworks/Blackbeard.framework": [
+  "Localizable-strength.strings",
+  "Localizable-strength.stringsdict",
+  "Localizable.strings",
+  "Localizable.stringsdict",
+  "ScriptLocalizable.strings",
+  "ScriptLocalizable.stringsdict"
+ ],
+ "System/Library/PrivateFrameworks/BluetoothServicesUI.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/BrailleServer.framework": [
+  "BrailleUI.strings"
+ ],
+ "System/Library/PrivateFrameworks/BrailleTranslation.framework": [
+  "BrailleTables.strings",
+  "CharacterReplacements.strings"
+ ],
+ "System/Library/PrivateFrameworks/BreadBoardFramework.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/BulletinBoard.framework": [
+  "InfoPlist.strings"
+ ],
+ "System/Library/PrivateFrameworks/CMCapture.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/CMContinuityCaptureHost.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/CacheDelete.framework": [
+  "InfoPlist.strings"
+ ],
+ "System/Library/PrivateFrameworks/CalendarDatabase.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/CalendarFoundation.framework": [
+  "Localizable.strings",
+  "Localizable.stringsdict"
+ ],
+ "System/Library/PrivateFrameworks/CalendarLink.framework": [
+  "AssistantIntents.strings",
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/CalendarPoster.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/CalendarUIKit.framework": [
+  "Localizable.strings",
+  "Localizable.stringsdict"
+ ],
+ "System/Library/PrivateFrameworks/CalendarWidget.framework": [
+  "Localizable.strings",
+  "Localizable.stringsdict"
+ ],
+ "System/Library/PrivateFrameworks/CallHistory.framework": [
+  "CallHistory.strings",
+  "CallHistory.stringsdict"
+ ],
+ "System/Library/PrivateFrameworks/CallsAppServices.framework": [
+  "CallsAppServices.strings"
+ ],
+ "System/Library/PrivateFrameworks/CallsAppUI.framework": [
+  "CallsAppUI.strings",
+  "CallsAppUI.stringsdict"
+ ],
+ "System/Library/PrivateFrameworks/CampoServices.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/CampoUIInternal.framework": [
+  "Accessibility.strings",
+  "AppIntents.strings",
+  "Attachments.strings",
+  "Commands.strings",
+  "Localizable.strings",
+  "Localizable.stringsdict",
+  "Regulatory.strings",
+  "Regulatory.stringsdict"
+ ],
+ "System/Library/PrivateFrameworks/CampoUIServices.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/CarKit.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/CardKit.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/Categories.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/Celestial.framework": [
+  "InfoPlist.strings",
+  "Localizable.strings",
+  "MagneticNotification.strings"
+ ],
+ "System/Library/PrivateFrameworks/CertInfo.framework": [
+  "CertInfo.strings"
+ ],
+ "System/Library/PrivateFrameworks/CertUI.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/Charcuterie.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/ChatKit.framework": [
+  "ChatKit-Avocet.strings",
+  "ChatKit-Civic.strings",
+  "ChatKit-Key-Transparency.strings",
+  "ChatKit-Languages.strings",
+  "ChatKit-Languages.stringsdict",
+  "ChatKit-Pumpkin.strings",
+  "ChatKit.strings",
+  "ChatKit.stringsdict",
+  "ChatKitCustomAccessibilityMode.strings",
+  "ChatKitFormats-Collaboration.stringsdict",
+  "ChatKitFormats-Key-Transparency.stringsdict",
+  "ConversationListFocusFilterAction.strings",
+  "General.strings",
+  "MessagesNotificationFiltering.strings",
+  "RedesignedDetails.strings",
+  "RedesignedDetails.stringsdict"
+ ],
+ "System/Library/PrivateFrameworks/ChronoCore.framework": [
+  "AccessoryAuthorizationDialog.strings",
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/ClockFacePosters.framework/PlugIns/DimensionalAnalogPosterExtension.appex": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/ClockFacePosters.framework/PlugIns/ResponsiveArtPosterExtension.appex": [
+  "InfoPlist.strings",
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/ClockFacePosters.framework/PlugIns/SimpleClockPosterExtension.appex": [
+  "InfoPlist.strings",
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/ClockFacePosters.framework/PlugIns/SimpleDigitalPosterExtension.appex": [
+  "InfoPlist.strings",
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/ClockFacePostersUI.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/ClockKitUI.framework": [
+  "ClockKitUI.strings"
+ ],
+ "System/Library/PrivateFrameworks/CloudSubscriptionFeatures.framework": [
+  "Localizable.strings",
+  "Localizable.stringsdict"
+ ],
+ "System/Library/PrivateFrameworks/CommandAndControlUI.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/CommonUtilities.framework": [
+  "InfoPlist.strings"
+ ],
+ "System/Library/PrivateFrameworks/CommunicationsFilter.framework": [
+  "CommunicationsFilter.strings",
+  "CommunicationsFilter.stringsdict",
+  "InfoPlist.strings"
+ ],
+ "System/Library/PrivateFrameworks/CommunicationsUI.framework": [
+  "ClarityUI.strings",
+  "CommunicationsUI.strings",
+  "CommunicationsUI.stringsdict"
+ ],
+ "System/Library/PrivateFrameworks/CommunicationsUICore.framework": [
+  "Localizable.strings",
+  "Localizable.stringsdict",
+  "Localizable_MTA.strings"
+ ],
+ "System/Library/PrivateFrameworks/CompanionServices.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/CompanionSetupKit.framework": [
+  "Localizable-J265.strings",
+  "Localizable-Linwood.strings",
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/ConstantClasses.framework": [
+  "InfoPlist.strings"
+ ],
+ "System/Library/PrivateFrameworks/ContactsAutocomplete.framework": [
+  "Autocomplete.strings",
+  "Localized-Avocet.strings",
+  "Localized.strings"
+ ],
+ "System/Library/PrivateFrameworks/ContactsFoundation.framework": [
+  "AddressingGrammar.strings",
+  "CNPostalAddressValues.strings",
+  "CNPostalAddressValues_cn.strings"
+ ],
+ "System/Library/PrivateFrameworks/ContactsUICore.framework": [
+  "AppIntents.strings",
+  "Localized-SURF.strings",
+  "Localized.strings"
+ ],
+ "System/Library/PrivateFrameworks/ContentKit.framework": [
+  "Localizable.strings",
+  "Localizable.stringsdict"
+ ],
+ "System/Library/PrivateFrameworks/ContinuitySing.framework": [
+  "ContinuitySing.stringsdict",
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/ConversationKit.framework": [
+  "CallStatus.strings",
+  "ConversationControls.stringsdict",
+  "ConversationKit-J517.strings",
+  "ConversationKit-SystemAperture.strings",
+  "ConversationKit.strings",
+  "ConversationKit.stringsdict"
+ ],
+ "System/Library/PrivateFrameworks/CookingKit.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/CookingSupport.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/CopresenceCore.framework": [
+  "CopresenceCore.strings"
+ ],
+ "System/Library/PrivateFrameworks/CoreAccessories.framework": [
+  "Localizable-A149.strings",
+  "Localizable-N301a.strings",
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/CoreBluetoothUI.framework/PlugIns/BTDevicePickerUI.appex": [
+  "BTClassic.strings"
+ ],
+ "System/Library/PrivateFrameworks/CoreBrightness.framework": [
+  "InfoPlist.strings",
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/CoreCDP.framework": [
+  "Localizable-PDP.strings",
+  "Localizable-Walrus.strings",
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/CoreControl.framework": [
+  "InfoPlist.strings"
+ ],
+ "System/Library/PrivateFrameworks/CoreEmoji.framework": [
+  "AppleName.strings",
+  "GenmojiNonSubjectDescription.strings",
+  "GenmojiSubjectDescription.strings",
+  "TextToSpeech.stringsdict",
+  "Voiceover.strings"
+ ],
+ "System/Library/PrivateFrameworks/CoreFollowUp.framework": [
+  "Localizable.strings",
+  "Localizable.stringsdict"
+ ],
+ "System/Library/PrivateFrameworks/CoreHAP.framework": [
+  "InfoPlist.strings"
+ ],
+ "System/Library/PrivateFrameworks/CoreMediaStream.framework": [
+  "CoreMediaStream.strings",
+  "MMCSKit.strings"
+ ],
+ "System/Library/PrivateFrameworks/CoreParsec.framework": [
+  "InfoPlist-tvos.strings"
+ ],
+ "System/Library/PrivateFrameworks/CoreRC.framework": [
+  "InfoPlist.strings"
+ ],
+ "System/Library/PrivateFrameworks/CoreRC.framework/PlugIns/InterfacePlugins/CECIOCECInterfaceListener.plugin": [
+  "InfoPlist.strings"
+ ],
+ "System/Library/PrivateFrameworks/CoreRecognition.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/CoreRoutine.framework": [
+  "Localizable.strings",
+  "Localizable.stringsdict"
+ ],
+ "System/Library/PrivateFrameworks/CoreSDB.framework": [
+  "InfoPlist.strings"
+ ],
+ "System/Library/PrivateFrameworks/CoreServicesUI.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/CoreSpeech.framework": [
+  "InfoPlist.strings"
+ ],
+ "System/Library/PrivateFrameworks/CoreSuggestions.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/CoreUtils.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/CoreUtilsUI.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/CoverSheetKit.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/DAAPKit.framework": [
+  "InfoPlist.strings"
+ ],
+ "System/Library/PrivateFrameworks/DEPClientLibrary.framework": [
+  "DEPLocalizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/DMCEnrollmentProvider.framework": [
+  "DMCEnrollmentProvider.strings",
+  "DMCEnrollmentProvider.stringsdict"
+ ],
+ "System/Library/PrivateFrameworks/DMCTools.framework": [
+  "Localizable.strings",
+  "Localizable.stringsdict"
+ ],
+ "System/Library/PrivateFrameworks/DMCUtilities.framework": [
+  "DMCLocalizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/DataAccess.framework": [
+  "DataAccess.strings"
+ ],
+ "System/Library/PrivateFrameworks/DeviceDiscoveryUICore.framework": [
+  "Localizable.strings",
+  "LocalizableSing.strings"
+ ],
+ "System/Library/PrivateFrameworks/DeviceExpertIntents.framework": [
+  "Labels.strings"
+ ],
+ "System/Library/PrivateFrameworks/DeviceManagement.framework": [
+  "DMFErrors.strings",
+  "DMFNotifications.strings",
+  "DMFServerErrors.strings",
+  "DMFUserInterface.strings",
+  "InfoPlist.strings"
+ ],
+ "System/Library/PrivateFrameworks/DeviceToDeviceManager.framework": [
+  "InfoPlist.strings"
+ ],
+ "System/Library/PrivateFrameworks/DiagnosticExtensions.framework/PlugIns/ConnectivityDE.appex": [
+  "InfoPlist.strings"
+ ],
+ "System/Library/PrivateFrameworks/DiagnosticExtensions.framework/PlugIns/com.apple.DiagnosticExtensions.BackgroundAppRefresh.appex": [
+  "InfoPlist.strings"
+ ],
+ "System/Library/PrivateFrameworks/DiagnosticExtensions.framework/PlugIns/com.apple.DiagnosticExtensions.Contacts.appex": [
+  "InfoPlist.strings"
+ ],
+ "System/Library/PrivateFrameworks/DiagnosticExtensions.framework/PlugIns/com.apple.DiagnosticExtensions.DataAccess.appex": [
+  "InfoPlist.strings"
+ ],
+ "System/Library/PrivateFrameworks/DiagnosticExtensions.framework/PlugIns/com.apple.DiagnosticExtensions.FaceTime.appex": [
+  "InfoPlist.strings"
+ ],
+ "System/Library/PrivateFrameworks/DiagnosticExtensions.framework/PlugIns/com.apple.DiagnosticExtensions.HangTracer.appex": [
+  "InfoPlist.strings"
+ ],
+ "System/Library/PrivateFrameworks/DiagnosticExtensions.framework/PlugIns/com.apple.DiagnosticExtensions.Keyboard.appex": [
+  "InfoPlist.strings"
+ ],
+ "System/Library/PrivateFrameworks/DiagnosticExtensions.framework/PlugIns/com.apple.DiagnosticExtensions.LowMemory.appex": [
+  "InfoPlist.strings"
+ ],
+ "System/Library/PrivateFrameworks/DiagnosticExtensions.framework/PlugIns/com.apple.DiagnosticExtensions.Messages.appex": [
+  "InfoPlist.strings"
+ ],
+ "System/Library/PrivateFrameworks/DiagnosticExtensions.framework/PlugIns/com.apple.DiagnosticExtensions.Sandbox.appex": [
+  "InfoPlist.strings"
+ ],
+ "System/Library/PrivateFrameworks/DiagnosticExtensions.framework/PlugIns/com.apple.DiagnosticExtensions.StackShot.appex": [
+  "InfoPlist.strings"
+ ],
+ "System/Library/PrivateFrameworks/DiagnosticExtensions.framework/PlugIns/com.apple.DiagnosticExtensions.VPN.appex": [
+  "InfoPlist.strings"
+ ],
+ "System/Library/PrivateFrameworks/DiagnosticExtensions.framework/PlugIns/com.apple.DiagnosticExtensions.VisualVoiceMail.appex": [
+  "InfoPlist.strings"
+ ],
+ "System/Library/PrivateFrameworks/DiagnosticExtensions.framework/PlugIns/com.apple.DiagnosticExtensions.WiFi.appex": [
+  "InfoPlist.strings"
+ ],
+ "System/Library/PrivateFrameworks/DiagnosticLogCollection.framework": [
+  "InfoPlist.strings"
+ ],
+ "System/Library/PrivateFrameworks/DiagnosticsKit.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/DigitalTouchShared.framework": [
+  "DigitalTouchShared-Localizable.strings",
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/DoNotDisturb.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/DoNotDisturbKit.framework": [
+  "Localizable-Eucalyptus.strings",
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/EAFirmwareUpdater.framework": [
+  "InfoPlist.strings"
+ ],
+ "System/Library/PrivateFrameworks/EligibilityQuorum.framework": [
+  "EligibilityQuorumRemedy.strings"
+ ],
+ "System/Library/PrivateFrameworks/EmojiFoundation.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/EnhancedLogging.framework": [
+  "Localizable.strings",
+  "Localizable.stringsdict"
+ ],
+ "System/Library/PrivateFrameworks/FMCore.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/FMF.framework": [
+  "InfoPlist.strings",
+  "Localizable-TINKER.strings",
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/FMNetworking.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/FTAWD.framework": [
+  "InfoPlist.strings"
+ ],
+ "System/Library/PrivateFrameworks/FTClientServices.framework": [
+  "InfoPlist.strings"
+ ],
+ "System/Library/PrivateFrameworks/FTServices.framework": [
+  "FTSLocalizable.strings",
+  "InfoPlist.strings"
+ ],
+ "System/Library/PrivateFrameworks/FaceEnrollmentUI.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/FaceTimeMessageStore.framework": [
+  "Localizable.strings",
+  "Pumpkin.strings"
+ ],
+ "System/Library/PrivateFrameworks/FaceTimeNameUtility.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/FamilyCircle.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/FamilyNotification.framework": [
+  "InfoPlist.strings"
+ ],
+ "System/Library/PrivateFrameworks/FindMyCore.framework": [
+  "General.strings",
+  "Intelligence+Assistant.strings",
+  "Intelligence+TVRemote.strings",
+  "Intelligence.strings",
+  "Models.strings",
+  "Models.stringsdict"
+ ],
+ "System/Library/PrivateFrameworks/FindMyDevice.framework": [
+  "Localizable-TV_REMOTE.strings"
+ ],
+ "System/Library/PrivateFrameworks/FindMyLocate.framework": [
+  "Localizable-ASSISTANT.strings",
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/FindMyUICore.framework": [
+  "AccessoryOnboarding+B532.strings",
+  "AccessoryOnboarding.strings",
+  "EmbeddedPeople.strings",
+  "EmbeddedPeople.stringsdict",
+  "ExpandedShare.strings",
+  "FindMyMap.strings",
+  "FindMyUICore.stringsdict",
+  "InteractiveMap.strings",
+  "Localizable.strings",
+  "RepairViewLocalized.strings",
+  "Settings.strings",
+  "Settings.stringsdict",
+  "TNLLocalized.strings",
+  "UIBase.strings",
+  "UIBase.stringsdict",
+  "UIPeople.strings"
+ ],
+ "System/Library/PrivateFrameworks/FitnessActions.framework": [
+  "Localizable-strength.strings",
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/FitnessAppRoot.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/FitnessAwards.framework": [
+  "Localizable.strings",
+  "Localizable.stringsdict"
+ ],
+ "System/Library/PrivateFrameworks/FitnessBrowsing.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/FitnessFiltering.framework": [
+  "Localizable.strings",
+  "Localizable.stringsdict"
+ ],
+ "System/Library/PrivateFrameworks/FitnessForYou.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/FitnessLibrary.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/FitnessMarketing.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/FitnessOnboarding.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/FitnessProductDetail.framework": [
+  "Localizable-strength.strings",
+  "Localizable.strings",
+  "Localizable.stringsdict"
+ ],
+ "System/Library/PrivateFrameworks/FitnessRegulatoryApproval.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/FitnessRemoteBrowsing.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/FitnessSampleContent.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/FitnessSchedule.framework": [
+  "Localizable-strength.strings"
+ ],
+ "System/Library/PrivateFrameworks/FitnessSearch.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/FitnessStrength.framework": [
+  "Localizable.strings",
+  "Localizable.stringsdict"
+ ],
+ "System/Library/PrivateFrameworks/FitnessSummary.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/FitnessWorkoutPlan.framework": [
+  "Localizable.strings",
+  "Localizable.stringsdict"
+ ],
+ "System/Library/PrivateFrameworks/FitnessWorkoutSession.framework": [
+  "Localizable-strength.strings",
+  "Localizable-strength.stringsdict",
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/FlowToolsSnippetService.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/Focus.framework": [
+  "Focus.strings",
+  "Focus.stringsdict"
+ ],
+ "System/Library/PrivateFrameworks/FrontBoard.framework": [
+  "FolderNaming.strings"
+ ],
+ "System/Library/PrivateFrameworks/GameCenterFoundation.framework": [
+  "InfoPlist.strings",
+  "Localizable.strings",
+  "Localizable.stringsdict"
+ ],
+ "System/Library/PrivateFrameworks/GameCenterUI.framework": [
+  "GKDashboardChallengeDetailViewController_ATV.strings",
+  "GKDashboardChallengePlayerPickerViewController_ATV.strings",
+  "GKDashboardMultiplayerPickerViewController_ATV.strings",
+  "GKNicknameInputAccessoryView_ATV.strings",
+  "GKOnboardingViewController_ATV.strings",
+  "GKTurnBasedMatchesViewController.strings",
+  "InfoPlist.strings",
+  "Localizable.strings",
+  "Localizable.stringsdict"
+ ],
+ "System/Library/PrivateFrameworks/GameCenterUI.framework/PlugIns/GameCenterAuthenticateExtension (ATV).appex": [
+  "InfoPlist.strings",
+  "Localizable.strings",
+  "Localizable.stringsdict"
+ ],
+ "System/Library/PrivateFrameworks/GameCenterUI.framework/PlugIns/GameCenterChallengeIssueExtension.appex": [
+  "Localizable.strings",
+  "Localizable.stringsdict"
+ ],
+ "System/Library/PrivateFrameworks/GameCenterUI.framework/PlugIns/GameCenterDashboardExtension.appex": [
+  "Localizable.strings",
+  "Localizable.stringsdict"
+ ],
+ "System/Library/PrivateFrameworks/GameCenterUI.framework/PlugIns/GameCenterMatchmakerExtension.appex": [
+  "Localizable.strings",
+  "Localizable.stringsdict"
+ ],
+ "System/Library/PrivateFrameworks/GameCenterUI.framework/PlugIns/GameCenterTurnBasedMatchmakerExtension.appex": [
+  "Localizable.strings",
+  "Localizable.stringsdict"
+ ],
+ "System/Library/PrivateFrameworks/GameCenterUICore.framework": [
+  "GKDashboardChallengeDetailViewController_ATV.strings",
+  "GKDashboardChallengePlayerPickerViewController_ATV.strings",
+  "GKDashboardMultiplayerPickerViewController_ATV.strings",
+  "GKNicknameInputAccessoryView_ATV.strings",
+  "GKOnboardingViewController_ATV.strings",
+  "GKTurnBasedMatchesViewController.strings",
+  "InfoPlist.strings",
+  "Localizable.strings",
+  "Localizable.stringsdict"
+ ],
+ "System/Library/PrivateFrameworks/GameControllerFoundation.framework": [
+  "Localizable.strings",
+  "SpatialController.strings"
+ ],
+ "System/Library/PrivateFrameworks/GameControllerSettingsUI.framework": [
+  "Localizable.strings",
+  "Localizable.stringsdict"
+ ],
+ "System/Library/PrivateFrameworks/GameKitServices.framework": [
+  "GKSessionEvent.strings"
+ ],
+ "System/Library/PrivateFrameworks/GameServicesCore.framework": [
+  "Localizable.strings",
+  "Localizable.stringsdict"
+ ],
+ "System/Library/PrivateFrameworks/GenerativeAssistantCommon.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/GenerativeAssistantUI.framework": [
+  "Localizable-MarkdownDocument.strings",
+  "Localizable.strings",
+  "Localizable.stringsdict"
+ ],
+ "System/Library/PrivateFrameworks/GenerativeExperiencesRuntime.framework": [
+  "Localizable.strings",
+  "Localizable.stringsdict"
+ ],
+ "System/Library/PrivateFrameworks/GenerativeExperiencesUI.framework": [
+  "Localizable.strings",
+  "Localizable.stringsdict"
+ ],
+ "System/Library/PrivateFrameworks/GenerativeFunctionsFoundation.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/GenerativePartnerServiceUI.framework": [
+  "Localizable.strings",
+  "Localizable.stringsdict"
+ ],
+ "System/Library/PrivateFrameworks/GeoServices.framework": [
+  "InfoPlist.strings"
+ ],
+ "System/Library/PrivateFrameworks/GridZero.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/HSAAuthentication.framework": [
+  "InfoPlist.strings"
+ ],
+ "System/Library/PrivateFrameworks/HangTracerSettingsClient.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/HeadphoneSettingsUI.framework": [
+  "B788.strings",
+  "DigitalCrownFeature.strings",
+  "LiveTranslationFeature.strings",
+  "Localizable.strings",
+  "Localizable.stringsdict"
+ ],
+ "System/Library/PrivateFrameworks/HearingCore.framework": [
+  "InfoPlist.strings"
+ ],
+ "System/Library/PrivateFrameworks/HearingUtilities.framework": [
+  "ComfortSounds.strings",
+  "HearingAidSupport-B698.strings",
+  "HearingAidSupport.strings",
+  "HearingAidsNotification-InfoPlist.strings",
+  "HearingProtection-B515d.strings",
+  "HearingProtection-B788.strings",
+  "HearingProtection-SDNoiseNotifications.strings",
+  "HearingProtection-Yodel.strings",
+  "HearingUtilities_Noise.strings"
+ ],
+ "System/Library/PrivateFrameworks/Home.framework": [
+  "HFLocalizable.strings",
+  "HFLocalizable.stringsdict",
+  "HFSensitiveStrings-Alchemy.strings",
+  "HFSensitiveStrings-AppleIntelligenceReport.strings",
+  "HFSensitiveStrings-AudioGrouping.strings",
+  "HFSensitiveStrings-ChinaDataErase.strings",
+  "HFSensitiveStrings-EVChargingActivityLog.strings",
+  "HFSensitiveStrings-J490.strings",
+  "HFSensitiveStrings-J490.stringsdict",
+  "HFSensitiveStrings-LadyBug.strings",
+  "HFSensitiveStrings-Linwood.strings",
+  "HFSensitiveStrings-LinwoodHomePod.strings",
+  "HFSensitiveStrings-LockDPS.strings",
+  "HFSensitiveStrings-LockDPS.stringsdict",
+  "HFSensitiveStrings-NetworkDiagnostics.strings",
+  "HFSensitiveStrings-PebbleSoundscapes.strings",
+  "HFSensitiveStrings-ResidentSelection.strings",
+  "HFSensitiveStrings-SiriEndpoints-UserFriendlyNameDerived.strings",
+  "HFSensitiveStrings-TopCapNight.strings",
+  "HFSensitiveStrings-WalletKeyUWB.strings",
+  "HFUserFriendlyNameDerivedLocalizable.strings",
+  "HFUserFriendlyNameDerivedLocalizable.stringsdict",
+  "HFUserFriendlyNameLocalizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/HomeAppIntents.framework": [
+  "HAILocalizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/HomeAutomationInternal.framework": [
+  "AppName.strings",
+  "Labels.strings"
+ ],
+ "System/Library/PrivateFrameworks/HomeDataModel.framework": [
+  "HDMLocalizable.strings",
+  "HFLocalizable.strings",
+  "HFLocalizable.stringsdict",
+  "HFSensitiveStrings-AppleIntelligenceReport.strings",
+  "HFSensitiveStrings-AudioGrouping.strings",
+  "HFSensitiveStrings-CameraRefresh.strings",
+  "HFSensitiveStrings-Home2.strings",
+  "HFSensitiveStrings-J490.strings",
+  "HFSensitiveStrings-J490.stringsdict",
+  "HFSensitiveStrings-LockDPS.strings",
+  "HFSensitiveStrings-LockDPS.stringsdict",
+  "HFSensitiveStrings-MarqueeThermostat.strings",
+  "HFSensitiveStrings-MarqueeThermostat.stringsdict",
+  "HFSensitiveStrings-NetworkDiagnostics.strings",
+  "HFSensitiveStrings-WalletKeyUWB.strings",
+  "HFUserFriendlyNameLocalizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/HomeEnergyDaemon.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/HomeKitClips.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/HomeKitDaemon.framework": [
+  "HomeKitDaemon-IntelligentNotifications.strings",
+  "HomeKitDaemon-IntelligentNotifications.stringsdict",
+  "HomeKitDaemon-ProxPairing.strings",
+  "HomeKitDaemon-Thermostat.strings",
+  "HomeKitDaemon.strings",
+  "HomeKitDaemon.stringsdict",
+  "InfoPlist.strings"
+ ],
+ "System/Library/PrivateFrameworks/HomeKitDaemon.framework/HomeKey-Wallet.pass": [
+  "pass.strings",
+  "pass_localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/HomeKitDaemonLegacy.framework": [
+  "HomeKitDaemon-Thermostat.strings",
+  "HomeKitDaemon.strings",
+  "HomeKitDaemon.stringsdict",
+  "InfoPlist.strings"
+ ],
+ "System/Library/PrivateFrameworks/HomeKitDaemonLegacy.framework/HomeKey-Wallet.pass": [
+  "pass.strings",
+  "pass_localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/HomePlatformSettingsUI.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/HomePodSensoryKit.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/HomeUI2.framework": [
+  "HU2SensitiveStrings-CameraRefresh.strings",
+  "HU2SensitiveStrings-HomeIntelligence.strings",
+  "HU2SensitiveStrings-HomeIntelligence.stringsdict",
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/HoverTextUI.framework": [
+  "Accessibility.strings"
+ ],
+ "System/Library/PrivateFrameworks/IAP.framework": [
+  "Framework.strings"
+ ],
+ "System/Library/PrivateFrameworks/IDS.framework": [
+  "InfoPlist.strings"
+ ],
+ "System/Library/PrivateFrameworks/IDS.framework/identityservicesd.app": [
+  "IDSEnhancedJunkAnalysisLocalizable.strings",
+  "IDSLocalizable.strings",
+  "IdentityServicesLocalizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/IDSFoundation.framework": [
+  "InfoPlist.strings"
+ ],
+ "System/Library/PrivateFrameworks/IDSHashPersistence.framework": [
+  "InfoPlist.strings"
+ ],
+ "System/Library/PrivateFrameworks/IDSKVStore.framework": [
+  "InfoPlist.strings"
+ ],
+ "System/Library/PrivateFrameworks/IMCore.framework": [
+  "IMCoreLocalizable-Avocet.strings",
+  "IMCoreLocalizable.strings",
+  "IMCoreLocalizable.stringsdict",
+  "InfoPlist.strings"
+ ],
+ "System/Library/PrivateFrameworks/IMDMessageServices.framework": [
+  "InfoPlist.strings"
+ ],
+ "System/Library/PrivateFrameworks/IMDPersistence.framework": [
+  "AppleServicesLocalizable.strings",
+  "InfoPlist.strings"
+ ],
+ "System/Library/PrivateFrameworks/IMDaemonCore.framework": [
+  "DaemonCoreLocalizable-Avocet.strings",
+  "DaemonCoreLocalizable.strings",
+  "DaemonCoreLocalizable.stringsdict",
+  "InfoPlist.strings"
+ ],
+ "System/Library/PrivateFrameworks/IMFoundation.framework": [
+  "InfoPlist.strings"
+ ],
+ "System/Library/PrivateFrameworks/IMSCore.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/IMSMediaResultsUI.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/IMSharedUI.framework": [
+  "IMSharedUILocalizable.strings",
+  "IMSharedUILocalizable.stringsdict"
+ ],
+ "System/Library/PrivateFrameworks/IMSharedUtilities.framework": [
+  "CommSafetyLocalizable.strings",
+  "IMSharedUtilities-Avocet.strings",
+  "IMSharedUtilities.strings",
+  "IMSharedUtilities.stringsdict",
+  "TapbackTextualDescriptions-Coalesced-Others.stringsdict",
+  "TapbackTextualDescriptions-Coalesced.strings",
+  "TapbackTextualDescriptions-Singular-Uncommon.strings"
+ ],
+ "System/Library/PrivateFrameworks/IMTranscoderAgent.framework": [
+  "TranscriptionStrings.strings"
+ ],
+ "System/Library/PrivateFrameworks/IMTranscoding.framework": [
+  "InfoPlist.strings"
+ ],
+ "System/Library/PrivateFrameworks/IMTransferServices.framework": [
+  "InfoPlist.strings"
+ ],
+ "System/Library/PrivateFrameworks/IOAccessoryManager.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/ITMLKit.framework": [
+  "InfoPlist.strings"
+ ],
+ "System/Library/PrivateFrameworks/IconServices.framework": [
+  "InfoPlist.strings"
+ ],
+ "System/Library/PrivateFrameworks/IdleScreenHost.framework": [
+  "Localizable-Shuffle.strings",
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/IdleScreenUI.framework": [
+  "Localizable-DefaultAerialSDR.strings",
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/IncomingCallFilter.framework": [
+  "InfoPlist.strings"
+ ],
+ "System/Library/PrivateFrameworks/InputAnalytics.framework": [
+  "Localizable.strings",
+  "Localizable.stringsdict"
+ ],
+ "System/Library/PrivateFrameworks/InputContext.framework": [
+  "Predictions.strings"
+ ],
+ "System/Library/PrivateFrameworks/InstallCoordination.framework": [
+  "IXUninstallAlert.strings",
+  "IXUninstallAlert.stringsdict",
+  "IXUserPresentableErrors.strings",
+  "IXUserPresentableErrors.stringsdict"
+ ],
+ "System/Library/PrivateFrameworks/IntelligenceFlow.framework": [
+  "CompanionSetupOffer.strings",
+  "DomainTopicDisclaimers.strings",
+  "PlannerModelFacingErrors.strings",
+  "TitleGenerationFallback.strings"
+ ],
+ "System/Library/PrivateFrameworks/IntelligenceFlowPlannerRuntime.framework": [
+  "AppExclusionPromptStrings.strings",
+  "DialogOverrideStrings.strings",
+  "DomainTopicDisclaimers.strings",
+  "HealthAccessPromptStrings.strings",
+  "OutputGuardrailStrings.strings",
+  "PlannerModelFacingErrors.strings",
+  "ThirdPartyAppConfirmationPromptStrings.strings"
+ ],
+ "System/Library/PrivateFrameworks/IntelligenceFlowPlannerSupport.framework": [
+  "DomainTopicDisclaimers.strings",
+  "PhotoPersonPickerStrings.strings",
+  "PlannerModelFacingErrors.strings"
+ ],
+ "System/Library/PrivateFrameworks/IntelligenceFlowRuntime.framework": [
+  "CoinFlipStrings.strings",
+  "DomainTopicDisclaimers.strings",
+  "PlannerModelFacingErrors.strings",
+  "SearchRestrictionStrings.strings"
+ ],
+ "System/Library/PrivateFrameworks/IntelligencePlatformDataActions.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/IntlPreferences.framework": [
+  "InfoPlist.strings",
+  "Localizable.strings",
+  "LocalizedSelectableScripts.strings"
+ ],
+ "System/Library/PrivateFrameworks/LegalAndRegulatorySettingsSupport.framework": [
+  "Localizable.strings",
+  "Localizable.stringsdict"
+ ],
+ "System/Library/PrivateFrameworks/LinkPresentationMessagesSupport.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/LinkServices.framework": [
+  "Localizable.strings",
+  "Localizable.stringsdict"
+ ],
+ "System/Library/PrivateFrameworks/LiveSpeechServices.framework": [
+  "Accessibility.strings"
+ ],
+ "System/Library/PrivateFrameworks/LiveSpeechUI.framework": [
+  "Accessibility.strings"
+ ],
+ "System/Library/PrivateFrameworks/LiveTranscription.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/LocalAuthenticationCore.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/LocalAuthenticationPreboard.framework": [
+  "Localizable-PreboardSoundEnrollment.strings",
+  "Localizable-PreboardSoundEnrollment.stringsdict",
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/MMCSServices.framework": [
+  "InfoPlist.strings"
+ ],
+ "System/Library/PrivateFrameworks/MPUFoundation.framework": [
+  "InfoPlist.strings"
+ ],
+ "System/Library/PrivateFrameworks/MacinTalk.framework": [
+  "PerVoiceSettings.strings"
+ ],
+ "System/Library/PrivateFrameworks/ManagedConfiguration.framework": [
+  "Errors.strings",
+  "Localizable-J490.strings",
+  "Payloads.strings",
+  "Payloads.stringsdict"
+ ],
+ "System/Library/PrivateFrameworks/ManagedDevice.framework": [
+  "InfoPlist.strings",
+  "MDFErrors.strings",
+  "MDFNotifications.strings",
+  "MDFUserInterface.strings"
+ ],
+ "System/Library/PrivateFrameworks/Marco.framework": [
+  "InfoPlist.strings"
+ ],
+ "System/Library/PrivateFrameworks/MediaControl.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/MediaControlUI.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/MediaConversionService.framework": [
+  "InfoPlist.strings"
+ ],
+ "System/Library/PrivateFrameworks/MediaCoreUI.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/MediaExperience.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/MediaLibraryCore.framework": [
+  "MediaLibraryCore.strings"
+ ],
+ "System/Library/PrivateFrameworks/MediaMiningKit.framework": [
+  "InfoPlist.strings",
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/MediaPlaybackCore.framework": [
+  "MediaPlaybackCore.strings",
+  "PlayerPathDisplayName.strings"
+ ],
+ "System/Library/PrivateFrameworks/MediaRemote.framework": [
+  "Localizable-J490.strings",
+  "MediaRemote.strings"
+ ],
+ "System/Library/PrivateFrameworks/MediaServices.framework": [
+  "InfoPlist.strings"
+ ],
+ "System/Library/PrivateFrameworks/MediaStream.framework": [
+  "MediaStream.strings"
+ ],
+ "System/Library/PrivateFrameworks/Message.framework": [
+  "Assistant.strings",
+  "Delayed.strings",
+  "Message.strings"
+ ],
+ "System/Library/PrivateFrameworks/MobileAccessoryUpdater.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/MobileAssetUpdater.framework": [
+  "InfoPlist.strings"
+ ],
+ "System/Library/PrivateFrameworks/MobileBackup.framework": [
+  "MobileBackup.strings",
+  "MobileBackup.stringsdict"
+ ],
+ "System/Library/PrivateFrameworks/MobileBluetooth.framework": [
+  "Localizable-Internal.strings",
+  "Localizable.strings",
+  "Localizable.stringsdict"
+ ],
+ "System/Library/PrivateFrameworks/MobileIdentityServiceUI.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/MobileSafari.framework": [
+  "AppIntents.strings",
+  "AppIntents.stringsdict",
+  "Localizable.strings",
+  "Localizable.stringsdict",
+  "PebbleAppIntents.strings"
+ ],
+ "System/Library/PrivateFrameworks/MobileSoftwareUpdate.framework": [
+  "PreboardService.strings"
+ ],
+ "System/Library/PrivateFrameworks/MobileStoreDemoKit.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/MobileTimer.framework": [
+  "Localizable-OrbHW.strings",
+  "Localizable.strings",
+  "Localizable_Burrito.strings",
+  "WorldClock.strings"
+ ],
+ "System/Library/PrivateFrameworks/MobileTimerSupport.framework": [
+  "Activities.strings",
+  "AppIntents.strings",
+  "AppIntents.stringsdict",
+  "AppIntents_Dictionary.stringsdict",
+  "AppShortcuts.strings",
+  "AssistantIntents.strings"
+ ],
+ "System/Library/PrivateFrameworks/MultiUserUIServices.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/MusicKitInternal.framework": [
+  "Localizable.strings",
+  "Localizable.stringsdict"
+ ],
+ "System/Library/PrivateFrameworks/MusicLibrary.framework": [
+  "MLLocalizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/MusicUI.framework": [
+  "FlexibleContainersLocalizable.strings",
+  "FlexibleContainersLocalizable.stringsdict",
+  "Localizable.strings",
+  "Localizable.stringsdict"
+ ],
+ "System/Library/PrivateFrameworks/NDOUI.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/NLP.framework": [
+  "Localizable.strings",
+  "Localizable.stringsdict"
+ ],
+ "System/Library/PrivateFrameworks/NameRecognition.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/NanoRegistry.framework": [
+  "Localizable-SecurePairing.strings",
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/NarrativeClient.framework": [
+  "Errors.strings",
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/Navigation.framework": [
+  "Navigation.strings",
+  "Navigation.stringsdict"
+ ],
+ "System/Library/PrivateFrameworks/NearbyInteraction.framework": [
+  "Localizable-seed.strings",
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/NetworkServiceProxy.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/NewDeviceOutreach.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/NewDeviceOutreachUI.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/NewsCore.framework": [
+  "Localizable.strings",
+  "Localizable.stringsdict"
+ ],
+ "System/Library/PrivateFrameworks/Notes.framework": [
+  "Localizable.strings",
+  "Localizable.stringsdict"
+ ],
+ "System/Library/PrivateFrameworks/NowPlayingContentKit.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/NowPlayingControls.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/OmniSearch.framework": [
+  "Localizable.strings",
+  "Localizable.stringsdict"
+ ],
+ "System/Library/PrivateFrameworks/OnBoardingKit.framework": [
+  "Localizable.strings",
+  "Localizable.stringsdict"
+ ],
+ "System/Library/PrivateFrameworks/OnboardingUI.framework": [
+  "OBLanguageConfiguration.strings"
+ ],
+ "System/Library/PrivateFrameworks/PacketFilter-embedded.framework": [
+  "InfoPlist.strings"
+ ],
+ "System/Library/PrivateFrameworks/PacketFilter.framework": [
+  "InfoPlist.strings"
+ ],
+ "System/Library/PrivateFrameworks/PairedSync.framework": [
+  "InfoPlist.strings"
+ ],
+ "System/Library/PrivateFrameworks/PartnerVisualSearch.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/PartyStudio.framework": [
+  "ATVSing.strings",
+  "InfoPlist.strings",
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/PassKitCore.framework": [
+  "InfoPlist.strings",
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/PassKitUI.framework": [
+  "AppShortcuts.strings",
+  "InfoPlist.strings",
+  "Localizable.strings",
+  "MerchantTokens_Localizable.stringsdict"
+ ],
+ "System/Library/PrivateFrameworks/PebbleNowPlaying.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/PebblePlayUIFramework.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/PebbleSettings.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/PebbleSettingsKit.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/PebbleUI.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/Pegasus.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/PersonalAudio.framework": [
+  "PersonalAudio.strings"
+ ],
+ "System/Library/PrivateFrameworks/PersonalizationPortraitInternals.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/PhoneAppIntents.framework": [
+  "LocalizedPerformError.strings",
+  "PhoneAppIntentsLocalizedStringResources.strings"
+ ],
+ "System/Library/PrivateFrameworks/PhoneKit.framework": [
+  "PHRecents.strings"
+ ],
+ "System/Library/PrivateFrameworks/PhotoAnalysis.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/PhotoLibrary.framework": [
+  "PhotoLibrary-GM.strings",
+  "PhotoLibrary.strings",
+  "PhotoLibrary.stringsdict",
+  "PhotoLibraryProvenance.strings"
+ ],
+ "System/Library/PrivateFrameworks/PhotoLibraryServices.framework": [
+  "Moments.strings",
+  "PhotoLibraryServices.strings",
+  "PhotoLibraryServices.stringsdict",
+  "PhotoLibraryServicesLivePortrait.strings",
+  "PhotoLibraryServicesProvenance.strings",
+  "PhotoLibraryServicesSharedCollection.strings",
+  "PhotoLibraryServicesSharedLibrary.strings",
+  "PhotoLibraryServicesSharedLibrary.stringsdict"
+ ],
+ "System/Library/PrivateFrameworks/PhotoLibraryServicesCore.framework": [
+  "AssetsLibraryServices.strings",
+  "AssetsLibraryServices.stringsdict"
+ ],
+ "System/Library/PrivateFrameworks/PhotosFormats.framework": [
+  "contentclassificationtaxonomy.strings",
+  "scenetaxonomy.strings"
+ ],
+ "System/Library/PrivateFrameworks/PhotosGraph.framework": [
+  "InfoPlist.strings",
+  "Localizable.strings",
+  "Localizable.stringsdict"
+ ],
+ "System/Library/PrivateFrameworks/PhotosIntelligence.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/PhotosIntelligenceCore.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/PhotosPosterUI.framework": [
+  "PhotosPosterUI.strings",
+  "PhotosPosterUI.stringsdict"
+ ],
+ "System/Library/PrivateFrameworks/PhotosSwiftUICore.framework": [
+  "Localizable.strings",
+  "Localizable.stringsdict"
+ ],
+ "System/Library/PrivateFrameworks/PhotosUICore.framework": [
+  "GenerativeAIAttribution.strings",
+  "ImageProvenance.strings",
+  "LemonadeLocalizable.strings",
+  "MemoryCreationLocalizable.strings",
+  "MemoryCreationLocalizable.stringsdict",
+  "PXSmartAlbumStrings.strings",
+  "PXSmartAlbumStrings.stringsdict",
+  "PhotosClockPoster.strings",
+  "PhotosUICore.strings",
+  "PhotosUICore.stringsdict",
+  "PhotosUICoreCTM.strings",
+  "PhotosUICoreProvenance.strings",
+  "PhotosUICoreSharedAlbums.strings",
+  "PhotosUICoreSharedCollections.strings",
+  "PhotosUICoreSharedLibrary.strings",
+  "PhotosUICoreSharedLibrary.stringsdict",
+  "PhotosUICoreWallpaper.strings",
+  "SharedAlbums.strings",
+  "SharedAlbums.stringsdict",
+  "SpatialAudio.strings"
+ ],
+ "System/Library/PrivateFrameworks/PhotosUIFoundation.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/PhotosUIPrivate.framework": [
+  "PhotosUI-4K120.strings",
+  "PhotosUI-CTM.strings",
+  "PhotosUI-Cleanup.strings",
+  "PhotosUI-SpatialAudio.strings",
+  "PhotosUI-Styles.strings",
+  "PhotosUI.strings",
+  "PhotosUI.stringsdict",
+  "PhotosUIProvenance.strings"
+ ],
+ "System/Library/PrivateFrameworks/PineBoardServices.framework": [
+  "InfoPlist.strings",
+  "Localizable-Werewolf.strings",
+  "Localizable.strings",
+  "LocalizableSeed.strings"
+ ],
+ "System/Library/PrivateFrameworks/PodcastsFoundation.framework": [
+  "Localizable.strings",
+  "Localizable.stringsdict"
+ ],
+ "System/Library/PrivateFrameworks/PodcastsKit.framework": [
+  "Localizable.strings",
+  "Localizable.stringsdict"
+ ],
+ "System/Library/PrivateFrameworks/PodcastsUI.framework": [
+  "Localizable.strings",
+  "Localizable.stringsdict"
+ ],
+ "System/Library/PrivateFrameworks/Portrait.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/PosterBoard.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/PosterKit.framework": [
+  "PosterKit-J490.strings",
+  "PosterKit.strings"
+ ],
+ "System/Library/PrivateFrameworks/PosterUIFoundation.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/PowerLog.framework": [
+  "BatteryUI.strings"
+ ],
+ "System/Library/PrivateFrameworks/PowerlogControl.framework": [
+  "InfoPlist.strings"
+ ],
+ "System/Library/PrivateFrameworks/PowerlogFullOperators.framework": [
+  "InfoPlist.strings"
+ ],
+ "System/Library/PrivateFrameworks/PowerlogLiteOperators.framework": [
+  "InfoPlist.strings"
+ ],
+ "System/Library/PrivateFrameworks/Preferences.framework": [
+  "5.0~Restrictions-Assistant.strings",
+  "5.0~fmf.strings",
+  "Accessories.strings",
+  "AppleID.strings",
+  "AssistantShared.strings",
+  "CinematicFraming.strings",
+  "CloudSync.strings",
+  "CloudSync.stringsdict",
+  "ContactlessAndCredentialSettings_Localizable.strings",
+  "DeviceSupervisionInfo.stringsdict",
+  "KeychainSync.strings",
+  "KeychainSync.stringsdict",
+  "Localizable.strings",
+  "LocationServicesPrivacy.strings",
+  "PIN Entry.strings",
+  "PSDocumentsPolicy.strings",
+  "PSDocumentsPolicy.stringsdict",
+  "PSDriverPolicy.strings",
+  "PSInternational.strings",
+  "PSSystemPolicy.strings",
+  "PSSystemPolicy.stringsdict",
+  "Payment_Prefs.stringsdict",
+  "Pearl.strings",
+  "Pearl.stringsdict",
+  "RemovableApplications.strings",
+  "Restrictions.strings",
+  "Software Update.strings",
+  "Software Update.stringsdict",
+  "Watch_Prefs.stringsdict"
+ ],
+ "System/Library/PrivateFrameworks/PrintKitUI.framework": [
+  "Localizable.strings",
+  "Localizable.stringsdict"
+ ],
+ "System/Library/PrivateFrameworks/PrivacyPolicy.framework": [
+  "PrivacyPolicy.strings"
+ ],
+ "System/Library/PrivateFrameworks/ProactivePredictionClient.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/ProactiveSummarizationClient.framework": [
+  "Localizable.strings",
+  "Localizable.stringsdict"
+ ],
+ "System/Library/PrivateFrameworks/ProgressUI.framework": [
+  "InfoPlist.strings"
+ ],
+ "System/Library/PrivateFrameworks/PrototypeTools.framework": [
+  "InfoPlist.strings"
+ ],
+ "System/Library/PrivateFrameworks/Proximity.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/ProximityControl.framework": [
+  "Localizable-J490.strings",
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/RTTUI.framework": [
+  "TTYAbbreviations.strings"
+ ],
+ "System/Library/PrivateFrameworks/RTTUtilities.framework": [
+  "TTYSupport.strings"
+ ],
+ "System/Library/PrivateFrameworks/RelevanceEngineUI.framework": [
+  "RelevanceEngineUI.strings"
+ ],
+ "System/Library/PrivateFrameworks/RemindersAppIntents.framework": [
+  "Localizable.strings",
+  "Localizable.stringsdict"
+ ],
+ "System/Library/PrivateFrameworks/RemoteManagement.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/RemoteManagement.framework/XPCServices/ManagedSettingsSubscriber.xpc": [
+  "Configurations.strings",
+  "CustomKeys.strings",
+  "Keys.strings",
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/RemoteManagement.framework/XPCServices/ManagedStatusSubscriber.xpc": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/RemoteManagement.framework/XPCServices/ManagementTestSubscriber.xpc": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/RemoteManagement.framework/XPCServices/NetworkExtensionSubscriber.xpc": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/RemoteManagement.framework/XPCServices/SecuritySubscriber.xpc": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/RemoteManagement.framework/XPCServices/SoftwareUpdateSubscriber.xpc": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/RemoteManagementUI.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/RemotePairingDevice.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/RemoteUI.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/RushmoreFramework.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/SFSymbols.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/SIDFitness.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/SPShared.framework": [
+  "Localizable-Assistant.strings",
+  "Localizable-B389.strings",
+  "Localizable-CowardlyCarrot.strings",
+  "Localizable-HardwareFault.strings",
+  "Localizable.strings",
+  "Localizable.stringsdict"
+ ],
+ "System/Library/PrivateFrameworks/SSResourceLocator.framework": [
+  "InfoPlist.strings",
+  "InfoPlistV2.strings",
+  "SSLocalizedAssets.strings",
+  "SSLocalizedAssetsV2.strings"
+ ],
+ "System/Library/PrivateFrameworks/SafariCore.framework": [
+  "Localizable.strings",
+  "Localizable.stringsdict"
+ ],
+ "System/Library/PrivateFrameworks/SafariFoundation.framework": [
+  "Localizable.strings",
+  "Localizable.stringsdict"
+ ],
+ "System/Library/PrivateFrameworks/SafariSafeBrowsing.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/SafariShared.framework": [
+  "Localizable.strings",
+  "Localizable.stringsdict"
+ ],
+ "System/Library/PrivateFrameworks/SafariSharedUI.framework": [
+  "Localizable.strings",
+  "Localizable.stringsdict"
+ ],
+ "System/Library/PrivateFrameworks/ScreenReaderBrailleDriver.framework": [
+  "InfoPlist.strings"
+ ],
+ "System/Library/PrivateFrameworks/ScreenReaderCore.framework": [
+  "Localizable.strings",
+  "MathExpressionStrings.strings",
+  "PhotoEvaluationStrings.strings"
+ ],
+ "System/Library/PrivateFrameworks/ScreenReaderOutput.framework": [
+  "BrailleSubstitutions.strings",
+  "BrailleUI.strings",
+  "Client.strings",
+  "InfoPlist.strings",
+  "Server.strings"
+ ],
+ "System/Library/PrivateFrameworks/SearchUI.framework": [
+  "AppIntents.strings",
+  "AssistantIntents.strings",
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/Settings.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/SettingsFoundation.framework": [
+  "CountryOfOriginAssembledIn.strings",
+  "CountryOfOriginMadeIn.strings",
+  "SettingsFoundation.strings"
+ ],
+ "System/Library/PrivateFrameworks/SettingsKit.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/SetupAssistant.framework": [
+  "FollowUp.stringsdict"
+ ],
+ "System/Library/PrivateFrameworks/SetupAssistantUI.framework": [
+  "Localizable.strings",
+  "Pearl.strings"
+ ],
+ "System/Library/PrivateFrameworks/SetupKit.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/SeymourServices.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/SeymourUI.framework": [
+  "Localizable-chamomile.strings",
+  "Localizable-kahana.strings",
+  "Localizable-maslow.strings",
+  "Localizable-sooth.strings",
+  "Localizable-sooth.stringsdict",
+  "Localizable.strings",
+  "Localizable.stringsdict"
+ ],
+ "System/Library/PrivateFrameworks/ShareSheet.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/SharedWebCredentials.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/Sharing.framework": [
+  "InfoPlist.strings",
+  "Localizable-AirDropPasskeys.strings",
+  "Localizable-AirDropPasskeys.stringsdict",
+  "Localizable-Colorimeter.strings",
+  "Localizable-MagicHead.strings",
+  "Localizable-PID_8195.strings",
+  "Localizable-PID_8197.strings",
+  "Localizable-PID_8198.strings",
+  "Localizable-PID_8201.strings",
+  "Localizable-PID_8202.strings",
+  "Localizable-PID_8203.strings",
+  "Localizable-PID_8204.strings",
+  "Localizable-PID_8205.strings",
+  "Localizable-PID_8206.strings",
+  "Localizable-PID_8208.strings",
+  "Localizable-PID_8209.strings",
+  "Localizable-PID_8210.strings",
+  "Localizable-PID_8211.strings",
+  "Localizable-PID_8212.strings",
+  "Localizable-PID_8214.strings",
+  "Localizable-PID_8215.strings",
+  "Localizable-PID_8217.strings",
+  "Localizable-PID_8218.strings",
+  "Localizable-PID_8219.strings",
+  "Localizable-PID_8221.strings",
+  "Localizable-PID_8223.strings",
+  "Localizable-PID_8228.strings",
+  "Localizable-PID_8229.strings",
+  "Localizable-PID_8230.strings",
+  "Localizable-PID_8231.strings",
+  "Localizable-PID_8232.strings",
+  "Localizable-PID_8239.strings",
+  "Localizable-PID_8240.strings",
+  "Localizable-PID_8246.strings",
+  "Localizable-ShareAudio.strings",
+  "Localizable.strings",
+  "Localizable.stringsdict"
+ ],
+ "System/Library/PrivateFrameworks/SharingHUD.framework/XPCServices/SharingHUDService.xpc": [
+  "Localization-D73.strings",
+  "Localization.strings"
+ ],
+ "System/Library/PrivateFrameworks/ShazamKitUI.framework": [
+  "Localizable.strings",
+  "Localizable.stringsdict"
+ ],
+ "System/Library/PrivateFrameworks/SimpleClockFacePosters.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/SiriActivationFoundation.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/SiriAppLaunchIntents.framework": [
+  "Labels.strings"
+ ],
+ "System/Library/PrivateFrameworks/SiriCalendarIntents.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/SiriCalendarUI.framework": [
+  "Localizable.strings",
+  "Localizable.stringsdict"
+ ],
+ "System/Library/PrivateFrameworks/SiriCrossDeviceArbitrationFeedback.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/SiriFindMy.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/SiriIdentityInternal.framework": [
+  "Labels.strings"
+ ],
+ "System/Library/PrivateFrameworks/SiriMessagesUI.framework": [
+  "Snippet.strings"
+ ],
+ "System/Library/PrivateFrameworks/SiriNotebook.framework": [
+  "Localizable.strings",
+  "SiriNotebook.strings"
+ ],
+ "System/Library/PrivateFrameworks/SiriNotebookUI.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/SiriPlaybackControlSupport.framework": [
+  "Labels.strings"
+ ],
+ "System/Library/PrivateFrameworks/SiriSettingsUI.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/SiriSetup.framework": [
+  "Localizable-Availability.strings",
+  "Localizable-Availability.stringsdict",
+  "Localizable-DataSharing.strings",
+  "Localizable-DataSharing.stringsdict",
+  "Localizable-J490.strings",
+  "Localizable-Linwood.strings",
+  "Localizable-Linwood.stringsdict",
+  "Localizable-Settings.strings",
+  "Localizable-Settings.stringsdict",
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/SiriSharedUI.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/SiriTasks.framework": [
+  "InfoPlist.strings"
+ ],
+ "System/Library/PrivateFrameworks/SiriUI.framework": [
+  "InfoPlist.strings",
+  "Localizable.strings",
+  "Localizable.stringsdict"
+ ],
+ "System/Library/PrivateFrameworks/SiriUICardKitProviderSupport.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/SiriUICore.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/SiriUIFoundation.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/SiriVOX.framework": [
+  "Clock.strings",
+  "Errors-Remora.strings",
+  "Errors.strings",
+  "Localizable.strings",
+  "StoreDemo-B520.strings",
+  "StoreDemo-B620.strings",
+  "StoreDemo.strings"
+ ],
+ "System/Library/PrivateFrameworks/SiriVideoIntents.framework": [
+  "Labels.strings",
+  "LabelsDict.stringsdict",
+  "MediaItemType.strings"
+ ],
+ "System/Library/PrivateFrameworks/SlideshowKit.framework/Frameworks/OpusKit.framework": [
+  "OKProducerPresetsLocalizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/SlideshowKit.framework/PlugIns/OpusMagazineProducer.opplugin": [
+  "InfoPlist.strings"
+ ],
+ "System/Library/PrivateFrameworks/SlideshowKit.framework/PlugIns/OpusMarimbaProducer.opplugin": [
+  "InfoPlist.strings"
+ ],
+ "System/Library/PrivateFrameworks/SlideshowKit.framework/PlugIns/OpusNewClassicProducer.opplugin": [
+  "InfoPlist.strings"
+ ],
+ "System/Library/PrivateFrameworks/SnippetUI.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/SocialLayer.framework": [
+  "SocialLayer.strings",
+  "SocialLayer.stringsdict"
+ ],
+ "System/Library/PrivateFrameworks/SoftwareUpdateController.framework": [
+  "SoftwareUpdateController.strings"
+ ],
+ "System/Library/PrivateFrameworks/SonicKit.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/SoundDetectionNotificationExtension.appex": [
+  "InfoPlist.strings"
+ ],
+ "System/Library/PrivateFrameworks/SpeakerGroupSetupKit.framework": [
+  "UpsellLocalizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/SpeakerRecognition.framework": [
+  "Localizable-Pebble.strings"
+ ],
+ "System/Library/PrivateFrameworks/SpeechRecognitionCommandAndControl.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/SpeechRecognitionCommandServices.framework": [
+  "CommandDescriptions-J490.strings",
+  "CommandDescriptions.strings",
+  "CommandStrings-J490.strings",
+  "CommandStrings.strings",
+  "KeyboardKeyNames.strings",
+  "Localizable.strings",
+  "ModifierKeyNames.strings"
+ ],
+ "System/Library/PrivateFrameworks/SpeechRecognitionCore.framework/XPCServices/com.apple.SpeechRecognitionCore.brokerd.xpc/XPCServices/com.apple.SpeechRecognitionCore.speechrecognitiond.xpc": [
+  "InfoPlist.strings"
+ ],
+ "System/Library/PrivateFrameworks/SpringBoardFoundation.framework": [
+  "DeviceBlock.strings"
+ ],
+ "System/Library/PrivateFrameworks/SpringBoardHome.framework": [
+  "Localizable.strings",
+  "Localizable.stringsdict",
+  "SpringBoardHome-AppClips.strings",
+  "SpringBoardHome.strings"
+ ],
+ "System/Library/PrivateFrameworks/Stocks.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/StocksCore.framework": [
+  "AccessibilityLocalizable.strings",
+  "AssistantIntents.strings",
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/StorageKit.framework": [
+  "InfoPlist.strings",
+  "Localizable.strings",
+  "SKError.strings"
+ ],
+ "System/Library/PrivateFrameworks/StoreBookkeeper.framework": [
+  "InfoPlist.strings"
+ ],
+ "System/Library/PrivateFrameworks/StoreBookkeeperClient.framework": [
+  "InfoPlist.strings"
+ ],
+ "System/Library/PrivateFrameworks/SymptomDiagnosticReporter.framework": [
+  "InfoPlist.strings"
+ ],
+ "System/Library/PrivateFrameworks/SymptomReporter.framework": [
+  "InfoPlist.strings"
+ ],
+ "System/Library/PrivateFrameworks/Symptoms.framework": [
+  "InfoPlist.strings"
+ ],
+ "System/Library/PrivateFrameworks/Symptoms.framework/Frameworks/ManagedEvent.framework": [
+  "InfoPlist.strings"
+ ],
+ "System/Library/PrivateFrameworks/Symptoms.framework/Frameworks/SymptomAnalytics.framework": [
+  "InfoPlist.strings"
+ ],
+ "System/Library/PrivateFrameworks/Symptoms.framework/Frameworks/SymptomEvaluator.framework": [
+  "InfoPlist.strings"
+ ],
+ "System/Library/PrivateFrameworks/Symptoms.framework/Frameworks/SymptomPresentationFeed.framework": [
+  "InfoPlist.strings"
+ ],
+ "System/Library/PrivateFrameworks/SystemStatusServer.framework": [
+  "SystemStatusServer-Telephony.strings",
+  "SystemStatusServer.strings"
+ ],
+ "System/Library/PrivateFrameworks/SystemStatusUI.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/TCC.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/TVAppServices.framework": [
+  "Localizable-TVIntents.strings",
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/TVContentPartnerKitUI.framework": [
+  "InfoPlist.strings",
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/TVCoreSettings.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/TVHAPAccessory.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/TVHomeSharingKit.framework": [
+  "Localizable.strings",
+  "SortPrefixes.strings"
+ ],
+ "System/Library/PrivateFrameworks/TVHomeUI.framework": [
+  "Localizable-VideoSensors.strings",
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/TVIdleServices.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/TVKit.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/TVOSUpdateUI.framework": [
+  "Localizable-J490.strings",
+  "Localizable-J490.stringsdict",
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/TVPhotoSources.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/TVPhotoSources.framework/PlugIns/TVDefaultPhotosPlugin.appex": [
+  "InfoPlist.strings",
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/TVPlayback.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/TVSettingKit.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/TVSystemPanelUI.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/TVSystemUI.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/TeaFoundation.framework": [
+  "Localizable.strings",
+  "Localizable.stringsdict"
+ ],
+ "System/Library/PrivateFrameworks/TelephonyUI.framework": [
+  "General.strings",
+  "InfoPlist.strings",
+  "TPFavorites.strings"
+ ],
+ "System/Library/PrivateFrameworks/TelephonyUtilities.framework": [
+  "CallTranslation.strings",
+  "TelephonyUtilities.strings",
+  "TelephonyUtilities.stringsdict"
+ ],
+ "System/Library/PrivateFrameworks/TextComposer.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/TextInput.framework": [
+  "AssistantSettings.strings",
+  "SecureCandidate.strings",
+  "TypologyProfileOptIn.strings"
+ ],
+ "System/Library/PrivateFrameworks/TextInputUI.framework": [
+  "Dictation.strings",
+  "KeyboardTitles.strings",
+  "Localizable.strings",
+  "Localizable.stringsdict"
+ ],
+ "System/Library/PrivateFrameworks/TextToSpeech.framework": [
+  "Localizable-Currency.strings",
+  "Localizable-DigitalCodes.strings",
+  "Localizable-Emoticons.strings",
+  "Localizable.strings",
+  "SpeechVoiceNames.strings"
+ ],
+ "System/Library/PrivateFrameworks/TextToSpeechBundleSupport.framework": [
+  "SiriAUSP.strings",
+  "SiriStyles.strings"
+ ],
+ "System/Library/PrivateFrameworks/TextToSpeechKonaSupport.framework": [
+  "PerVoiceSettings.strings"
+ ],
+ "System/Library/PrivateFrameworks/TextToSpeechMauiSupport.framework": [
+  "PerVoiceSettings.strings"
+ ],
+ "System/Library/PrivateFrameworks/TextToSpeechVoiceBankingSupport.framework": [
+  "VoiceBankingSupport.strings"
+ ],
+ "System/Library/PrivateFrameworks/TextToSpeechVoiceBankingUI.framework": [
+  "VoiceBankingUI.strings",
+  "VoiceBankingUI.stringsdict"
+ ],
+ "System/Library/PrivateFrameworks/TimeSync.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/TimerAppIntents.framework": [
+  "AppIntents.strings"
+ ],
+ "System/Library/PrivateFrameworks/TipsCore.framework": [
+  "Localizable.strings",
+  "Localizable.stringsdict"
+ ],
+ "System/Library/PrivateFrameworks/TipsDaemon.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/TokenGeneration.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/ToneLibrary.framework": [
+  "TL-EncoreInfinitum.strings",
+  "TL-EncoreRemix.strings",
+  "TL.strings"
+ ],
+ "System/Library/PrivateFrameworks/TouchAccommodations.framework": [
+  "TouchAccommodations.strings",
+  "TouchAccommodations.stringsdict"
+ ],
+ "System/Library/PrivateFrameworks/TouchRemote.framework": [
+  "TouchRemote.strings"
+ ],
+ "System/Library/PrivateFrameworks/TranslationDaemon.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/Transparency.framework": [
+  "Localizable-NARWHAL.strings",
+  "Localizable-SWT.strings"
+ ],
+ "System/Library/PrivateFrameworks/TransparencyUI.framework": [
+  "Localizable.strings",
+  "Localizable.stringsdict"
+ ],
+ "System/Library/PrivateFrameworks/UIAccessibility.framework": [
+  "Localized.strings"
+ ],
+ "System/Library/PrivateFrameworks/UIFoundation.framework": [
+  "InfoPlist.strings"
+ ],
+ "System/Library/PrivateFrameworks/UIFoundation.framework/XPCServices/com.apple.uifoundation-bundle-helper.xpc": [
+  "InfoPlist.strings"
+ ],
+ "System/Library/PrivateFrameworks/UIIntelligenceIntents.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/UIIntelligenceSupport.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/UIKitCore.framework": [
+  "Localizable.strings",
+  "Localizable.stringsdict"
+ ],
+ "System/Library/PrivateFrameworks/UIKitServices.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/UserActivity.framework": [
+  "Localizable.strings",
+  "Localizable.stringsdict"
+ ],
+ "System/Library/PrivateFrameworks/UserNotificationsKit.framework": [
+  "Localizable.strings",
+  "Localizable.stringsdict"
+ ],
+ "System/Library/PrivateFrameworks/UserNotificationsServer.framework": [
+  "Localizable-J490.strings",
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/VideosUI.framework": [
+  "Localizable-SimpleProfiles.strings",
+  "Localizable-SimpleProfilesPersonal.strings",
+  "Localizable.strings",
+  "Localizable.stringsdict",
+  "VideosExtras.strings",
+  "VideosUIEmbedded.strings"
+ ],
+ "System/Library/PrivateFrameworks/VisualPairing.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/VoiceControl.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/VoiceControlUI.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/VoiceOverServices.framework": [
+  "VoiceOverCommands.strings",
+  "VoiceOverServices.strings"
+ ],
+ "System/Library/PrivateFrameworks/VoiceShortcutClient.framework": [
+  "AppIntents.strings",
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/VoiceShortcuts.framework": [
+  "Localizable.strings",
+  "Localizable.stringsdict"
+ ],
+ "System/Library/PrivateFrameworks/VoiceTrigger.framework": [
+  "InfoPlist.strings"
+ ],
+ "System/Library/PrivateFrameworks/WatchFacesWallpaperSupport.framework/PlugIns/SnoopyPoster.appex": [
+  "InfoPlist.strings",
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/WatchListKit.framework": [
+  "WatchListKit.strings"
+ ],
+ "System/Library/PrivateFrameworks/Weather.framework": [
+  "InfoPlist.strings",
+  "WeatherFrameworkLocalizableStrings.strings",
+  "WeatherFrameworkLocalizableStrings.stringsdict"
+ ],
+ "System/Library/PrivateFrameworks/WeatherAppSupport.framework": [
+  "Localizable.strings",
+  "Localizable.stringsdict"
+ ],
+ "System/Library/PrivateFrameworks/WeatherCore.framework": [
+  "AssistantIntents.strings",
+  "Localizable.strings",
+  "Localizable.stringsdict"
+ ],
+ "System/Library/PrivateFrameworks/WeatherDaemon.framework": [
+  "WeatherDaemonStrings.stringsdict"
+ ],
+ "System/Library/PrivateFrameworks/WeatherUI.framework": [
+  "Localizable.stringsdict"
+ ],
+ "System/Library/PrivateFrameworks/WebBookmarks.framework": [
+  "Localizable.strings",
+  "Localizable.stringsdict"
+ ],
+ "System/Library/PrivateFrameworks/WebContentRestrictions.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/WebCore.framework": [
+  "Localizable.strings",
+  "Localizable.stringsdict"
+ ],
+ "System/Library/PrivateFrameworks/WebUI.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/Welcome.framework": [
+  "WelcomeKit.strings"
+ ],
+ "System/Library/PrivateFrameworks/WiFiCloudSyncEngine.framework": [
+  "InfoPlist.strings"
+ ],
+ "System/Library/PrivateFrameworks/WiFiKit.framework": [
+  "WiFiKitLocalizableStrings.strings"
+ ],
+ "System/Library/PrivateFrameworks/WiFiKitUI.framework": [
+  "WiFiKitUILocalizableStrings-WIFI_6E.strings",
+  "WiFiKitUILocalizableStrings.strings",
+  "WiFiKitUILocalizableStrings.stringsdict"
+ ],
+ "System/Library/PrivateFrameworks/WiFiVelocity.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/WidgetKit.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/WirelessCoexManager.framework": [
+  "InfoPlist.strings"
+ ],
+ "System/Library/PrivateFrameworks/WirelessProximity.framework": [
+  "InfoPlist.strings"
+ ],
+ "System/Library/PrivateFrameworks/WorkflowEditor.framework": [
+  "Localizable.strings",
+  "Localizable.stringsdict"
+ ],
+ "System/Library/PrivateFrameworks/WorkflowKit.framework": [
+  "Localizable.strings",
+  "Localizable.stringsdict",
+  "MTATrigger.strings"
+ ],
+ "System/Library/PrivateFrameworks/WorkflowKit.framework/BundledIntentDefinitions/com.apple.NanoSettings": [
+  "Intents.strings"
+ ],
+ "System/Library/PrivateFrameworks/WorkflowKit.framework/Gallery.bundle": [
+  "ActionItems.strings",
+  "DocumentReview.strings",
+  "GetStartedWithModels.strings",
+  "Haiku.strings",
+  "LeftoverRecipes.strings",
+  "MorningReport.strings",
+  "SummarizePDF.strings",
+  "gallery.strings"
+ ],
+ "System/Library/PrivateFrameworks/WorkflowKit.framework/RemoteQuarantineAsset.bundle": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/WorkflowKit.framework/XPCServices/BackgroundShortcutRunner.xpc": [
+  "InfoPlist.strings",
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/WorkflowUI.framework": [
+  "Localizable.strings",
+  "Localizable.stringsdict",
+  "SystemActionConfigurationExtension.strings"
+ ],
+ "System/Library/PrivateFrameworks/WorkflowUI.framework/PlugIns/WidgetConfigurationExtension.appex": [
+  "Localizable.strings",
+  "WidgetConfiguration.strings"
+ ],
+ "System/Library/PrivateFrameworks/WorkflowUICore.framework": [
+  "Localizable.strings",
+  "Localizable.stringsdict"
+ ],
+ "System/Library/PrivateFrameworks/WorkflowUIServices.framework": [
+  "Localizable.strings",
+  "WidgetConfiguration.strings"
+ ],
+ "System/Library/PrivateFrameworks/WorldClockAppIntents.framework": [
+  "AppIntents.strings"
+ ],
+ "System/Library/PrivateFrameworks/_GeoServices_GeoToolbox.framework": [
+  "Localizable.strings"
+ ],
+ "System/Library/PrivateFrameworks/_JetEngine_SwiftUI.framework": [
+  "Localizable.strings",
+  "Localizable.stringsdict"
+ ],
+ "System/Library/PrivateFrameworks/oncrpc.framework": [
+  "InfoPlist.strings"
+ ],
+ "System/Library/Snippets/UIPlugins/CrisisResourceUIPlugin.bundle": [
+  "Localizable.strings"
+ ],
+ "System/Library/Snippets/UIPlugins/MusicSnippetsUI.bundle": [
+  "Localizable.strings",
+  "Localizable.stringsdict"
+ ],
+ "System/Library/Snippets/UIPlugins/SnippetServiceUIPlugin.bundle": [
+  "Localizable.strings"
+ ],
+ "System/Library/UserNotifications/Bundles/com.apple.ExposureNotification.UserNotification.bundle": [
+  "InfoPlist.strings",
+  "Localizable.strings"
+ ],
+ "System/Library/UserNotifications/Bundles/com.apple.HearingAidsNotifications.bundle": [
+  "InfoPlist.strings"
+ ],
+ "System/Library/UserNotifications/Bundles/com.apple.Home.bundle": [
+  "InfoPlist.strings",
+  "Localizable.strings"
+ ],
+ "System/Library/UserNotifications/Bundles/com.apple.LiveListenNotifications.bundle": [
+  "InfoPlist.strings"
+ ],
+ "System/Library/UserNotifications/Bundles/com.apple.MuteControlUserNotifications.bundle": [
+  "InfoPlist.strings",
+  "Localizable.strings"
+ ],
+ "System/Library/UserNotifications/Bundles/com.apple.PrivacyProxyNotifications.bundle": [
+  "InfoPlist.strings"
+ ],
+ "System/Library/UserNotifications/Bundles/com.apple.ShazamNotifications.bundle/Contents/Resources": [
+  "InfoPlist.strings",
+  "Localizable.strings",
+  "Localizable.stringsdict"
+ ],
+ "System/Library/UserNotifications/Bundles/com.apple.Siri.ActionPredictionNotifications.bundle": [
+  "InfoPlist.strings",
+  "Localizable.strings"
+ ],
+ "System/Library/UserNotifications/Bundles/com.apple.SoundDetectionNotifications.bundle": [
+  "InfoPlist.strings"
+ ],
+ "System/Library/UserNotifications/Bundles/com.apple.ThreatNotification.FollowUp.bundle": [
+  "InfoPlist.strings"
+ ],
+ "System/Library/UserNotifications/Bundles/com.apple.VoiceOverNotifications.bundle": [
+  "InfoPlist.strings"
+ ],
+ "System/Library/UserNotifications/Bundles/com.apple.accessibility.NameRecognitionNotifications.bundle": [
+  "InfoPlist.strings"
+ ],
+ "System/Library/UserNotifications/Bundles/com.apple.appleaccount.notifications.bundle": [
+  "InfoPlist.strings",
+  "Localizable.strings"
+ ],
+ "System/Library/UserNotifications/Bundles/com.apple.askpermission.notifications.bundle": [
+  "InfoPlist.strings"
+ ],
+ "System/Library/UserNotifications/Bundles/com.apple.bluetoothuserd.UserNotification.bundle": [
+  "InfoPlist.strings",
+  "Localizable.strings",
+  "Localizable.stringsdict"
+ ],
+ "System/Library/UserNotifications/Bundles/com.apple.coreaudio.adam.hae.bundle": [
+  "InfoPlist.strings"
+ ],
+ "System/Library/UserNotifications/Bundles/com.apple.corewifi.usernotifications.bundle": [
+  "InfoPlist.strings",
+  "Localizable.strings"
+ ],
+ "System/Library/UserNotifications/Bundles/com.apple.donotdisturb.bundle": [
+  "InfoPlist.strings",
+  "Localizable.strings"
+ ],
+ "System/Library/UserNotifications/Bundles/com.apple.hangtracerd.usernotifications.bundle": [
+  "InfoPlist.strings"
+ ],
+ "System/Library/UserNotifications/Bundles/com.apple.identityservicesd.firewall.bundle": [
+  "InfoPlist.strings"
+ ],
+ "System/Library/UserNotifications/Bundles/com.apple.wifid.usernotification.bundle": [
+  "InfoPlist.strings",
+  "Localizable.strings"
+ ]
+}

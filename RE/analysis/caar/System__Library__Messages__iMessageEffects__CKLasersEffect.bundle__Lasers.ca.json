@@ -1,0 +1,619 @@
+{
+ "dir": "System/Library/Messages/iMessageEffects/CKLasersEffect.bundle/Lasers.ca",
+ "index": {
+  "documentHeight": 340.0,
+  "documentResizesToView": false,
+  "documentWidth": 272.0,
+  "dynamicGuidesEnabled": true,
+  "geometryFlipped": false,
+  "guidesEnabled": false,
+  "loopEnd": Infinity,
+  "loopStart": 0.0,
+  "loopingEnabled": false,
+  "multitouchDisablesMouse": false,
+  "multitouchEnabled": true,
+  "publishedObjectNames": [
+   "spotlight",
+   "0",
+   "ray",
+   "light",
+   "replicator",
+   "halo"
+  ],
+  "rootDocument": "main.caml",
+  "savesWindowFrame": false,
+  "showsTouches": false,
+  "snappingEnabled": true,
+  "timelineMarkers": "[{\"when\":5.996667}]",
+  "touchesColor": "1 1 0 0.8"
+ },
+ "root": {
+  "_tag": "CALayer",
+  "attrs": {
+   "backgroundColor": "0 0 0",
+   "bounds": "0 0 272 340",
+   "clearsContext": "1",
+   "hidden": "0",
+   "masksToBounds": "0",
+   "name": "root",
+   "opaque": "0",
+   "position": "136 170"
+  },
+  "props": {
+   "eventHandlers": [
+    [
+     "LKEventHandler",
+     {
+      "eventType": "event",
+      "action": "script"
+     }
+    ]
+   ]
+  },
+  "sublayers": [
+   {
+    "_tag": "CALayer",
+    "attrs": {
+     "id": "0",
+     "backgroundColor": "0 0 0",
+     "bounds": "0 0 272 340",
+     "hidden": "0",
+     "masksToBounds": "1",
+     "name": "0",
+     "position": "136 170"
+    },
+    "props": {},
+    "filters": [
+     {
+      "filter": "colorHueRotate",
+      "name": "colorHueRotate",
+      "inputAngle": "0",
+      "_tag": "CAFilter"
+     }
+    ],
+    "sublayers": [
+     {
+      "_tag": "CAGradientLayer",
+      "attrs": {
+       "id": "halo",
+       "endPoint": "1 1",
+       "startPoint": "0.5 0.5",
+       "bounds": "0 0 400 400",
+       "hidden": "0",
+       "name": "halo",
+       "opacity": "0.5",
+       "position": "200 60"
+      },
+      "props": {
+       "colors": [
+        [
+         "CGColor",
+         {
+          "value": "0.9982 0.5778 0"
+         }
+        ],
+        [
+         "CGColor",
+         {
+          "value": "0 0 0"
+         }
+        ]
+       ],
+       "locations": [
+        [
+         "integer",
+         {
+          "value": "0"
+         }
+        ],
+        [
+         "integer",
+         {
+          "value": "1"
+         }
+        ]
+       ],
+       "type": {
+        "value": "radial"
+       }
+      },
+      "animations": [
+       {
+        "_tag": "animation-1",
+        "type": "CAKeyframeAnimation",
+        "keyPath": "transform.scale.xy",
+        "beginTime": "1e-100",
+        "duration": "6.003300094604",
+        "fillMode": "both",
+        "removedOnCompletion": "0",
+        "speed": "1",
+        "frameInterval": "0.01666666667",
+        "_children": {
+         "keyTimes": [
+          {
+           "_tag": "keyTimes",
+           "attrs": {},
+           "children": [
+            {
+             "_tag": "integer",
+             "value": "0"
+            },
+            {
+             "_tag": "real",
+             "value": "0.03999999910593"
+            },
+            {
+             "_tag": "real",
+             "value": "0.3537349751792"
+            },
+            {
+             "_tag": "real",
+             "value": "0.8288010817308"
+            },
+            {
+             "_tag": "integer",
+             "value": "1"
+            }
+           ]
+          }
+         ],
+         "values": [
+          {
+           "_tag": "values",
+           "attrs": {},
+           "children": [
+            {
+             "_tag": "integer",
+             "value": "0"
+            },
+            {
+             "_tag": "real",
+             "value": "0.7999447082528"
+            },
+            {
+             "_tag": "real",
+             "value": "2.000324500008"
+            },
+            {
+             "_tag": "real",
+             "value": "1.5"
+            },
+            {
+             "_tag": "real",
+             "value": "0.4777644230769"
+            }
+           ]
+          }
+         ]
+        }
+       }
+      ]
+     },
+     {
+      "_tag": "CALayer",
+      "attrs": {
+       "id": "light",
+       "bounds": "0 0 0 0",
+       "hidden": "0",
+       "name": "light",
+       "position": "0 0",
+       "allowsGroupBlending": "0",
+       "allowsGroupOpacity": "0"
+      },
+      "props": {},
+      "filters": [
+       {
+        "filter": "multiplyColor",
+        "name": "multiplyColor",
+        "inputColor": "1 0.5781 0",
+        "_tag": "CAFilter"
+       }
+      ],
+      "sublayers": [
+       {
+        "_tag": "CAReplicatorLayer",
+        "attrs": {
+         "id": "replicator",
+         "instanceCount": "6",
+         "instanceTransform": "rotate(50deg, 0, 1, 0)",
+         "preservesDepth": "1",
+         "bounds": "0 0 272 340",
+         "hidden": "0",
+         "name": "replicator",
+         "position": "242 170",
+         "sublayerTransform": "perspective(324.89)",
+         "transform": "rotate(180deg) rotate(58.1155deg, 0, 1, 0) rotate(180deg, 1, 0, 0)",
+         "allowsGroupBlending": "0",
+         "allowsGroupOpacity": "0"
+        },
+        "props": {
+         "compositingFilter": {
+          "type": "CAFilter",
+          "filter": "screenBlendMode",
+          "name": "screenBlendMode"
+         }
+        },
+        "sublayers": [
+         {
+          "_tag": "CALayer",
+          "attrs": {
+           "id": "ray",
+           "anchorPoint": "0.5 0",
+           "bounds": "0 0 200 700",
+           "hidden": "0",
+           "name": "ray",
+           "position": "136 60",
+           "transform": "rotate(180deg, 1, 0, 0)",
+           "allowsGroupBlending": "0",
+           "allowsGroupOpacity": "0"
+          },
+          "props": {
+           "compositingFilter": {
+            "type": "CAFilter",
+            "filter": "screenBlendMode",
+            "name": "screenBlendMode"
+           },
+           "contents": {
+            "type": "CGImage",
+            "src": "assets/strobe.tif"
+           }
+          },
+          "animations": [
+           {
+            "_tag": "animation-2",
+            "type": "CAKeyframeAnimation",
+            "keyPath": "transform.scale.xy",
+            "beginTime": "1e-100",
+            "duration": "6",
+            "removedOnCompletion": "0",
+            "frameInterval": "0.01666666667",
+            "_children": {
+             "keyTimes": [
+              {
+               "_tag": "keyTimes",
+               "attrs": {},
+               "children": [
+                {
+                 "_tag": "integer",
+                 "value": "0"
+                },
+                {
+                 "_tag": "real",
+                 "value": "0.1496646645121"
+                },
+                {
+                 "_tag": "real",
+                 "value": "0.8498623794948"
+                },
+                {
+                 "_tag": "integer",
+                 "value": "1"
+                }
+               ]
+              }
+             ],
+             "values": [
+              {
+               "_tag": "values",
+               "attrs": {},
+               "children": [
+                {
+                 "_tag": "integer",
+                 "value": "0"
+                },
+                {
+                 "_tag": "integer",
+                 "value": "1"
+                },
+                {
+                 "_tag": "integer",
+                 "value": "1"
+                },
+                {
+                 "_tag": "integer",
+                 "value": "0"
+                }
+               ]
+              }
+             ]
+            }
+           },
+           {
+            "_tag": "animation-1",
+            "type": "CAKeyframeAnimation",
+            "calculationMode": "cubic",
+            "keyPath": "transform.rotation.x",
+            "autoreverses": "0",
+            "beginTime": "1e-100",
+            "duration": "6",
+            "removedOnCompletion": "0",
+            "repeatCount": "0",
+            "frameInterval": "0.01666666667",
+            "_children": {
+             "keyTimes": [
+              {
+               "_tag": "keyTimes",
+               "attrs": {},
+               "children": [
+                {
+                 "_tag": "integer",
+                 "value": "0"
+                },
+                {
+                 "_tag": "real",
+                 "value": "0.5"
+                },
+                {
+                 "_tag": "integer",
+                 "value": "1"
+                }
+               ]
+              }
+             ],
+             "values": [
+              {
+               "_tag": "values",
+               "attrs": {},
+               "children": [
+                {
+                 "_tag": "real",
+                 "value": "2.094395006076"
+                },
+                {
+                 "_tag": "real",
+                 "value": "0.5576557712107"
+                },
+                {
+                 "_tag": "real",
+                 "value": "2.094395158812"
+                }
+               ]
+              }
+             ]
+            }
+           }
+          ]
+         }
+        ],
+        "animations": [
+         {
+          "_tag": "animation-1",
+          "type": "CAKeyframeAnimation",
+          "calculationMode": "cubic",
+          "keyPath": "instanceTransform.rotation.y",
+          "autoreverses": "0",
+          "beginTime": "1e-100",
+          "duration": "6",
+          "removedOnCompletion": "0",
+          "repeatCount": "0",
+          "frameInterval": "0.01666666667",
+          "_children": {
+           "keyTimes": [
+            {
+             "_tag": "keyTimes",
+             "attrs": {},
+             "children": [
+              {
+               "_tag": "integer",
+               "value": "0"
+              },
+              {
+               "_tag": "real",
+               "value": "0.5"
+              },
+              {
+               "_tag": "integer",
+               "value": "1"
+              }
+             ]
+            }
+           ],
+           "values": [
+            {
+             "_tag": "values",
+             "attrs": {},
+             "children": [
+              {
+               "_tag": "real",
+               "value": "-3.14159265359"
+              },
+              {
+               "_tag": "real",
+               "value": "-1.920499893692"
+              },
+              {
+               "_tag": "real",
+               "value": "-0.7155850121104"
+              }
+             ]
+            }
+           ]
+          }
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "_tag": "CAEmitterLayer",
+      "attrs": {
+       "id": "spotlight",
+       "emitterMode": "points",
+       "preservesDepth": "1",
+       "renderMode": "cheapAdditive",
+       "bounds": "0 0 0 0",
+       "hidden": "0",
+       "name": "spotlight",
+       "position": "200 60",
+       "timeOffset": "0.6999999880791",
+       "updateInterval": "0.01666666667"
+      },
+      "props": {
+       "emitterCells": [
+        [
+         "CAEmitterCell",
+         {
+          "alphaRange": "0",
+          "alphaSpeed": "-0.5",
+          "birthRate": "4",
+          "color": "0.9982 0.6977 0.2847",
+          "contentsFrameCount": "1",
+          "contentsFrameMode": "single",
+          "contentsFramesPerRow": "1",
+          "contentsRect": "0 0 1 1",
+          "contentsScale": "1",
+          "emissionLatitude": "0",
+          "emissionRange": "0",
+          "enabled": "1",
+          "lifetime": "2",
+          "lifetimeRange": "0",
+          "name": "LED",
+          "orientationLatitude": "0",
+          "orientationLongitude": "0",
+          "orientationRange": "0",
+          "particleType": "sprite",
+          "redRange": "0.7315204143524",
+          "redSpeed": "0.8170071840286",
+          "rotation": "0.1396263316274",
+          "rotationRange": "0",
+          "scale": "0",
+          "scaleRange": "0",
+          "scaleSpeed": "0.5620000641793",
+          "spin": "1.411608446147",
+          "spinRange": "1.084040364716"
+         }
+        ]
+       ]
+      }
+     }
+    ],
+    "animations": [
+     {
+      "_tag": "animation-1",
+      "type": "CAKeyframeAnimation",
+      "keyPath": "filters.colorHueRotate.inputAngle",
+      "autoreverses": "0",
+      "beginTime": "1e-100",
+      "duration": "6",
+      "enabled": "1",
+      "removedOnCompletion": "0",
+      "repeatCount": "0",
+      "frameInterval": "0.01666666667",
+      "_children": {
+       "keyTimes": [
+        {
+         "_tag": "keyTimes",
+         "attrs": {},
+         "children": [
+          {
+           "_tag": "integer",
+           "value": "0"
+          },
+          {
+           "_tag": "integer",
+           "value": "1"
+          }
+         ]
+        }
+       ],
+       "values": [
+        {
+         "_tag": "values",
+         "attrs": {},
+         "children": [
+          {
+           "_tag": "real",
+           "value": "-3.14159265359"
+          },
+          {
+           "_tag": "real",
+           "value": "3.14159265359"
+          }
+         ]
+        }
+       ]
+      }
+     }
+    ]
+   }
+  ]
+ },
+ "summary": {
+  "documentWidth": 272.0,
+  "documentHeight": 340.0,
+  "layers": [
+   {
+    "depth": 0,
+    "path": "root",
+    "tag": "CALayer",
+    "name": "root",
+    "bounds": "0 0 272 340",
+    "position": "136 170",
+    "hidden": "0"
+   },
+   {
+    "depth": 1,
+    "path": "root/0",
+    "tag": "CALayer",
+    "id": "0",
+    "name": "0",
+    "bounds": "0 0 272 340",
+    "position": "136 170",
+    "hidden": "0"
+   },
+   {
+    "depth": 2,
+    "path": "root/0/halo",
+    "tag": "CAGradientLayer",
+    "id": "halo",
+    "name": "halo",
+    "bounds": "0 0 400 400",
+    "position": "200 60",
+    "opacity": "0.5",
+    "hidden": "0"
+   },
+   {
+    "depth": 2,
+    "path": "root/0/light",
+    "tag": "CALayer",
+    "id": "light",
+    "name": "light",
+    "bounds": "0 0 0 0",
+    "position": "0 0",
+    "hidden": "0"
+   },
+   {
+    "depth": 3,
+    "path": "root/0/light/replicator",
+    "tag": "CAReplicatorLayer",
+    "id": "replicator",
+    "name": "replicator",
+    "bounds": "0 0 272 340",
+    "position": "242 170",
+    "hidden": "0",
+    "transform": "rotate(180deg) rotate(58.1155deg, 0, 1, 0) rotate(180deg, 1, 0, 0)"
+   },
+   {
+    "depth": 4,
+    "path": "root/0/light/replicator/ray",
+    "tag": "CALayer",
+    "id": "ray",
+    "name": "ray",
+    "bounds": "0 0 200 700",
+    "position": "136 60",
+    "hidden": "0",
+    "transform": "rotate(180deg, 1, 0, 0)"
+   },
+   {
+    "depth": 2,
+    "path": "root/0/spotlight",
+    "tag": "CAEmitterLayer",
+    "id": "spotlight",
+    "name": "spotlight",
+    "bounds": "0 0 0 0",
+    "position": "200 60",
+    "hidden": "0"
+   }
+  ]
+ }
+}

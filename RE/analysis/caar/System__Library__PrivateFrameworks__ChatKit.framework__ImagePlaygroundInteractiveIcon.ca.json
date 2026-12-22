@@ -1,0 +1,1097 @@
+{
+ "dir": "System/Library/PrivateFrameworks/ChatKit.framework/ImagePlaygroundInteractiveIcon.ca",
+ "index": {
+  "assetManifest": "assetManifest.caml",
+  "distanceGuidesEnabled": true,
+  "documentHeight": 512.0,
+  "documentResizesToView": false,
+  "documentWidth": 512.0,
+  "dynamicGuidesEnabled": true,
+  "geometryFlipped": true,
+  "guidesEnabled": true,
+  "hoverGuidesEnabled": true,
+  "interactiveMouseEventsEnabled": true,
+  "interactiveShowsCursor": true,
+  "interactiveTouchEventsEnabled": false,
+  "loopEnd": Infinity,
+  "loopStart": 0.0,
+  "loopingEnabled": true,
+  "multitouchDisablesMouse": false,
+  "multitouchEnabled": false,
+  "plugins": [],
+  "presentationMouseEventsEnabled": true,
+  "presentationShowsCursor": true,
+  "presentationTouchEventsEnabled": false,
+  "rootDocument": "main.caml",
+  "savedViewState": {
+   "assetsView": {
+    "rowHeight": 18.0
+   },
+   "canvasView": {
+    "viewClipsDocument": true,
+    "viewHandlesEnabled": true,
+    "viewLinesEnabled": true,
+    "viewOriginX": -8.0,
+    "viewOriginY": -88.5,
+    "viewOverlaysEnabled": true,
+    "viewScale": 2.818359375
+   },
+   "inspectorSplitView": {
+    "positions": [
+     329.0
+    ]
+   },
+   "inspectorTabView": {
+    "selectedTab": 1
+   },
+   "keyframesView": {
+    "timeScale": 200.0
+   },
+   "layersView": {
+    "columnWidths": {
+     "enabled": 20.0,
+     "glyphs": 20.0,
+     "locked": 20.0,
+     "name": 192.0,
+     "preview": 20.0
+    }
+   },
+   "projectSplitView": {
+    "positions": [
+     385.5
+    ]
+   },
+   "projectSubSplitView": {
+    "positions": [
+     828.0
+    ]
+   },
+   "projectTabView0": {
+    "selectedTab": 0
+   },
+   "projectTabView1": {
+    "selectedTab": 1
+   },
+   "timelineView": {
+    "timelineScale": 150.0
+   },
+   "timingSplitView": {
+    "positions": [
+     934.0
+    ]
+   },
+   "timingTabView": {
+    "selectedTab": 0
+   },
+   "transitionsView": {
+    "timeScale": 200.0
+   }
+  },
+  "savedWindowFrame": "164 69 1454 1015 0 0 1728 1084 ",
+  "savesWindowFrame": true,
+  "scalesToFitInPlayer": false,
+  "showsTouches": true,
+  "snappingEnabled": true,
+  "timelineMarkers": "[]",
+  "touchesColor": "1 1 0 0.8",
+  "unitsInPixelsInPlayer": true
+ },
+ "root": {
+  "_tag": "CALayer",
+  "attrs": {
+   "allowsEdgeAntialiasing": "1",
+   "allowsGroupOpacity": "1",
+   "bounds": "0 0 512 512",
+   "contentsFormat": "RGBA8",
+   "cornerCurve": "circular",
+   "name": "root",
+   "position": "256 256"
+  },
+  "props": {},
+  "sublayers": [
+   {
+    "_tag": "CALayer",
+    "attrs": {
+     "allowsEdgeAntialiasing": "1",
+     "allowsGroupBlending": "0",
+     "allowsGroupOpacity": "0",
+     "bounds": "0 0 0 0",
+     "contentsFormat": "RGBA8",
+     "cornerCurve": "circular",
+     "name": "scale",
+     "position": "0 0",
+     "transform": "scale(0.25, 0.25, 1)"
+    },
+    "props": {},
+    "sublayers": [
+     {
+      "_tag": "CALayer",
+      "attrs": {
+       "allowsEdgeAntialiasing": "1",
+       "allowsGroupBlending": "0",
+       "allowsGroupOpacity": "0",
+       "anchorPoint": "0 0",
+       "bounds": "0 0 2048 2048",
+       "contentsFormat": "RGBA8",
+       "cornerCurve": "circular",
+       "hidden": "0",
+       "name": "sdf",
+       "position": "0 1.136868377216e-13"
+      },
+      "props": {},
+      "sublayers": [
+       {
+        "_tag": "CAGradientLayer",
+        "attrs": {
+         "allowsEdgeAntialiasing": "1",
+         "allowsGroupOpacity": "1",
+         "anchorPoint": "0 0",
+         "bounds": "0 0 2048 2048",
+         "contentsFormat": "RGBA8",
+         "cornerCurve": "circular",
+         "hidden": "0",
+         "name": "gradient",
+         "position": "-7.999033969398e-15 4.383727044078e-14"
+        },
+        "props": {
+         "colors": [
+          [
+           "CGColor",
+           {
+            "value": "0.1921 0.1921 0.1921"
+           }
+          ],
+          [
+           "CGColor",
+           {
+            "value": "0.08234 0.08234 0.08234"
+           }
+          ]
+         ],
+         "interpolations": [
+          [
+           "CAMediaTimingFunction",
+           {
+            "value": "0.35 0 0.65 1"
+           }
+          ]
+         ]
+        }
+       },
+       {
+        "_tag": "CALayer",
+        "attrs": {
+         "allowsEdgeAntialiasing": "1",
+         "allowsGroupBlending": "0",
+         "allowsGroupOpacity": "0",
+         "bounds": "0 0 2048 2048",
+         "contentsFormat": "RGBA8",
+         "cornerCurve": "circular",
+         "name": "sdf shape",
+         "position": "1024 1024"
+        },
+        "props": {},
+        "sublayers": [
+         {
+          "_tag": "CASDFLayer",
+          "attrs": {
+           "id": "#1",
+           "effectOffset": "-311",
+           "allowsEdgeAntialiasing": "1",
+           "allowsGroupOpacity": "1",
+           "bounds": "0 0 2048 2048",
+           "contentsFormat": "RGBA8",
+           "cornerCurve": "circular",
+           "hidden": "0",
+           "meshTransform": "[0 0] [0.066974297166 0.12100220472 0.5] v [0.33333334327 0] [0.34200888872 0.094133369625 0.5] v [0.66666668653 0] [0.66819781065 0.082708947361 0.5] v [1 0] [0.92841845751 0.10152479261 0.5] v [0 0.33333334327] [0.043482158333 0.35350868106 0.5] v [0.33333334327 0.33333334327] [0.32572475076 0.33439961076 0.5] v [0.66666668653 0.33333334327] [0.68765825033 0.33333334327 0.5] v [1 0.33333334327] [0.96382826567 0.34173691273 0.5] v [0 0.66666668653] [0.043316673487 0.64245975018 0.5] v [0.33333334327 0.66666668653] [0.32329389453 0.66666668653 0.5] v [0.66666668653 0.66666668653] [0.66542959213 0.66842198372 0.5] v [1 0.66666668653] [0.94475281239 0.66842198372 0.5] v [0 1] [0.10158958286 0.86254417896 0.5] v [0.33333334327 1] [0.34893995523 0.8881559968 0.5] v [0.66666668653 1] [0.6553106904 0.88549005985 0.5] v [1 1] [0.87239533663 0.85124641657 0.5] v [0 1 5 4] [0 0 0 0] f [1 2 6 5] [0 0 0 0] f [2 3 7 6] [0 0 0 0] f [4 5 9 8] [0 0 0 0] f [5 6 10 9] [0 0 0 0] f [6 7 11 10] [0 0 0 0] f [8 9 13 12] [0 0 0 0] f [9 10 14 13] [0 0 0 0] f [10 11 15 14] [0 0 0 0] f ",
+           "name": "sdf potato",
+           "position": "1024 1024"
+          },
+          "props": {
+           "effect": {
+            "type": "CASDFOutputEffect"
+           }
+          },
+          "sublayers": []
+         }
+        ]
+       },
+       {
+        "_tag": "CALayer",
+        "attrs": {
+         "id": "#2",
+         "allowsEdgeAntialiasing": "1",
+         "allowsGroupOpacity": "1",
+         "bounds": "0 0 2048 2048",
+         "contentsFormat": "RGBA8",
+         "cornerCurve": "circular",
+         "hidden": "0",
+         "name": "small",
+         "position": "1024 1024"
+        },
+        "props": {},
+        "sublayers": [
+         {
+          "_tag": "CALayer",
+          "attrs": {
+           "allowsEdgeAntialiasing": "1",
+           "allowsGroupOpacity": "1",
+           "anchorPoint": "0 0",
+           "bounds": "0 0 2048 2048",
+           "contentsFormat": "RGBA8",
+           "cornerCurve": "circular",
+           "hidden": "0",
+           "name": "playground.2.png",
+           "position": "12 2.332627479185e-13"
+          },
+          "props": {
+           "contents": {
+            "type": "CGImage",
+            "src": "assets/small-orb.heic"
+           }
+          }
+         }
+        ]
+       },
+       {
+        "_tag": "CALayer",
+        "attrs": {
+         "id": "#5",
+         "allowsEdgeAntialiasing": "1",
+         "allowsGroupOpacity": "1",
+         "bounds": "0 0 2048 2048",
+         "contentsFormat": "RGBA8",
+         "cornerCurve": "circular",
+         "hidden": "0",
+         "name": "big",
+         "position": "1024 1024"
+        },
+        "props": {},
+        "sublayers": [
+         {
+          "_tag": "CALayer",
+          "attrs": {
+           "allowsEdgeAntialiasing": "1",
+           "allowsGroupOpacity": "1",
+           "anchorPoint": "0 0",
+           "bounds": "0 0 2048 2048",
+           "contentsFormat": "RGBA8",
+           "cornerCurve": "circular",
+           "hidden": "0",
+           "name": "glowBig.png",
+           "opacity": "0.5",
+           "position": "3.761908327809e-14 -2.21484602968e-13"
+          },
+          "props": {
+           "contents": {
+            "type": "CGImage",
+            "src": "assets/colorspill.heic"
+           }
+          },
+          "filters": [
+           {
+            "filter": "curves",
+            "name": "curves",
+            "_tag": "CAFilter"
+           }
+          ]
+         },
+         {
+          "_tag": "CALayer",
+          "attrs": {
+           "allowsEdgeAntialiasing": "1",
+           "allowsGroupOpacity": "1",
+           "anchorPoint": "0 0",
+           "bounds": "0 0 2048 2048",
+           "contentsFormat": "RGBA8",
+           "cornerCurve": "circular",
+           "hidden": "0",
+           "name": "playground.3.png",
+           "position": "3.761908327809e-14 -2.21484602968e-13"
+          },
+          "props": {
+           "contents": {
+            "type": "CGImage",
+            "src": "assets/large-orb.heic"
+           }
+          },
+          "filters": [
+           {
+            "filter": "bias",
+            "name": "bias",
+            "enabled": "0",
+            "inputAmount": "0.214328",
+            "_tag": "CAFilter"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "_tag": "CATransformLayer",
+      "attrs": {
+       "allowsEdgeAntialiasing": "1",
+       "allowsGroupOpacity": "1",
+       "bounds": "-60 0 0 0",
+       "contentsFormat": "RGBA8",
+       "cornerCurve": "circular",
+       "hidden": "0",
+       "name": "sdf transform",
+       "position": "1024 1024.000000000001"
+      },
+      "props": {},
+      "sublayers": [
+       {
+        "_tag": "CASDFLayer",
+        "attrs": {
+         "id": "#3",
+         "allowsEdgeAntialiasing": "1",
+         "allowsGroupOpacity": "1",
+         "bounds": "0 0 3072 3072",
+         "contentsFormat": "RGBA8",
+         "cornerCurve": "circular",
+         "hidden": "0",
+         "meshTransform": "[0 0] [-0.041994765401 0.17408877611 0.5] v [1 0] [0.85014557838 -0.11998333782 0.5] v [0 1] [0.082070209086 1.0034406185 0.5] v [1 1] [1.0956488848 0.97697305679 0.5] v [0 1 3 2] [0 0 0 0] f ",
+         "name": "sdf mesh",
+         "position": "-9.735802311711e-14 -3.152363056712e-13"
+        },
+        "props": {
+         "effect": {
+          "type": "CASDFOutputEffect"
+         }
+        },
+        "sublayers": [
+         {
+          "_tag": "CAPortalLayer",
+          "attrs": {
+           "hidesSourceLayer": "1",
+           "matchesPosition": "1",
+           "matchesTransform": "1",
+           "allowsEdgeAntialiasing": "1",
+           "allowsGroupOpacity": "1",
+           "bounds": "0 0 2048 2048",
+           "contentsFormat": "RGBA8",
+           "cornerCurve": "circular",
+           "name": "sdf portal",
+           "position": "1024 1044"
+          },
+          "props": {
+           "sourceLayer": {
+            "type": "CASDFLayer",
+            "object": "#1"
+           }
+          }
+         }
+        ],
+        "animations": [
+         {
+          "_tag": "animation",
+          "type": "CABasicAnimation",
+          "additive": "1",
+          "cumulative": "1",
+          "keyPath": "transform.rotation.z",
+          "beginTime": "1e-100",
+          "duration": "1",
+          "enabled": "1",
+          "removedOnCompletion": "0",
+          "repeatCount": "inf",
+          "speed": "5",
+          "_children": {
+           "byValue": [
+            {
+             "_tag": "byValue",
+             "type": "real",
+             "value": "0.174533"
+            }
+           ]
+          }
+         }
+        ]
+       }
+      ],
+      "animations": [
+       {
+        "_tag": "animation",
+        "type": "CABasicAnimation",
+        "additive": "1",
+        "cumulative": "1",
+        "keyPath": "transform.rotation.z",
+        "beginTime": "1e-100",
+        "duration": "1",
+        "enabled": "1",
+        "removedOnCompletion": "0",
+        "repeatCount": "inf",
+        "speed": "10",
+        "_children": {
+         "byValue": [
+          {
+           "_tag": "byValue",
+           "type": "real",
+           "value": "-0.174533"
+          }
+         ]
+        }
+       }
+      ]
+     },
+     {
+      "_tag": "CATransformLayer",
+      "attrs": {
+       "id": "#4",
+       "allowsEdgeAntialiasing": "1",
+       "allowsGroupOpacity": "1",
+       "bounds": "0 0 0 0",
+       "contentsFormat": "RGBA8",
+       "cornerCurve": "circular",
+       "hidden": "0",
+       "name": "smallOrb-transform",
+       "position": "1024.000000000001 1024.000000000001"
+      },
+      "props": {},
+      "sublayers": [
+       {
+        "_tag": "CALayer",
+        "attrs": {
+         "allowsEdgeAntialiasing": "1",
+         "allowsGroupOpacity": "1",
+         "bounds": "0 0 3072 3072",
+         "contentsFormat": "RGBA8",
+         "cornerCurve": "circular",
+         "meshTransform": "[0 0] [0.0064983190969 0.0073117283173 0.5] v [1 0] [1.0056470633 -0.0082235829905 0.5] v [0 1] [0.005395963788 1.0023090839 0.5] v [1 1] [1.0015603304 0.99233144522 0.5] v [0 1 3 2] [0 0 0 0] f ",
+         "name": "smallOrb-mesh",
+         "position": "0 0"
+        },
+        "props": {},
+        "sublayers": [
+         {
+          "_tag": "CAPortalLayer",
+          "attrs": {
+           "hidesSourceLayer": "1",
+           "matchesPosition": "1",
+           "matchesTransform": "1",
+           "allowsEdgeAntialiasing": "1",
+           "allowsGroupOpacity": "1",
+           "bounds": "0 0 2048 2048",
+           "contentsFormat": "RGBA8",
+           "cornerCurve": "circular",
+           "name": "small portal",
+           "position": "1546 1555.999999999999"
+          },
+          "props": {
+           "sourceLayer": {
+            "object": "#2"
+           }
+          }
+         }
+        ]
+       }
+      ],
+      "animations": [
+       {
+        "_tag": "animation",
+        "type": "CABasicAnimation",
+        "additive": "1",
+        "cumulative": "1",
+        "keyPath": "transform.rotation.z",
+        "beginTime": "1e-100",
+        "duration": "1",
+        "enabled": "1",
+        "removedOnCompletion": "0",
+        "repeatCount": "inf",
+        "speed": "12",
+        "_children": {
+         "byValue": [
+          {
+           "_tag": "byValue",
+           "type": "real",
+           "value": "0.174533"
+          }
+         ]
+        }
+       }
+      ]
+     },
+     {
+      "_tag": "CATransformLayer",
+      "attrs": {
+       "allowsEdgeAntialiasing": "1",
+       "allowsGroupOpacity": "1",
+       "bounds": "-984 -1024 2048 2048",
+       "contentsFormat": "RGBA8",
+       "cornerCurve": "circular",
+       "name": "Transform Layer 1",
+       "position": "1024 1024"
+      },
+      "props": {},
+      "sublayers": [
+       {
+        "_tag": "CALayer",
+        "attrs": {
+         "allowsEdgeAntialiasing": "1",
+         "allowsGroupOpacity": "1",
+         "bounds": "0 0 2048 2048",
+         "contentsFormat": "RGBA8",
+         "cornerCurve": "circular",
+         "hidden": "0",
+         "name": "largeOrb-content",
+         "position": "30 -8.405888238378e-14"
+        },
+        "props": {},
+        "filters": [
+         {
+          "filter": "displacementMap",
+          "name": "displacementMap",
+          "inputSourceSublayerName": "displacement",
+          "inputAmount": "-332.56",
+          "_tag": "CAFilter"
+         }
+        ],
+        "sublayers": [
+         {
+          "_tag": "CATransformLayer",
+          "attrs": {
+           "allowsEdgeAntialiasing": "1",
+           "allowsGroupOpacity": "1",
+           "bounds": "10 0 0 0",
+           "contentsFormat": "RGBA8",
+           "cornerCurve": "circular",
+           "name": "Transform Layer 2",
+           "position": "1024 1024"
+          },
+          "props": {},
+          "sublayers": [
+           {
+            "_tag": "CALayer",
+            "attrs": {
+             "allowsEdgeAntialiasing": "1",
+             "allowsGroupOpacity": "1",
+             "bounds": "0 0 2048 2048",
+             "contentsFormat": "RGBA8",
+             "cornerCurve": "circular",
+             "hidden": "0",
+             "name": "largeOrb-content",
+             "position": "-8.685639732322e-14 1.885172505978e-13"
+            },
+            "props": {
+             "contents": {
+              "type": "CGImage",
+              "src": "assets/orb-content.heic"
+             }
+            },
+            "filters": [
+             {
+              "filter": "displacementMap",
+              "name": "displacementMap",
+              "enabled": "0",
+              "inputSourceSublayerName": "displacement",
+              "inputAmount": "-332.56",
+              "_tag": "CAFilter"
+             }
+            ],
+            "animations": [
+             {
+              "_tag": "animation",
+              "type": "CABasicAnimation",
+              "additive": "1",
+              "cumulative": "1",
+              "keyPath": "transform.rotation.z",
+              "beginTime": "1e-100",
+              "duration": "1",
+              "enabled": "1",
+              "removedOnCompletion": "0",
+              "repeatCount": "inf",
+              "speed": "10",
+              "locked": "0",
+              "_children": {
+               "byValue": [
+                {
+                 "_tag": "byValue",
+                 "type": "real",
+                 "value": "-0.174533"
+                }
+               ]
+              }
+             }
+            ]
+           }
+          ],
+          "animations": [
+           {
+            "_tag": "animation",
+            "type": "CABasicAnimation",
+            "additive": "1",
+            "cumulative": "1",
+            "keyPath": "transform.rotation.z",
+            "beginTime": "1e-100",
+            "duration": "1",
+            "enabled": "1",
+            "removedOnCompletion": "0",
+            "repeatCount": "inf",
+            "speed": "10",
+            "_children": {
+             "byValue": [
+              {
+               "_tag": "byValue",
+               "type": "real",
+               "value": "0.174533"
+              }
+             ]
+            }
+           }
+          ]
+         },
+         {
+          "_tag": "CASDFLayer",
+          "attrs": {
+           "allowsEdgeAntialiasing": "1",
+           "allowsGroupOpacity": "1",
+           "bounds": "0 0 2048 2048",
+           "contentsFormat": "RGBA8",
+           "cornerCurve": "circular",
+           "hidden": "0",
+           "name": "displacement",
+           "position": "1024 1024"
+          },
+          "props": {
+           "effect": {
+            "type": "CASDFGlassDisplacementEffect",
+            "height": "194",
+            "maskOffset": "0"
+           }
+          },
+          "sublayers": [
+           {
+            "_tag": "CAPortalLayer",
+            "attrs": {
+             "hidesSourceLayer": "1",
+             "matchesPosition": "1",
+             "matchesTransform": "1",
+             "allowsEdgeAntialiasing": "1",
+             "allowsGroupOpacity": "1",
+             "bounds": "0 0 2048 2048",
+             "contentsFormat": "RGBA8",
+             "cornerCurve": "circular",
+             "name": "sdf transform portal",
+             "position": "1044 1044"
+            },
+            "props": {
+             "sourceLayer": {
+              "type": "CASDFLayer",
+              "object": "#3"
+             }
+            }
+           }
+          ]
+         },
+         {
+          "_tag": "CAPortalLayer",
+          "attrs": {
+           "matchesPosition": "1",
+           "allowsEdgeAntialiasing": "1",
+           "allowsGroupOpacity": "1",
+           "bounds": "0 0 0 0",
+           "contentsFormat": "RGBA8",
+           "cornerCurve": "circular",
+           "hidden": "0",
+           "name": "Portal \u2013 small transform 1",
+           "position": "1044.000000000001 1044.000000000002"
+          },
+          "props": {
+           "sourceLayer": {
+            "type": "CATransformLayer",
+            "object": "#4"
+           }
+          }
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "_tag": "CATransformLayer",
+      "attrs": {
+       "allowsEdgeAntialiasing": "1",
+       "allowsGroupOpacity": "1",
+       "bounds": "-60 0 0 0",
+       "contentsFormat": "RGBA8",
+       "cornerCurve": "circular",
+       "hidden": "0",
+       "name": "largeOrb-transform",
+       "position": "1024 1024.000000000001"
+      },
+      "props": {},
+      "sublayers": [
+       {
+        "_tag": "CALayer",
+        "attrs": {
+         "allowsEdgeAntialiasing": "1",
+         "allowsGroupBlending": "0",
+         "allowsGroupOpacity": "0",
+         "bounds": "0 0 3072 3072",
+         "contentsFormat": "RGBA8",
+         "cornerCurve": "circular",
+         "hidden": "0",
+         "meshTransform": "[0 0] [-0.041994765401 0.17408877611 0.5] v [1 0] [0.85014557838 -0.11998333782 0.5] v [0 1] [0.082070209086 1.0034406185 0.5] v [1 1] [1.0956488848 0.97697305679 0.5] v [0 1 3 2] [0 0 0 0] f ",
+         "name": "largeOrb-mesh",
+         "position": "0 0"
+        },
+        "props": {
+         "compositingFilter": {
+          "type": "CAFilter",
+          "filter": "screenBlendMode",
+          "name": "screenBlendMode"
+         }
+        },
+        "sublayers": [
+         {
+          "_tag": "CAPortalLayer",
+          "attrs": {
+           "hidesSourceLayer": "1",
+           "matchesPosition": "1",
+           "matchesTransform": "1",
+           "allowsEdgeAntialiasing": "1",
+           "allowsGroupOpacity": "1",
+           "bounds": "0 0 2048 2048",
+           "contentsFormat": "RGBA8",
+           "cornerCurve": "circular",
+           "name": "largeOrb-portal",
+           "position": "1556 1555.999999999999"
+          },
+          "props": {
+           "sourceLayer": {
+            "object": "#5"
+           }
+          }
+         }
+        ],
+        "animations": [
+         {
+          "_tag": "animation",
+          "type": "CABasicAnimation",
+          "additive": "1",
+          "cumulative": "1",
+          "keyPath": "transform.rotation.z",
+          "beginTime": "1e-100",
+          "duration": "1",
+          "enabled": "1",
+          "removedOnCompletion": "0",
+          "repeatCount": "inf",
+          "speed": "5",
+          "_children": {
+           "byValue": [
+            {
+             "_tag": "byValue",
+             "type": "real",
+             "value": "0.174533"
+            }
+           ]
+          }
+         }
+        ]
+       }
+      ],
+      "animations": [
+       {
+        "_tag": "animation",
+        "type": "CABasicAnimation",
+        "additive": "1",
+        "cumulative": "1",
+        "keyPath": "transform.rotation.z",
+        "beginTime": "1e-100",
+        "duration": "1",
+        "enabled": "1",
+        "removedOnCompletion": "0",
+        "repeatCount": "inf",
+        "speed": "10",
+        "_children": {
+         "byValue": [
+          {
+           "_tag": "byValue",
+           "type": "real",
+           "value": "-0.174533"
+          }
+         ]
+        }
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "summary": {
+  "documentWidth": 512.0,
+  "documentHeight": 512.0,
+  "layers": [
+   {
+    "depth": 0,
+    "path": "root",
+    "tag": "CALayer",
+    "name": "root",
+    "bounds": "0 0 512 512",
+    "position": "256 256",
+    "cornerCurve": "circular"
+   },
+   {
+    "depth": 1,
+    "path": "root/scale",
+    "tag": "CALayer",
+    "name": "scale",
+    "bounds": "0 0 0 0",
+    "position": "0 0",
+    "cornerCurve": "circular",
+    "transform": "scale(0.25, 0.25, 1)"
+   },
+   {
+    "depth": 2,
+    "path": "root/scale/sdf",
+    "tag": "CALayer",
+    "name": "sdf",
+    "bounds": "0 0 2048 2048",
+    "position": "0 1.136868377216e-13",
+    "cornerCurve": "circular",
+    "hidden": "0"
+   },
+   {
+    "depth": 3,
+    "path": "root/scale/sdf/gradient",
+    "tag": "CAGradientLayer",
+    "name": "gradient",
+    "bounds": "0 0 2048 2048",
+    "position": "-7.999033969398e-15 4.383727044078e-14",
+    "cornerCurve": "circular",
+    "hidden": "0"
+   },
+   {
+    "depth": 3,
+    "path": "root/scale/sdf/sdf shape",
+    "tag": "CALayer",
+    "name": "sdf shape",
+    "bounds": "0 0 2048 2048",
+    "position": "1024 1024",
+    "cornerCurve": "circular"
+   },
+   {
+    "depth": 4,
+    "path": "root/scale/sdf/sdf shape/sdf potato",
+    "tag": "CASDFLayer",
+    "id": "#1",
+    "name": "sdf potato",
+    "bounds": "0 0 2048 2048",
+    "position": "1024 1024",
+    "cornerCurve": "circular",
+    "hidden": "0"
+   },
+   {
+    "depth": 3,
+    "path": "root/scale/sdf/small",
+    "tag": "CALayer",
+    "id": "#2",
+    "name": "small",
+    "bounds": "0 0 2048 2048",
+    "position": "1024 1024",
+    "cornerCurve": "circular",
+    "hidden": "0"
+   },
+   {
+    "depth": 4,
+    "path": "root/scale/sdf/small/playground.2.png",
+    "tag": "CALayer",
+    "name": "playground.2.png",
+    "bounds": "0 0 2048 2048",
+    "position": "12 2.332627479185e-13",
+    "cornerCurve": "circular",
+    "hidden": "0"
+   },
+   {
+    "depth": 3,
+    "path": "root/scale/sdf/big",
+    "tag": "CALayer",
+    "id": "#5",
+    "name": "big",
+    "bounds": "0 0 2048 2048",
+    "position": "1024 1024",
+    "cornerCurve": "circular",
+    "hidden": "0"
+   },
+   {
+    "depth": 4,
+    "path": "root/scale/sdf/big/glowBig.png",
+    "tag": "CALayer",
+    "name": "glowBig.png",
+    "bounds": "0 0 2048 2048",
+    "position": "3.761908327809e-14 -2.21484602968e-13",
+    "cornerCurve": "circular",
+    "opacity": "0.5",
+    "hidden": "0"
+   },
+   {
+    "depth": 4,
+    "path": "root/scale/sdf/big/playground.3.png",
+    "tag": "CALayer",
+    "name": "playground.3.png",
+    "bounds": "0 0 2048 2048",
+    "position": "3.761908327809e-14 -2.21484602968e-13",
+    "cornerCurve": "circular",
+    "hidden": "0"
+   },
+   {
+    "depth": 2,
+    "path": "root/scale/sdf transform",
+    "tag": "CATransformLayer",
+    "name": "sdf transform",
+    "bounds": "-60 0 0 0",
+    "position": "1024 1024.000000000001",
+    "cornerCurve": "circular",
+    "hidden": "0"
+   },
+   {
+    "depth": 3,
+    "path": "root/scale/sdf transform/sdf mesh",
+    "tag": "CASDFLayer",
+    "id": "#3",
+    "name": "sdf mesh",
+    "bounds": "0 0 3072 3072",
+    "position": "-9.735802311711e-14 -3.152363056712e-13",
+    "cornerCurve": "circular",
+    "hidden": "0"
+   },
+   {
+    "depth": 4,
+    "path": "root/scale/sdf transform/sdf mesh/sdf portal",
+    "tag": "CAPortalLayer",
+    "name": "sdf portal",
+    "bounds": "0 0 2048 2048",
+    "position": "1024 1044",
+    "cornerCurve": "circular"
+   },
+   {
+    "depth": 2,
+    "path": "root/scale/smallOrb-transform",
+    "tag": "CATransformLayer",
+    "id": "#4",
+    "name": "smallOrb-transform",
+    "bounds": "0 0 0 0",
+    "position": "1024.000000000001 1024.000000000001",
+    "cornerCurve": "circular",
+    "hidden": "0"
+   },
+   {
+    "depth": 3,
+    "path": "root/scale/smallOrb-transform/smallOrb-mesh",
+    "tag": "CALayer",
+    "name": "smallOrb-mesh",
+    "bounds": "0 0 3072 3072",
+    "position": "0 0",
+    "cornerCurve": "circular"
+   },
+   {
+    "depth": 4,
+    "path": "root/scale/smallOrb-transform/smallOrb-mesh/small portal",
+    "tag": "CAPortalLayer",
+    "name": "small portal",
+    "bounds": "0 0 2048 2048",
+    "position": "1546 1555.999999999999",
+    "cornerCurve": "circular"
+   },
+   {
+    "depth": 2,
+    "path": "root/scale/Transform Layer 1",
+    "tag": "CATransformLayer",
+    "name": "Transform Layer 1",
+    "bounds": "-984 -1024 2048 2048",
+    "position": "1024 1024",
+    "cornerCurve": "circular"
+   },
+   {
+    "depth": 3,
+    "path": "root/scale/Transform Layer 1/largeOrb-content",
+    "tag": "CALayer",
+    "name": "largeOrb-content",
+    "bounds": "0 0 2048 2048",
+    "position": "30 -8.405888238378e-14",
+    "cornerCurve": "circular",
+    "hidden": "0"
+   },
+   {
+    "depth": 4,
+    "path": "root/scale/Transform Layer 1/largeOrb-content/Transform Layer 2",
+    "tag": "CATransformLayer",
+    "name": "Transform Layer 2",
+    "bounds": "10 0 0 0",
+    "position": "1024 1024",
+    "cornerCurve": "circular"
+   },
+   {
+    "depth": 5,
+    "path": "root/scale/Transform Layer 1/largeOrb-content/Transform Layer 2/largeOrb-content",
+    "tag": "CALayer",
+    "name": "largeOrb-content",
+    "bounds": "0 0 2048 2048",
+    "position": "-8.685639732322e-14 1.885172505978e-13",
+    "cornerCurve": "circular",
+    "hidden": "0"
+   },
+   {
+    "depth": 4,
+    "path": "root/scale/Transform Layer 1/largeOrb-content/displacement",
+    "tag": "CASDFLayer",
+    "name": "displacement",
+    "bounds": "0 0 2048 2048",
+    "position": "1024 1024",
+    "cornerCurve": "circular",
+    "hidden": "0"
+   },
+   {
+    "depth": 5,
+    "path": "root/scale/Transform Layer 1/largeOrb-content/displacement/sdf transform portal",
+    "tag": "CAPortalLayer",
+    "name": "sdf transform portal",
+    "bounds": "0 0 2048 2048",
+    "position": "1044 1044",
+    "cornerCurve": "circular"
+   },
+   {
+    "depth": 4,
+    "path": "root/scale/Transform Layer 1/largeOrb-content/Portal \u2013 small transform 1",
+    "tag": "CAPortalLayer",
+    "name": "Portal \u2013 small transform 1",
+    "bounds": "0 0 0 0",
+    "position": "1044.000000000001 1044.000000000002",
+    "cornerCurve": "circular",
+    "hidden": "0"
+   },
+   {
+    "depth": 2,
+    "path": "root/scale/largeOrb-transform",
+    "tag": "CATransformLayer",
+    "name": "largeOrb-transform",
+    "bounds": "-60 0 0 0",
+    "position": "1024 1024.000000000001",
+    "cornerCurve": "circular",
+    "hidden": "0"
+   },
+   {
+    "depth": 3,
+    "path": "root/scale/largeOrb-transform/largeOrb-mesh",
+    "tag": "CALayer",
+    "name": "largeOrb-mesh",
+    "bounds": "0 0 3072 3072",
+    "position": "0 0",
+    "cornerCurve": "circular",
+    "hidden": "0"
+   },
+   {
+    "depth": 4,
+    "path": "root/scale/largeOrb-transform/largeOrb-mesh/largeOrb-portal",
+    "tag": "CAPortalLayer",
+    "name": "largeOrb-portal",
+    "bounds": "0 0 2048 2048",
+    "position": "1556 1555.999999999999",
+    "cornerCurve": "circular"
+   }
+  ]
+ }
+}

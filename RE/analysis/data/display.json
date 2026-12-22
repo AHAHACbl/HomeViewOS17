@@ -1,0 +1,97 @@
+{
+  "system_version": {
+    "ProductName": "Apple TVOS",
+    "ProductVersion": "27.3",
+    "ProductBuildVersion": "24V669",
+    "BuildID": "CAF19C62-F1FA-11F1-AD99-3EB5964FBBF1",
+    "SystemImageID": "35F51B76-A764-46CF-9D34-602686F89524",
+    "source": "System/Library/CoreServices/SystemVersion.plist"
+  },
+  "product_models": {
+    "boards": [
+      "j490ap",
+      "j491ap"
+    ],
+    "display_calibration": "System/Library/Display/J490/159-od.bin (31,168 bytes, binary header 'LCDA'/'CDP'/'DCLB', LCD gamma/OD calibration table); J491 is a symlink to J490",
+    "thermal_monitor": [
+      "System/Library/ThermalMonitor/J490AP-Info.plist",
+      "System/Library/ThermalMonitor/J491AP-Info.plist"
+    ],
+    "jetsam_profiles": [
+      "System/Library/LaunchDaemons/com.apple.jetsamproperties.J490.plist",
+      "System/Library/LaunchDaemons/com.apple.jetsamproperties.J491.plist"
+    ],
+    "media_toolbox_profiles": [
+      "System/Library/Frameworks/MediaToolbox.framework/J490",
+      "System/Library/Frameworks/MediaToolbox.framework/J491"
+    ],
+    "progressui_assets": [
+      "usr/share/progressui/images-2x/applelogo~j490.tga (208x308)",
+      "usr/share/progressui/images-2x/progress-round-mask~j490.tga (16x16)"
+    ],
+    "product_types_note": "HomeAccessory17,1 / HomeAccessory17,2 not present in mounted root plists; Restore.plist is not in hv-os mount. Only J490/J491 identifiers are present."
+  },
+  "pixel_dimensions": {
+    "verified": "1088 x 1088 px",
+    "evidence": [
+      "HomeFace Assets.car: 20 Wallpapers (material1-4, gradient1-8, illustrative1-4, environment1-4) each light+dark, PixelWidth=1088, PixelHeight=1088 (e.g. WP_01_light.heic / WP_01_dark.heic). Extracted assets in hv-assets/HomeFace are 1088x1088 PNG.",
+      "CameraFace Assets.car: backyard.png 1088x1088 (single image asset).",
+      "Setup.app: all 24 J490_*/J491_* HEVC .mov clips (J490: 4 series x 4; J491: 2 series x 4) have tkhd 1088x1088; particles-J490.mov is 1124x1124 (overscan/effect plate).",
+      "SnoopyPoster suppertime plist atlas assetSize = [544, 544] (logical points), 1x point grid."
+    ]
+  },
+  "logical_dimensions": {
+    "verified": "544 x 544 pt",
+    "evidence": "SnoopyPoster suppertime_*.plist atlas.assetSize = [544, 544] (816 occurrences); 1088x1088 px at 2x => 544 pt. Also screenshots/videos 1088x1088. No plist directly states UIScreen scale; 2x is inferred/consistent with asset sizes (@2x face-grey.pdf is 572x572 px = 286 pt)."
+  },
+  "corner_radius": "No numeric corner radius value found in firmware plists/resources. PosterKit/SpringBoardHome APIs reference continuousCornerRadius/cornerRadius/displayCornerRadius/posterCornerRadius but no concrete value for J490/J491.",
+  "refresh_rate": "Not found on disk (no EDID or display mode plist; no refresh-rate config in mounted root).",
+  "always_on_and_display_settings": {
+    "always_on_plist_evidence": [
+      "BreadBoard.app Info.plist UIApplicationSupportsAlwaysOnDisplay=1",
+      "Rushmore.app Info.plist UIApplicationSupportsAlwaysOnDisplay=1",
+      "PosterKit has RedModeFilteringView/RedModeResponsiveView, renderingForIdle/renderingForRedMode, backlight luminance/ramp (PRRenderingBackdropView), ScreenWake, Wallpaper Wake Animation, linearWakeDuration/wakeMass/wakeStiffness/wakeDamping/wakeSourceIsSwipeToUnlock",
+      "com.apple.backboardd LaunchDaemon with com.apple.backlightd service, RunAtLoad=1 KeepAlive=1"
+    ],
+    "settings_strings_source": "Applications/PebbleSettingsApp.app/en.lproj/Localizable.strings",
+    "turn_off_display": {
+      "title": "Turn Off Display",
+      "options": [
+        "Automatically",
+        "After 20 Seconds",
+        "Never"
+      ],
+      "footer": "Automatically turn off the display when %@ is inactive. Never letting the display turn off may increase energy usage.",
+      "never_advisory": "Never letting the display turn off when %@ is inactive may increase energy usage."
+    },
+    "night_mode_low_light": {
+      "title": "Night Mode",
+      "header": "Low Light",
+      "footer": "The display will dim and use red tones in low lighting to reduce eye strain and avoid disrupting sleep."
+    },
+    "night_shift": {
+      "title": "Night Shift",
+      "footnote": "Night Shift automatically shifts the colors of the display to the warmer end of the color spectrum after dark."
+    },
+    "adaptive_display": {
+      "title": "Adaptive Display",
+      "footer": "Adjust display text based on how near people are, and allow display faces to subtly react to motion, gaze, and lighting."
+    },
+    "true_tone": {
+      "title": "True Tone",
+      "footnote": "Automatically adapt the display so that colors appear consistent in different ambient lighting conditions."
+    },
+    "brightness": {
+      "title": "Display & Brightness",
+      "brightness": "Brightness"
+    },
+    "liquid_glass_look": {
+      "title": "Liquid Glass",
+      "options": [
+        "Clear",
+        "Tinted"
+      ],
+      "footer": "Choose your preferred look for Liquid Glass. Clear is more transparent, revealing the content beneath. Tinted increases opacity and adds more contrast."
+    }
+  }
+}

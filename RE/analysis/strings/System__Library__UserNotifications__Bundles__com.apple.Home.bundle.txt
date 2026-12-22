@@ -1,0 +1,4 @@
+# Bundle: System/Library/UserNotifications/Bundles/com.apple.Home.bundle
+# Files: InfoPlist.strings, Localizable.strings
+# Keys: 1
+InfoPlist.strings:CFBundleDisplayName = Home

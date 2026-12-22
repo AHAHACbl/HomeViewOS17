@@ -1,0 +1,248 @@
+
+// ===== FUNCTION composite3 =====
+// args: ptr addrspace(1) %0, ptr addrspace(1) %1, ptr addrspace(1) %2, ptr addrspace(1) %3, ptr addrspace(2) noundef readonly align 4 captures(none) dereferenceable(4) "air-buffer-no-alias" %4, ptr addrspace(2) noundef readonly align 4 captures(none) dereferenceable(4) "air-buffer-no-alias" %5, ptr addrspace(2) noundef readonly align 16 captures(none) dereferenceable(80) "air-buffer-no-alias" %6, ptr addrspace(2) noundef readonly align 16 captures(none) dereferenceable(80) "air-buffer-no-alias" %7, ptr addrspace(2) noundef readonly align 16 captures(none) dereferenceable(80) "air-buffer-no-alias" %8, ptr addrspace(2) noundef readonly align 16 captures(none) dereferenceable(80) "air-buffer-no-alias" %9, <2 x i32> noundef %10
+  %12 = cast<air.convert.f.v2f32.u.v2i32>(%10)
+  %13 = %12 + splat (float 5.000000e-01)
+  %14 = get_width_texture_2d(readonly captures(none) %0, 0)
+  %15 = cast<air.convert.f.f32.u.i32>(%14)
+  %16 = ins(undef, [0]=%15)
+  %17 = get_height_texture_2d(readonly captures(none) %0, 0)
+  %18 = cast<air.convert.f.f32.u.i32>(%17)
+  %19 = ins(%16, [1]=%18)
+  %20 = %13 / %19
+  %21 = sample_texture_2d.v4f16(readonly captures(none) %1, readonly captures(none) @__air_sampler_state, %20, true, zeroinitializer, false, 0.000000e+00, 0.000000e+00, 0)
+  %22 = %21.f0
+  %24 = s_ColorMatrixNodeShaderArgument.col1To4  // <4 x float> @0
+  %26 = s_ColorMatrixNodeShaderArgument.col1To4  // <4 x float> @0
+  %28 = s_ColorMatrixNodeShaderArgument.col1To4  // <4 x float> @0
+  %30 = s_ColorMatrixNodeShaderArgument.col1To4  // <4 x float> @0
+  %32 = s_ColorMatrixNodeShaderArgument.col5  // <4 x float> @64
+  %33 = cast<air.convert.f.v4f16.f.v4f32>(%24)
+  %34 = cast<air.convert.f.v4f16.f.v4f32>(%26)
+  %35 = cast<air.convert.f.v4f16.f.v4f32>(%28)
+  %36 = cast<air.convert.f.v4f16.f.v4f32>(%30)
+  %37 = dot(%22, %33)
+  %38 = ins(undef, [0]=%37)
+  %39 = dot(%22, %34)
+  %40 = ins(%38, [1]=%39)
+  %41 = dot(%22, %35)
+  %42 = ins(%40, [2]=%41)
+  %43 = dot(%22, %36)
+  %44 = ins(%42, [3]=%43)
+  %45 = cast<air.convert.f.v4f16.f.v4f32>(%32)
+  %46 = %44 + %45
+  %47 = sample_texture_2d.v4f16(readonly captures(none) %2, readonly captures(none) @__air_sampler_state, %20, true, zeroinitializer, false, 0.000000e+00, 0.000000e+00, 0)
+  %48 = %47.f0
+  %50 = s_ColorMatrixNodeShaderArgument.col1To4  // <4 x float> @0
+  %52 = s_ColorMatrixNodeShaderArgument.col1To4  // <4 x float> @0
+  %54 = s_ColorMatrixNodeShaderArgument.col1To4  // <4 x float> @0
+  %56 = s_ColorMatrixNodeShaderArgument.col1To4  // <4 x float> @0
+  %58 = s_ColorMatrixNodeShaderArgument.col5  // <4 x float> @64
+  %59 = cast<air.convert.f.v4f16.f.v4f32>(%50)
+  %60 = cast<air.convert.f.v4f16.f.v4f32>(%52)
+  %61 = cast<air.convert.f.v4f16.f.v4f32>(%54)
+  %62 = cast<air.convert.f.v4f16.f.v4f32>(%56)
+  %63 = dot(%48, %59)
+  %64 = ins(undef, [0]=%63)
+  %65 = dot(%48, %60)
+  %66 = ins(%64, [1]=%65)
+  %67 = dot(%48, %61)
+  %68 = ins(%66, [2]=%67)
+  %69 = dot(%48, %62)
+  %70 = ins(%68, [3]=%69)
+  %71 = cast<air.convert.f.v4f16.f.v4f32>(%58)
+  %72 = %70 + %71
+  %73 = sample_texture_2d.v4f16(readonly captures(none) %3, readonly captures(none) @__air_sampler_state, %20, true, zeroinitializer, false, 0.000000e+00, 0.000000e+00, 0)
+  %74 = %73.f0
+  %76 = s_ColorMatrixNodeShaderArgument.col1To4  // <4 x float> @0
+  %78 = s_ColorMatrixNodeShaderArgument.col1To4  // <4 x float> @0
+  %80 = s_ColorMatrixNodeShaderArgument.col1To4  // <4 x float> @0
+  %82 = s_ColorMatrixNodeShaderArgument.col1To4  // <4 x float> @0
+  %84 = s_ColorMatrixNodeShaderArgument.col5  // <4 x float> @64
+  %85 = cast<air.convert.f.v4f16.f.v4f32>(%76)
+  %86 = cast<air.convert.f.v4f16.f.v4f32>(%78)
+  %87 = cast<air.convert.f.v4f16.f.v4f32>(%80)
+  %88 = cast<air.convert.f.v4f16.f.v4f32>(%82)
+  %89 = dot(%74, %85)
+  %90 = ins(undef, [0]=%89)
+  %91 = dot(%74, %86)
+  %92 = ins(%90, [1]=%91)
+  %93 = dot(%74, %87)
+  %94 = ins(%92, [2]=%93)
+  %95 = dot(%74, %88)
+  %96 = ins(%94, [3]=%95)
+  %97 = cast<air.convert.f.v4f16.f.v4f32>(%84)
+  %98 = %96 + %97
+  %99 = load i32, ptr addrspace(2) %4, align 4
+  switch i32 %99, label %148 [
+  i32 0, label %100
+  i32 1, label %125
+  i32 2, label %139
+  i32 3, label %141
+  i32 4, label %143
+  i32 5, label %146
+  ]
+
+100:
+  %101 = %46[3]
+  %102 = %72[3]
+  %103 = 1 - %101
+  %104 = %102 * %103
+  %105 = %104 + %101
+  %106 = %105 ogt 0
+  br i1 %106, label %107, label %121
+
+107:
+  %108 = shufflevector <4 x half> %46, <4 x half> undef, <3 x i32> <i32 0, i32 1, i32 2>
+  %109 = shufflevector <4 x half> %46, <4 x half> undef, <3 x i32> <i32 3, i32 3, i32 3>
+  %110 = %108 * %109
+  %111 = shufflevector <4 x half> %72, <4 x half> undef, <3 x i32> <i32 0, i32 1, i32 2>
+  %112 = shufflevector <4 x half> %72, <4 x half> undef, <3 x i32> <i32 3, i32 3, i32 3>
+  %113 = ins(undef, [0]=%103)
+  %114 = shufflevector <3 x half> %113, <3 x half> undef, <3 x i32> zeroinitializer
+  %115 = %112 * %114
+  %116 = %115 * %111
+  %117 = %116 + %110
+  %118 = ins(undef, [0]=%105)
+  %119 = shufflevector <3 x half> %118, <3 x half> undef, <3 x i32> zeroinitializer
+  %120 = %117 / %119
+  br label %121
+
+121:
+  %122 = phi(fast <3 x half> [ %120, %107 ], [ zeroinitializer, %100 ])
+  %123 = shufflevector <3 x half> %122, <3 x half> undef, <4 x i32> <i32 0, i32 1, i32 2, i32 undef>
+  %124 = ins(%123, [3]=%105)
+  br label %148
+
+125:
+  %126 = %46[3]
+  %127 = %72[3]
+  %128 = 1 - %126
+  %129 = %127 * %128
+  %130 = %129 + %126
+  %131 = shufflevector <4 x half> %46, <4 x half> undef, <3 x i32> <i32 0, i32 1, i32 2>
+  %132 = shufflevector <4 x half> %72, <4 x half> undef, <3 x i32> <i32 0, i32 1, i32 2>
+  %133 = ins(undef, [0]=%128)
+  %134 = shufflevector <3 x half> %133, <3 x half> undef, <3 x i32> zeroinitializer
+  %135 = %132 * %134
+  %136 = %135 + %131
+  %137 = shufflevector <3 x half> %136, <3 x half> undef, <4 x i32> <i32 0, i32 1, i32 2, i32 undef>
+  %138 = ins(%137, [3]=%130)
+  br label %148
+
+139:
+  %140 = %72 + %46
+  br label %148
+
+141:
+  %142 = %46 - %72
+  br label %148
+
+143:
+  %144 = %72 + %46
+  %145 = %144 * splat (half 0.5)
+  br label %148
+
+146:
+  %147 = %72 * %46
+  br label %148
+
+148:
+  %149 = phi(<4 x half> [ undef, %11 ], [ %147, %146 ], [ %145, %143 ], [ %142, %141 ], [ %140, %139 ], [ %138, %125 ], [ %124, %121 ])
+  %150 = load i32, ptr addrspace(2) %5, align 4
+  switch i32 %150, label %199 [
+  i32 0, label %151
+  i32 1, label %176
+  i32 2, label %190
+  i32 3, label %192
+  i32 4, label %194
+  i32 5, label %197
+  ]
+
+151:
+  %152 = %149[3]
+  %153 = %98[3]
+  %154 = 1 - %152
+  %155 = %154 * %153
+  %156 = %155 + %152
+  %157 = %156 ogt 0
+  br i1 %157, label %158, label %172
+
+158:
+  %159 = shufflevector <4 x half> %149, <4 x half> undef, <3 x i32> <i32 0, i32 1, i32 2>
+  %160 = shufflevector <4 x half> %149, <4 x half> undef, <3 x i32> <i32 3, i32 3, i32 3>
+  %161 = %159 * %160
+  %162 = shufflevector <4 x half> %98, <4 x half> undef, <3 x i32> <i32 0, i32 1, i32 2>
+  %163 = shufflevector <4 x half> %98, <4 x half> undef, <3 x i32> <i32 3, i32 3, i32 3>
+  %164 = %162 * %163
+  %165 = ins(undef, [0]=%154)
+  %166 = shufflevector <3 x half> %165, <3 x half> undef, <3 x i32> zeroinitializer
+  %167 = %164 * %166
+  %168 = %167 + %161
+  %169 = ins(undef, [0]=%156)
+  %170 = shufflevector <3 x half> %169, <3 x half> undef, <3 x i32> zeroinitializer
+  %171 = %168 / %170
+  br label %172
+
+172:
+  %173 = phi(fast <3 x half> [ %171, %158 ], [ zeroinitializer, %151 ])
+  %174 = shufflevector <3 x half> %173, <3 x half> undef, <4 x i32> <i32 0, i32 1, i32 2, i32 undef>
+  %175 = ins(%174, [3]=%156)
+  br label %199
+
+176:
+  %177 = %149[3]
+  %178 = %98[3]
+  %179 = 1 - %177
+  %180 = %179 * %178
+  %181 = %180 + %177
+  %182 = shufflevector <4 x half> %149, <4 x half> undef, <3 x i32> <i32 0, i32 1, i32 2>
+  %183 = shufflevector <4 x half> %98, <4 x half> undef, <3 x i32> <i32 0, i32 1, i32 2>
+  %184 = ins(undef, [0]=%179)
+  %185 = shufflevector <3 x half> %184, <3 x half> undef, <3 x i32> zeroinitializer
+  %186 = %185 * %183
+  %187 = %186 + %182
+  %188 = shufflevector <3 x half> %187, <3 x half> undef, <4 x i32> <i32 0, i32 1, i32 2, i32 undef>
+  %189 = ins(%188, [3]=%181)
+  br label %199
+
+190:
+  %191 = %149 + %98
+  br label %199
+
+192:
+  %193 = %149 - %98
+  br label %199
+
+194:
+  %195 = %149 + %98
+  %196 = %195 * splat (half 0.5)
+  br label %199
+
+197:
+  %198 = %149 * %98
+  br label %199
+
+199:
+  %200 = phi(<4 x half> [ undef, %148 ], [ %198, %197 ], [ %196, %194 ], [ %193, %192 ], [ %191, %190 ], [ %189, %176 ], [ %175, %172 ])
+  %202 = s_ColorMatrixNodeShaderArgument.col1To4  // <4 x float> @0
+  %204 = s_ColorMatrixNodeShaderArgument.col1To4  // <4 x float> @0
+  %206 = s_ColorMatrixNodeShaderArgument.col1To4  // <4 x float> @0
+  %208 = s_ColorMatrixNodeShaderArgument.col1To4  // <4 x float> @0
+  %210 = s_ColorMatrixNodeShaderArgument.col5  // <4 x float> @64
+  %211 = cast<air.convert.f.v4f16.f.v4f32>(%202)
+  %212 = cast<air.convert.f.v4f16.f.v4f32>(%204)
+  %213 = cast<air.convert.f.v4f16.f.v4f32>(%206)
+  %214 = cast<air.convert.f.v4f16.f.v4f32>(%208)
+  %215 = dot(%200, %211)
+  %216 = ins(undef, [0]=%215)
+  %217 = dot(%200, %212)
+  %218 = ins(%216, [1]=%217)
+  %219 = dot(%200, %213)
+  %220 = ins(%218, [2]=%219)
+  %221 = dot(%200, %214)
+  %222 = ins(%220, [3]=%221)
+  %223 = cast<air.convert.f.v4f16.f.v4f32>(%210)
+  %224 = %222 + %223
+  tail call void @air.write_texture_2d.v4f16(ptr addrspace(1) captures(none) %0, <2 x i32> %10, <4 x half> %224, i32 0, i32 2) #8, !alias.scope !31, !noalias !34
+  ret void

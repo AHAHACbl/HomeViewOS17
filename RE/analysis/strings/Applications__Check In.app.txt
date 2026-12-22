@@ -1,0 +1,8 @@
+# Bundle: Applications/Check In.app
+# Files: Localizable.strings
+# Keys: 5
+CHECKING_IN = Checking In
+CONNECTING = Connecting…
+ENDING = Ending…
+ENDING_IN %@ = Ending in %@
+UNKNOWN_USER_NAME = Unknown

@@ -1,0 +1,6 @@
+# Bundle: System/Library/PrivateFrameworks/HomePodSensoryKit.framework
+# Files: Localizable.strings
+# Keys: 3
+HUMIDITY_SENSOR_NAME = Humidity Sensor
+LIGHT_SENSOR_NAME = Light Sensor
+TEMPREATURE_SENSOR_NAME = Temperature Sensor

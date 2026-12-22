@@ -1,0 +1,11 @@
+# Bundle: System/Library/AccessibilityBundles/Home Module.axbundle
+# Files: Accessibility.strings
+# Keys: 8
+airplay.routing.module.title = Playback Destination, %@
+expanse.module.title = SharePlay
+home.module.title = Home
+master.volume.button.hint = Use the volume buttons to adjust the volume of %@
+now.playing.module.title = Now Playing
+route.supports.volume.button.adjustments.hint = Use the volume buttons on the Apple remote to control this playback destination’s volume
+search.module.title = Search
+sleep.module.title = Sleep

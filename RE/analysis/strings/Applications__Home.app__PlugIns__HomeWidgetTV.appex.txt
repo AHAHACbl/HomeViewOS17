@@ -1,0 +1,19 @@
+# Bundle: Applications/Home.app/PlugIns/HomeWidgetTV.appex
+# Files: HomeWidgetTV.strings
+# Keys: 16
+AnalyticsIDParameter = AnalyticsIDParameter
+AnalyticsMetricsParameter = AnalyticsMetricsParameter
+ChooseSceneOrAccessory = Choose Scene or Accessory
+HomeAdaptiveTileWidget.Description = Quickly control your favorite home accessories or scenes.
+HomeAdaptiveTileWidget.DisplayName = Accessories
+Recommended = Recommended
+Recommended Item = Recommended Item
+RecommendedAccessoryOrScene = Recommended Accessory or Scene
+TileInfoParameter = TileInfoParameter
+ToggleIntentDescription = Forwards and opens URLs in the Home app when an in-widget toggle cannot be performed
+ToggleIntentTitle = ToggleIntentTitle
+UniqueIDParameter = UniqueIDParameter
+WidgetHomePicker = Home
+WidgetKindParameter = WidgetKindParameter
+WidgetTileGridView.Hint = WidgetTileGridView.Hint
+WidgetTileURL.Hint = WidgetTileURL.Hint

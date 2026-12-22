@@ -1,0 +1,44 @@
+
+// ===== FUNCTION fluidSimDivergence =====
+// args: ptr addrspace(1) %0, ptr addrspace(1) %1, <2 x i32> noundef %2
+  %4 = get_width_texture_2d(readonly captures(none) %0, 0)
+  %5 = cast<air.convert.f.f32.u.i32>(%4)
+  %6 = ins(undef, [0]=%5)
+  %7 = get_height_texture_2d(readonly captures(none) %0, 0)
+  %8 = cast<air.convert.f.f32.u.i32>(%7)
+  %9 = ins(%6, [1]=%8)
+  %10 = splat (float 1.000000e+00) / %9
+  %11 = cast<air.convert.f.v2f32.u.v2i32>(%2)
+  %12 = %11 + splat (float 5.000000e-01)
+  %13 = %12 * %10
+  %14 = ins(%10, [1]=0.000000e+00)
+  %15 = %13 - %14
+  %16 = sample_texture_2d.v4f16(readonly captures(none) %1, readonly captures(none) @__air_sampler_state, %15, true, zeroinitializer, false, 0.000000e+00, 0.000000e+00, 0)
+  %17 = %16.f0
+  %18 = %17[0]
+  %19 = %13 + %14
+  %20 = sample_texture_2d.v4f16(readonly captures(none) %1, readonly captures(none) @__air_sampler_state, %19, true, zeroinitializer, false, 0.000000e+00, 0.000000e+00, 0)
+  %21 = %20.f0
+  %22 = %21[0]
+  %23 = ins(%10, [0]=0.000000e+00)
+  %24 = %13 - %23
+  %25 = sample_texture_2d.v4f16(readonly captures(none) %1, readonly captures(none) @__air_sampler_state, %24, true, zeroinitializer, false, 0.000000e+00, 0.000000e+00, 0)
+  %26 = %25.f0
+  %27 = %26[1]
+  %28 = %13 + %23
+  %29 = sample_texture_2d.v4f16(readonly captures(none) %1, readonly captures(none) @__air_sampler_state, %28, true, zeroinitializer, false, 0.000000e+00, 0.000000e+00, 0)
+  %30 = %29.f0
+  %31 = %30[1]
+  %32 = fpext half %22 to float
+  %33 = fpext half %18 to float
+  %34 = fpext half %31 to float
+  %35 = fpext half %27 to float
+  %36 = %33 + %35
+  %37 = %32 - %36
+  %38 = %37 + %34
+  %39 = %38 * 5.000000e-01
+  %40 = fptrunc float %39 to half
+  %41 = clamp(%40, -65504, 65504)
+  %42 = ins(<4 x half> <half undef, half 0, half 0, half 0>, [0]=%41)
+  tail call void @air.write_texture_2d.v4f16(ptr addrspace(1) captures(none) %0, <2 x i32> %2, <4 x half> %42, i32 0, i32 2) #8, !alias.scope !22
+  ret void

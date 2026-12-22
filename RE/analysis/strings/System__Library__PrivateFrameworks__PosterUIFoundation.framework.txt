@@ -1,0 +1,44 @@
+# Bundle: System/Library/PrivateFrameworks/PosterUIFoundation.framework
+# Files: Localizable.strings
+# Keys: 41
+ALWAYS = Always
+ARABIC_INDIC_NUMBERS = Arabic, Eastern
+ARABIC_NUMBERS = Arabic, Western
+AUTO = Auto
+AUTOMATIC = Automatic
+BANGLA_NUMBERS = Bangla
+BURMESE_NUMBERS = Burmese
+CANNOT_CHANGE_LAYOUT = Cannot Change Layout
+CANNOT_CHANGE_LAYOUT_DISMISS_ACTION = Dismiss
+CANNOT_CHANGE_LAYOUT_EXPLANATION = This name exceeds %lu characters.
+CLEAR = Clear
+COLOR = Color
+COLOR_HEADING = Color
+CUSTOM = Custom
+DARK = Dark
+DEFAULT = Default
+DEVANAGARI_NUMBERS = Devanagari
+EDIT_COLOR_PICKER_DEFAULT_PROMPT = Background Color
+GUJARATI_NUMBERS = Gujarati
+GURMUKHI_NUMBERS = Gurmukhi
+KANNADA_NUMBERS = Kannada
+KHMER_NUMBERS = Khmer
+LIGHT = Light
+MALAYALAM_NUMBERS = Malayalam
+MEITEI_NUMBERS = Meitei
+ODIA_NUMBERS = Odia
+OLCHIKI_NUMBERS = Ol Chiki
+POSTER_LAYOUT_HORIZONTAL = Horizontal
+POSTER_LAYOUT_VERTICAL = Vertical
+STYLE_HEADING = Style
+SYMBOLS_HEADING = Symbols
+TAMIL_NUMBERS = Tamil
+TELUGU_NUMBERS = Telugu
+TIME_FONT_NEWYORK = Classic
+TIME_FONT_RAIL = Rail
+TIME_FONT_ROUNDED = Rounded
+TIME_FONT_SLAB = Slab
+TIME_FONT_SOFT = Regular
+TIME_FONT_STENCIL = Stencil
+TINT = Tinted
+URDU_NUMBERS = Urdu

@@ -1,0 +1,52 @@
+
+// ===== FUNCTION fluidSimJacobiPressure =====
+// args: ptr addrspace(1) %0, ptr addrspace(1) %1, ptr addrspace(1) %2, ptr addrspace(2) noundef readonly align 4 captures(none) dereferenceable(4) "air-buffer-no-alias" %3, ptr addrspace(2) noundef readonly align 4 captures(none) dereferenceable(4) "air-buffer-no-alias" %4, <2 x i32> noundef %5
+  %7 = get_width_texture_2d(readonly captures(none) %0, 0)
+  %8 = cast<air.convert.f.f32.u.i32>(%7)
+  %9 = ins(undef, [0]=%8)
+  %10 = get_height_texture_2d(readonly captures(none) %0, 0)
+  %11 = cast<air.convert.f.f32.u.i32>(%10)
+  %12 = ins(%9, [1]=%11)
+  %13 = splat (float 1.000000e+00) / %12
+  %14 = cast<air.convert.f.v2f32.u.v2i32>(%5)
+  %15 = %14 + splat (float 5.000000e-01)
+  %16 = %15 * %13
+  %17 = ins(%13, [1]=0.000000e+00)
+  %18 = %16 - %17
+  %19 = sample_texture_2d.v4f16(readonly captures(none) %1, readonly captures(none) @__air_sampler_state, %18, true, zeroinitializer, false, 0.000000e+00, 0.000000e+00, 0)
+  %20 = %19.f0
+  %21 = %20[0]
+  %22 = %16 + %17
+  %23 = sample_texture_2d.v4f16(readonly captures(none) %1, readonly captures(none) @__air_sampler_state, %22, true, zeroinitializer, false, 0.000000e+00, 0.000000e+00, 0)
+  %24 = %23.f0
+  %25 = %24[0]
+  %26 = ins(%13, [0]=0.000000e+00)
+  %27 = %16 - %26
+  %28 = sample_texture_2d.v4f16(readonly captures(none) %1, readonly captures(none) @__air_sampler_state, %27, true, zeroinitializer, false, 0.000000e+00, 0.000000e+00, 0)
+  %29 = %28.f0
+  %30 = %29[0]
+  %31 = %16 + %26
+  %32 = sample_texture_2d.v4f16(readonly captures(none) %1, readonly captures(none) @__air_sampler_state, %31, true, zeroinitializer, false, 0.000000e+00, 0.000000e+00, 0)
+  %33 = %32.f0
+  %34 = %33[0]
+  %35 = sample_texture_2d.v4f16(readonly captures(none) %2, readonly captures(none) @__air_sampler_state, %16, true, zeroinitializer, false, 0.000000e+00, 0.000000e+00, 0)
+  %36 = %35.f0
+  %37 = %36[0]
+  %38 = fpext half %21 to float
+  %39 = fpext half %25 to float
+  %40 = %39 + %38
+  %41 = fpext half %30 to float
+  %42 = %40 + %41
+  %43 = fpext half %34 to float
+  %44 = %42 + %43
+  %45 = load float, ptr addrspace(2) %3, align 4
+  %46 = fpext half %37 to float
+  %47 = %45 * %46
+  %48 = %44 + %47
+  %49 = load float, ptr addrspace(2) %4, align 4
+  %50 = %48 * %49
+  %51 = fptrunc float %50 to half
+  %52 = clamp(%51, -65504, 65504)
+  %53 = ins(<4 x half> <half undef, half 0, half 0, half 0>, [0]=%52)
+  tail call void @air.write_texture_2d.v4f16(ptr addrspace(1) captures(none) %0, <2 x i32> %5, <4 x half> %53, i32 0, i32 2) #8, !alias.scope !25, !noalias !28
+  ret void

@@ -1,0 +1,35 @@
+# Bundle: Applications/CupBoard.app
+# Files: Localizable.strings
+# Keys: 32
+ACCESSIBILITY = Accessibility
+AUTOMATIC_MIC_MODE = Automatic
+AX_BRIGHTNESS_DESCRIPTION = Brightness
+AX_VOLUME_DESCRIPTION = Volume
+Allow User Switch Notices = Allow User Switch Notices
+BACKGROUND = Background
+CENTER_STAGE = Center Stage
+ENABLED_VIDEO_EFFECTS_(%@) = %@
+Home = Home
+Intercom = Intercom
+Lock Sensitive UI = Lock Sensitive UI
+MIC_MODE = Mic Mode
+Mirror = Mirror
+Open Settings = Open Settings
+PORTRAIT = Portrait
+Ping companion = Ping companion
+Pinging companion = Pinging companion
+Prevent User Switch Notices = Prevent User Switch Notices
+REACTIONS = Reactions
+STANDARD = Standard
+STUDIO_LIGHTING = Studio Lighting
+SYSTEM_SERVICE_ATTRIBUTION_CLIENT = System
+Settings you enable in your Accessibility Shortcut will appear here. = Settings you enable in your Accessibility Shortcut will appear here.
+Silent Mode = Silent Mode
+Tap-to-Radar = Tap-to-Radar
+UNKNOWN_ATTRIBUTION_CLIENT = Unknown
+VIDEO_EFFECTS = Video Effects
+VIDEO_EFFECTS_NONE = None
+VOICE_ISOLATION = Voice Isolation
+WIDE_SPECTRUM = Wide Spectrum
+WLAN = WLAN
+Wi-Fi = Wi-Fi
